@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q01 - Linear differential equation and definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y : \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right) \to \mathbb{R}\) be the solution of the differential equation&lt;/p&gt;
+\[ \cos x \frac{dy}{dx} + y \sin x = x \cos^2 x \]
+&lt;p&gt;satisfying the initial condition \(y(0) = 1\). Then the value of \(\lim_{t \to (\pi/2)^-} \int_{-t}^{t} y(x)\,dx\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \(\cos x \frac{dy}{dx} + y \sin x = x \cos^2 x\) on the open interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), with the initial condition \(y(0) = 1\). We need to evaluate \(\lim_{t \to (\pi/2)^-} \int_{-t}^{t} y(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\cos x &amp;gt; 0\), so we may safely divide the differential equation by \(\cos x\) without introducing singularities or sign changes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. A first-order linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = \exp\left(\int P(x)\,dx\right)\), and its general solution is \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\).&lt;br/&gt;2. For an even continuous function \(f\) on \([-t, t]\), \(\int_{-t}^{t} f(x)\,dx = 2\int_{0}^{t} f(x)\,dx\).&lt;br/&gt;3. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the differential equation by \(\cos x\), we obtain:
+\[ \frac{dy}{dx} + (\tan x)y = x \cos x \]
+The integrating factor is:
+\[ \text{IF} = \exp\left(\int \tan x\,dx\right) = e^{\ln|\sec x|} = \sec x \quad \text{(since } \cos x &amp;gt; 0 \text{ on } (-\pi/2, \pi/2)\text{)} \]
+Multiplying both sides by \(\sec x\):
+\[ \frac{d}{dx}\left(y \sec x\right) = x \cos x \cdot \sec x = x \]
+Integrating with respect to \(x\):
+\[ y \sec x = \frac{x^2}{2} + C \]
+Applying the initial condition \(y(0) = 1\):
+\[ 1 \cdot \sec 0 = 0 + C \implies C = 1 \]
+Thus, the solution is:
+\[ y(x) = \left(\frac{x^2}{2} + 1\right)\cos x \]
+Notice that \(y(-x) = \left(\frac{(-x)^2}{2} + 1\right)\cos(-x) = y(x)\), so \(y(x)\) is an even function. Therefore, for any \(t \in (0, \pi/2)\):
+\[ \int_{-t}^{t} y(x)\,dx = 2 \int_{0}^{t} \left(\frac{x^2}{2} + 1\right)\cos x\,dx = \int_{0}^{t} x^2 \cos x\,dx + 2\int_{0}^{t} \cos x\,dx \]
+Evaluating \(\int_{0}^{t} x^2 \cos x\,dx\) using integration by parts twice:
+\[ \int x^2 \cos x\,dx = x^2 \sin x - \int 2x \sin x\,dx = x^2 \sin x - 2\left(-x\cos x + \int \cos x\,dx\right) = x^2 \sin x + 2x\cos x - 2\sin x \]
+Hence:
+\[ \int_{0}^{t} x^2 \cos x\,dx + 2\int_{0}^{t} \cos x\,dx = \left[x^2 \sin x + 2x\cos x - 2\sin x + 2\sin x\right]_{0}^{t} = t^2 \sin t + 2t \cos t \]
+Taking the limit as \(t \to \left(\frac{\pi}{2}\right)^-\):
+\[ \lim_{t \to (\pi/2)^-} \left(t^2 \sin t + 2t \cos t\right) = \left(\frac{\pi}{2}\right)^2 (1) + 2\left(\frac{\pi}{2}\right)(0) = \frac{\pi^2}{4} \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(F(x) = x^2\sin x + 2x\cos x\) gives \(F'(x) = 2x\sin x + x^2\cos x + 2\cos x - 2x\sin x = (x^2 + 2)\cos x = 2y(x)\), confirming the antiderivative. The value of the required limit is \(\dfrac{\pi^2}{4}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{4} + 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{8} - 1\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_Q02 - Scalar and vector triple products of non-coplanar vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\), such that the angle between any two of them is \(\dfrac{\pi}{3}\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and pairwise angles \(\theta_{ab} = \theta_{bc} = \theta_{ca} = \frac{\pi}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All dot products are positive since \(\cos(\pi/3) = \frac{1}{2} &amp;gt; 0\). The volume and altitude of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) are non-negative scalar quantities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).&lt;br/&gt;2. Gram determinant identity for scalar triple product:
+\[ [\vec{a}\ \vec{b}\ \vec{c}]^2 = \det \begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix} \]
+3. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\).&lt;br/&gt;4. Vector triple product: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}\).&lt;br/&gt;5. Cross product of cross products: \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the pairwise dot products:
+\[ \vec{a}\cdot\vec{a} = 1, \quad \vec{b}\cdot\vec{b} = 4, \quad \vec{c}\cdot\vec{c} = 9 \]
+\[ \vec{a}\cdot\vec{b} = (1)(2)\left(\frac{1}{2}\right) = 1, \quad \vec{b}\cdot\vec{c} = (2)(3)\left(\frac{1}{2}\right) = 3, \quad \vec{c}\cdot\vec{a} = (3)(1)\left(\frac{1}{2}\right) = \frac{3}{2} \]
+Next, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the Gram determinant:
+\[ [\vec{a}\ \vec{b}\ \vec{c}]^2 = \det \begin{pmatrix} 1 &amp;amp; 1 &amp;amp; 3/2 \\ 1 &amp;amp; 4 &amp;amp; 3 \\ 3/2 &amp;amp; 3 &amp;amp; 9 \end{pmatrix} = 1(36 - 9) - 1\left(9 - \frac{9}{2}\right) + \frac{3}{2}(3 - 6) = 27 - \frac{9}{2} - \frac{9}{2} = 18 \]
+Thus, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{18} = 3\sqrt{2}\).
+
+1. &lt;em&gt;Volume of the tetrahedron:&lt;/em&gt;
+\[ V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{3\sqrt{2}}{6} = \frac{1}{\sqrt{2}} \]
+
+2. &lt;em&gt;Magnitude of \(\vec{a} \times (\vec{b} \times \vec{c})\):&lt;/em&gt;
+\[ \vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c} = \frac{3}{2}\vec{b} - \vec{c} \]
+Squaring the magnitude:
+\[ |\vec{a} \times (\vec{b} \times \vec{c})|^2 = \left|\frac{3}{2}\vec{b} - \vec{c}\right|^2 = \frac{9}{4}|\vec{b}|^2 + |\vec{c}|^2 - 3(\vec{b}\cdot\vec{c}) = \frac{9}{4}(4) + 9 - 3(3) = 9 + 9 - 9 = 9 \]
+Hence, \(|\vec{a} \times (\vec{b} \times \vec{c})| = 3\).
+
+3. &lt;em&gt;Magnitude of \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\):&lt;/em&gt;
+\[ (\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b} \]
+Taking the magnitude:
+\[ |(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = |[\vec{a}\ \vec{b}\ \vec{c}]||\vec{b}| = (3\sqrt{2})(2) = 6\sqrt{2} \]
+
+4. &lt;em&gt;Altitude of the tetrahedron to the face spanned by \(\vec{b}\) and \(\vec{c}\):&lt;/em&gt;
+The area of the triangular face spanned by \(\vec{b}\) and \(\vec{c}\) is \(\frac{1}{2}|\vec{b} \times \vec{c}|\), where:
+\[ |\vec{b} \times \vec{c}| = |\vec{b}||\vec{c}|\sin\left(\frac{\pi}{3}\right) = (2)(3)\left(\frac{\sqrt{3}}{2}\right) = 3\sqrt{3} \]
+Since \(V = \frac{1}{3}(\text{base area})(\text{altitude}) = \frac{1}{6}|\vec{b} \times \vec{c}| h\), the altitude \(h\) is:
+\[ h = \frac{|[\vec{a}\ \vec{b}\ \vec{c}]|}{|\vec{b} \times \vec{c}|} = \frac{3\sqrt{2}}{3\sqrt{3}} = \sqrt{\frac{2}{3}} \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All magnitudes and geometric quantities are positive and dimensionally consistent. Therefore, the correct statements are that the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\dfrac{1}{\sqrt{2}}\) and that \(|\vec{a} \times (\vec{b} \times \vec{c})| = 3\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\left|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\right| = 3\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\dfrac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The length of the altitude of the tetrahedron from the vertex with position vector \(\vec{a}\) to the plane containing \(\vec{b}\) and \(\vec{c}\) (with the origin as reference) is \(\dfrac{1}{\sqrt{3}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\left|\vec{a} \times (\vec{b} \times \vec{c})\right| = 3\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q03 - Area bounded by absolute value parabola and line</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If \(A\) is the area of the bounded region enclosed by the curves \(y = |x^2 - 4x + 3|\) and \(y = 3 - x\), find the value of \(6A\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two curves in the \(xy\)-plane: \(y = |x^2 - 4x + 3|\) and \(y = 3 - x\). Let \(A\) denote the area of the bounded region enclosed by these two curves, and we must find \(6A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is non-negative, given by \(\int_{x_1}^{x_2} |f(x) - g(x)|\,dx\) between the extreme points of intersection \(x_1\) and \(x_2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Factorization: \(x^2 - 4x + 3 = (x - 1)(x - 3)\), which is negative on \((1, 3)\) and non-negative outside \((1, 3)\).&lt;br/&gt;2. Area between two curves \(y = f(x)\) and \(y = g(x)\) over \([a, b]\) is \(\int_a^b |f(x) - g(x)|\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine the points of intersection by splitting into cases:&lt;br/&gt;&lt;em&gt;Case 1: \(x \le 1\) or \(x \ge 3\).&lt;/em&gt; Here \(|x^2 - 4x + 3| = x^2 - 4x + 3\). Setting this equal to \(3 - x\):
+\[ x^2 - 4x + 3 = 3 - x \implies x^2 - 3x = 0 \implies x = 0 \text{ or } x = 3 \]
+Both \(x = 0\) (which satisfies \(x \le 1\)) and \(x = 3\) (which satisfies \(x \ge 3\)) are valid intersections.&lt;br/&gt;&lt;em&gt;Case 2: \(1 &amp;lt; x &amp;lt; 3\).&lt;/em&gt; Here \(|x^2 - 4x + 3| = -x^2 + 4x - 3\). Setting this equal to \(3 - x\):
+\[ -x^2 + 4x - 3 = 3 - x \implies x^2 - 5x + 6 = 0 \implies (x - 2)(x - 3) = 0 \implies x = 2 \text{ (in } (1, 3)\text{)} \]
+Thus, the curves intersect at \(x = 0\), \(x = 2\), and \(x = 3\), bounding a region over the interval \([0, 3]\).
+
+Now determine which curve lies above the other on each subinterval:&lt;br/&gt;- On \([0, 1]\): \((3 - x) - (x^2 - 4x + 3) = 3x - x^2 = x(3 - x) \ge 0\), so \(y = 3 - x\) is on top.&lt;br/&gt;- On \([1, 2]\): \((3 - x) - (-x^2 + 4x - 3) = x^2 - 5x + 6 = (x - 2)(x - 3) \ge 0\), so \(y = 3 - x\) is on top.&lt;br/&gt;- On \([2, 3]\): \((-x^2 + 4x - 3) - (3 - x) = -x^2 + 5x - 6 = -(x - 2)(x - 3) \ge 0\), so \(y = |x^2 - 4x + 3|\) is on top.
+
+Integrating over each subinterval:
+\[ A_1 = \int_{0}^{1} (3x - x^2)\,dx = \left[\frac{3x^2}{2} - \frac{x^3}{3}\right]_{0}^{1} = \frac{3}{2} - \frac{1}{3} = \frac{7}{6} \]
+\[ A_2 = \int_{1}^{2} (x^2 - 5x + 6)\,dx = \left[\frac{x^3}{3} - \frac{5x^2}{2} + 6x\right]_{1}^{2} = \left(\frac{8}{3} - 10 + 12\right) - \left(\frac{1}{3} - \frac{5}{2} + 6\right) = \frac{14}{3} - \frac{23}{6} = \frac{5}{6} \]
+\[ A_3 = \int_{2}^{3} (-x^2 + 5x - 6)\,dx = \left[-\frac{x^3}{3} + \frac{5x^2}{2} - 6x\right]_{2}^{3} = \left(-9 + \frac{45}{2} - 18\right) - \left(-\frac{8}{3} + 10 - 12\right) = -\frac{9}{2} + \frac{14}{3} = \frac{1}{6} \]
+Summing the areas:
+\[ A = A_1 + A_2 + A_3 = \frac{7}{6} + \frac{5}{6} + \frac{1}{6} = \frac{13}{6} \]
+Therefore:
+\[ 6A = 6 \times \frac{13}{6} = 13 \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each subinterval contribution is positive and \(A_3 = \frac{1}{6}(3 - 2)^3 = \frac{1}{6}\) matches the standard parabolic segment area formula \(\frac{1}{6}|a|(\beta - \alpha)^3\). The final value of \(6A\) is \(13\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

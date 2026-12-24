@@ -1,0 +1,44 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Volume of tetrahedron from vector equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and the angle between \(\vec{a}\) and \(\vec{b}\) is \(\frac{\pi}{3}\). If a vector \(\vec{r}\) satisfies the equation \[\vec{r} + (\vec{r} \times \vec{a}) = \vec{b},\] then the volume (in cubic units) of the tetrahedron having \(\vec{r}\), \(\vec{a}\), and \(\vec{b}\) as its three coterminous edges is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a}\) and \(\vec{b}\) in \(\mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\) and \(|\vec{b}| = 3\), and the angle between them is \(\theta = \frac{\pi}{3}\). The vector \(\vec{r}\) satisfies the linear vector equation \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\). We need to find the volume of the tetrahedron formed by \(\vec{r}\), \(\vec{a}\), and \(\vec{b}\) as coterminous edges.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard right-handed Cartesian coordinate system in \(\mathbb{R}^3\) for cross products and scalar triple products. Volume is a non-negative scalar quantity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;2. Magnitude of cross product: \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\).&lt;br/&gt;3. Vector triple product identity: \((\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u}\).&lt;br/&gt;4. Orthogonality of cross product: \(\vec{a} \cdot (\vec{r} \times \vec{a}) = 0\), and \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\).&lt;br/&gt;5. Volume of a tetrahedron with coterminous edges \(\vec{r}, \vec{a}, \vec{b}\): \(V = \frac{1}{6}\left|[\vec{r}\ \vec{a}\ \vec{b}]\right| = \frac{1}{6}\left|\vec{r} \cdot (\vec{a} \times \vec{b})\right|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the dot product \(\vec{a} \cdot \vec{b}\):&lt;br/&gt;\[\vec{a} \cdot \vec{b} = (2)(3)\cos\left(\frac{\pi}{3}\right) = 6 \cdot \frac{1}{2} = 3.\]&lt;br/&gt;Take the dot product of the given equation \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) with \(\vec{a}\):&lt;br/&gt;\[\vec{r} \cdot \vec{a} + (\vec{r} \times \vec{a}) \cdot \vec{a} = \vec{b} \cdot \vec{a}.\]&lt;br/&gt;Since \((\vec{r} \times \vec{a}) \cdot \vec{a} = 0\), we obtain:&lt;br/&gt;\[\vec{r} \cdot \vec{a} = \vec{a} \cdot \vec{b} = 3.\]&lt;br/&gt;Next, take the cross product of the given equation with \(\vec{a}\) on the right:&lt;br/&gt;\[(\vec{r} \times \vec{a}) + (\vec{r} \times \vec{a}) \times \vec{a} = \vec{b} \times \vec{a}.\]&lt;br/&gt;Using the vector triple product identity:&lt;br/&gt;\[(\vec{r} \times \vec{a}) \times \vec{a} = (\vec{r} \cdot \vec{a})\vec{a} - (\vec{a} \cdot \vec{a})\vec{r} = 3\vec{a} - |\vec{a}|^2\vec{r} = 3\vec{a} - 4\vec{r}.\]&lt;br/&gt;Also, from the original equation, \(\vec{r} \times \vec{a} = \vec{b} - \vec{r}\). Substituting both into the cross-product equation gives:&lt;br/&gt;\[(\vec{b} - \vec{r}) + (3\vec{a} - 4\vec{r}) = \vec{b} \times \vec{a} \implies 5\vec{r} = 3\vec{a} + \vec{b} - (\vec{b} \times \vec{a}) = 3\vec{a} + \vec{b} + (\vec{a} \times \vec{b}).\]&lt;br/&gt;Thus,&lt;br/&gt;\[\vec{r} = \frac{1}{5}\left(3\vec{a} + \vec{b} + \vec{a} \times \vec{b}\right).\]&lt;br/&gt;Now, compute the scalar triple product \([\vec{r}\ \vec{a}\ \vec{b}] = \vec{r} \cdot (\vec{a} \times \vec{b})\). Since \(\vec{a} \cdot (\vec{a} \times \vec{b}) = 0\) and \(\vec{b} \cdot (\vec{a} \times \vec{b}) = 0\), we get:&lt;br/&gt;\[\vec{r} \cdot (\vec{a} \times \vec{b}) = \frac{1}{5}|\vec{a} \times \vec{b}|^2.\]&lt;br/&gt;We compute \(|\vec{a} \times \vec{b}|^2\):&lt;br/&gt;\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2\sin^2\left(\frac{\pi}{3}\right) = (4)(9)\left(\frac{3}{4}\right) = 27.\]&lt;br/&gt;Therefore,&lt;br/&gt;\[[\vec{r}\ \vec{a}\ \vec{b}] = \frac{27}{5}.\]&lt;br/&gt;Finally, the volume of the tetrahedron is:&lt;br/&gt;\[V = \frac{1}{6}\left|[\vec{r}\ \vec{a}\ \vec{b}]\right| = \frac{1}{6} \cdot \frac{27}{5} = \frac{9}{10}\text{ cubic units}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a consistency check, taking the squared magnitude of \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) and using \(\vec{r} \perp (\vec{r} \times \vec{a})\) gives \(|\vec{r}|^2 + |\vec{r} \times \vec{a}|^2 = |\vec{b}|^2\), so \(|\vec{r}|^2(1 + |\vec{a}|^2) - (\vec{r} \cdot \vec{a})^2 = 9 \implies 5|\vec{r}|^2 - 9 = 9 \implies |\vec{r}|^2 = \frac{18}{5}\). From our explicit expression, \(|\vec{r}|^2 = \frac{1}{25}\left(|3\vec{a} + \vec{b}|^2 + |\vec{a} \times \vec{b}|^2\right) = \frac{1}{25}\left(36 + 9 + 18 + 27\right) = \frac{90}{25} = \frac{18}{5}\), which matches. The volume is positive and dimensionally consistent. Hence, the volume of the tetrahedron is \(\frac{9}{10}\) cubic units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{9}{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{9}{10}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{27}{10}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Definite integral from functional equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a differentiable function satisfying the integral equation&lt;/p&gt;
+\[f(x) = 2 + \int_{0}^{x} \bigl(f(t) - \sin t\bigr)\cos t \, dt\]
+&lt;p&gt;for all \(x \in \mathbb{R}\). Then the value of the definite integral \(\displaystyle \int_{0}^{\pi/2} f(x)\cos x \, dx\) is&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(f : \mathbb{R} \to \mathbb{R}\) एक अवकलनीय फलन है जो सभी \(x \in \mathbb{R}\) के लिए समाकल समीकरण&lt;/p&gt;
+\[f(x) = 2 + \int_{0}^{x} \bigl(f(t) - \sin t\bigr)\cos t \, dt\]
+&lt;p&gt;को संतुष्ट करता है। तब निश्चित समाकल \(\displaystyle \int_{0}^{\pi/2} f(x)\cos x \, dx\) का मान है&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f(x) = 2 + \int_{0}^{x} \bigl(f(t) - \sin t\bigr)\cos t \, dt\) for all \(x \in \mathbb{R}\). We need to evaluate \(I = \int_{0}^{\pi/2} f(x)\cos x \, dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is differentiable and the integrand \(\bigl(f(t) - \sin t\bigr)\cos t\) is continuous on \(\mathbb{R}\), the Fundamental Theorem of Calculus applies directly to differentiate the integral with respect to the upper limit \(x\). Standard principal values and signs of trigonometric functions on \(\left[0, \frac{\pi}{2}\right]\) are used.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Fundamental Theorem of Calculus (Leibniz rule): \(\frac{d}{dx}\int_{0}^{x} g(t)\,dt = g(x)\).&lt;br/&gt;2. Linear first-order differential equation: \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\).&lt;br/&gt;3. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Setting \(x = 0\) in the given equation gives the initial condition:&lt;br/&gt;\[f(0) = 2 + \int_{0}^{0} \bigl(f(t) - \sin t\bigr)\cos t \, dt = 2.\]
+Differentiating both sides of the integral equation with respect to \(x\) yields:&lt;br/&gt;\[f'(x) = \bigl(f(x) - \sin x\bigr)\cos x \implies f'(x) - (\cos x)f(x) = -\sin x\cos x.\]
+This is a linear first-order differential equation with \(P(x) = -\cos x\) and \(Q(x) = -\sin x\cos x\). The integrating factor is:&lt;br/&gt;\[\text{IF} = e^{\int (-\cos x)\,dx} = e^{-\sin x}.\]
+Multiplying both sides by \(e^{-\sin x}\):&lt;br/&gt;\[\frac{d}{dx}\Bigl(f(x)e^{-\sin x}\Bigr) = -\sin x\cos x\,e^{-\sin x}.\]
+Integrating both sides, let \(u = \sin x\), so \(du = \cos x\,dx\):&lt;br/&gt;\[f(x)e^{-\sin x} = \int (-u e^{-u})\,du = u e^{-u} + e^{-u} + C = (\sin x + 1)e^{-\sin x} + C,\]
+where \(C\) is an arbitrary constant. Multiplying through by \(e^{\sin x}\) gives:&lt;br/&gt;\[f(x) = 1 + \sin x + C e^{\sin x}.\]
+Using \(f(0) = 2\):&lt;br/&gt;\[2 = 1 + \sin 0 + C e^{\sin 0} = 1 + 0 + C \implies C = 1.\]
+Hence, \(f(x) = 1 + \sin x + e^{\sin x}\). Now we compute the required definite integral:&lt;br/&gt;\[I = \int_{0}^{\pi/2} \bigl(1 + \sin x + e^{\sin x}\bigr)\cos x \, dx.\]
+Using the substitution \(u = \sin x\) (so \(du = \cos x\,dx\), with \(u = 0\) at \(x = 0\) and \(u = 1\) at \(x = \frac{\pi}{2}\)):&lt;br/&gt;\[I = \int_{0}^{1} \bigl(1 + u + e^{u}\bigr)\,du = \left[u + \frac{u^2}{2} + e^{u}\right]_{0}^{1} = \left(1 + \frac{1}{2} + e\right) - \left(0 + 0 + 1\right) = e + \frac{1}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(f(x) = 1 + \sin x + e^{\sin x}\) gives \(f'(x) = \cos x + e^{\sin x}\cos x = \bigl(f(x) - \sin x\bigr)\cos x\), and \(f(0) = 2\), confirming the solution. On \(\left[0, \frac{\pi}{2}\right]\), \(f(x)\cos x \ge 0\) and \(e + \frac{1}{2} \approx 3.218 &gt; 0\), which is consistent. Therefore, the value of the definite integral is \(e + \frac{1}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक अवकलनीय फलन \(f : \mathbb{R} \to \mathbb{R}\) दिया गया है जो सभी \(x \in \mathbb{R}\) के लिए \(f(x) = 2 + \int_{0}^{x} \bigl(f(t) - \sin t\bigr)\cos t \, dt\) को संतुष्ट करता है। हमें \(I = \int_{0}^{\pi/2} f(x)\cos x \, dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(f\) अवकलनीय है और समाकल्य \(\bigl(f(t) - \sin t\bigr)\cos t\) संपूर्ण \(\mathbb{R}\) पर संतत है, इसलिए ऊपरी सीमा \(x\) के सापेक्ष समाकल का अवकलन करने के लिए कलन के मूलभूत प्रमेय का सीधा उपयोग किया जा सकता है। अंतराल \(\left[0, \frac{\pi}{2}\right]\) पर त्रिकोणमितीय फलनों के मानक मान और चिह्न लिए गए हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. कलन का मूलभूत प्रमेय (लाइबनिट्ज़ नियम): \(\frac{d}{dx}\int_{0}^{x} g(t)\,dt = g(x)\)&lt;br/&gt;2. प्रथम कोटि का रैखिक अवकल समीकरण: \(\frac{dy}{dx} + P(x)y = Q(x)\) का समाकलन गुणांक \(\text{IF} = e^{\int P(x)\,dx}\) होता है।&lt;br/&gt;3. खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए समीकरण में \(x = 0\) रखने पर प्रारंभिक शर्त प्राप्त होती है:&lt;br/&gt;\[f(0) = 2 + \int_{0}^{0} \bigl(f(t) - \sin t\bigr)\cos t \, dt = 2.\]
+समाकल समीकरण के दोनों पक्षों का \(x\) के सापेक्ष अवकलन करने पर:&lt;br/&gt;\[f'(x) = \bigl(f(x) - \sin x\bigr)\cos x \implies f'(x) - (\cos x)f(x) = -\sin x\cos x.\]
+यह प्रथम कोटि का रैखिक अवकल समीकरण है जहाँ \(P(x) = -\cos x\) तथा \(Q(x) = -\sin x\cos x\) है। इसका समाकलन गुणांक है:&lt;br/&gt;\[\text{IF} = e^{\int (-\cos x)\,dx} = e^{-\sin x}.\]
+दोनों पक्षों को \(e^{-\sin x}\) से गुणा करने पर:&lt;br/&gt;\[\frac{d}{dx}\Bigl(f(x)e^{-\sin x}\Bigr) = -\sin x\cos x\,e^{-\sin x}.\]
+दोनों पक्षों का समाकलन करने के लिए \(u = \sin x\) रखने पर \(du = \cos x\,dx\) प्राप्त होता है:&lt;br/&gt;\[f(x)e^{-\sin x} = \int (-u e^{-u})\,du = u e^{-u} + e^{-u} + C = (\sin x + 1)e^{-\sin x} + C,\]
+जहाँ \(C\) एक स्वेच्छ अचर है। दोनों पक्षों को \(e^{\sin x}\) से गुणा करने पर:&lt;br/&gt;\[f(x) = 1 + \sin x + C e^{\sin x}.\]
+\(f(0) = 2\) का उपयोग करने पर:&lt;br/&gt;\[2 = 1 + \sin 0 + C e^{\sin 0} = 1 + 0 + C \implies C = 1.\]
+अतः \(f(x) = 1 + \sin x + e^{\sin x}\)। अब अभीष्ट निश्चित समाकल की गणना करते हैं:&lt;br/&gt;\[I = \int_{0}^{\pi/2} \bigl(1 + \sin x + e^{\sin x}\bigr)\cos x \, dx.\]
+प्रतिस्थापन \(u = \sin x\) (जिससे \(du = \cos x\,dx\), तथा \(x = 0\) पर \(u = 0\) और \(x = \frac{\pi}{2}\) पर \(u = 1\)) का उपयोग करने पर:&lt;br/&gt;\[I = \int_{0}^{1} \bigl(1 + u + e^{u}\bigr)\,du = \left[u + \frac{u^2}{2} + e^{u}\right]_{0}^{1} = \left(1 + \frac{1}{2} + e\right) - \left(0 + 0 + 1\right) = e + \frac{1}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(f(x) = 1 + \sin x + e^{\sin x}\) का अवकलन करने पर \(f'(x) = \cos x + e^{\sin x}\cos x = \bigl(f(x) - \sin x\bigr)\cos x\) तथा \(f(0) = 2\) प्राप्त होता है, जो समीकरण को सत्यापित करता है। अंतराल \(\left[0, \frac{\pi}{2}\right]\) पर \(f(x)\cos x \ge 0\) है और \(e + \frac{1}{2} \approx 3.218 &gt; 0\) संगत है। अतः निश्चित समाकल का सही मान \(e + \frac{1}{2}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(e - \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(e + \frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(e + \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2e - \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q02 - Triple products of unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{2}\) and the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Define \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\), and \(\vec{r} = \vec{c} \times \vec{a}\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\) त्रिविमीय समष्टि \(\mathbb{R}^3\) में तीन मात्रक सदिश हैं, जो \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{2}\) तथा अदिश त्रिक गुणनफल \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) को संतुष्ट करते हैं। यदि \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\) तथा \(\vec{r} = \vec{c} \times \vec{a}\) हैं, तो निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), pairwise dot products \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\), and \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\). Also \(\vec{p} = \vec{a}\times\vec{b}\), \(\vec{q} = \vec{b}\times\vec{c}\), and \(\vec{r} = \vec{c}\times\vec{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The vectors follow the standard right-handed Cartesian orientation in \(\mathbb{R}^3\). Since \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\), the triad \((\vec{a}, \vec{b}, \vec{c})\) is positively oriented, and the angle between any two of \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{\pi}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Gram determinant for scalar triple product: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;2. Identity for cross-product triad: \([\vec{a}\times\vec{b}\ \ \vec{b}\times\vec{c}\ \ \vec{c}\times\vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}]^2\).&lt;br/&gt;3. Lagrange's identity for four vectors: \((\vec{u}\times\vec{v})\cdot(\vec{w}\times\vec{z}) = (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{z}) - (\vec{u}\cdot\vec{z})(\vec{v}\cdot\vec{w})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]\):&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{pmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]
+Since \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\), we get \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}}\). Consequently:&lt;br/&gt;\[[\vec{p}\ \vec{q}\ \vec{r}] = [\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{1}{2},\]
+so the claim that \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{\sqrt{2}}\) is false.&lt;br/&gt;Next, compute the magnitudes and pairwise dot products of \(\vec{p}, \vec{q}, \vec{r}\). Since the angle between any pair of \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{\pi}{3}\):&lt;br/&gt;\[|\vec{p}| = |\vec{a}\times\vec{b}| = \sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}, \quad \text{and similarly } |\vec{q}| = |\vec{r}| = \frac{\sqrt{3}}{2}.\]
+Using Lagrange's identity:&lt;br/&gt;\[\vec{p}\cdot\vec{q} = (\vec{a}\times\vec{b})\cdot(\vec{b}\times\vec{c}) = (\vec{a}\cdot\vec{b})(\vec{b}\cdot\vec{c}) - (\vec{a}\cdot\vec{c})(\vec{b}\cdot\vec{b}) = \frac{1}{2}\cdot\frac{1}{2} - \frac{1}{2}\cdot 1 = -\frac{1}{4}.\]
+By symmetry, \(\vec{q}\cdot\vec{r} = \vec{r}\cdot\vec{p} = -\frac{1}{4}\). Thus, the angle \(\theta\) between \(\vec{p}\) and \(\vec{q}\) satisfies:&lt;br/&gt;\[\cos\theta = \frac{\vec{p}\cdot\vec{q}}{|\vec{p}||\vec{q}|} = \frac{-1/4}{3/4} = -\frac{1}{3} \neq \cos\frac{\pi}{3},\]
+so the angle between \(\vec{p}\) and \(\vec{q}\) is \(\cos^{-1}\left(-\frac{1}{3}\right)\), not \(\frac{\pi}{3}\).&lt;br/&gt;Now compute \(|\vec{p} + \vec{q} + \vec{r}|\):&lt;br/&gt;\[|\vec{p} + \vec{q} + \vec{r}|^2 = |\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2 + 2(\vec{p}\cdot\vec{q} + \vec{q}\cdot\vec{r} + \vec{r}\cdot\vec{p}) = 3\left(\frac{3}{4}\right) + 2\left(-\frac{3}{4}\right) = \frac{3}{4}.\]
+Hence, \(|\vec{p} + \vec{q} + \vec{r}| = \frac{\sqrt{3}}{2}\).&lt;br/&gt;Finally, examine the relationship between \(\vec{a} + \vec{b} + \vec{c}\) and \(\vec{p} + \vec{q} + \vec{r}\). We have:&lt;br/&gt;\[|\vec{a} + \vec{b} + \vec{c}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 6 \implies |\vec{a} + \vec{b} + \vec{c}| = \sqrt{6}.\]
+Taking the dot product:&lt;br/&gt;\[(\vec{a} + \vec{b} + \vec{c})\cdot(\vec{p} + \vec{q} + \vec{r}) = \vec{a}\cdot(\vec{b}\times\vec{c}) + \vec{b}\cdot(\vec{c}\times\vec{a}) + \vec{c}\cdot(\vec{a}\times\vec{b}) = 3[\vec{a}\ \vec{b}\ \vec{c}] = \frac{3}{\sqrt{2}}.\]
+Comparing this with the product of magnitudes:&lt;br/&gt;\[|\vec{a} + \vec{b} + \vec{c}|\,|\vec{p} + \vec{q} + \vec{r}| = \sqrt{6}\cdot\frac{\sqrt{3}}{2} = \frac{3\sqrt{2}}{2} = \frac{3}{\sqrt{2}}.\]
+Since the dot product equals the product of the magnitudes, the vectors \(\vec{a} + \vec{b} + \vec{c}\) and \(\vec{p} + \vec{q} + \vec{r}\) are parallel and in the same direction, with scale factor:&lt;br/&gt;\[\frac{|\vec{p} + \vec{q} + \vec{r}|}{|\vec{a} + \vec{b} + \vec{c}|} = \frac{\sqrt{3}/2}{\sqrt{6}} = \frac{1}{2\sqrt{2}}, \quad \text{so } \vec{p} + \vec{q} + \vec{r} = \frac{1}{2\sqrt{2}}(\vec{a} + \vec{b} + \vec{c}).\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The symmetry of the three unit vectors forming edges of a regular tetrahedron confirms that both \(\vec{a}+\vec{b}+\vec{c}\) and \(\vec{p}+\vec{q}+\vec{r}\) lie along the symmetry axis of the triad. Therefore, the correct statements are that \(|\vec{p} + \vec{q} + \vec{r}| = \frac{\sqrt{3}}{2}\) and that \(\vec{a} + \vec{b} + \vec{c}\) and \(\vec{p} + \vec{q} + \vec{r}\) are parallel with \(\vec{p} + \vec{q} + \vec{r} = \frac{1}{2\sqrt{2}}(\vec{a} + \vec{b} + \vec{c})\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें तीन मात्रक सदिश \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) दिए गए हैं जहाँ \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), युग्मवार अदिश गुणनफल \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\) तथा \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\) है। साथ ही \(\vec{p} = \vec{a}\times\vec{b}\), \(\vec{q} = \vec{b}\times\vec{c}\) और \(\vec{r} = \vec{c}\times\vec{a}\) हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(\mathbb{R}^3\) में मानक दक्षिणावर्ती कार्तीय अभिविन्यास माना गया है। चूँकि \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\), त्रिक \((\vec{a}, \vec{b}, \vec{c})\) धनात्मकतः अभिविन्यस्त है, और \(\vec{a}, \vec{b}, \vec{c}\) में से किन्हीं दो सदिशों के बीच का कोण \(\frac{\pi}{3}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{pmatrix}\)&lt;br/&gt;2. सदिश गुणनफल त्रिक सर्वसमिका: \([\vec{a}\times\vec{b}\ \ \vec{b}\times\vec{c}\ \ \vec{c}\times\vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}]^2\)&lt;br/&gt;3. चार सदिशों के लिए लाग्रांज सर्वसमिका: \((\vec{u}\times\vec{v})\cdot(\vec{w}\times\vec{z}) = (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{z}) - (\vec{u}\cdot\vec{z})(\vec{v}\cdot\vec{w})\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले \([\vec{a}\ \vec{b}\ \vec{c}]\) की गणना करते हैं:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{pmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]
+चूँकि \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\), अतः \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}}\)। परिणामस्वरूप:&lt;br/&gt;\[[\vec{p}\ \vec{q}\ \vec{r}] = [\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{1}{2},\]
+अतः यह कथन असत्य है कि \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{\sqrt{2}}\) है।&lt;br/&gt;अब \(\vec{p}, \vec{q}, \vec{r}\) के परिमाण और युग्मवार अदिश गुणनफल ज्ञात करते हैं। चूँकि \(\vec{a}, \vec{b}, \vec{c}\) के प्रत्येक युग्म के बीच का कोण \(\frac{\pi}{3}\) है:&lt;br/&gt;\[|\vec{p}| = |\vec{a}\times\vec{b}| = \sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}, \quad \text{तथा इसी प्रकार } |\vec{q}| = |\vec{r}| = \frac{\sqrt{3}}{2}.\]
+लाग्रांज सर्वसमिका का उपयोग करने पर:&lt;br/&gt;\[\vec{p}\cdot\vec{q} = (\vec{a}\times\vec{b})\cdot(\vec{b}\times\vec{c}) = (\vec{a}\cdot\vec{b})(\vec{b}\cdot\vec{c}) - (\vec{a}\cdot\vec{c})(\vec{b}\cdot\vec{b}) = \frac{1}{2}\cdot\frac{1}{2} - \frac{1}{2}\cdot 1 = -\frac{1}{4}.\]
+सममिति से, \(\vec{q}\cdot\vec{r} = \vec{r}\cdot\vec{p} = -\frac{1}{4}\)। इस प्रकार, \(\vec{p}\) और \(\vec{q}\) के बीच का कोण \(\theta\) निम्नलिखित को संतुष्ट करता है:&lt;br/&gt;\[\cos\theta = \frac{\vec{p}\cdot\vec{q}}{|\vec{p}||\vec{q}|} = \frac{-1/4}{3/4} = -\frac{1}{3} \neq \cos\frac{\pi}{3},\]
+अतः \(\vec{p}\) और \(\vec{q}\) के बीच का कोण \(\cos^{-1}\left(-\frac{1}{3}\right)\) है, न कि \(\frac{\pi}{3}\)।&lt;br/&gt;अब \(|\vec{p} + \vec{q} + \vec{r}|\) की गणना करते हैं:&lt;br/&gt;\[|\vec{p} + \vec{q} + \vec{r}|^2 = |\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2 + 2(\vec{p}\cdot\vec{q} + \vec{q}\cdot\vec{r} + \vec{r}\cdot\vec{p}) = 3\left(\frac{3}{4}\right) + 2\left(-\frac{3}{4}\right) = \frac{3}{4}.\]
+अतः, \(|\vec{p} + \vec{q} + \vec{r}| = \frac{\sqrt{3}}{2}\)।&lt;br/&gt;अंत में, \(\vec{a} + \vec{b} + \vec{c}\) और \(\vec{p} + \vec{q} + \vec{r}\) के बीच संबंध की जाँच करते हैं:&lt;br/&gt;\[|\vec{a} + \vec{b} + \vec{c}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 6 \implies |\vec{a} + \vec{b} + \vec{c}| = \sqrt{6}.\]
+अदिश गुणनफल लेने पर:&lt;br/&gt;\[(\vec{a} + \vec{b} + \vec{c})\cdot(\vec{p} + \vec{q} + \vec{r}) = \vec{a}\cdot(\vec{b}\times\vec{c}) + \vec{b}\cdot(\vec{c}\times\vec{a}) + \vec{c}\cdot(\vec{a}\times\vec{b}) = 3[\vec{a}\ \vec{b}\ \vec{c}] = \frac{3}{\sqrt{2}}.\]
+परिमाणों के गुणनफल से तुलना करने पर:&lt;br/&gt;\[|\vec{a} + \vec{b} + \vec{c}|\,|\vec{p} + \vec{q} + \vec{r}| = \sqrt{6}\cdot\frac{\sqrt{3}}{2} = \frac{3\sqrt{2}}{2} = \frac{3}{\sqrt{2}}.\]
+चूँकि अदिश गुणनफल परिमाणों के गुणनफल के बराबर है, इसलिए सदिश \(\vec{a} + \vec{b} + \vec{c}\) तथा \(\vec{p} + \vec{q} + \vec{r}\) समांतर और समान दिशा में हैं, जिनका अनुपात गुणांक है:&lt;br/&gt;\[\frac{|\vec{p} + \vec{q} + \vec{r}|}{|\vec{a} + \vec{b} + \vec{c}|} = \frac{\sqrt{3}/2}{\sqrt{6}} = \frac{1}{2\sqrt{2}}, \quad \text{अतः } \vec{p} + \vec{q} + \vec{r} = \frac{1}{2\sqrt{2}}(\vec{a} + \vec{b} + \vec{c}).\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;एक समचतुष्फलक के कोरों को निरूपित करने वाले तीन मात्रक सदिशों की सममिति से यह पुष्ट होता है कि \(\vec{a}+\vec{b}+\vec{c}\) और \(\vec{p}+\vec{q}+\vec{r}\) दोनों त्रिक के सममिति अक्ष के अनुदिश हैं। अतः सही कथन ये हैं कि \(|\vec{p} + \vec{q} + \vec{r}| = \frac{\sqrt{3}}{2}\) तथा \(\vec{a} + \vec{b} + \vec{c}\) और \(\vec{p} + \vec{q} + \vec{r}\) समांतर हैं जहाँ \(\vec{p} + \vec{q} + \vec{r} = \frac{1}{2\sqrt{2}}(\vec{a} + \vec{b} + \vec{c})\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The scalar triple product \([\vec{p}\ \vec{q}\ \vec{r}]\) equals \(\frac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The magnitude \(|\vec{p} + \vec{q} + \vec{r}|\) equals \(\frac{\sqrt{3}}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{p}\) and \(\vec{q}\) is \(\frac{\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The vectors \(\vec{a} + \vec{b} + \vec{c}\) and \(\vec{p} + \vec{q} + \vec{r}\) are parallel, with \(\vec{p} + \vec{q} + \vec{r} = \frac{1}{2\sqrt{2}}(\vec{a} + \vec{b} + \vec{c})\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Definite integral using symmetry property</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral&lt;/p&gt;
+\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \left(15 \sin^4 x + 6 \sin^2 x\right)}{1 + 3^{\sin^3 x}} \, dx.\]
+&lt;hr/&gt;
+&lt;p&gt;निश्चित समाकल का मान ज्ञात कीजिए:&lt;/p&gt;
+\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \left(15 \sin^4 x + 6 \sin^2 x\right)}{1 + 3^{\sin^3 x}} \, dx.\]
+</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral&lt;br/&gt;\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \left(15 \sin^4 x + 6 \sin^2 x\right)}{1 + 3^{\sin^3 x}} \, dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand is continuous on the closed symmetric interval \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). We use the standard substitution \(t = \sin x\) and the symmetry property of definite integrals over symmetric intervals \([-a, a]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Substitution rule for definite integrals: \(\int_{a}^{b} g(\phi(x))\phi'(x)\,dx = \int_{\phi(a)}^{\phi(b)} g(t)\,dt\).&lt;br/&gt;2. Symmetry property (King's property on \([-1, 1]\)): \(\int_{-1}^{1} h(t)\,dt = \int_{-1}^{1} h(-t)\,dt\).&lt;br/&gt;3. Even-function integration property: if \(h(-t) = h(t)\), then \(\int_{-a}^{a} h(t)\,dt = 2\int_{0}^{a} h(t)\,dt\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(t = \sin x\), which gives \(dt = \cos x\,dx\). When \(x = -\frac{\pi}{2}\), \(t = -1\); when \(x = \frac{\pi}{2}\), \(t = 1\). Thus:&lt;br/&gt;\[I = \int_{-1}^{1} \frac{15t^4 + 6t^2}{1 + 3^{t^3}} \, dt.\]
+Applying the symmetry property \(t \mapsto -t\):&lt;br/&gt;\[I = \int_{-1}^{1} \frac{15(-t)^4 + 6(-t)^2}{1 + 3^{(-t)^3}} \, dt = \int_{-1}^{1} \frac{15t^4 + 6t^2}{1 + 3^{-t^3}} \, dt = \int_{-1}^{1} \frac{3^{t^3}(15t^4 + 6t^2)}{1 + 3^{t^3}} \, dt.\]
+Adding the two expressions for \(I\):&lt;br/&gt;\[2I = \int_{-1}^{1} \frac{(1 + 3^{t^3})(15t^4 + 6t^2)}{1 + 3^{t^3}} \, dt = \int_{-1}^{1} (15t^4 + 6t^2) \, dt.\]
+Since \(15t^4 + 6t^2\) is an even function of \(t\):&lt;br/&gt;\[2I = 2 \int_{0}^{1} (15t^4 + 6t^2) \, dt \implies I = \int_{0}^{1} (15t^4 + 6t^2) \, dt = \left[3t^5 + 2t^3\right]_{0}^{1} = (3 + 2) - 0 = 5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), the integrand is non-negative and bounded above by \(\cos x (15\sin^4 x + 6\sin^2 x)\), whose integral over the interval is \(10\). The symmetry factor \(\frac{1}{1 + 3^{t^3}} + \frac{1}{1 + 3^{-t^3}} = 1\) halves this value to \(5\). Therefore, the value of the definite integral is \(5\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें निम्नलिखित निश्चित समाकल का मान ज्ञात करना है:&lt;br/&gt;\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \left(15 \sin^4 x + 6 \sin^2 x\right)}{1 + 3^{\sin^3 x}} \, dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;समाकल्य बंद सममित अंतराल \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) पर संतत है। हम मानक प्रतिस्थापन \(t = \sin x\) तथा सममित अंतराल \([-a, a]\) पर निश्चित समाकलों के सममिति गुणधर्म का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. निश्चित समाकलों के लिए प्रतिस्थापन नियम: \(\int_{a}^{b} g(\phi(x))\phi'(x)\,dx = \int_{\phi(a)}^{\phi(b)} g(t)\,dt\)&lt;br/&gt;2. सममिति गुणधर्म (\([-1, 1]\) पर किंग का गुणधर्म): \(\int_{-1}^{1} h(t)\,dt = \int_{-1}^{1} h(-t)\,dt\)&lt;br/&gt;3. सम फलन का समाकलन गुणधर्म: यदि \(h(-t) = h(t)\), तो \(\int_{-a}^{a} h(t)\,dt = 2\int_{0}^{a} h(t)\,dt\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(t = \sin x\) प्रतिस्थापित करने पर \(dt = \cos x\,dx\) प्राप्त होता है। जब \(x = -\frac{\pi}{2}\), तो \(t = -1\); और जब \(x = \frac{\pi}{2}\), तो \(t = 1\)। अतः:&lt;br/&gt;\[I = \int_{-1}^{1} \frac{15t^4 + 6t^2}{1 + 3^{t^3}} \, dt.\]
+सममिति गुणधर्म \(t \mapsto -t\) लागू करने पर:&lt;br/&gt;\[I = \int_{-1}^{1} \frac{15(-t)^4 + 6(-t)^2}{1 + 3^{(-t)^3}} \, dt = \int_{-1}^{1} \frac{15t^4 + 6t^2}{1 + 3^{-t^3}} \, dt = \int_{-1}^{1} \frac{3^{t^3}(15t^4 + 6t^2)}{1 + 3^{t^3}} \, dt.\]
+\(I\) के दोनों व्यंजकों को जोड़ने पर:&lt;br/&gt;\[2I = \int_{-1}^{1} \frac{(1 + 3^{t^3})(15t^4 + 6t^2)}{1 + 3^{t^3}} \, dt = \int_{-1}^{1} (15t^4 + 6t^2) \, dt.\]
+चूँकि \(15t^4 + 6t^2\), \(t\) का एक सम फलन है:&lt;br/&gt;\[2I = 2 \int_{0}^{1} (15t^4 + 6t^2) \, dt \implies I = \int_{0}^{1} (15t^4 + 6t^2) \, dt = \left[3t^5 + 2t^3\right]_{0}^{1} = (3 + 2) - 0 = 5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अंतराल \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) पर समाकल्य ऋणेतर है तथा \(\cos x (15\sin^4 x + 6\sin^2 x)\) से ऊपर परिबद्ध है, जिसका इस अंतराल पर समाकल \(10\) है। सममिति संबंध \(\frac{1}{1 + 3^{t^3}} + \frac{1}{1 + 3^{-t^3}} = 1\) इस मान को आधा करके \(5\) कर देता है। अतः निश्चित समाकल का मान \(5\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

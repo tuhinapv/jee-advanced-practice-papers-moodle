@@ -1,0 +1,287 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Area bounded by differential equation solution</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x, \quad \text{with } y(1) = -\frac{1}{16}.\]
+&lt;p&gt;What is the area (in square units) of the region bounded by the curve \(y = y(x)\), the \(x\)-axis, and the vertical lines \(x = e^{1/4}\) and \(x = e\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(y = y(x)\) अंतराल \((0, \infty)\) पर एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x, \quad \text{जहाँ } y(1) = -\frac{1}{16}\]
+&lt;p&gt;को संतुष्ट करता है। वक्र \(y = y(x)\), \(x\)-अक्ष, तथा ऊर्ध्वाधर रेखाओं \(x = e^{1/4}\) और \(x = e\) से घिरे क्षेत्र का क्षेत्रफल (वर्ग मात्रक में) क्या है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given the first-order differential equation \(x\frac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), subject to the initial condition \(y(1) = -\frac{1}{16}\). We need to find the area bounded by the curve \(y = y(x)\), the \(x\)-axis, and the lines \(x = e^{1/4}\) and \(x = e\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Since \(x &gt; 0\), dividing the equation by \(x\) is valid everywhere on the domain. Area is a non-negative geometric quantity, so we must check the sign of \(y(x)\) on the interval \([e^{1/4}, e]\) before integrating.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. A linear first-order differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its solution is \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\).&lt;br/&gt;
+2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;br/&gt;
+3. Area bounded by \(y = f(x) \ge 0\) and the \(x\)-axis from \(x = a\) to \(x = b\) is \(A = \int_{a}^{b} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Dividing the differential equation by \(x\) gives:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]
+The integrating factor is \(\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\).
+Multiplying both sides by \(x^2\) yields:
+\[\frac{d}{dx}(x^2 y) = x^3 \ln x.\]
+Integrating both sides with respect to \(x\) using integration by parts (taking \(u = \ln x\) and \(dv = x^3\,dx\)):
+\[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+Applying \(y(1) = -\frac{1}{16}\):
+\[1^2 \left(-\frac{1}{16}\right) = 0 - \frac{1}{16} + C \implies C = 0.\]
+Thus, the particular solution is:
+\[y(x) = \frac{x^2}{16}(4\ln x - 1).\]
+On the interval \([e^{1/4}, e]\), we have \(\ln x \ge \frac{1}{4}\), so \(4\ln x - 1 \ge 0\) and hence \(y(x) \ge 0\). Therefore, the required area is:
+\[A = \int_{e^{1/4}}^{e} \frac{x^2}{16}(4\ln x - 1)\,dx = \frac{1}{4}\int_{e^{1/4}}^{e} x^2 \ln x\,dx - \frac{1}{16}\int_{e^{1/4}}^{e} x^2\,dx.\]
+Using integration by parts on \(\int x^2 \ln x\,dx\):
+\[\int x^2 \ln x\,dx = \frac{x^3}{3}\ln x - \int \frac{x^3}{3}\cdot\frac{1}{x}\,dx = \frac{x^3}{3}\ln x - \frac{x^3}{9}.\]
+Substituting this back into \(A\):
+\[A = \left[ \frac{x^3}{12}\ln x - \frac{x^3}{36} - \frac{x^3}{48} \right]_{e^{1/4}}^{e} = \left[ \frac{x^3}{144}(12\ln x - 7) \right]_{e^{1/4}}^{e}.\]
+Evaluating at the upper and lower limits:
+\[A = \frac{e^3}{144}(12(1) - 7) - \frac{e^{3/4}}{144}\left(12\left(\frac{1}{4}\right) - 7\right) = \frac{5e^3}{144} - \frac{-4e^{3/4}}{144} = \frac{5e^3 + 4e^{3/4}}{144}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Differentiating \(\frac{x^3}{144}(12\ln x - 7)\) gives \(\frac{3x^2}{144}(12\ln x - 7) + \frac{x^3}{144}\cdot\frac{12}{x} = \frac{x^2}{48}(12\ln x - 3) = \frac{x^2}{16}(4\ln x - 1)\), which matches \(y(x)\). Also, \(A &gt; 0\) as expected. The required area is \(\frac{5e^3 + 4e^{3/4}}{144}\) square units.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें \(x \in (0, \infty)\) के लिए प्रथम कोटि का अवकल समीकरण \(x\frac{dy}{dx} + 2y = x^2 \ln x\) और प्रारंभिक शर्त \(y(1) = -\frac{1}{16}\) दी गई है। हमें वक्र \(y = y(x)\), \(x\)-अक्ष, तथा रेखाओं \(x = e^{1/4}\) और \(x = e\) से घिरे क्षेत्र का क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+चूँकि \(x &gt; 0\), पूरे प्रांत पर समीकरण को \(x\) से विभाजित करना मान्य है। क्षेत्रफल एक ऋणेतर ज्यामितीय राशि है, इसलिए समाकलन करने से पहले हमें अंतराल \([e^{1/4}, e]\) पर \(y(x)\) के चिह्न की जाँच करनी होगी।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. रैखिक प्रथम-कोटि अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका हल \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\) होता है।&lt;br/&gt;
+2. खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)।&lt;br/&gt;
+3. \(x = a\) से \(x = b\) तक \(y = f(x) \ge 0\) और \(x\)-अक्ष से घिरा क्षेत्रफल \(A = \int_{a}^{b} f(x)\,dx\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+अवकल समीकरण को \(x\) से विभाजित करने पर प्राप्त होता है:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]
+समाकलन गुणक \(\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\) है।
+दोनों पक्षों को \(x^2\) से गुणा करने पर:
+\[\frac{d}{dx}(x^2 y) = x^3 \ln x.\]
+खंडशः समाकलन (\(u = \ln x\) और \(dv = x^3\,dx\) लेकर) द्वारा दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+\(y(1) = -\frac{1}{16}\) लागू करने पर:
+\[1^2 \left(-\frac{1}{16}\right) = 0 - \frac{1}{16} + C \implies C = 0.\]
+अतः, विशिष्ट हल है:
+\[y(x) = \frac{x^2}{16}(4\ln x - 1).\]
+अंतराल \([e^{1/4}, e]\) पर, \(\ln x \ge \frac{1}{4}\) है, इसलिए \(4\ln x - 1 \ge 0\) तथा \(y(x) \ge 0\) है। अतः अभीष्ट क्षेत्रफल है:
+\[A = \int_{e^{1/4}}^{e} \frac{x^2}{16}(4\ln x - 1)\,dx = \frac{1}{4}\int_{e^{1/4}}^{e} x^2 \ln x\,dx - \frac{1}{16}\int_{e^{1/4}}^{e} x^2\,dx.\]
+\(\int x^2 \ln x\,dx\) पर खंडशः समाकलन का उपयोग करने पर:
+\[\int x^2 \ln x\,dx = \frac{x^3}{3}\ln x - \int \frac{x^3}{3}\cdot\frac{1}{x}\,dx = \frac{x^3}{3}\ln x - \frac{x^3}{9}.\]
+इसे \(A\) में रखने पर:
+\[A = \left[ \frac{x^3}{12}\ln x - \frac{x^3}{36} - \frac{x^3}{48} \right]_{e^{1/4}}^{e} = \left[ \frac{x^3}{144}(12\ln x - 7) \right]_{e^{1/4}}^{e}.\]
+ऊपरी और निचली सीमाओं का मान रखने पर:
+\[A = \frac{e^3}{144}(12(1) - 7) - \frac{e^{3/4}}{144}\left(12\left(\frac{1}{4}\right) - 7\right) = \frac{5e^3}{144} - \frac{-4e^{3/4}}{144} = \frac{5e^3 + 4e^{3/4}}{144}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(\frac{x^3}{144}(12\ln x - 7)\) का अवकलन करने पर \(\frac{3x^2}{144}(12\ln x - 7) + \frac{x^3}{144}\cdot\frac{12}{x} = \frac{x^2}{48}(12\ln x - 3) = \frac{x^2}{16}(4\ln x - 1)\) प्राप्त होता है, जो \(y(x)\) से मेल खाता है। साथ ही, अपेक्षानुसार \(A &gt; 0\) है। अभीष्ट क्षेत्रफल \(\frac{5e^3 + 4e^{3/4}}{144}\) वर्ग मात्रक है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{5e^3 - 4e^{3/4}}{144}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{5e^3 + 4e^{3/4}}{48}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{5e^3 + 4e^{3/4}}{144}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{7e^3 + 4e^{3/4}}{144}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Properties of non-coplanar unit vectors</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}, \vec{v}, \vec{w}\) be three non-coplanar unit vectors in \(\mathbb{R}^3\) such that the angle between every pair of them is \(\dfrac{\pi}{3}\). Define&lt;/p&gt;
+\[\vec{p} = (\vec{u} \times \vec{v}) + (\vec{v} \times \vec{w}) + (\vec{w} \times \vec{u}) \quad \text{and} \quad \vec{q} = \vec{u} + \vec{v} + \vec{w}.\]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(\vec{u}, \vec{v}, \vec{w}\) त्रिविमीय समष्टि \(\mathbb{R}^3\) में तीन असमतलीय एकांक सदिश हैं, जिनके प्रत्येक युग्म के बीच का कोण \(\dfrac{\pi}{3}\) है। परिभाषित कीजिए:&lt;/p&gt;
+\[\vec{p} = (\vec{u} \times \vec{v}) + (\vec{v} \times \vec{w}) + (\vec{w} \times \vec{u}) \quad \text{तथा} \quad \vec{q} = \vec{u} + \vec{v} + \vec{w}.\]
+&lt;p&gt;निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given three non-coplanar unit vectors \(\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3\) with \(|\vec{u}| = |\vec{v}| = |\vec{w}| = 1\), and the pairwise angle \(\theta = \frac{\pi}{3}\), so \(\vec{u}\cdot\vec{v} = \vec{v}\cdot\vec{w} = \vec{w}\cdot\vec{u} = \cos\frac{\pi}{3} = \frac{1}{2}\). Also, \(\vec{p} = (\vec{u} \times \vec{v}) + (\vec{v} \times \vec{w}) + (\vec{w} \times \vec{u})\) and \(\vec{q} = \vec{u} + \vec{v} + \vec{w}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+The scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}]\) may be positive or negative depending on the orientation of \((\vec{u}, \vec{v}, \vec{w})\), so its magnitude is \(|[\vec{u}\ \vec{v}\ \vec{w}]| &gt; 0\) since the vectors are non-coplanar.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Square of scalar triple product: \([\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} \vec{u}\cdot\vec{u} &amp; \vec{u}\cdot\vec{v} &amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp; \vec{v}\cdot\vec{v} &amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp; \vec{w}\cdot\vec{v} &amp; \vec{w}\cdot\vec{w} \end{vmatrix}\).&lt;br/&gt;
+2. Vector triple product: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\).&lt;br/&gt;
+3. Volume of a tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(V = \frac{1}{6}|[\vec{u}\ \vec{v}\ \vec{w}]|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, compute \([\vec{u}\ \vec{v}\ \vec{w}]^2\):
+\[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]
+Hence, \(|[\vec{u}\ \vec{v}\ \vec{w}]| = \frac{1}{\sqrt{2}}\). Therefore, the volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(V = \frac{1}{6}\cdot\frac{1}{\sqrt{2}} = \frac{1}{6\sqrt{2}}\), not \(\frac{1}{3\sqrt{2}}\).
+
+Next, compute \(\vec{p} \cdot \vec{q}\):
+\[\vec{p} \cdot \vec{q} = \big((\vec{u}\times\vec{v}) + (\vec{v}\times\vec{w}) + (\vec{w}\times\vec{u})\big) \cdot (\vec{u} + \vec{v} + \vec{w}) = 3[\vec{u}\ \vec{v}\ \vec{w}].\]
+Since \([\vec{u}\ \vec{v}\ \vec{w}] \neq 0\), \(\vec{p} \cdot \vec{q} = \pm \frac{3}{\sqrt{2}} \neq 0\).
+
+Now compute \(\vec{p} \times \vec{q}\):
+For the first term,
+\[(\vec{u}\times\vec{v})\times(\vec{u}+\vec{v}+\vec{w}) = \left(\vec{v} - \frac{1}{2}\vec{u}\right) + \left(\frac{1}{2}\vec{v} - \vec{u}\right) + \left(\frac{1}{2}\vec{v} - \frac{1}{2}\vec{u}\right) = 2\vec{v} - 2\vec{u}.\]
+Summing cyclically over all three terms gives \((2\vec{v} - 2\vec{u}) + (2\vec{w} - 2\vec{v}) + (2\vec{u} - 2\vec{w}) = \vec{0}\). Thus, \(\vec{p}\) is parallel to \(\vec{q}\).
+Since \(|\vec{q}|^2 = |\vec{u}+\vec{v}+\vec{w}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 6\), we have \(|\vec{q}| = \sqrt{6}\).
+Because \(\vec{p} \parallel \vec{q}\), we obtain:
+\[|\vec{p}| = \frac{|\vec{p} \cdot \vec{q}|}{|\vec{q}|} = \frac{3/\sqrt{2}}{\sqrt{6}} = \frac{3}{2\sqrt{3}} = \frac{\sqrt{3}}{2}.\]
+Finally, let \(\alpha\) be the angle between \(\vec{p}\) and \(\vec{u}\). Since \(\vec{p}\) is parallel to \(\vec{q}\),
+\[|\cos\alpha| = \frac{|\vec{q}\cdot\vec{u}|}{|\vec{q}||\vec{u}|} = \frac{1 + \frac{1}{2} + \frac{1}{2}}{\sqrt{6}\cdot 1} = \frac{2}{\sqrt{6}} \implies \sin\alpha = \sqrt{1 - \frac{4}{6}} = \frac{1}{\sqrt{3}}.\]
+Hence,
+\[|\vec{p} \times \vec{u}| = |\vec{p}||\vec{u}|\sin\alpha = \frac{\sqrt{3}}{2} \cdot 1 \cdot \frac{1}{\sqrt{3}} = \frac{1}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+We can also verify \(|\vec{p}|^2\) directly using Lagrange's identity: \(|\vec{u}\times\vec{v}|^2 = \frac{3}{4}\) and \((\vec{u}\times\vec{v})\cdot(\vec{v}\times\vec{w}) = (\vec{u}\cdot\vec{v})(\vec{v}\cdot\vec{w}) - (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{v}) = \frac{1}{4} - \frac{1}{2} = -\frac{1}{4}\), giving \(|\vec{p}|^2 = 3\left(\frac{3}{4}\right) + 6\left(-\frac{1}{4}\right) = \frac{3}{4}\), so \(|\vec{p}| = \frac{\sqrt{3}}{2}\). Therefore, the correct statements are \(|\vec{p}| = \frac{\sqrt{3}}{2}\) and \(|\vec{p} \times \vec{u}| = \frac{1}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें तीन असमतलीय एकांक सदिश \(\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3\) दिए गए हैं जहाँ \(|\vec{u}| = |\vec{v}| = |\vec{w}| = 1\), तथा प्रत्येक युग्म के बीच का कोण \(\theta = \frac{\pi}{3}\) है, अतः \(\vec{u}\cdot\vec{v} = \vec{v}\cdot\vec{w} = \vec{w}\cdot\vec{u} = \cos\frac{\pi}{3} = \frac{1}{2}\) है। साथ ही, \(\vec{p} = (\vec{u} \times \vec{v}) + (\vec{v} \times \vec{w}) + (\vec{w} \times \vec{u})\) और \(\vec{q} = \vec{u} + \vec{v} + \vec{w}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+अदिश त्रिक गुणनफल \([\vec{u}\ \vec{v}\ \vec{w}]\) का मान \((\vec{u}, \vec{v}, \vec{w})\) के अभिविन्यास के आधार पर धनात्मक या ऋणात्मक हो सकता है, तथा सदिशों के असमतलीय होने के कारण इसका परिमाण \(|[\vec{u}\ \vec{v}\ \vec{w}]| &gt; 0\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. अदिश त्रिक गुणनफल का वर्ग: \([\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} \vec{u}\cdot\vec{u} &amp; \vec{u}\cdot\vec{v} &amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp; \vec{v}\cdot\vec{v} &amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp; \vec{w}\cdot\vec{v} &amp; \vec{w}\cdot\vec{w} \end{vmatrix}\)।&lt;br/&gt;
+2. सदिश त्रिक गुणनफल: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\)।&lt;br/&gt;
+3. सह-टर्मिनस कोरों \(\vec{u}, \vec{v}, \vec{w}\) वाले चतुष्फलक का आयतन \(V = \frac{1}{6}|[\vec{u}\ \vec{v}\ \vec{w}]|\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+सर्वप्रथम, \([\vec{u}\ \vec{v}\ \vec{w}]^2\) की गणना करते हैं:
+\[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]
+अतः, \(|[\vec{u}\ \vec{v}\ \vec{w}]| = \frac{1}{\sqrt{2}}\) है। इसलिए, सह-टर्मिनस कोरों \(\vec{u}, \vec{v}, \vec{w}\) वाले चतुष्फलक का आयतन \(V = \frac{1}{6}\cdot\frac{1}{\sqrt{2}} = \frac{1}{6\sqrt{2}}\) है, न कि \(\frac{1}{3\sqrt{2}}\)।
+
+अगला, \(\vec{p} \cdot \vec{q}\) की गणना करते हैं:
+\[\vec{p} \cdot \vec{q} = \big((\vec{u}\times\vec{v}) + (\vec{v}\times\vec{w}) + (\vec{w}\times\vec{u})\big) \cdot (\vec{u} + \vec{v} + \vec{w}) = 3[\vec{u}\ \vec{v}\ \vec{w}].\]
+चूँकि \([\vec{u}\ \vec{v}\ \vec{w}] \neq 0\), अतः \(\vec{p} \cdot \vec{q} = \pm \frac{3}{\sqrt{2}} \neq 0\) है।
+
+अब \(\vec{p} \times \vec{q}\) की गणना करते हैं:
+प्रथम पद के लिए,
+\[(\vec{u}\times\vec{v})\times(\vec{u}+\vec{v}+\vec{w}) = \left(\vec{v} - \frac{1}{2}\vec{u}\right) + \left(\frac{1}{2}\vec{v} - \vec{u}\right) + \left(\frac{1}{2}\vec{v} - \frac{1}{2}\vec{u}\right) = 2\vec{v} - 2\vec{u}.\]
+तीनों पदों का चक्रीय योग करने पर \((2\vec{v} - 2\vec{u}) + (2\vec{w} - 2\vec{v}) + (2\vec{u} - 2\vec{w}) = \vec{0}\) प्राप्त होता है। अतः \(\vec{p}\), \(\vec{q}\) के समांतर है।
+चूँकि \(|\vec{q}|^2 = |\vec{u}+\vec{v}+\vec{w}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 6\), इसलिए \(|\vec{q}| = \sqrt{6}\) है।
+चूँकि \(\vec{p} \parallel \vec{q}\), हमें प्राप्त होता है:
+\[|\vec{p}| = \frac{|\vec{p} \cdot \vec{q}|}{|\vec{q}|} = \frac{3/\sqrt{2}}{\sqrt{6}} = \frac{3}{2\sqrt{3}} = \frac{\sqrt{3}}{2}.\]
+अंत में, मान लीजिए कि \(\vec{p}\) और \(\vec{u}\) के बीच का कोण \(\alpha\) है। चूँकि \(\vec{p}\), \(\vec{q}\) के समांतर है,
+\[|\cos\alpha| = \frac{|\vec{q}\cdot\vec{u}|}{|\vec{q}||\vec{u}|} = \frac{1 + \frac{1}{2} + \frac{1}{2}}{\sqrt{6}\cdot 1} = \frac{2}{\sqrt{6}} \implies \sin\alpha = \sqrt{1 - \frac{4}{6}} = \frac{1}{\sqrt{3}}.\]
+अतः,
+\[|\vec{p} \times \vec{u}| = |\vec{p}||\vec{u}|\sin\alpha = \frac{\sqrt{3}}{2} \cdot 1 \cdot \frac{1}{\sqrt{3}} = \frac{1}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+हम लैग्रांज सर्वसमिका का उपयोग करके सीधे \(|\vec{p}|^2\) की पुष्टि भी कर सकते हैं: \(|\vec{u}\times\vec{v}|^2 = \frac{3}{4}\) और \((\vec{u}\times\vec{v})\cdot(\vec{v}\times\vec{w}) = (\vec{u}\cdot\vec{v})(\vec{v}\cdot\vec{w}) - (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{v}) = \frac{1}{4} - \frac{1}{2} = -\frac{1}{4}\), जिससे \(|\vec{p}|^2 = 3\left(\frac{3}{4}\right) + 6\left(-\frac{1}{4}\right) = \frac{3}{4}\) और \(|\vec{p}| = \frac{\sqrt{3}}{2}\) प्राप्त होता है। अतः, सही कथन \(|\vec{p}| = \frac{\sqrt{3}}{2}\) और \(|\vec{p} \times \vec{u}| = \frac{1}{2}\) हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\vec{p} \cdot \vec{q} = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(|\vec{p}| = \dfrac{\sqrt{3}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(\dfrac{1}{3\sqrt{2}}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(|\vec{p} \times \vec{u}| = \dfrac{1}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Definite integral using trigonometric and algebraic substitutions</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral&lt;/p&gt;
+\[I = \int_{0}^{4} \frac{(x^2 - 4x + 5)\left(\sqrt{x} + \sqrt{4 - x}\right)}{\sqrt{4x - x^2}}\,dx.\]
+&lt;p&gt;Enter your answer truncated to two decimal places.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;निश्चित समाकलन&lt;/p&gt;
+\[I = \int_{0}^{4} \frac{(x^2 - 4x + 5)\left(\sqrt{x} + \sqrt{4 - x}\right)}{\sqrt{4x - x^2}}\,dx\]
+&lt;p&gt;का मान ज्ञात कीजिए। अपना उत्तर दशमलव के दो स्थानों तक संक्षिप्त (truncate) करके दर्ज कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are asked to evaluate the definite integral
+\[I = \int_{0}^{4} \frac{(x^2 - 4x + 5)\left(\sqrt{x} + \sqrt{4 - x}\right)}{\sqrt{4x - x^2}}\,dx,\]
+and express the result truncated to two decimal places.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+On the open interval \((0, 4)\), \(4x - x^2 = x(4 - x) &gt; 0\), so the integrand is continuous and strictly positive. Using \(x = 4\sin^2\theta\) with \(\theta \in [0, \frac{\pi}{2}]\) ensures \(\sin\theta \ge 0\) and \(\cos\theta \ge 0\), which removes the endpoint singularities at \(x = 0\) and \(x = 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Trigonometric substitution: \(x = 4\sin^2\theta \implies dx = 8\sin\theta\cos\theta\,d\theta\).&lt;br/&gt;
+2. Double-angle identities: \(2\sin^2\theta - 1 = -\cos(2\theta)\) and \(\cos^2(2\theta) = 1 - \sin^2(2\theta)\).&lt;br/&gt;
+3. Algebraic substitution: \(t = \sin\theta - \cos\theta \implies t^2 = 1 - \sin(2\theta)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Substitute \(x = 4\sin^2\theta\) for \(\theta \in [0, \frac{\pi}{2}]\). Then:
+- \(4 - x = 4\cos^2\theta\), so \(\sqrt{x} + \sqrt{4 - x} = 2\sin\theta + 2\cos\theta = 2(\sin\theta + \cos\theta)\).
+- \(\sqrt{4x - x^2} = \sqrt{16\sin^2\theta\cos^2\theta} = 4\sin\theta\cos\theta\).
+- \(\frac{dx}{\sqrt{4x - x^2}} = \frac{8\sin\theta\cos\theta\,d\theta}{4\sin\theta\cos\theta} = 2\,d\theta\).
+- \(x^2 - 4x + 5 = (x - 2)^2 + 1 = (4\sin^2\theta - 2)^2 + 1 = (-2\cos 2\theta)^2 + 1 = 4\cos^2(2\theta) + 1\).
+
+Substituting these into the integral gives:
+\[I = \int_{0}^{\pi/2} \left(4\cos^2(2\theta) + 1\right) \cdot 2(\sin\theta + \cos\theta) \cdot 2\,d\theta = 4\int_{0}^{\pi/2} \left(4\cos^2(2\theta) + 1\right)(\sin\theta + \cos\theta)\,d\theta.\]
+Now let \(t = \sin\theta - \cos\theta\). Then \(dt = (\cos\theta + \sin\theta)\,d\theta\).
+As \(\theta\) varies from \(0\) to \(\frac{\pi}{2}\), \(t\) varies from \(-1\) to \(1\).
+Furthermore, \(t^2 = \sin^2\theta + \cos^2\theta - 2\sin\theta\cos\theta = 1 - \sin(2\theta)\), so \(\sin(2\theta) = 1 - t^2\).
+Therefore,
+\[\cos^2(2\theta) = 1 - \sin^2(2\theta) = 1 - (1 - t^2)^2 = 2t^2 - t^4.\]
+Substituting into \(I\):
+\[I = 4\int_{-1}^{1} \left(4(2t^2 - t^4) + 1\right)\,dt = 4\int_{-1}^{1} (1 + 8t^2 - 4t^4)\,dt.\]
+Since the integrand \(1 + 8t^2 - 4t^4\) is an even function of \(t\):
+\[I = 8\int_{0}^{1} (1 + 8t^2 - 4t^4)\,dt = 8\left[t + \frac{8}{3}t^3 - \frac{4}{5}t^5\right]_{0}^{1} = 8\left(1 + \frac{8}{3} - \frac{4}{5}\right) = 8\left(\frac{15 + 40 - 12}{15}\right) = \frac{344}{15} = 22.9333\ldots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+On \([0, 4]\), the minimum of \(x^2 - 4x + 5\) is \(1\) and the maximum is \(5\), while \(\sqrt{x}+\sqrt{4-x} \in [2, 2\sqrt{2}]\) and \(\int_0^4 \frac{dx}{\sqrt{4x-x^2}} = \pi\). Thus \(I\) lies between \(1\cdot 2\cdot\pi \approx 6.28\) and \(5\cdot 2\sqrt{2}\cdot\pi \approx 44.43\), which is consistent with \(22.9333\ldots\). Truncating \(\frac{344}{15}\) to two decimal places gives \(22.93\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें निश्चित समाकलन
+\[I = \int_{0}^{4} \frac{(x^2 - 4x + 5)\left(\sqrt{x} + \sqrt{4 - x}\right)}{\sqrt{4x - x^2}}\,dx\]
+का मान ज्ञात करना है तथा परिणाम को दशमलव के दो स्थानों तक संक्षिप्त (truncate) करके व्यक्त करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+विवृत अंतराल \((0, 4)\) पर, \(4x - x^2 = x(4 - x) &gt; 0\) है, अतः समाकल्य संतत और पूर्णतः धनात्मक है। \(\theta \in [0, \frac{\pi}{2}]\) के साथ \(x = 4\sin^2\theta\) प्रतिस्थापन करने से \(\sin\theta \ge 0\) और \(\cos\theta \ge 0\) सुनिश्चित होता है, जिससे \(x = 0\) और \(x = 4\) पर अंत्य-बिंदु विचित्रताएँ समाप्त हो जाती हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. त्रिकोणमितीय प्रतिस्थापन: \(x = 4\sin^2\theta \implies dx = 8\sin\theta\cos\theta\,d\theta\)।&lt;br/&gt;
+2. द्वि-कोण सर्वसमिकाएँ: \(2\sin^2\theta - 1 = -\cos(2\theta)\) तथा \(\cos^2(2\theta) = 1 - \sin^2(2\theta)\)।&lt;br/&gt;
+3. बीजीय प्रतिस्थापन: \(t = \sin\theta - \cos\theta \implies t^2 = 1 - \sin(2\theta)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+\(\theta \in [0, \frac{\pi}{2}]\) के लिए \(x = 4\sin^2\theta\) रखने पर:
+- \(4 - x = 4\cos^2\theta\), अतः \(\sqrt{x} + \sqrt{4 - x} = 2\sin\theta + 2\cos\theta = 2(\sin\theta + \cos\theta)\)।
+- \(\sqrt{4x - x^2} = \sqrt{16\sin^2\theta\cos^2\theta} = 4\sin\theta\cos\theta\)।
+- \(\frac{dx}{\sqrt{4x - x^2}} = \frac{8\sin\theta\cos\theta\,d\theta}{4\sin\theta\cos\theta} = 2\,d\theta\)।
+- \(x^2 - 4x + 5 = (x - 2)^2 + 1 = (4\sin^2\theta - 2)^2 + 1 = (-2\cos 2\theta)^2 + 1 = 4\cos^2(2\theta) + 1\)।
+
+इन्हें समाकलन में रखने पर प्राप्त होता है:
+\[I = \int_{0}^{\pi/2} \left(4\cos^2(2\theta) + 1\right) \cdot 2(\sin\theta + \cos\theta) \cdot 2\,d\theta = 4\int_{0}^{\pi/2} \left(4\cos^2(2\theta) + 1\right)(\sin\theta + \cos\theta)\,d\theta.\]
+अब मान लीजिए कि \(t = \sin\theta - \cos\theta\) है, तब \(dt = (\cos\theta + \sin\theta)\,d\theta\) होगा।
+जब \(\theta\) का मान \(0\) से \(\frac{\pi}{2}\) तक बदलता है, तो \(t\) का मान \(-1\) से \(1\) तक बदलता है।
+इसके अतिरिक्त, \(t^2 = \sin^2\theta + \cos^2\theta - 2\sin\theta\cos\theta = 1 - \sin(2\theta)\), इसलिए \(\sin(2\theta) = 1 - t^2\) है।
+अतः,
+\[\cos^2(2\theta) = 1 - \sin^2(2\theta) = 1 - (1 - t^2)^2 = 2t^2 - t^4.\]
+\(I\) में प्रतिस्थापित करने पर:
+\[I = 4\int_{-1}^{1} \left(4(2t^2 - t^4) + 1\right)\,dt = 4\int_{-1}^{1} (1 + 8t^2 - 4t^4)\,dt.\]
+चूँकि समाकल्य \(1 + 8t^2 - 4t^4\), \(t\) का एक सम फलन है:
+\[I = 8\int_{0}^{1} (1 + 8t^2 - 4t^4)\,dt = 8\left[t + \frac{8}{3}t^3 - \frac{4}{5}t^5\right]_{0}^{1} = 8\left(1 + \frac{8}{3} - \frac{4}{5}\right) = 8\left(\frac{15 + 40 - 12}{15}\right) = \frac{344}{15} = 22.9333\ldots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\([0, 4]\) पर, \(x^2 - 4x + 5\) का न्यूनतम मान \(1\) और अधिकतम मान \(5\) है, जबकि \(\sqrt{x}+\sqrt{4-x} \in [2, 2\sqrt{2}]\) और \(\int_0^4 \frac{dx}{\sqrt{4x-x^2}} = \pi\) है। अतः \(I\) का मान \(1\cdot 2\cdot\pi \approx 6.28\) और \(5\cdot 2\sqrt{2}\cdot\pi \approx 44.43\) के बीच है, जो \(22.9333\ldots\) के संगत है। \(\frac{344}{15}\) को दशमलव के दो स्थानों तक संक्षिप्त करने पर \(22.93\) प्राप्त होता है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>22.93</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

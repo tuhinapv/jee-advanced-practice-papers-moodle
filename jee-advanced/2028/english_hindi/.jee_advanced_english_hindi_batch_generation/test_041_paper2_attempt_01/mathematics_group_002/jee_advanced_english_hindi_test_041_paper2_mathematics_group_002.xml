@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Definite integral from functional differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: (0, \infty) \to \mathbb{R}\) be a differentiable function satisfying
+\[
+f(x) = \int_{1}^{x} \left( \frac{f(t)}{t} + t^{2} e^{-t} \right) dt \quad \text{for all } x &amp;gt; 0.
+\]
+If \(f(0)\) is defined as \(\lim_{x \to 0^{+}} f(x)\), then the value of \(\int_{0}^{1} f(x)\,dx\) is&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए कि \(f: (0, \infty) \to \mathbb{R}\) एक अवकलनीय फलन है जो सभी \(x &amp;gt; 0\) के लिए
+\[
+f(x) = \int_{1}^{x} \left( \frac{f(t)}{t} + t^{2} e^{-t} \right) dt
+\]
+को संतुष्ट करता है। यदि \(f(0)\) को \(\lim_{x \to 0^{+}} f(x)\) के रूप में परिभाषित किया जाता है, तो \(\int_{0}^{1} f(x)\,dx\) का मान है&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f: (0, \infty) \to \mathbb{R}\) satisfying the integral equation \(f(x) = \int_{1}^{x} \left( \frac{f(t)}{t} + t^{2} e^{-t} \right) dt\) for all \(x &amp;gt; 0\), with \(f(0) = \lim_{x \to 0^{+}} f(x)\). We need to evaluate \(\int_{0}^{1} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is differentiable on \((0, \infty)\), the integrand \(\frac{f(t)}{t} + t^{2} e^{-t}\) is continuous on \((0, \infty)\), allowing us to apply the Fundamental Theorem of Calculus. The integral is evaluated in the standard positive orientation from \(0\) to \(1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Fundamental Theorem of Calculus: \(\frac{d}{dx} \int_{a}^{x} g(t)\,dt = g(x)\).&lt;br/&gt;2. Linear first-order differential equation: \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\).&lt;br/&gt;3. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(x = 1\) into the given integral equation yields \(f(1) = \int_{1}^{1} \left( \frac{f(t)}{t} + t^{2} e^{-t} \right) dt = 0\).&lt;br/&gt;Differentiating both sides with respect to \(x\) gives:
+\[
+f'(x) = \frac{f(x)}{x} + x^{2} e^{-x} \implies f'(x) - \frac{1}{x} f(x) = x^{2} e^{-x}.
+\]
+The integrating factor is \(\text{IF} = e^{-\int \frac{1}{x}\,dx} = e^{-\ln x} = \frac{1}{x}\) for \(x &amp;gt; 0\).&lt;br/&gt;Multiplying the differential equation by \(\frac{1}{x}\), we obtain:
+\[
+\frac{d}{dx}\left( \frac{f(x)}{x} \right) = x e^{-x}.
+\]
+Integrating from \(1\) to \(x\) and using \(f(1) = 0\):
+\[
+\frac{f(x)}{x} - \frac{f(1)}{1} = \int_{1}^{x} t e^{-t}\,dt = \left[ -t e^{-t} - e^{-t} \right]_{1}^{x} = -(x + 1)e^{-x} + 2e^{-1}.
+\]
+Multiplying by \(x\), we get:
+\[
+f(x) = \frac{2x}{e} - (x^{2} + x)e^{-x}.
+\]
+Note that \(\lim_{x \to 0^{+}} f(x) = 0\), so \(f\) extends continuously to \([0, 1]\). Now we compute the required definite integral:
+\[
+\int_{0}^{1} f(x)\,dx = \int_{0}^{1} \frac{2x}{e}\,dx - \int_{0}^{1} (x^{2} + x)e^{-x}\,dx.
+\]
+For the first term:
+\[
+\int_{0}^{1} \frac{2x}{e}\,dx = \left[ \frac{x^{2}}{e} \right]_{0}^{1} = \frac{1}{e}.
+\]
+For the second term, applying integration by parts repeatedly (or observing \(\frac{d}{dx}\left[-(x^{2} + 3x + 3)e^{-x}\right] = (x^{2} + x)e^{-x}\)):
+\[
+\int_{0}^{1} (x^{2} + x)e^{-x}\,dx = \left[ -(x^{2} + 3x + 3)e^{-x} \right]_{0}^{1} = -7e^{-1} - (-3) = 3 - \frac{7}{e}.
+\]
+Subtracting the second integral from the first:
+\[
+\int_{0}^{1} f(x)\,dx = \frac{1}{e} - \left( 3 - \frac{7}{e} \right) = \frac{8}{e} - 3.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \((0, 1)\), \(\frac{2}{e} \approx 0.736\) while \((x + 1)e^{-x}\) decreases from \(1\) to \(\frac{2}{e}\), so \(f(x) &amp;lt; 0\) on \((0, 1)\). Hence the integral must be negative. Indeed, \(\frac{8}{e} - 3 \approx 2.943 - 3 = -0.057 &amp;lt; 0\), which is consistent. Therefore, the value of \(\int_{0}^{1} f(x)\,dx\) is \(\dfrac{8}{e} - 3\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक अवकलनीय फलन \(f: (0, \infty) \to \mathbb{R}\) दिया गया है जो सभी \(x &amp;gt; 0\) के लिए समाकल समीकरण \(f(x) = \int_{1}^{x} \left( \frac{f(t)}{t} + t^{2} e^{-t} \right) dt\) को संतुष्ट करता है, तथा \(f(0) = \lim_{x \to 0^{+}} f(x)\) है। हमें \(\int_{0}^{1} f(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(f\) अंतराल \((0, \infty)\) पर अवकलनीय है, इसलिए समाकल्य \(\frac{f(t)}{t} + t^{2} e^{-t}\) अंतराल \((0, \infty)\) पर संतत है, जिससे हम कलन के मूलभूत प्रमेय का उपयोग कर सकते हैं। समाकलन \(0\) से \(1\) की धनात्मक दिशा में किया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. कलन का मूलभूत प्रमेय: \(\frac{d}{dx} \int_{a}^{x} g(t)\,dt = g(x)\)।&lt;br/&gt;2. रैखिक प्रथम-कोटि अवकल समीकरण: \(\frac{dy}{dx} + P(x)y = Q(x)\) का समाकलन गुणांक \(\text{IF} = e^{\int P(x)\,dx}\) होता है।&lt;br/&gt;3. खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए समाकल समीकरण में \(x = 1\) रखने पर \(f(1) = \int_{1}^{1} \left( \frac{f(t)}{t} + t^{2} e^{-t} \right) dt = 0\) प्राप्त होता है।&lt;br/&gt;दोनों पक्षों का \(x\) के सापेक्ष अवकलन करने पर:
+\[
+f'(x) = \frac{f(x)}{x} + x^{2} e^{-x} \implies f'(x) - \frac{1}{x} f(x) = x^{2} e^{-x}.
+\]
+समाकलन गुणांक \(\text{IF} = e^{-\int \frac{1}{x}\,dx} = e^{-\ln x} = \frac{1}{x}\) (जहाँ \(x &amp;gt; 0\)) है।&lt;br/&gt;अवकल समीकरण को \(\frac{1}{x}\) से गुणा करने पर हमें प्राप्त होता है:
+\[
+\frac{d}{dx}\left( \frac{f(x)}{x} \right) = x e^{-x}.
+\]
+\(1\) से \(x\) तक समाकलन करने और \(f(1) = 0\) का उपयोग करने पर:
+\[
+\frac{f(x)}{x} - \frac{f(1)}{1} = \int_{1}^{x} t e^{-t}\,dt = \left[ -t e^{-t} - e^{-t} \right]_{1}^{x} = -(x + 1)e^{-x} + 2e^{-1}.
+\]
+\(x\) से गुणा करने पर हमें प्राप्त होता है:
+\[
+f(x) = \frac{2x}{e} - (x^{2} + x)e^{-x}.
+\]
+ध्यान दें कि \(\lim_{x \to 0^{+}} f(x) = 0\), इसलिए \(f\) अंतराल \([0, 1]\) पर संतत रूप से विस्तृत होता है। अब हम अभीष्ट निश्चित समाकल की गणना करते हैं:
+\[
+\int_{0}^{1} f(x)\,dx = \int_{0}^{1} \frac{2x}{e}\,dx - \int_{0}^{1} (x^{2} + x)e^{-x}\,dx.
+\]
+प्रथम पद के लिए:
+\[
+\int_{0}^{1} \frac{2x}{e}\,dx = \left[ \frac{x^{2}}{e} \right]_{0}^{1} = \frac{1}{e}.
+\]
+द्वितीय पद के लिए, बार-बार खंडशः समाकलन लागू करने पर (या यह देखते हुए कि \(\frac{d}{dx}\left[-(x^{2} + 3x + 3)e^{-x}\right] = (x^{2} + x)e^{-x}\)):
+\[
+\int_{0}^{1} (x^{2} + x)e^{-x}\,dx = \left[ -(x^{2} + 3x + 3)e^{-x} \right]_{0}^{1} = -7e^{-1} - (-3) = 3 - \frac{7}{e}.
+\]
+प्रथम समाकल में से द्वितीय समाकल को घटाने पर:
+\[
+\int_{0}^{1} f(x)\,dx = \frac{1}{e} - \left( 3 - \frac{7}{e} \right) = \frac{8}{e} - 3.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अंतराल \((0, 1)\) पर \(\frac{2}{e} \approx 0.736\) है जबकि \((x + 1)e^{-x}\) का मान \(1\) से घटकर \(\frac{2}{e}\) तक जाता है, इसलिए \((0, 1)\) पर \(f(x) &amp;lt; 0\) है। अतः समाकल ऋणात्मक होना चाहिए। वास्तव में \(\frac{8}{e} - 3 \approx 2.943 - 3 = -0.057 &amp;lt; 0\), जो संगत है। इसलिए, \(\int_{0}^{1} f(x)\,dx\) का मान \(\dfrac{8}{e} - 3\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{6}{e} - 3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(3 - \dfrac{8}{e}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{8}{e} - 3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{8}{e} - 2\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q02 - Triple products of equally inclined unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^{3}\) such that the angle between any two of them is \(\dfrac{\pi}{3}\). Let
+\[
+\vec{p} = \vec{a} \times (\vec{b} \times \vec{c}), \quad \vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}, \quad \text{and} \quad \vec{r} = \vec{a} + \vec{b} + \vec{c}.
+\]
+Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए कि \(\mathbb{R}^{3}\) में \(\vec{a}, \vec{b}, \vec{c}\) तीन इकाई सदिश इस प्रकार हैं कि उनमें से किन्हीं भी दो सदिशों के बीच का कोण \(\dfrac{\pi}{3}\) है। मान लीजिए कि
+\[
+\vec{p} = \vec{a} \times (\vec{b} \times \vec{c}), \quad \vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}, \quad \text{तथा} \quad \vec{r} = \vec{a} + \vec{b} + \vec{c}
+\]
+हैं। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c}\) in \(\mathbb{R}^{3}\), so \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\). The angle between any pair is \(\frac{\pi}{3}\), which gives \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\). We define \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\), \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\), and \(\vec{r} = \vec{a} + \vec{b} + \vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard right-handed vector cross product and scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] = \vec{a} \cdot (\vec{b} \times \vec{c})\). The volume of a parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(|[\vec{a}\ \vec{b}\ \vec{c}]|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identities:&lt;br/&gt;\(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\).&lt;br/&gt;\((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;2. Gram determinant for scalar triple product:&lt;br/&gt;\[
+[\vec{a}\ \vec{b}\ \vec{c}]^{2} = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, simplify \(\vec{p}\) and \(\vec{q}\):
+\[
+\vec{p} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c}),
+\]
+\[
+\vec{q} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{2}(\vec{b} - \vec{a}).
+\]
+Compute the magnitudes of \(\vec{p}\) and \(\vec{q}\):
+\[
+|\vec{p}|^{2} = \frac{1}{4}\left(|\vec{b}|^{2} + |\vec{c}|^{2} - 2\vec{b}\cdot\vec{c}\right) = \frac{1}{4}\left(1 + 1 - 1\right) = \frac{1}{4} \implies |\vec{p}| = \frac{1}{2}.
+\]
+Similarly, \(|\vec{q}| = \frac{1}{2}\).&lt;br/&gt;Compute \(\vec{p} \cdot \vec{q}\):
+\[
+\vec{p} \cdot \vec{q} = \frac{1}{4}(\vec{b} - \vec{c}) \cdot (\vec{b} - \vec{a}) = \frac{1}{4}\left(|\vec{b}|^{2} - \vec{b}\cdot\vec{a} - \vec{c}\cdot\vec{b} + \vec{c}\cdot\vec{a}\right) = \frac{1}{4}\left(1 - \frac{1}{2} - \frac{1}{2} + \frac{1}{2}\right) = \frac{1}{8}.
+\]
+Therefore, if \(\phi\) is the angle between \(\vec{p}\) and \(\vec{q}\),
+\[
+\cos\phi = \frac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} = \frac{1/8}{(1/2)(1/2)} = \frac{1}{2} \implies \phi = \frac{\pi}{3}.
+\]
+Hence, the statement that the angle between \(\vec{p}\) and \(\vec{q}\) is \(\frac{\pi}{3}\) is correct.&lt;br/&gt;&lt;br/&gt;Next, compute the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\):
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^{2} = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix}.
+\]
+Adding rows 2 and 3 to row 1 gives \(2\) in each entry of row 1. Factoring out \(2\) and subtracting \(\frac{1}{2}\) times the new row 1 from rows 2 and 3 yields:
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^{2} = 2 \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 1/2 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 1/2 \end{vmatrix} = 2 \cdot \frac{1}{4} = \frac{1}{2}.
+\]
+Thus, the volume of the parallelepiped is \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}}\), not \(\frac{1}{2}\).&lt;br/&gt;&lt;br/&gt;Next, examine the relationship between \(\vec{r}\) and \(\vec{p}, \vec{q}\):
+\[
+\vec{r} \cdot \vec{p} = \frac{1}{2}(\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{b} - \vec{c}) = \frac{1}{2}\left(\frac{1}{2} + 1 + \frac{1}{2} - \frac{1}{2} - \frac{1}{2} - 1\right) = 0,
+\]
+and similarly \(\vec{r} \cdot \vec{q} = 0\). Since \(\vec{r}\) is perpendicular to both non-collinear vectors \(\vec{p}\) and \(\vec{q}\), \(\vec{r}\) is parallel to \(\vec{p} \times \vec{q}\), not perpendicular to it.&lt;br/&gt;&lt;br/&gt;Finally, compute \(|\vec{r} \cdot (\vec{p} \times \vec{q})|\). Since \(\vec{r}\) is parallel to \(\vec{p} \times \vec{q}\):
+\[
+|\vec{r} \cdot (\vec{p} \times \vec{q})| = |\vec{r}| |\vec{p} \times \vec{q}|.
+\]
+Here,
+\[
+|\vec{r}|^{2} = |\vec{a}|^{2} + |\vec{b}|^{2} + |\vec{c}|^{2} + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a}) = 3 + 2\left(\frac{3}{2}\right) = 6 \implies |\vec{r}| = \sqrt{6},
+\]
+and
+\[
+|\vec{p} \times \vec{q}| = |\vec{p}||\vec{q}|\sin\frac{\pi}{3} = \frac{1}{2} \cdot \frac{1}{2} \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{3}}{8}.
+\]
+Therefore,
+\[
+|\vec{r} \cdot (\vec{p} \times \vec{q})| = \sqrt{6} \cdot \frac{\sqrt{3}}{8} = \frac{3\sqrt{2}}{8}.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can independently verify \(|\vec{r} \cdot (\vec{p} \times \vec{q})|\) using \((\vec{b}-\vec{c}) \times (\vec{b}-\vec{a}) = \vec{a}\times\vec{b} + \vec{b}\times\vec{c} + \vec{c}\times\vec{a}\), so \(|\vec{r} \cdot (\vec{p} \times \vec{q})| = \frac{1}{4}|3[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{3}{4} \cdot \frac{1}{\sqrt{2}} = \frac{3\sqrt{2}}{8}\). Thus, the correct statements are that the angle between \(\vec{p}\) and \(\vec{q}\) is \(\dfrac{\pi}{3}\) and that \(|\vec{r} \cdot (\vec{p} \times \vec{q})| = \dfrac{3\sqrt{2}}{8}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}^{3}\) में तीन इकाई सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं, अतः \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\) है। किन्हीं भी दो सदिशों के बीच का कोण \(\frac{\pi}{3}\) है, जिससे \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\) प्राप्त होता है। यहाँ \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\), \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\), तथा \(\vec{r} = \vec{a} + \vec{b} + \vec{c}\) परिभाषित हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम मानक दक्षिणावर्ती सदिश गुणन तथा अदिश त्रिक गुणन \([\vec{a}\ \vec{b}\ \vec{c}] = \vec{a} \cdot (\vec{b} \times \vec{c})\) का उपयोग करते हैं। संलग्न भुजाओं \(\vec{a}, \vec{b}, \vec{c}\) वाले समांतर षट्फलक का आयतन \(|[\vec{a}\ \vec{b}\ \vec{c}]|\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणन सर्वसमिकाएँ:&lt;br/&gt;\(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\)&lt;br/&gt;\((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\)&lt;br/&gt;2. अदिश त्रिक गुणन के लिए ग्राम सारणिक (Gram determinant):&lt;br/&gt;\[
+[\vec{a}\ \vec{b}\ \vec{c}]^{2} = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \(\vec{p}\) और \(\vec{q}\) को सरल करते हैं:
+\[
+\vec{p} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c}),
+\]
+\[
+\vec{q} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{2}(\vec{b} - \vec{a}).
+\]
+\(\vec{p}\) और \(\vec{q}\) के परिमाण ज्ञात करने पर:
+\[
+|\vec{p}|^{2} = \frac{1}{4}\left(|\vec{b}|^{2} + |\vec{c}|^{2} - 2\vec{b}\cdot\vec{c}\right) = \frac{1}{4}\left(1 + 1 - 1\right) = \frac{1}{4} \implies |\vec{p}| = \frac{1}{2}.
+\]
+इसी प्रकार, \(|\vec{q}| = \frac{1}{2}\) है।&lt;br/&gt;\(\vec{p} \cdot \vec{q}\) की गणना करने पर:
+\[
+\vec{p} \cdot \vec{q} = \frac{1}{4}(\vec{b} - \vec{c}) \cdot (\vec{b} - \vec{a}) = \frac{1}{4}\left(|\vec{b}|^{2} - \vec{b}\cdot\vec{a} - \vec{c}\cdot\vec{b} + \vec{c}\cdot\vec{a}\right) = \frac{1}{4}\left(1 - \frac{1}{2} - \frac{1}{2} + \frac{1}{2}\right) = \frac{1}{8}.
+\]
+अतः, यदि \(\vec{p}\) और \(\vec{q}\) के बीच का कोण \(\phi\) है, तो:
+\[
+\cos\phi = \frac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} = \frac{1/8}{(1/2)(1/2)} = \frac{1}{2} \implies \phi = \frac{\pi}{3}.
+\]
+इसलिए, यह कथन सही है कि \(\vec{p}\) और \(\vec{q}\) के बीच का कोण \(\frac{\pi}{3}\) है।&lt;br/&gt;&lt;br/&gt;आगे, संलग्न भुजाओं \(\vec{a}, \vec{b}, \vec{c}\) वाले समांतर षट्फलक का आयतन ज्ञात करते हैं:
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^{2} = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix}.
+\]
+पंक्ति 1 में पंक्ति 2 और पंक्ति 3 को जोड़ने पर पंक्ति 1 के प्रत्येक अवयव में \(2\) प्राप्त होता है। \(2\) को उभयनिष्ठ लेने तथा पंक्ति 2 और पंक्ति 3 में से नई पंक्ति 1 का \(\frac{1}{2}\) गुना घटाने पर:
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^{2} = 2 \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 1/2 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 1/2 \end{vmatrix} = 2 \cdot \frac{1}{4} = \frac{1}{2}.
+\]
+अतः समांतर षट्फलक का आयतन \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}}\) है, न कि \(\frac{1}{2}\)।&lt;br/&gt;&lt;br/&gt;अब \(\vec{r}\) और \(\vec{p}, \vec{q}\) के बीच संबंध की जाँच करते हैं:
+\[
+\vec{r} \cdot \vec{p} = \frac{1}{2}(\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{b} - \vec{c}) = \frac{1}{2}\left(\frac{1}{2} + 1 + \frac{1}{2} - \frac{1}{2} - \frac{1}{2} - 1\right) = 0,
+\]
+और इसी प्रकार \(\vec{r} \cdot \vec{q} = 0\) है। चूँकि \(\vec{r}\) दोनों असंरेख सदिशों \(\vec{p}\) और \(\vec{q}\) के लंबवत है, इसलिए \(\vec{r}\), \(\vec{p} \times \vec{q}\) के समांतर है, न कि उसके लंबवत।&lt;br/&gt;&lt;br/&gt;अंततः, \(|\vec{r} \cdot (\vec{p} \times \vec{q})|\) की गणना करते हैं। चूँकि \(\vec{r}\), \(\vec{p} \times \vec{q}\) के समांतर है:
+\[
+|\vec{r} \cdot (\vec{p} \times \vec{q})| = |\vec{r}| |\vec{p} \times \vec{q}|.
+\]
+यहाँ,
+\[
+|\vec{r}|^{2} = |\vec{a}|^{2} + |\vec{b}|^{2} + |\vec{c}|^{2} + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a}) = 3 + 2\left(\frac{3}{2}\right) = 6 \implies |\vec{r}| = \sqrt{6},
+\]
+तथा
+\[
+|\vec{p} \times \vec{q}| = |\vec{p}||\vec{q}|\sin\frac{\pi}{3} = \frac{1}{2} \cdot \frac{1}{2} \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{3}}{8}.
+\]
+अतः,
+\[
+|\vec{r} \cdot (\vec{p} \times \vec{q})| = \sqrt{6} \cdot \frac{\sqrt{3}}{8} = \frac{3\sqrt{2}}{8}.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;हम \((\vec{b}-\vec{c}) \times (\vec{b}-\vec{a}) = \vec{a}\times\vec{b} + \vec{b}\times\vec{c} + \vec{c}\times\vec{a}\) का उपयोग करके \(|\vec{r} \cdot (\vec{p} \times \vec{q})|\) की स्वतंत्र रूप से पुष्टि कर सकते हैं, जिससे \(|\vec{r} \cdot (\vec{p} \times \vec{q})| = \frac{1}{4}|3[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{3}{4} \cdot \frac{1}{\sqrt{2}} = \frac{3\sqrt{2}}{8}\) प्राप्त होता है। अतः सही कथन हैं कि \(\vec{p}\) और \(\vec{q}\) के बीच का कोण \(\dfrac{\pi}{3}\) है तथा \(|\vec{r} \cdot (\vec{p} \times \vec{q})| = \dfrac{3\sqrt{2}}{8}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{p}\) and \(\vec{q}\) is \(\dfrac{\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\dfrac{1}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r} \cdot (\vec{p} \times \vec{q})| = \dfrac{3\sqrt{2}}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The vector \(\vec{p} \times \vec{q}\) is perpendicular to \(\vec{r}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Area bounded by absolute quadratic and line</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A\) be the total area of the bounded region enclosed between the curves \(y = |x^{2} - 4x + 3|\) and \(y = x - 1\). Find the value of \(6A\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए कि वक्रों \(y = |x^{2} - 4x + 3|\) तथा \(y = x - 1\) के बीच घिरे परिबद्ध क्षेत्र का कुल क्षेत्रफल \(A\) है। \(6A\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two curves in the \(xy\)-plane: \(y = |x^{2} - 4x + 3|\) and \(y = x - 1\). Let \(A\) denote the total area of the bounded region(s) enclosed by these two curves. We need to find \(6A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The area between two curves \(y = f(x)\) and \(y = g(x)\) over an interval \([a, b]\) is given by \(\int_{a}^{b} |f(x) - g(x)|\,dx\), which is always non-negative. We split the domain according to the sign of \(x^{2} - 4x + 3 = (x - 1)(x - 3)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Definition of absolute value: \(|x^{2} - 4x + 3| = x^{2} - 4x + 3\) for \(x \le 1\) or \(x \ge 3\), and \(|x^{2} - 4x + 3| = -x^{2} + 4x - 3\) for \(1 &amp;lt; x &amp;lt; 3\).&lt;br/&gt;2. Area enclosed between two curves: \(A = \int_{\alpha}^{\beta} (y_{\text{upper}} - y_{\text{lower}})\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find all points of intersection of \(y = |x^{2} - 4x + 3|\) and \(y = x - 1\):&lt;br/&gt;Case 1: \(x \in [1, 3]\). Here \(|x^{2} - 4x + 3| = -x^{2} + 4x - 3\). Setting this equal to \(x - 1\):
+\[
+-x^{2} + 4x - 3 = x - 1 \implies x^{2} - 3x + 2 = 0 \implies (x - 1)(x - 2) = 0 \implies x = 1, 2.
+\]
+Case 2: \(x \le 1\) or \(x \ge 3\). Here \(|x^{2} - 4x + 3| = x^{2} - 4x + 3\). Setting this equal to \(x - 1\):
+\[
+x^{2} - 4x + 3 = x - 1 \implies x^{2} - 5x + 4 = 0 \implies (x - 1)(x - 4) = 0 \implies x = 1, 4.
+\]
+Notice that \(x = 4 \ge 3\) is valid, and \(x = 1\) is the common boundary point. Thus, the curves intersect at \(x = 1, 2, 4\), forming two bounded regions over \([1, 2]\) and \([2, 4]\).&lt;br/&gt;&lt;br/&gt;Determine which curve is above in each sub-interval:&lt;br/&gt;- On \([1, 2]\): testing \(x = 1.5\) gives \(|1.5^{2} - 6 + 3| = 0.75 &amp;gt; 0.5 = 1.5 - 1\), so \(-x^{2} + 4x - 3 \ge x - 1\).&lt;br/&gt;- On \([2, 3]\): testing \(x = 2.5\) gives \(2.5 - 1 = 1.5 &amp;gt; 0.75 = |2.5^{2} - 10 + 3|\), so \(x - 1 \ge -x^{2} + 4x - 3\).&lt;br/&gt;- On \([3, 4]\): testing \(x = 3.5\) gives \(3.5 - 1 = 2.5 &amp;gt; 1.25 = |3.5^{2} - 14 + 3|\), so \(x - 1 \ge x^{2} - 4x + 3\).&lt;br/&gt;&lt;br/&gt;Now compute the area in three parts:&lt;br/&gt;1. On \([1, 2]\):
+\[
+A_{1} = \int_{1}^{2} \left( (-x^{2} + 4x - 3) - (x - 1) \right) dx = \int_{1}^{2} (-x^{2} + 3x - 2)\,dx = \left[ -\frac{x^{3}}{3} + \frac{3x^{2}}{2} - 2x \right]_{1}^{2}
+\]
+\[
+= \left( -\frac{8}{3} + 6 - 4 \right) - \left( -\frac{1}{3} + \frac{3}{2} - 2 \right) = -\frac{2}{3} - \left( -\frac{5}{6} \right) = \frac{1}{6}.
+\]
+2. On \([2, 3]\):
+\[
+A_{2} = \int_{2}^{3} \left( (x - 1) - (-x^{2} + 4x - 3) \right) dx = \int_{2}^{3} (x^{2} - 3x + 2)\,dx = \left[ \frac{x^{3}}{3} - \frac{3x^{2}}{2} + 2x \right]_{2}^{3}
+\]
+\[
+= \left( 9 - \frac{27}{2} + 6 \right) - \left( \frac{8}{3} - 6 + 4 \right) = \frac{3}{2} - \frac{2}{3} = \frac{5}{6}.
+\]
+3. On \([3, 4]\):
+\[
+A_{3} = \int_{3}^{4} \left( (x - 1) - (x^{2} - 4x + 3) \right) dx = \int_{3}^{4} (-x^{2} + 5x - 4)\,dx = \left[ -\frac{x^{3}}{3} + \frac{5x^{2}}{2} - 4x \right]_{3}^{4}
+\]
+\[
+= \left( -\frac{64}{3} + 40 - 16 \right) - \left( -9 + \frac{45}{2} - 12 \right) = \frac{8}{3} - \frac{3}{2} = \frac{7}{6}.
+\]
+Summing all three parts:
+\[
+A = A_{1} + A_{2} + A_{3} = \frac{1}{6} + \frac{5}{6} + \frac{7}{6} = \frac{13}{6}.
+\]
+Therefore, \(6A = 6 \times \frac{13}{6} = 13\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x &amp;lt; 1\), \(y = x - 1 &amp;lt; 0\) whereas \(y = |x^{2} - 4x + 3| \ge 0\), so there is no intersection for \(x &amp;lt; 1\). For \(x &amp;gt; 4\), \(x^{2} - 4x + 3 &amp;gt; x - 1\), so no further bounded region exists. Each sub-area \(A_{1}, A_{2}, A_{3}\) is positive, and \(A_{1} = \frac{1}{6}(2 - 1)^{3} = \frac{1}{6}\) matches the parabolic segment formula. Thus, the final answer is \(13\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(xy\)-तल में दो वक्र \(y = |x^{2} - 4x + 3|\) तथा \(y = x - 1\) दिए गए हैं। मान लीजिए कि इन दोनों वक्रों द्वारा घिरे परिबद्ध क्षेत्र (या क्षेत्रों) का कुल क्षेत्रफल \(A\) है। हमें \(6A\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;किसी अंतराल \([a, b]\) पर दो वक्रों \(y = f(x)\) और \(y = g(x)\) के बीच का क्षेत्रफल \(\int_{a}^{b} |f(x) - g(x)|\,dx\) द्वारा दिया जाता है, जो सदैव ऋणेतर होता है। हम \(x^{2} - 4x + 3 = (x - 1)(x - 3)\) के चिह्न के अनुसार प्रांत को विभाजित करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. निरपेक्ष मान की परिभाषा: \(x \le 1\) या \(x \ge 3\) के लिए \(|x^{2} - 4x + 3| = x^{2} - 4x + 3\), तथा \(1 &amp;lt; x &amp;lt; 3\) के लिए \(|x^{2} - 4x + 3| = -x^{2} + 4x - 3\)।&lt;br/&gt;2. दो वक्रों के बीच घिरा क्षेत्रफल: \(A = \int_{\alpha}^{\beta} (y_{\text{ऊपरी}} - y_{\text{निचला}})\,dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \(y = |x^{2} - 4x + 3|\) तथा \(y = x - 1\) के सभी प्रतिच्छेदन बिंदु ज्ञात करते हैं:&lt;br/&gt;स्थिति 1: \(x \in [1, 3]\)। यहाँ \(|x^{2} - 4x + 3| = -x^{2} + 4x - 3\) है। इसे \(x - 1\) के बराबर रखने पर:
+\[
+-x^{2} + 4x - 3 = x - 1 \implies x^{2} - 3x + 2 = 0 \implies (x - 1)(x - 2) = 0 \implies x = 1, 2.
+\]
+स्थिति 2: \(x \le 1\) या \(x \ge 3\)। यहाँ \(|x^{2} - 4x + 3| = x^{2} - 4x + 3\) है। इसे \(x - 1\) के बराबर रखने पर:
+\[
+x^{2} - 4x + 3 = x - 1 \implies x^{2} - 5x + 4 = 0 \implies (x - 1)(x - 4) = 0 \implies x = 1, 4.
+\]
+ध्यान दें कि \(x = 4 \ge 3\) मान्य है, तथा \(x = 1\) उभयनिष्ठ सीमा बिंदु है। इस प्रकार, वक्र \(x = 1, 2, 4\) पर प्रतिच्छेद करते हैं और \([1, 2]\) तथा \([2, 4]\) पर दो परिबद्ध क्षेत्र बनाते हैं।&lt;br/&gt;&lt;br/&gt;प्रत्येक उप-अंतराल में यह निर्धारित करते हैं कि कौन-सा वक्र ऊपर है:&lt;br/&gt;- \([1, 2]\) पर: \(x = 1.5\) की जाँच करने पर \(|1.5^{2} - 6 + 3| = 0.75 &amp;gt; 0.5 = 1.5 - 1\), अतः \(-x^{2} + 4x - 3 \ge x - 1\)।&lt;br/&gt;- \([2, 3]\) पर: \(x = 2.5\) की जाँच करने पर \(2.5 - 1 = 1.5 &amp;gt; 0.75 = |2.5^{2} - 10 + 3|\), अतः \(x - 1 \ge -x^{2} + 4x - 3\)।&lt;br/&gt;- \([3, 4]\) पर: \(x = 3.5\) की जाँच करने पर \(3.5 - 1 = 2.5 &amp;gt; 1.25 = |3.5^{2} - 14 + 3|\), अतः \(x - 1 \ge x^{2} - 4x + 3\)।&lt;br/&gt;&lt;br/&gt;अब तीन भागों में क्षेत्रफल की गणना करते हैं:&lt;br/&gt;1. \([1, 2]\) पर:
+\[
+A_{1} = \int_{1}^{2} \left( (-x^{2} + 4x - 3) - (x - 1) \right) dx = \int_{1}^{2} (-x^{2} + 3x - 2)\,dx = \left[ -\frac{x^{3}}{3} + \frac{3x^{2}}{2} - 2x \right]_{1}^{2}
+\]
+\[
+= \left( -\frac{8}{3} + 6 - 4 \right) - \left( -\frac{1}{3} + \frac{3}{2} - 2 \right) = -\frac{2}{3} - \left( -\frac{5}{6} \right) = \frac{1}{6}.
+\]
+2. \([2, 3]\) पर:
+\[
+A_{2} = \int_{2}^{3} \left( (x - 1) - (-x^{2} + 4x - 3) \right) dx = \int_{2}^{3} (x^{2} - 3x + 2)\,dx = \left[ \frac{x^{3}}{3} - \frac{3x^{2}}{2} + 2x \right]_{2}^{3}
+\]
+\[
+= \left( 9 - \frac{27}{2} + 6 \right) - \left( \frac{8}{3} - 6 + 4 \right) = \frac{3}{2} - \frac{2}{3} = \frac{5}{6}.
+\]
+3. \([3, 4]\) पर:
+\[
+A_{3} = \int_{3}^{4} \left( (x - 1) - (x^{2} - 4x + 3) \right) dx = \int_{3}^{4} (-x^{2} + 5x - 4)\,dx = \left[ -\frac{x^{3}}{3} + \frac{5x^{2}}{2} - 4x \right]_{3}^{4}
+\]
+\[
+= \left( -\frac{64}{3} + 40 - 16 \right) - \left( -9 + \frac{45}{2} - 12 \right) = \frac{8}{3} - \frac{3}{2} = \frac{7}{6}.
+\]
+तीनों भागों को जोड़ने पर:
+\[
+A = A_{1} + A_{2} + A_{3} = \frac{1}{6} + \frac{5}{6} + \frac{7}{6} = \frac{13}{6}.
+\]
+अतः \(6A = 6 \times \frac{13}{6} = 13\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x &amp;lt; 1\) के लिए \(y = x - 1 &amp;lt; 0\) जबकि \(y = |x^{2} - 4x + 3| \ge 0\) है, इसलिए \(x &amp;lt; 1\) के लिए कोई प्रतिच्छेदन नहीं है। \(x &amp;gt; 4\) के लिए \(x^{2} - 4x + 3 &amp;gt; x - 1\) है, इसलिए आगे कोई परिबद्ध क्षेत्र नहीं बनता। प्रत्येक उप-क्षेत्रफल \(A_{1}, A_{2}, A_{3}\) धनात्मक है, तथा \(A_{1} = \frac{1}{6}(2 - 1)^{3} = \frac{1}{6}\) परवलयिक खंड सूत्र से मेल खाता है। अतः अंतिम उत्तर \(13\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

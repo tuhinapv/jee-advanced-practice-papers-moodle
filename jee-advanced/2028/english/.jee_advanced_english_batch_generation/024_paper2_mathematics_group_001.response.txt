@@ -1,0 +1,542 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q01 - Properties of composite strictly increasing onto functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be two functions such that the composite function \(g \circ f: \mathbb{R} \to \mathbb{R}\) is strictly increasing and onto (surjective). Which of the following statements must always be true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h: \mathbb{R} \to \mathbb{R}\) that is strictly increasing on \(\mathbb{R}\) is necessarily one-one (injective), because \(x_1 \neq x_2\) implies either \(x_1 &amp;lt; x_2\) or \(x_1 &amp;gt; x_2\), and hence \(h(x_1) \neq h(x_2)\). Furthermore, for a composite mapping \(g \circ f: A \to C\) where \(f: A \to B\) and \(g: B \to C\), injectivity of \(g \circ f\) implies injectivity of the inner function \(f\), while surjectivity of \(g \circ f\) implies surjectivity of the outer function \(g\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;First, suppose \(f(x_1) = f(x_2)\) for some \(x_1, x_2 \in \mathbb{R}\). Applying \(g\) to both sides gives \((g \circ f)(x_1) = (g \circ f)(x_2)\). Since \(g \circ f\) is strictly increasing and therefore one-one, it follows that \(x_1 = x_2\). Thus, \(f\) must be one-one.&lt;br/&gt;Second, let \(y \in \mathbb{R}\) be any element in the codomain of \(g\). Since \(g \circ f\) is onto, there exists \(x \in \mathbb{R}\) such that \(g(f(x)) = y\). Setting \(u = f(x) \in \mathbb{R}\), we obtain \(g(u) = y\). Thus, \(g\) must be onto.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;To see why \(f\) need not be onto, \(g\) need not be one-one, and neither \(f\) nor \(g\) need be strictly increasing or invertible, consider \(f(x) = e^x\) and \(g(u) = \ln u\) for \(u &amp;gt; 0\) with \(g(u) = 0\) for \(u \le 0\). Here \((g \circ f)(x) = x\) is strictly increasing and onto \(\mathbb{R}\), yet \(f\) is not onto \(\mathbb{R}\) (its range is \((0, \infty)\)) and \(g\) is not one-one on \(\mathbb{R}\). Similarly, \(f(x) = -x\) and \(g(x) = -x\) give \((g \circ f)(x) = x\), showing that neither \(f\) nor \(g\) needs to be strictly increasing.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(f\) is necessarily one-one (injective) and \(g\) is necessarily onto (surjective).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f\) is one-one (injective) and \(g\) is onto (surjective).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is onto (surjective) and \(g\) is one-one (injective).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both \(f\) and \(g\) are strictly increasing functions.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both \(f\) and \(g\) are invertible functions.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>topic:composition-of-functions</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q02 - Minimum distance between two complex loci</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1\) and \(z_2\) be two complex numbers satisfying \(|z_1 - 3 - 4i| = 2\) and \(|z_2 + 1 - i| = 1\). What is the minimum possible value of \(|z_1 - z_2|\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two complex numbers \(z_1, z_2 \in \mathbb{C}\) satisfying the equations \(|z_1 - (3 + 4i)| = 2\) and \(|z_2 - (-1 + i)| = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In the Argand plane, the equation \(|z - z_0| = r\) represents a circle with centre \(z_0\) and radius \(r &amp;gt; 0\). Thus, \(z_1\) lies on circle \(C_1\) with centre \(c_1 = 3 + 4i\) and radius \(r_1 = 2\), while \(z_2\) lies on circle \(C_2\) with centre \(c_2 = -1 + i\) and radius \(r_2 = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For two non-intersecting external circles with centres \(c_1, c_2\) and radii \(r_1, r_2\) satisfying \(|c_1 - c_2| &amp;gt; r_1 + r_2\), the minimum distance between a point \(z_1\) on the first circle and a point \(z_2\) on the second circle occurs along the line joining their centres and is given by:
+\[|z_1 - z_2|_{\min} = |c_1 - c_2| - (r_1 + r_2)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the distance between the centres \(c_1\) and \(c_2\):
+\[|c_1 - c_2| = |(3 + 4i) - (-1 + i)| = |4 + 3i| = \sqrt{4^2 + 3^2} = \sqrt{16 + 9} = 5\]
+Since \(5 &amp;gt; r_1 + r_2 = 2 + 1 = 3\), the two circles are strictly external to each other. Therefore, by the triangle inequality:
+\[|z_1 - z_2| \ge |c_1 - c_2| - |z_1 - c_1| - |z_2 - c_2| = 5 - 2 - 1 = 2\]
+Equality holds when \(z_1\) and \(z_2\) lie on the line segment joining \(c_1\) and \(c_2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The distance is positive and consistent with the geometry of two external circles. The minimum possible value of \(|z_1 - z_2|\) is \(2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEEADVANCED_MATHEMATICS_Q03 - Sum of real solutions of inverse trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S\) be the set of all real values of \(x\) satisfying the equation
+\[\tan^{-1}(2x) + \tan^{-1}(3x) = \frac{\pi}{4}.\]
+Then the sum of all elements in \(S\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the equation \(\tan^{-1}(2x) + \tan^{-1}(3x) = \dfrac{\pi}{4}\), where \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The principal value branch of \(\tan^{-1}(u)\) is \(\left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)\). Moreover, \(\tan^{-1}(u) &amp;lt; 0\) when \(u &amp;lt; 0\), and \(\tan^{-1}(u) &amp;gt; 0\) when \(u &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For real numbers \(a, b\) with \(ab &amp;lt; 1\), we have:
+\[\tan^{-1}(a) + \tan^{-1}(b) = \tan^{-1}\left(\frac{a + b}{1 - ab}\right)\]
+Taking the tangent of both sides of the given equation yields a necessary algebraic condition, after which all candidate solutions must be verified against the principal value range.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the tangent on both sides of \(\tan^{-1}(2x) + \tan^{-1}(3x) = \dfrac{\pi}{4}\) (noting \(1 - 6x^2 \neq 0\)):
+\[\frac{2x + 3x}{1 - (2x)(3x)} = \tan\left(\frac{\pi}{4}\right) = 1\]
+\[5x = 1 - 6x^2 \implies 6x^2 + 5x - 1 = 0\]
+Factoring the quadratic gives:
+\[(6x - 1)(x + 1) = 0 \implies x = \frac{1}{6} \quad \text{or} \quad x = -1\]
+Now verify each candidate in the original equation:&lt;br/&gt;For \(x = -1\): \(\tan^{-1}(-2) + \tan^{-1}(-3)\) is the sum of two negative angles, so it is strictly negative and cannot equal \(\dfrac{\pi}{4}\). Hence, \(x = -1\) is extraneous.&lt;br/&gt;For \(x = \dfrac{1}{6}\): \(2x = \dfrac{1}{3} &amp;gt; 0\) and \(3x = \dfrac{1}{2} &amp;gt; 0\), with \((2x)(3x) = \dfrac{1}{6} &amp;lt; 1\). Thus:
+\[\tan^{-1}\left(\frac{1}{3}\right) + \tan^{-1}\left(\frac{1}{2}\right) = \tan^{-1}\left(\frac{\frac{1}{3} + \frac{1}{2}}{1 - \frac{1}{6}}\right) = \tan^{-1}(1) = \frac{\pi}{4}\].&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(S = \left\{\dfrac{1}{6}\right\}\), and the sum of all elements in \(S\) is \(\dfrac{1}{6}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(-\dfrac{5}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(-1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{1}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{5}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q04 - Functional equation and mapping properties</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) be a function satisfying the functional equation
+\[f(x) + f\left(\frac{x-1}{x}\right) = 1 + x \quad \text{for all } x \in \mathbb{R} \setminus \{0, 1\}.\]
+Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(f: \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) satisfies \(f(x) + f\left(\dfrac{x-1}{x}\right) = 1 + x\) for all \(x \neq 0, 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(T(x) = \dfrac{x-1}{x} = 1 - \dfrac{1}{x}\). Since \(x \notin \{0, 1\}\), \(T(x)\) is well-defined and \(T(x) \notin \{0, 1\}\), so we may repeatedly substitute \(T(x)\) into the functional equation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Applying \(T\) repeatedly yields a \(3\)-cycle:
+\[T(T(x)) = 1 - \frac{1}{1 - \frac{1}{x}} = \frac{1}{1 - x}, \qquad T(T(T(x))) = 1 - (1 - x) = x\]
+Using the Intermediate Value Theorem and limiting behaviour on each connected component of the domain determines surjectivity, injectivity, and roots.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(x \mapsto \dfrac{x-1}{x}\) and \(x \mapsto \dfrac{1}{1-x}\) into the given equation gives the system:
+\[f(x) + f\left(\frac{x-1}{x}\right) = 1 + x \quad \text{(1)}\]
+\[f\left(\frac{x-1}{x}\right) + f\left(\frac{1}{1-x}\right) = 1 + \frac{x-1}{x} \quad \text{(2)}\]
+\[f\left(\frac{1}{1-x}\right) + f(x) = 1 + \frac{1}{1-x} \quad \text{(3)}\]
+Adding (1) and (3) and subtracting (2) yields:
+\[2f(x) = 1 + x - \frac{x-1}{x} + \frac{1}{1-x} = x + \frac{1}{x} + \frac{1}{1-x} = x + \frac{1}{x(1-x)}\]
+Hence, \(f(x) = \dfrac{1}{2}\left(x + \dfrac{1}{x(1-x)}\right) = \dfrac{x^2(1-x) + 1}{2x(1-x)}\).&lt;br/&gt;1. Evaluating at \(x = 2\) and \(x = -1\):
+\[f(2) = \frac{1}{2}\left(2 - \frac{1}{2}\right) = \frac{3}{4}, \qquad f(-1) = \frac{1}{2}\left(-1 - \frac{1}{2}\right) = -\frac{3}{4}\]
+Thus, \(f(2) + f(-1) = 0\).&lt;br/&gt;2. On the interval \((1, \infty)\), \(f\) is continuous with \(\lim_{x \to 1^+} f(x) = -\infty\) and \(\lim_{x \to \infty} f(x) = +\infty\). By the Intermediate Value Theorem, \(f\) attains every real value, so \(f\) is onto (surjective).&lt;br/&gt;3. On \((-\infty, 0)\), \(f\) is continuous with \(\lim_{x \to -\infty} f(x) = -\infty\) and \(\lim_{x \to 0^-} f(x) = -\infty\). Since \(f(-1) = -\dfrac{3}{4}\), \(f\) is not monotonic on \((-\infty, 0)\) and attains values less than \(-\dfrac{3}{4}\) on both sides of some local maximum, so \(f\) is not one-one (injective).&lt;br/&gt;4. Setting \(f(x) = 0\) gives \(x^2(1-x) + 1 = 0\), or \(x^3 - x^2 - 1 = 0\). For all \(x \in (-\infty, 1) \setminus \{0\}\), we have \(x^2(x - 1) \le 0\), so \(x^3 - x^2 - 1 \le -1 &amp;lt; 0\). Thus, \(f(x) = 0\) has no real solution in \((-\infty, 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(f(1/2) = \frac{1}{2}(1/2 + 4) = \frac{9}{4}\), we confirm \(f(2) + f(1/2) = 3 = 1 + 2\). Therefore, the statements that \(f(2) + f(-1) = 0\), \(f\) is onto, and \(f(x) = 0\) has no real solution in \((-\infty, 1)\) are correct.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f(2) + f(-1) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is an onto (surjective) function.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is a one-one (injective) function.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The equation \(f(x) = 0\) has no real solution in \((-\infty, 1)\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>topic:functional-equations</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q05 - Cayley transform of a skew-symmetric matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real skew-symmetric matrix (i.e., \(A^T = -A\)) and let \(B = (I + A)(I - A)^{-1}\), where \(I\) is the \(3 \times 3\) identity matrix. Which of the following statements is/are always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A^T = -A\), and \(B = (I + A)(I - A)^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(A\) is real skew-symmetric, \(I - A\) is always invertible because if \((I - A)v = 0\) for some real vector \(v\), then \(v^T v = v^T A v = 0\) (as \(v^T A v\) is a scalar equal to its transpose \(-v^T A v\)), forcing \(v = 0\). Moreover, \((I + A)\) and \((I - A)^{-1}\) commute.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use properties of matrix transpose and determinants: \((XY)^T = Y^T X^T\), \((X^{-1})^T = (X^T)^{-1}\), \(\det(X^T) = \det(X)\), \(\det(cX) = c^n \det(X)\) for an \(n \times n\) matrix, and \(\det(XY) = \det(X)\det(Y)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For \(\det(A)\):
+\[\det(A) = \det(A^T) = \det(-A) = (-1)^3 \det(A) = -\det(A) \implies 2\det(A) = 0 \implies \det(A) = 0\]
+2. For \(B^T B\):
+\[B^T = \left((I - A)^{-1}\right)^T (I + A)^T = (I - A^T)^{-1}(I + A^T) = (I + A)^{-1}(I - A)\]
+Since \((I - A)\) and \((I + A)\) commute, we have:
+\[B^T B = (I + A)^{-1}(I - A)(I + A)(I - A)^{-1} = (I + A)^{-1}(I + A)(I - A)(I - A)^{-1} = I\]
+Thus, \(B\) is an orthogonal matrix.&lt;br/&gt;3. For \(\det(B)\):
+\[\det(I + A) = \det((I + A)^T) = \det(I + A^T) = \det(I - A) \neq 0\]
+Therefore:
+\[\det(B) = \frac{\det(I + A)}{\det(I - A)} = 1\]
+4. For \(B + I\):
+\[B + I = (I + A)(I - A)^{-1} + (I - A)(I - A)^{-1} = \left((I + A) + (I - A)\right)(I - A)^{-1} = 2(I - A)^{-1}\]
+Taking determinants gives \(\det(B + I) = 2^3 \det((I - A)^{-1}) = \dfrac{8}{\det(I - A)} \neq 0\). Thus, \(B + I\) is invertible (non-singular).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing with \(A = O\) gives \(B = I\), for which \(B^T B = I\), \(\det(B) = 1\), \(\det(A) = 0\), and \(\det(B + I) = \det(2I) = 8 \neq 0\). Hence, the true statements are \(B^T B = I\), \(\det(B) = 1\), and \(\det(A) = 0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(B^T B = I\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\det(B + I) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(B) = 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(A) = 0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>topic:skew-symmetric-matrices</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q06 - Common tangent to a hyperbola and a circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the hyperbola \(H: \dfrac{x^2}{9} - \dfrac{y^2}{16} = 1\) and the circle \(C: x^2 + y^2 = 4\). A common tangent to \(H\) and \(C\) with positive slope \(m &amp;gt; 0\) touches \(H\) at \(P\) and \(C\) at \(Q\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Hyperbola \(H: \dfrac{x^2}{9} - \dfrac{y^2}{16} = 1\) has \(a^2 = 9\) and \(b^2 = 16\). Circle \(C: x^2 + y^2 = 4\) has centre \((0, 0)\) and radius \(r = 2\). A common tangent has slope \(m &amp;gt; 0\) and touches \(H\) at \(P\) and \(C\) at \(Q\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;By symmetry about the origin, there are two parallel common tangents of slope \(m &amp;gt; 0\). We may compute the points of contact explicitly for the tangent with positive \(y\)-intercept, and the distance \(PQ\) is identical for both.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A line of slope \(m\) tangent to \(\dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = 1\) has equation \(y = mx \pm \sqrt{a^2 m^2 - b^2}\).&lt;br/&gt;A line of slope \(m\) tangent to \(x^2 + y^2 = r^2\) has equation \(y = mx \pm r\sqrt{1 + m^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Equating the \(y\)-intercepts of the two tangents:
+\[a^2 m^2 - b^2 = r^2(1 + m^2) \implies 9m^2 - 16 = 4(1 + m^2) \implies 5m^2 = 20 \implies m^2 = 4\]
+Since \(m &amp;gt; 0\), we get \(m = 2\).&lt;br/&gt;2. The two parallel common tangents of slope \(m = 2\) are:
+\[y = 2x \pm \sqrt{9(4) - 16} = 2x \pm 2\sqrt{5}\]
+The perpendicular distance between \(2x - y + 2\sqrt{5} = 0\) and \(2x - y - 2\sqrt{5} = 0\) is:
+\[d = \frac{|2\sqrt{5} - (-2\sqrt{5})|}{\sqrt{2^2 + (-1)^2}} = \frac{4\sqrt{5}}{\sqrt{5}} = 4\]
+3. For the tangent \(2x - y + 2\sqrt{5} = 0\), let \(P(x_1, y_1)\) be the point of contact on \(H\). Comparing \(\dfrac{x x_1}{9} - \dfrac{y y_1}{16} = 1\) with \(2x - y = -2\sqrt{5}\):
+\[\frac{x_1 / 9}{2} = \frac{-y_1 / 16}{-1} = \frac{1}{-2\sqrt{5}} \implies x_1 = -\frac{9}{\sqrt{5}}, \quad y_1 = -\frac{8}{\sqrt{5}}\]
+Thus, \(P\) lies in the third quadrant.&lt;br/&gt;4. Let \(Q(x_2, y_2)\) be the point of contact on \(C\). Comparing \(x x_2 + y y_2 = 4\) with \(2x - y = -2\sqrt{5}\):
+\[\frac{x_2}{2} = \frac{y_2}{-1} = \frac{4}{-2\sqrt{5}} = -\frac{2}{\sqrt{5}} \implies x_2 = -\frac{4}{\sqrt{5}}, \quad y_2 = \frac{2}{\sqrt{5}}\]
+Thus, \(Q\) lies in the second quadrant, so \(P\) and \(Q\) do not lie in the same quadrant.&lt;br/&gt;5. The length of segment \(PQ\) is:
+\[PQ = \sqrt{\left(-\frac{9}{\sqrt{5}} + \frac{4}{\sqrt{5}}\right)^2 + \left(-\frac{8}{\sqrt{5}} - \frac{2}{\sqrt{5}}\right)^2} = \sqrt{\left(-\frac{5}{\sqrt{5}}\right)^2 + \left(-\frac{10}{\sqrt{5}}\right)^2} = \sqrt{5 + 20} = 5\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(P\) on \(H\): \(\dfrac{81/5}{9} - \dfrac{64/5}{16} = \dfrac{9}{5} - \dfrac{4}{5} = 1\); checking \(Q\) on \(C\): \(\dfrac{16}{5} + \dfrac{4}{5} = 4\). Therefore, the correct statements are \(m = 2\), \(PQ = 5\), and that the distance between the two parallel common tangents of positive slope is \(4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The slope of the common tangent is \(m = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The length of the segment \(PQ\) is \(5\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;For the common tangent with positive \(y\)-intercept, \(P\) and \(Q\) lie in the same quadrant.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The distance between the two parallel common tangents of positive slope is \(4\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q07 - Applications of Rolle's theorem and mean value theorem</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a twice-differentiable function such that \(f(0) = 0\), \(f(1) = 1\), and \(f(2) = 4\). Which of the following statements must always be true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(f: \mathbb{R} \to \mathbb{R}\) is twice differentiable with \(f(0) = 0\), \(f(1) = 1\), and \(f(2) = 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is twice differentiable on \(\mathbb{R}\), both \(f\) and \(f'\) are continuous and differentiable on every closed interval \([a, b] \subset \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Rolle's Theorem: If \(g\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists \(c \in (a, b)\) such that \(g'(c) = 0\).&lt;br/&gt;2. Lagrange's Mean Value Theorem (LMVT): There exists \(c \in (a, b)\) such that \(f'(c) = \dfrac{f(b) - f(a)}{b - a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Define the auxiliary function \(g(x) = f(x) - x^2\). Then \(g\) is twice differentiable on \(\mathbb{R}\), and:
+\[g(0) = f(0) - 0 = 0, \quad g(1) = f(1) - 1 = 0, \quad g(2) = f(2) - 4 = 0\]
+Applying Rolle's theorem to \(g\) on \([0, 1]\) and \([1, 2]\), there exist \(c_1 \in (0, 1)\) and \(c_2 \in (1, 2)\) such that \(g'(c_1) = 0\) and \(g'(c_2) = 0\). Since \(g'(x) = f'(x) - 2x\), we obtain:
+\[f'(c_1) = 2c_1 \quad \text{and} \quad f'(c_2) = 2c_2\]
+for two distinct points \(c_1, c_2 \in (0, 2)\).&lt;br/&gt;Next, applying Rolle's theorem to \(g'\) on \([c_1, c_2]\), there exists \(c_3 \in (c_1, c_2) \subset (0, 2)\) such that \(g''(c_3) = 0\). Since \(g''(x) = f''(x) - 2\), this gives \(f''(c_3) = 2\).&lt;br/&gt;Furthermore, applying LMVT to \(f\) on \([0, 2]\), there exists \(c_4 \in (0, 2)\) such that:
+\[f'(c_4) = \frac{f(2) - f(0)}{2 - 0} = \frac{4 - 0}{2} = 2\]
+Finally, to test whether \(f''(x) = 0\) must have a root in \((0, 2)\), consider \(f(x) = x^2\), which satisfies all the given hypotheses, yet \(f''(x) = 2 \neq 0\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, there necessarily exists \(c \in (0, 2)\) with \(f''(c) = 2\), there exist at least two distinct points \(c_1, c_2 \in (0, 2)\) with \(f'(c_i) = 2c_i\), and there exists \(c \in (0, 2)\) with \(f'(c) = 2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There exists at least one \(c \in (0, 2)\) such that \(f''(c) = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There exist at least two distinct points \(c_1, c_2 \in (0, 2)\) such that \(f'(c_i) = 2c_i\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;There exists at least one \(c \in (0, 2)\) such that \(f''(c) = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There exists at least one \(c \in (0, 2)\) such that \(f'(c) = 2\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>topic:mean-value-theorems</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q08 - Five-digit numbers divisible by three without repetition</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the total number of \(5\)-digit positive integers (with no leading zeros) formed using the digits \(\{0, 1, 2, 3, 4, 5\}\) such that no digit is repeated and the number is divisible by \(3\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We must form \(5\)-digit positive integers using distinct digits from the set \(D = \{0, 1, 2, 3, 4, 5\}\) such that the resulting integer is divisible by \(3\) and its ten-thousands digit is non-zero.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Choosing \(5\) distinct digits from the \(6\)-element set \(D\) is equivalent to omitting exactly one digit \(d \in D\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A positive integer is divisible by \(3\) if and only if the sum of its digits is divisible by \(3\).&lt;br/&gt;The number of permutations of \(n\) distinct objects is \(n!\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The sum of all six digits in \(D\) is:
+\[0 + 1 + 2 + 3 + 4 + 5 = 15\]
+When digit \(d\) is omitted, the sum of the remaining \(5\) digits is \(15 - d\). For \(15 - d\) to be divisible by \(3\), \(d\) itself must be divisible by \(3\), so \(d \in \{0, 3\}\).&lt;br/&gt;Case 1: \(d = 0\) is omitted. The remaining \(5\) digits are \(\{1, 2, 3, 4, 5\}\). Since \(0\) is not present, every permutation of these \(5\) digits forms a valid \(5\)-digit number. The count is:
+\[5! = 120\]
+Case 2: \(d = 3\) is omitted. The remaining \(5\) digits are \(\{0, 1, 2, 4, 5\}\). Total permutations of these \(5\) digits are \(5! = 120\). Among these, the ones starting with \(0\) are not \(5\)-digit numbers; their count is \(4! = 24\). Thus, the number of valid \(5\)-digit numbers in this case is:
+\[5! - 4! = 120 - 24 = 96\]
+Adding both mutually exclusive cases gives \(120 + 96 = 216\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, in Case 2, there are \(4\) choices for the leading digit (any of \(1, 2, 4, 5\)) and \(4!\) ways to arrange the remaining \(4\) digits, giving \(4 \times 24 = 96\). Thus, the total number of such \(5\)-digit integers is \(216\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>216</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q09 - Sum of first row entries of matrix power series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \begin{pmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\). If \(B = A + A^2 + A^3 + \dots + A^{10}\), find the sum of all elements in the first row of \(B\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the \(3 \times 3\) upper triangular matrix \(A = \begin{pmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\) and \(B = \sum_{k=1}^{10} A^k\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write \(A = I + N\), where \(I\) is the \(3 \times 3\) identity matrix and \(N = \begin{pmatrix} 0 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\). Since \(I\) and \(N\) commute, the binomial theorem for matrices applies to \((I + N)^k\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Binomial expansion for commuting matrices: \((I + N)^k = \sum_{j=0}^{k} \binom{k}{j} N^j\).&lt;br/&gt;2. Summation identities: \(\sum_{k=1}^{n} k = \dfrac{n(n+1)}{2}\) and \(\sum_{k=1}^{n} \dfrac{k(k+1)}{2} = \dfrac{n(n+1)(n+2)}{6}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute powers of \(N\):
+\[N^2 = \begin{pmatrix} 0 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\begin{pmatrix} 0 &amp;amp; 1 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix} = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}, \qquad N^3 = O\]
+Thus, for any positive integer \(k \ge 1\):
+\[A^k = (I + N)^k = I + kN + \frac{k(k-1)}{2} N^2 = \begin{pmatrix} 1 &amp;amp; k &amp;amp; k + \frac{k(k-1)}{2} \\ 0 &amp;amp; 1 &amp;amp; k \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix} = \begin{pmatrix} 1 &amp;amp; k &amp;amp; \frac{k(k+1)}{2} \\ 0 &amp;amp; 1 &amp;amp; k \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\]
+The sum of the elements in the first row of \(A^k\) is \(1 + k + \dfrac{k(k+1)}{2}\). Summing this from \(k = 1\) to \(10\):
+\[\sum_{k=1}^{10} 1 = 10\]
+\[\sum_{k=1}^{10} k = \frac{10 \times 11}{2} = 55\]
+\[\sum_{k=1}^{10} \frac{k(k+1)}{2} = \frac{10 \times 11 \times 12}{6} = 220\]
+Adding these three sums gives \(10 + 55 + 220 = 285\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking for \(k = 1, 2\): first row of \(A\) is \((1, 1, 1)\) with sum \(3\); first row of \(A^2\) is \((1, 2, 3)\) with sum \(6\); formula \(1 + k + \frac{k(k+1)}{2}\) gives \(3\) and \(6\), respectively. Hence, the sum of all elements in the first row of \(B\) is \(285\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>285</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>topic:matrix-operations</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q10 - Conditional probability of transferred ball using Bayes theorem</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Box I contains \(3\) red and \(4\) black balls, while Box II contains \(5\) red and \(6\) black balls. One ball is drawn at random from Box I and transferred to Box II. Then a ball is drawn at random from Box II. If the ball drawn from Box II is found to be red, find the probability that the transferred ball was black. (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Box I initially contains \(3\) red and \(4\) black balls (total \(7\)). Box II initially contains \(5\) red and \(6\) black balls (total \(11\)). One ball is transferred from Box I to Box II, and then a ball drawn from Box II is observed to be red.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(B_1\) be the event that the transferred ball is black, \(R_1\) be the event that the transferred ball is red, and \(R_2\) be the event that the ball drawn from Box II is red. All draws are assumed to be uniformly random.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Bayes' theorem:
+\[P(B_1 \mid R_2) = \frac{P(B_1) P(R_2 \mid B_1)}{P(B_1) P(R_2 \mid B_1) + P(R_1) P(R_2 \mid R_1)}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the contents of Box I:
+\[P(B_1) = \frac{4}{7}, \qquad P(R_1) = \frac{3}{7}\]
+After transferring one ball to Box II, Box II has \(12\) balls:&lt;br/&gt;- If \(B_1\) occurs, Box II has \(5\) red and \(7\) black balls, so \(P(R_2 \mid B_1) = \dfrac{5}{12}\).&lt;br/&gt;- If \(R_1\) occurs, Box II has \(6\) red and \(6\) black balls, so \(P(R_2 \mid R_1) = \dfrac{6}{12}\).&lt;br/&gt;Substituting into Bayes' theorem:
+\[P(B_1 \mid R_2) = \frac{\frac{4}{7} \cdot \frac{5}{12}}{\frac{4}{7} \cdot \frac{5}{12} + \frac{3}{7} \cdot \frac{6}{12}} = \frac{20}{20 + 18} = \frac{20}{38} = \frac{10}{19} \approx 0.5263\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The probability lies between \(0\) and \(1\) and is slightly larger than \(0.5\) because \(B_1\) is more likely than \(R_1\). Truncated to two decimal places, the required probability is \(0.52\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.52</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>topic:bayes-theorem</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q11 - Determining a degree-four polynomial from an exponential limit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P(x)\) be a polynomial of degree \(4\) such that \(\lim_{x \to 0} \left(1 + \dfrac{P(x)}{x^2}\right)^{1/x} = e^3\) and \(P(1) = 4\). Find the value of \(P(2)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P(x)\) is a polynomial of degree \(4\) satisfying \(\lim_{x \to 0} \left(1 + \dfrac{P(x)}{x^2}\right)^{1/x} = e^3\) and \(P(1) = 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write \(P(x) = a_0 + a_1 x + a_2 x^2 + a_3 x^3 + a_4 x^4\) with \(a_4 \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a limit of the form \(\lim_{x \to 0} (1 + g(x))^{1/x} = e^L\) to exist and be finite and non-zero with \(g(x) \to 0\), we use the standard limit \(\lim_{u \to 0} \dfrac{\ln(1 + u)}{u} = 1\), so:
+\[\lim_{x \to 0} \frac{\ln(1 + g(x))}{x} = \lim_{x \to 0} \frac{g(x)}{x} = L\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(\left(1 + \dfrac{P(x)}{x^2}\right)^{1/x}\) to approach \(e^3\) as \(x \to 0\), we must first have \(\lim_{x \to 0} \dfrac{P(x)}{x^2} = 0\). Since \(P(x) = a_0 + a_1 x + a_2 x^2 + a_3 x^3 + a_4 x^4\), this forces \(a_0 = 0\), \(a_1 = 0\), and \(a_2 = 0\).&lt;br/&gt;Thus, \(P(x) = a_3 x^3 + a_4 x^4\), and \(\dfrac{P(x)}{x^2} = a_3 x + a_4 x^2 \to 0\) as \(x \to 0\).&lt;br/&gt;Taking the natural logarithm of the limit expression gives:
+\[\lim_{x \to 0} \frac{\ln(1 + a_3 x + a_4 x^2)}{x} = \lim_{x \to 0} \frac{a_3 x + a_4 x^2}{x} = a_3\]
+Equating this to \(3\) yields \(a_3 = 3\).&lt;br/&gt;Using \(P(1) = 4\):
+\[P(1) = 3(1)^3 + a_4(1)^4 = 4 \implies a_4 = 1\]
+Therefore, \(P(x) = x^4 + 3x^3\), which has degree \(4\).&lt;br/&gt;Evaluating at \(x = 2\):
+\[P(2) = 2^4 + 3(2)^3 = 16 + 24 = 40\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(P(x) = x^4 + 3x^3\), \(\lim_{x \to 0} (1 + 3x + x^2)^{1/x} = e^3\) and \(P(1) = 4\). Hence, \(P(2) = 40\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>40</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>topic:limits-of-functions</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q12 - Distance from point to intersection of line and plane</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; Consider the line \(L\) passing through the point \(A(1, 2, 3)\) and parallel to the vector \(\vec{d} = 2\hat{i} - \hat{j} + 2\hat{k}\), and the plane \(\Pi\) given by \(2x + y - 2z + 6 = 0\).&lt;/p&gt;
+&lt;p&gt;Let \(P\) be the point of intersection of the line \(L\) with the plane \(\Pi\). Find the distance \(AP\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L\) passes through \(A(1, 2, 3)\) with direction vector \(\vec{d} = (2, -1, 2)\). Plane \(\Pi\) has equation \(2x + y - 2z + 6 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We parameterize \(L\) with parameter \(t \in \mathbb{R}\) as \((x, y, z) = (1 + 2t, 2 - t, 3 + 2t)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The distance between two points \(A(x_1, y_1, z_1)\) and \(P(x_2, y_2, z_2)\) is \(\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2} = |t|\|\vec{d}\|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the parametric coordinates of a general point on \(L\) into the equation of \(\Pi\):
+\[2(1 + 2t) + (2 - t) - 2(3 + 2t) + 6 = 0\]
+\[2 + 4t + 2 - t - 6 - 4t + 6 = 0 \implies 4 - t = 0 \implies t = 4\]
+Thus, the point of intersection is:
+\[P = (1 + 2(4), 2 - 4, 3 + 2(4)) = (9, -2, 11)\]
+Now compute the distance \(AP\):
+\[AP = |t|\|\vec{d}\| = 4\sqrt{2^2 + (-1)^2 + 2^2} = 4\sqrt{9} = 12\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(P(9, -2, 11)\) in \(\Pi\): \(2(9) + (-2) - 2(11) + 6 = 18 - 2 - 22 + 6 = 0\). The distance \(AP\) is \(12\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q13 - Area of right triangle formed by point, intersection, and foot of perpendicular</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; Consider the line \(L\) passing through the point \(A(1, 2, 3)\) and parallel to the vector \(\vec{d} = 2\hat{i} - \hat{j} + 2\hat{k}\), and the plane \(\Pi\) given by \(2x + y - 2z + 6 = 0\).&lt;/p&gt;
+&lt;p&gt;Let \(P\) be the point of intersection of \(L\) with \(\Pi\), and let \(Q\) be the foot of the perpendicular drawn from \(A\) to \(\Pi\). Find the area of \(\triangle APQ\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have \(A(1, 2, 3)\), line \(L\) with direction vector \(\vec{d} = (2, -1, 2)\), plane \(\Pi: 2x + y - 2z + 6 = 0\), intersection point \(P(9, -2, 11)\) with \(AP = 12\), and foot of the perpendicular \(Q\) from \(A\) to \(\Pi\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(AQ\) is perpendicular to \(\Pi\) and the segment \(PQ\) lies in \(\Pi\), \(\triangle AQP\) is right-angled at \(Q\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Perpendicular distance from \((x_0, y_0, z_0)\) to \(ax + by + cz + d = 0\) is \(\dfrac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\).&lt;br/&gt;2. In right \(\triangle AQP\), \(PQ = \sqrt{AP^2 - AQ^2}\) and \(\text{Area}(\triangle APQ) = \dfrac{1}{2} \cdot AQ \cdot PQ\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the perpendicular distance \(AQ\):
+\[AQ = \frac{|2(1) + 1(2) - 2(3) + 6|}{\sqrt{2^2 + 1^2 + (-2)^2}} = \frac{|2 + 2 - 6 + 6|}{3} = \frac{4}{3}\]
+Next, compute \(PQ\) using the Pythagorean theorem in \(\triangle AQP\):
+\[PQ = \sqrt{12^2 - \left(\frac{4}{3}\right)^2} = \sqrt{144 - \frac{16}{9}} = \sqrt{\frac{1280}{9}} = \frac{16\sqrt{5}}{3}\]
+Therefore, the area of \(\triangle APQ\) is:
+\[\text{Area}(\triangle APQ) = \frac{1}{2} \cdot \frac{4}{3} \cdot \frac{16\sqrt{5}}{3} = \frac{32\sqrt{5}}{9}\]
+Numerically, \(\dfrac{32\sqrt{5}}{9} \approx \dfrac{32 \times 2.236068}{9} \approx 7.95046\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(AQ &amp;lt; AP\), the right triangle is non-degenerate and the area is positive. Truncated to two decimal places, the area of \(\triangle APQ\) is \(7.95\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7.95</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q14 - Ordered pairs of die outcomes giving real distinct roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; A fair six-sided die with faces numbered \(1, 2, 3, 4, 5, 6\) is rolled twice independently. Let \(b\) be the outcome of the first roll and \(c\) be the outcome of the second roll, and consider the quadratic equation \(x^2 + bx + c = 0\).&lt;/p&gt;
+&lt;p&gt;Find the number of ordered pairs \((b, c)\) for which the quadratic equation \(x^2 + bx + c = 0\) has real and distinct roots.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(b, c \in \{1, 2, 3, 4, 5, 6\}\) are the outcomes of two independent rolls of a fair six-sided die, and the quadratic equation is \(x^2 + bx + c = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a quadratic equation \(ax^2 + bx + c = 0\) with real coefficients, the roots are real and distinct if and only if the discriminant \(\Delta = b^2 - 4ac &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Here \(a = 1\), so the condition for real and distinct roots is \(b^2 - 4c &amp;gt; 0\), i.e., \(c &amp;lt; \dfrac{b^2}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Count the valid values of \(c \in \{1, 2, 3, 4, 5, 6\}\) for each \(b \in \{1, 2, 3, 4, 5, 6\}\):&lt;br/&gt;- For \(b = 1\): \(c &amp;lt; \dfrac{1}{4}\), giving \(0\) values.&lt;br/&gt;- For \(b = 2\): \(c &amp;lt; 1\), giving \(0\) values.&lt;br/&gt;- For \(b = 3\): \(c &amp;lt; \dfrac{9}{4} = 2.25\), giving \(c \in \{1, 2\}\) (\(2\) values).&lt;br/&gt;- For \(b = 4\): \(c &amp;lt; 4\), giving \(c \in \{1, 2, 3\}\) (\(3\) values).&lt;br/&gt;- For \(b = 5\): \(c &amp;lt; \dfrac{25}{4} = 6.25\), giving \(c \in \{1, 2, 3, 4, 5, 6\}\) (\(6\) values).&lt;br/&gt;- For \(b = 6\): \(c &amp;lt; 9\), giving \(c \in \{1, 2, 3, 4, 5, 6\}\) (\(6\) values).&lt;br/&gt;Summing these counts:
+\[0 + 0 + 2 + 3 + 6 + 6 = 17\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The total number of ordered pairs \((b, c)\) is \(36\), and \(17 &amp;lt; 36\) is reasonable. Thus, the number of ordered pairs giving real and distinct roots is \(17\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>17</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q15 - Conditional probability of quadratic roots exceeding minus two</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; A fair six-sided die with faces numbered \(1, 2, 3, 4, 5, 6\) is rolled twice independently. Let \(b\) be the outcome of the first roll and \(c\) be the outcome of the second roll, and consider the quadratic equation \(x^2 + bx + c = 0\).&lt;/p&gt;
+&lt;p&gt;Given that the quadratic equation \(x^2 + bx + c = 0\) has real roots (either distinct or equal), find the conditional probability that both roots are strictly greater than \(-2\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(b, c \in \{1, 2, 3, 4, 5, 6\}\) are independent outcomes of a fair die, and \(f(x) = x^2 + bx + c = 0\) has real roots (\(b^2 \ge 4c\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(E\) be the event that \(x^2 + bx + c = 0\) has real roots, and \(F\) be the event that both roots are strictly greater than \(-2\). Since all \(36\) pairs \((b, c)\) are equally likely, \(P(F \mid E) = \dfrac{|F \cap E|}{|E|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(f(x) = x^2 + bx + c\) to have both real roots strictly greater than \(k = -2\), the necessary and sufficient conditions are:
+\[b^2 - 4c \ge 0, \qquad -\frac{b}{2} &amp;gt; -2, \qquad f(-2) &amp;gt; 0\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Count \(|E|\), the pairs satisfying \(b^2 \ge 4c\):&lt;br/&gt;- \(b = 1\): \(0\) pairs.&lt;br/&gt;- \(b = 2\): \(c = 1\) (\(1\) pair).&lt;br/&gt;- \(b = 3\): \(c \in \{1, 2\}\) (\(2\) pairs).&lt;br/&gt;- \(b = 4\): \(c \in \{1, 2, 3, 4\}\) (\(4\) pairs).&lt;br/&gt;- \(b = 5\): \(6\) pairs.&lt;br/&gt;- \(b = 6\): \(6\) pairs.&lt;br/&gt;Thus, \(|E| = 0 + 1 + 2 + 4 + 6 + 6 = 19\).&lt;br/&gt;2. Count \(|F \cap E|\):&lt;br/&gt;The vertex condition \(-\dfrac{b}{2} &amp;gt; -2\) requires \(b &amp;lt; 4\), so \(b \in \{1, 2, 3\}\).&lt;br/&gt;- For \(b = 1\): no pairs in \(E\).&lt;br/&gt;- For \(b = 2\): only \((2, 1) \in E\). Here \(f(-2) = 4 - 4 + 1 = 1 &amp;gt; 0\) (both roots equal \(-1 &amp;gt; -2\)). Valid.&lt;br/&gt;- For \(b = 3\): pairs in \(E\) are \((3, 1)\) and \((3, 2)\). For \((3, 1)\), \(f(-2) = 4 - 6 + 1 = -1 &amp;lt; 0\); for \((3, 2)\), \(f(-2) = 4 - 6 + 2 = 0\) (one root is \(-2\), not strictly greater than \(-2\)). Neither is valid.&lt;br/&gt;Thus, \(|F \cap E| = 1\).&lt;br/&gt;Therefore:
+\[P(F \mid E) = \frac{1}{19} \approx 0.05263\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The conditional probability is between \(0\) and \(1\). Truncated to two decimal places, the required probability is \(0.05\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.05</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>topic:conditional-probability</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

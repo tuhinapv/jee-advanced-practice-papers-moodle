@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Linear differential equation and definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation \[x\frac{dy}{dx} - 2y = x^4 \sin(x^2)\] and the initial condition \(y\left(\sqrt{\frac{\pi}{2}}\right) = \frac{\pi^2}{4}\). What is the value of the definite integral \[\int_{0}^{\sqrt{\pi/2}} \frac{y(x)}{x}\,dx?\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \(x\frac{dy}{dx} - 2y = x^4 \sin(x^2)\) for \(x \in (0, \infty)\), along with the boundary value \(y\left(\sqrt{\frac{\pi}{2}}\right) = \frac{\pi^2}{4}\). We need to evaluate the definite integral \(I = \int_{0}^{\sqrt{\pi/2}} \frac{y(x)}{x}\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) on \((0, \infty)\), we can divide the differential equation by \(x\) without division by zero, and we define \(y(0) = \lim_{x \to 0^+} y(x)\) to ensure the integrand \(\frac{y(x)}{x}\) extends continuously to \(x = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\) has an integrating factor \(\mu(x) = e^{\int P(x)\,dx}\), giving the general solution \(\mu(x)y(x) = \int \mu(x)Q(x)\,dx + C\). For integration by substitution, if \(u = g(x)\), then \(du = g'(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the differential equation by \(x\) gives: \[\frac{dy}{dx} - \frac{2}{x}y = x^3 \sin(x^2).\] Here, \(P(x) = -\frac{2}{x}\), so the integrating factor is \[\mu(x) = \exp\left(\int -\frac{2}{x}\,dx\right) = e^{-2\ln x} = \frac{1}{x^2}.\] Multiplying the standard-form equation by \(\frac{1}{x^2}\) yields: \[\frac{d}{dx}\left(\frac{y}{x^2}\right) = x \sin(x^2).\] Integrating both sides with respect to \(x\) using the substitution \(u = x^2\) (\(du = 2x\,dx\)): \[\frac{y(x)}{x^2} = \int x \sin(x^2)\,dx = \frac{1}{2}\int \sin u\,du = -\frac{1}{2}\cos(x^2) + C.\] Applying the condition \(y\left(\sqrt{\frac{\pi}{2}}\right) = \frac{\pi^2}{4}\): \[\frac{\pi^2/4}{\pi/2} = -\frac{1}{2}\cos\left(\frac{\pi}{2}\right) + C \implies \frac{\pi}{2} = 0 + C \implies C = \frac{\pi}{2}.\] Hence, for \(x &gt; 0\): \[y(x) = x^2\left(\frac{\pi}{2} - \frac{1}{2}\cos(x^2)\right).\] Now substitute \(y(x)\) into the required integral: \[I = \int_{0}^{\sqrt{\pi/2}} \frac{y(x)}{x}\,dx = \int_{0}^{\sqrt{\pi/2}} x\left(\frac{\pi}{2} - \frac{1}{2}\cos(x^2)\right)dx.\] Using the substitution \(u = x^2\), \(du = 2x\,dx\) (so \(x\,dx = \frac{1}{2}du\)), with limits \(u = 0\) when \(x = 0\) and \(u = \frac{\pi}{2}\) when \(x = \sqrt{\frac{\pi}{2}}\): \[I = \frac{1}{2}\int_{0}^{\pi/2} \left(\frac{\pi}{2} - \frac{1}{2}\cos u\right)du = \frac{1}{2}\left[\frac{\pi}{2}u - \frac{1}{2}\sin u\right]_{0}^{\pi/2} = \frac{1}{2}\left(\frac{\pi^2}{4} - \frac{1}{2}\right) = \frac{\pi^2 - 2}{8}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As \(x \to 0^+\), \(\frac{y(x)}{x} = x\left(\frac{\pi}{2} - \frac{1}{2}\cos(x^2)\right) \to 0\), so the integrand is bounded and continuous on \(\left[0, \sqrt{\frac{\pi}{2}}\right]\). Also, \(\frac{\pi}{2} - \frac{1}{2}\cos(x^2) &gt; 0\) everywhere, so \(I &gt; 0\), which agrees with \(\frac{\pi^2 - 2}{8} \approx 0.98 &gt; 0\). Therefore, the value of the definite integral is \(\frac{\pi^2 - 2}{8}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 + 2}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 - 2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 - 2}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 - 1}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Dot, cross, and triple products of unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}\), \(\vec{v}\), and \(\vec{w}\) be three non-coplanar unit vectors in \(\mathbb{R}^3\) such that the angle between every pair of them is \(\frac{\pi}{3}\). Define the vectors \[\vec{p} = \vec{u} + \vec{v} - \vec{w} \quad \text{and} \quad \vec{q} = (\vec{u} \times \vec{v}) + (\vec{v} \times \vec{w}).\] Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar unit vectors \(\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3\), so \(|\vec{u}| = |\vec{v}| = |\vec{w}| = 1\). The angle between every pair is \(\frac{\pi}{3}\), and we define \(\vec{p} = \vec{u} + \vec{v} - \vec{w}\) and \(\vec{q} = (\vec{u} \times \vec{v}) + (\vec{v} \times \vec{w})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard Euclidean inner product and right-handed cross product in \(\mathbb{R}^3\). Since the vectors are non-coplanar, their scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}]\) is non-zero.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;2. Lagrange's identity for dot product of cross products: \((\vec{a} \times \vec{b}) \cdot (\vec{c} \times \vec{d}) = (\vec{a}\cdot\vec{c})(\vec{b}\cdot\vec{d}) - (\vec{a}\cdot\vec{d})(\vec{b}\cdot\vec{c})\).&lt;br/&gt;3. Cyclic invariance of the scalar triple product: \([\vec{u}\ \vec{v}\ \vec{w}] = [\vec{v}\ \vec{w}\ \vec{u}] = [\vec{w}\ \vec{u}\ \vec{v}]\).&lt;br/&gt;4. Vector triple product: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the pairwise dot products: \[\vec{u}\cdot\vec{v} = \vec{v}\cdot\vec{w} = \vec{w}\cdot\vec{u} = 1 \cdot 1 \cdot \cos\frac{\pi}{3} = \frac{1}{2}.\] Next, compute \(|\vec{p}|^2\): \[|\vec{p}|^2 = |\vec{u} + \vec{v} - \vec{w}|^2 = |\vec{u}|^2 + |\vec{v}|^2 + |\vec{w}|^2 + 2(\vec{u}\cdot\vec{v} - \vec{v}\cdot\vec{w} - \vec{w}\cdot\vec{u})\] \[= 1 + 1 + 1 + 2\left(\frac{1}{2} - \frac{1}{2} - \frac{1}{2}\right) = 3 - 1 = 2 \implies |\vec{p}| = \sqrt{2}.\] Now compute \(\vec{p}\cdot\vec{q}\): \[\vec{p}\cdot\vec{q} = (\vec{u} + \vec{v} - \vec{w}) \cdot \big((\vec{u} \times \vec{v}) + (\vec{v} \times \vec{w})\big).\] Expanding using scalar triple products, and noting that any scalar triple product with a repeated vector is \(0\): \[\vec{p}\cdot\vec{q} = [\vec{u}\ \vec{v}\ \vec{w}] - [\vec{w}\ \vec{u}\ \vec{v}] = [\vec{u}\ \vec{v}\ \vec{w}] - [\vec{u}\ \vec{v}\ \vec{w}] = 0.\] Thus \(\vec{p}\) and \(\vec{q}\) are orthogonal. Next, compute \(|\vec{q}|^2\): \[|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2|\vec{v}|^2\sin^2\frac{\pi}{3} = \frac{3}{4}, \quad |\vec{v} \times \vec{w}|^2 = \frac{3}{4}.\] Also, \[(\vec{u} \times \vec{v}) \cdot (\vec{v} \times \vec{w}) = (\vec{u}\cdot\vec{v})(\vec{v}\cdot\vec{w}) - (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{v}) = \left(\frac{1}{2}\right)\left(\frac{1}{2}\right) - \left(\frac{1}{2}\right)(1) = \frac{1}{4} - \frac{1}{2} = -\frac{1}{4}.\] Therefore, \[|\vec{q}|^2 = \frac{3}{4} + \frac{3}{4} + 2\left(-\frac{1}{4}\right) = 1 \implies |\vec{q}| = 1.\] Since \(\vec{p} \perp \vec{q}\), the area of the parallelogram formed by \(\vec{p}\) and \(\vec{q}\) is: \[|\vec{p} \times \vec{q}| = |\vec{p}||\vec{q}|\sin\frac{\pi}{2} = \sqrt{2} \cdot 1 = \sqrt{2}.\] Finally, evaluate \(|(\vec{u} \times \vec{v}) \times \vec{w}|\): \[(\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u}\cdot\vec{w})\vec{v} - (\vec{v}\cdot\vec{w})\vec{u} = \frac{1}{2}(\vec{v} - \vec{u}).\] Taking the magnitude: \[|(\vec{u} \times \vec{v}) \times \vec{w}| = \frac{1}{2}\sqrt{|\vec{v}|^2 + |\vec{u}|^2 - 2\vec{u}\cdot\vec{v}} = \frac{1}{2}\sqrt{1 + 1 - 1} = \frac{1}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All magnitudes are positive and satisfy the triangle and Cauchy–Schwarz inequalities (\(|\vec{p} \times \vec{q}| = \sqrt{2} \le |\vec{p}||\vec{q}| = \sqrt{2}\)). Thus, the correct statements are that \(\vec{p} \cdot \vec{q} = 0\) and \(|\vec{p} \times \vec{q}| = \sqrt{2}\) (while \(|\vec{q}| = 1 \ne \sqrt{3}/2\) and \(|(\vec{u}\times\vec{v})\times\vec{w}| = 1/2 \ne \sqrt{3}/2\)).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{q}| = \dfrac{\sqrt{3}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{p} \cdot \vec{q} = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|(\vec{u} \times \vec{v}) \times \vec{w}| = \dfrac{\sqrt{3}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{p} \times \vec{q}| = \sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICAL_Q03 - Area bounded by inverse function curves</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: [0, \infty) \to [0, \infty)\) be the function defined by \(f(x) = 5x^3 + 3x\), and let \(g: [0, \infty) \to [0, \infty)\) be the inverse function of \(f\). Find the area of the region bounded by the curves \(y = g(x)\) and \(y = \big(g(x)\big)^2\) for \(0 \le x \le 8\). (Enter your answer truncated to at most two decimal places.)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f: [0, \infty) \to [0, \infty)\) defined by \(f(x) = 5x^3 + 3x\), and its inverse \(g = f^{-1}\). We must find the area \(A\) of the region bounded by \(y = g(x)\) and \(y = \big(g(x)\big)^2\) on the interval \(x \in [0, 8]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f'(x) = 15x^2 + 3 &gt; 0\) for all \(x \ge 0\), \(f\) is strictly increasing and continuous, so \(g\) is also strictly increasing and differentiable on \([0, \infty)\). Area is non-negative, given by integrating the upper curve minus the lower curve.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The area between two continuous curves \(y = y_1(x)\) and \(y = y_2(x)\) on \([a, b]\) is \(A = \int_{a}^{b} |y_1(x) - y_2(x)|\,dx\).&lt;br/&gt;2. If \(g = f^{-1}\), then the substitution \(x = f(t)\) gives \(g(x) = t\) and \(dx = f'(t)\,dt\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Note that \(f(0) = 0\) and \(f(1) = 5(1)^3 + 3(1) = 8\), so \(g(0) = 0\) and \(g(8) = 1\). Because \(g\) is strictly increasing on \([0, 8]\), we have \(0 \le g(x) \le 1\) for all \(x \in [0, 8]\). For any \(t \in [0, 1]\), \(t \ge t^2\), which implies \(g(x) \ge \big(g(x)\big)^2\) on \([0, 8]\). Thus, the required area is: \[A = \int_{0}^{8} \Big(g(x) - \big(g(x)\big)^2\Big)\,dx.\] Now apply the substitution \(x = f(t) = 5t^3 + 3t\). Then \(g(x) = t\) and \(dx = (15t^2 + 3)\,dt\). When \(x = 0\), \(t = 0\); when \(x = 8\), \(t = 1\). Substituting these into the integral gives: \[A = \int_{0}^{1} (t - t^2)(15t^2 + 3)\,dt = \int_{0}^{1} \left(15t^3 - 15t^4 + 3t - 3t^2\right)dt.\] Integrating term by term: \[A = \left[\frac{15}{4}t^4 - 3t^5 + \frac{3}{2}t^2 - t^3\right]_{0}^{1} = \frac{15}{4} - 3 + \frac{3}{2} - 1 = \frac{15 + 6}{4} - 4 = \frac{21}{4} - 4 = \frac{5}{4} = 1.25.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 \le g(x) - (g(x))^2 \le \frac{1}{4}\) for all \(x \in [0, 8]\), the area must satisfy \(0 &lt; A \le 8 \times \frac{1}{4} = 2\). Our result \(A = 1.25\) lies well within \((0, 2]\). Therefore, the required area is \(1.25\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

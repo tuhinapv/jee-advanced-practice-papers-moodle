@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral of function satisfying integral equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : [0, \infty) \to \mathbb{R}\) be a continuous function such that for all \(x \ge 0\),&lt;/p&gt;\[f(x) = x^2 + \int_{0}^{x} e^{-(x - t)} f(t)\,dt.\]&lt;p&gt;The value of \(\displaystyle \int_{0}^{3} f(x)\,dx\) is&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(f : [0, \infty) \to \mathbb{R}\) is continuous and satisfies the integral equation \[f(x) = x^2 + \int_{0}^{x} e^{-(x - t)} f(t)\,dt \quad \text{for all } x \ge 0.\] We need to evaluate the definite integral \(\int_{0}^{3} f(x)\,dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f(t)\) and \(e^t\) are continuous on \([0, \infty)\), the integral \(g(x) = \int_{0}^{x} e^t f(t)\,dt\) is differentiable on \((0, \infty)\) and continuous on \([0, \infty)\) with \(g(0) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Fundamental Theorem of Calculus, \(\frac{d}{dx}\left(\int_{0}^{x} e^t f(t)\,dt\right) = e^x f(x)\). For a first-order linear differential equation \(\frac{dg}{dx} + P(x)g = Q(x)\), the integrating factor is \(\mu(x) = e^{\int P(x)\,dx}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Multiply the given equation by \(e^x\) to isolate the \(x\)-dependence outside the integral: \[e^x f(x) = x^2 e^x + \int_{0}^{x} e^t f(t)\,dt.\] Let \(g(x) = \int_{0}^{x} e^t f(t)\,dt\). Then \(g(0) = 0\) and \(g'(x) = e^x f(x)\). Substituting this into the equation yields the linear first-order differential equation \[g'(x) - g(x) = x^2 e^x.\] Multiplying both sides by the integrating factor \(e^{-x}\) gives \[\frac{d}{dx}\left(e^{-x} g(x)\right) = x^2.\] Integrating both sides with respect to \(x\), we obtain \[e^{-x} g(x) = \frac{x^3}{3} + C.\] Using the initial condition \(g(0) = 0\), we find \(C = 0\), so \(g(x) = \frac{x^3}{3} e^x\). Substituting \(g(x)\) back into \(e^x f(x) = x^2 e^x + g(x)\) gives \[e^x f(x) = x^2 e^x + \frac{x^3}{3} e^x \implies f(x) = x^2 + \frac{x^3}{3}.\] Now we evaluate the required definite integral: \[\int_{0}^{3} f(x)\,dx = \int_{0}^{3} \left(x^2 + \frac{x^3}{3}\right)dx = \left[\frac{x^3}{3} + \frac{x^4}{12}\right]_{0}^{3} = \frac{27}{3} + \frac{81}{12} = 9 + \frac{27}{4} = \frac{63}{4}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(t) = t^2 + \frac{t^3}{3}\) back into the integral term: \(\int_{0}^{x} e^{-(x-t)}\left(t^2 + \frac{t^3}{3}\right)dt = e^{-x}\int_{0}^{x}\frac{d}{dt}\left(\frac{t^3}{3}e^t\right)dt = \frac{x^3}{3}\), which satisfies the original equation. Therefore, the value of \(\int_{0}^{3} f(x)\,dx\) is \(\frac{63}{4}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{45}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{63}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{27}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{75}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector products and orthogonal projection in space</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{p}\) and \(\vec{q}\) be two unit vectors making an angle \(\dfrac{\pi}{3}\) with each other. Let \(\vec{r}\) be a vector of magnitude \(\sqrt{7}\) such that \(\vec{r} \cdot \vec{p} = 1\) and \(\vec{r} \cdot \vec{q} = 2\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{p}, \vec{q}\) with \(|\vec{p}| = |\vec{q}| = 1\) and angle \(\theta = \frac{\pi}{3}\) between them. The vector \(\vec{r}\) satisfies \(|\vec{r}| = \sqrt{7}\), \(\vec{r} \cdot \vec{p} = 1\), and \(\vec{r} \cdot \vec{q} = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{p}\) and \(\vec{q}\) are non-collinear, the vectors \(\vec{p}\), \(\vec{q}\), and \(\vec{p} \times \vec{q}\) form a linearly independent basis for \(\mathbb{R}^3\). Thus we can express \(\vec{r}\) uniquely as \(\vec{r} = \alpha\vec{p} + \beta\vec{q} + \gamma(\vec{p} \times \vec{q})\) for real scalars \(\alpha, \beta, \gamma\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use \(\vec{p} \cdot \vec{q} = |\vec{p}||\vec{q}|\cos\frac{\pi}{3} = \frac{1}{2}\) and \(|\vec{p} \times \vec{q}| = |\vec{p}||\vec{q}|\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\). Also, \(\vec{p} \times \vec{q}\) is orthogonal to both \(\vec{p}\) and \(\vec{q}\). We also apply the vector triple product identity \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\) and the scalar product of cross products \((\vec{a} \times \vec{b}) \cdot (\vec{c} \times \vec{d}) = (\vec{a} \cdot \vec{c})(\vec{b} \cdot \vec{d}) - (\vec{a} \cdot \vec{d})(\vec{b} \cdot \vec{c})\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the dot product of \(\vec{r} = \alpha\vec{p} + \beta\vec{q} + \gamma(\vec{p} \times \vec{q})\) with \(\vec{p}\) and \(\vec{q}\) gives \[\vec{r} \cdot \vec{p} = \alpha + \frac{1}{2}\beta = 1, \qquad \vec{r} \cdot \vec{q} = \frac{1}{2}\alpha + \beta = 2.\] Subtracting the first equation from the second yields \(\frac{1}{2}(\beta - \alpha) = 1 \implies \beta = \alpha + 2\). Substituting into \(\alpha + \frac{1}{2}\beta = 1\) gives \(\frac{3}{2}\alpha + 1 = 1 \implies \alpha = 0\) and \(\beta = 2\). Hence \(\vec{r} = 2\vec{q} + \gamma(\vec{p} \times \vec{q})\). Using \(|\vec{r}|^2 = 7\) and orthogonality of \(\vec{q}\) and \(\vec{p} \times \vec{q}\): \[7 = 4|\vec{q}|^2 + \gamma^2|\vec{p} \times \vec{q}|^2 = 4 + \frac{3}{4}\gamma^2 \implies \gamma^2 = 4 \implies \gamma = \pm 2.\] Now we evaluate each quantity:&lt;br/&gt;1. Scalar triple product: \([\vec{r}\ \vec{p}\ \vec{q}] = \vec{r} \cdot (\vec{p} \times \vec{q}) = \gamma|\vec{p} \times \vec{q}|^2 = (\pm 2)\left(\frac{3}{4}\right) = \pm \frac{3}{2}\), so \(\left|[\vec{r}\ \vec{p}\ \vec{q}]\right| = \frac{3}{2}\) (not \(\frac{3\sqrt{3}}{4}\)).&lt;br/&gt;2. Vector triple product: \(\vec{r} \times (\vec{p} \times \vec{q}) = 2\vec{q} \times (\vec{p} \times \vec{q}) + \gamma(\vec{p} \times \vec{q}) \times (\vec{p} \times \vec{q}) = 2\left[(\vec{q} \cdot \vec{q})\vec{p} - (\vec{q} \cdot \vec{p})\vec{q}\right] = 2\vec{p} - \vec{q}\).&lt;br/&gt;3. Dot product of cross products: \((\vec{r} \times \vec{p}) \cdot (\vec{r} \times \vec{q}) = (\vec{r} \cdot \vec{r})(\vec{p} \cdot \vec{q}) - (\vec{r} \cdot \vec{q})(\vec{p} \cdot \vec{r}) = 7\left(\frac{1}{2}\right) - 2(1) = \frac{3}{2}\) (not \(\frac{5}{2}\)).&lt;br/&gt;4. Orthogonal projection onto the plane of \(\vec{p}\) and \(\vec{q}\): Since \(\gamma(\vec{p} \times \vec{q})\) is normal to the plane spanned by \(\vec{p}\) and \(\vec{q}\), the orthogonal projection of \(\vec{r}\) onto this plane is \(2\vec{q}\), whose magnitude is \(|2\vec{q}| = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(\vec{r} = 2\vec{q} \pm 2(\vec{p} \times \vec{q})\): \(\vec{r} \cdot \vec{p} = 2(\frac{1}{2}) = 1\), \(\vec{r} \cdot \vec{q} = 2(1) = 2\), and \(|\vec{r}|^2 = 4 + 4(\frac{3}{4}) = 7\). Therefore, the correct statements are \(\vec{r} \times (\vec{p} \times \vec{q}) = 2\vec{p} - \vec{q}\) and that the orthogonal projection of \(\vec{r}\) onto the plane spanned by \(\vec{p}\) and \(\vec{q}\) has magnitude \(2\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\left|[\vec{r}\ \vec{p}\ \vec{q}]\right| = \dfrac{3\sqrt{3}}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{r} \times (\vec{p} \times \vec{q}) = 2\vec{p} - \vec{q}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\((\vec{r} \times \vec{p}) \cdot (\vec{r} \times \vec{q}) = \dfrac{5}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The orthogonal projection of \(\vec{r}\) onto the plane spanned by \(\vec{p}\) and \(\vec{q}\) has magnitude \(2\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICAL_Q03 - Area bounded by parabola and two tangents</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the region bounded by the parabola \(y = x^2 - 2x + 2\) and the tangents drawn to it at the points \((0, 2)\) and \((3, 5)\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The curve is the parabola \(y = x^2 - 2x + 2\), and two tangents are drawn to this parabola at the points \(P(0, 2)\) and \(Q(3, 5)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the parabola \(y = x^2 - 2x + 2 = (x - 1)^2 + 1\) opens upward, it lies above every tangent line everywhere except at the point of tangency. Thus, in the interval between \(x = 0\) and \(x = 3\), the parabola forms the upper boundary of the enclosed region.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The slope of the tangent to \(y = f(x)\) at \((x_0, y_0)\) is \(f'(x_0)\), and its equation is \(y - y_0 = f'(x_0)(x - x_0)\). The area between an upper curve \(y = f(x)\) and a lower curve \(y = g(x)\) over \([a, b]\) is \(\int_{a}^{b} (f(x) - g(x))\,dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating \(y = x^2 - 2x + 2\) with respect to \(x\) gives \(\frac{dy}{dx} = 2x - 2\).&lt;br/&gt;At \(P(0, 2)\), the slope is \(m_1 = 2(0) - 2 = -2\), so the tangent equation is \[y - 2 = -2(x - 0) \implies y = -2x + 2.\]&lt;br/&gt;At \(Q(3, 5)\), the slope is \(m_2 = 2(3) - 2 = 4\), so the tangent equation is \[y - 5 = 4(x - 3) \implies y = 4x - 7.\]&lt;br/&gt;To find the point of intersection of the two tangents, equate their \(y\)-expressions: \[-2x + 2 = 4x - 7 \implies 6x = 9 \implies x = \frac{3}{2}.\] Splitting the region at \(x = \frac{3}{2}\), the total area \(A\) is \[A = \int_{0}^{3/2} \left[(x^2 - 2x + 2) - (-2x + 2)\right]dx + \int_{3/2}^{3} \left[(x^2 - 2x + 2) - (4x - 7)\right]dx.\] Simplifying both integrands: \[A = \int_{0}^{3/2} x^2\,dx + \int_{3/2}^{3} (x^2 - 6x + 9)\,dx = \int_{0}^{3/2} x^2\,dx + \int_{3/2}^{3} (x - 3)^2\,dx.\] Evaluating each definite integral: \[A = \left[\frac{x^3}{3}\right]_{0}^{3/2} + \left[\frac{(x - 3)^3}{3}\right]_{3/2}^{3} = \frac{(3/2)^3}{3} + \left(0 - \frac{(-3/2)^3}{3}\right) = \frac{9}{8} + \frac{9}{8} = \frac{9}{4} = 2.25.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using the standard property for a parabola \(y = ax^2 + bx + c\), the area bounded by the parabola and two tangents at \(x = x_1\) and \(x = x_2\) is \(\frac{|a|}{12}(x_2 - x_1)^3 = \frac{1}{12}(3 - 0)^3 = \frac{27}{12} = \frac{9}{4} = 2.25\). Thus, the required area is \(2.25\) square units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

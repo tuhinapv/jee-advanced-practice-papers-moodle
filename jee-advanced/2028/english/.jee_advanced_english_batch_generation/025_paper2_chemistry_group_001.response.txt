@@ -1,0 +1,624 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch007-electrochemistry] JEEADV_CHEMISTRY_ELECTROCHEMISTRY_Q01 - Molar conductivity variation and dissociation constant</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The variation of molar conductivity \(\Lambda_m\) (in \(\text{S cm}^2\text{ mol}^{-1}\)) with \(\sqrt{c}\) (in \(\text{mol}^{1/2}\text{ L}^{-1/2}\)) at \(298\text{ K}\) for three strong electrolytes (\(\text{HCl}\), \(\text{KCl}\), and \(\text{CH}_3\text{COOK}\)) and a weak electrolyte (\(\text{CH}_3\text{COOH}\)) is shown in the figure below.&lt;/p&gt;
+&lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" style="background:#ffffff;border:1px solid #d0d7de;font-family:Arial,sans-serif;"&gt;
+  &lt;defs&gt;
+    &lt;marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"&gt;
+      &lt;path d="M 0 1 L 10 5 L 0 9 z" fill="#222222"/&gt;
+    &lt;/marker&gt;
+  &lt;/defs&gt;
+  &lt;!-- Grid lines --&gt;
+  &lt;line x1="75" y1="250" x2="500" y2="250" stroke="#e5e7eb" stroke-width="1"/&gt;
+  &lt;line x1="75" y1="200" x2="500" y2="200" stroke="#e5e7eb" stroke-width="1"/&gt;
+  &lt;line x1="75" y1="150" x2="500" y2="150" stroke="#e5e7eb" stroke-width="1"/&gt;
+  &lt;line x1="75" y1="100" x2="500" y2="100" stroke="#e5e7eb" stroke-width="1"/&gt;
+  &lt;line x1="75" y1="50" x2="500" y2="50" stroke="#e5e7eb" stroke-width="1"/&gt;
+  &lt;!-- Axes --&gt;
+  &lt;line x1="75" y1="300" x2="510" y2="300" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/&gt;
+  &lt;line x1="75" y1="300" x2="75" y2="25" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/&gt;
+  &lt;!-- Y-axis ticks &amp; labels (0 to 500, scale: 0.5 px per unit =&gt; y = 300 - 0.5 * val) --&gt;
+  &lt;text x="65" y="304" font-size="12" text-anchor="end" fill="#222222"&gt;0&lt;/text&gt;
+  &lt;text x="65" y="254" font-size="12" text-anchor="end" fill="#222222"&gt;100&lt;/text&gt;
+  &lt;text x="65" y="204" font-size="12" text-anchor="end" fill="#222222"&gt;200&lt;/text&gt;
+  &lt;text x="65" y="154" font-size="12" text-anchor="end" fill="#222222"&gt;300&lt;/text&gt;
+  &lt;text x="65" y="104" font-size="12" text-anchor="end" fill="#222222"&gt;400&lt;/text&gt;
+  &lt;text x="65" y="54" font-size="12" text-anchor="end" fill="#222222"&gt;500&lt;/text&gt;
+  &lt;!-- X-axis ticks &amp; labels (0 to 0.40, 1000 px per unit =&gt; x = 75 + 1000 * sqrt(c)) --&gt;
+  &lt;line x1="175" y1="296" x2="175" y2="304" stroke="#222222" stroke-width="1.5"/&gt;
+  &lt;text x="175" y="320" font-size="12" text-anchor="middle" fill="#222222"&gt;0.10&lt;/text&gt;
+  &lt;line x1="275" y1="296" x2="275" y2="304" stroke="#222222" stroke-width="1.5"/&gt;
+  &lt;text x="275" y="320" font-size="12" text-anchor="middle" fill="#222222"&gt;0.20&lt;/text&gt;
+  &lt;line x1="375" y1="296" x2="375" y2="304" stroke="#222222" stroke-width="1.5"/&gt;
+  &lt;text x="375" y="320" font-size="12" text-anchor="middle" fill="#222222"&gt;0.30&lt;/text&gt;
+  &lt;line x1="475" y1="296" x2="475" y2="304" stroke="#222222" stroke-width="1.5"/&gt;
+  &lt;text x="475" y="320" font-size="12" text-anchor="middle" fill="#222222"&gt;0.40&lt;/text&gt;
+  &lt;!-- Axis Titles --&gt;
+  &lt;text x="295" y="345" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222"&gt;√c (mol¹/² L⁻¹/²)&lt;/text&gt;
+  &lt;text x="22" y="165" font-size="13" font-weight="bold" text-anchor="middle" transform="rotate(-90 22 165)" fill="#222222"&gt;Λₘ (S cm² mol⁻¹)&lt;/text&gt;
+  &lt;!-- HCl: y-intercept 426 -&gt; y = 300 - 213 = 87 --&gt;
+  &lt;line x1="75" y1="87" x2="155" y2="95" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5,4"/&gt;
+  &lt;line x1="155" y1="95" x2="465" y2="126" stroke="#1d4ed8" stroke-width="2.5"/&gt;
+  &lt;circle cx="75" cy="87" r="4" fill="#1d4ed8"/&gt;
+  &lt;text x="83" y="83" font-size="12" font-weight="bold" fill="#1d4ed8"&gt;426&lt;/text&gt;
+  &lt;text x="470" y="130" font-size="12" font-weight="bold" fill="#1d4ed8"&gt;HCl&lt;/text&gt;
+  &lt;!-- KCl: y-intercept 150 -&gt; y = 300 - 75 = 225 --&gt;
+  &lt;line x1="75" y1="225" x2="155" y2="230" stroke="#047857" stroke-width="2" stroke-dasharray="5,4"/&gt;
+  &lt;line x1="155" y1="230" x2="465" y2="249" stroke="#047857" stroke-width="2.5"/&gt;
+  &lt;circle cx="75" cy="225" r="4" fill="#047857"/&gt;
+  &lt;text x="83" y="221" font-size="12" font-weight="bold" fill="#047857"&gt;150&lt;/text&gt;
+  &lt;text x="470" y="253" font-size="12" font-weight="bold" fill="#047857"&gt;KCl&lt;/text&gt;
+  &lt;!-- CH3COOK: y-intercept 114 -&gt; y = 300 - 57 = 243 --&gt;
+  &lt;line x1="75" y1="243" x2="155" y2="248" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5,4"/&gt;
+  &lt;line x1="155" y1="248" x2="465" y2="267" stroke="#7c3aed" stroke-width="2.5"/&gt;
+  &lt;circle cx="75" cy="243" r="4" fill="#7c3aed"/&gt;
+  &lt;text x="83" y="247" font-size="12" font-weight="bold" fill="#7c3aed"&gt;114&lt;/text&gt;
+  &lt;text x="470" y="272" font-size="12" font-weight="bold" fill="#7c3aed"&gt;CH₃COOK&lt;/text&gt;
+  &lt;!-- CH3COOH: steep curve passing through (0.10, 19.5) =&gt; x=175, y=300-9.75=290.25 --&gt;
+  &lt;path d="M 85 130 Q 105 265 175 290.25 T 465 296" fill="none" stroke="#dc2626" stroke-width="2.5"/&gt;
+  &lt;line x1="175" y1="300" x2="175" y2="290.25" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,3"/&gt;
+  &lt;circle cx="175" cy="290.25" r="4.5" fill="#dc2626"/&gt;
+  &lt;text x="183" y="286" font-size="12" font-weight="bold" fill="#dc2626"&gt;(0.10, 19.5)&lt;/text&gt;
+  &lt;text x="470" y="295" font-size="12" font-weight="bold" fill="#dc2626"&gt;CH₃COOH&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;p&gt;Using the data from the graph, determine the acid dissociation constant \(K_a\) of \(\text{CH}_3\text{COOH}\) at \(298\text{ K}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the \(\Lambda_m\) versus \(\sqrt{c}\) plot, the limiting molar conductivities obtained by extrapolating the linear plots of the strong electrolytes to \(\sqrt{c} = 0\) are: \(\Lambda_m^\circ(\text{HCl}) = 426\text{ S cm}^2\text{ mol}^{-1}\), \(\Lambda_m^\circ(\text{KCl}) = 150\text{ S cm}^2\text{ mol}^{-1}\), and \(\Lambda_m^\circ(\text{CH}_3\text{COOK}) = 114\text{ S cm}^2\text{ mol}^{-1}\). On the \(\text{CH}_3\text{COOH}\) curve, at \(\sqrt{c} = 0.10\text{ mol}^{1/2}\text{ L}^{-1/2}\), the molar conductivity is \(\Lambda_m = 19.5\text{ S cm}^2\text{ mol}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The strong electrolytes are completely dissociated at all concentrations shown, so their \(\Lambda_m\) versus \(\sqrt{c}\) plots follow the Debye–Hückel–Onsager equation linearly at low concentrations. Acetic acid is a weak monobasic acid whose degree of dissociation \(\alpha\) at concentration \(c\) is given by the ratio of its molar conductivity to its limiting molar conductivity, assuming interionic effects on ionic mobility are negligible at this low ionic strength.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kohlrausch's law of independent migration of ions:
+\[\Lambda_m^\circ(\text{CH}_3\text{COOH}) = \Lambda_m^\circ(\text{HCl}) + \Lambda_m^\circ(\text{CH}_3\text{COOK}) - \Lambda_m^\circ(\text{KCl})\]
+The degree of dissociation is \(\alpha = \dfrac{\Lambda_m}{\Lambda_m^\circ}\), and Ostwald's dilution law gives the acid dissociation constant:
+\[K_a = \frac{c\alpha^2}{1 - \alpha}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, calculate the limiting molar conductivity of acetic acid:
+\[\Lambda_m^\circ(\text{CH}_3\text{COOH}) = 426 + 114 - 150 = 390\text{ S cm}^2\text{ mol}^{-1}\]
+Next, determine the concentration \(c\) corresponding to \(\sqrt{c} = 0.10\text{ mol}^{1/2}\text{ L}^{-1/2}\):
+\[c = (0.10)^2 = 0.01\text{ mol L}^{-1}\]
+Now compute the degree of dissociation \(\alpha\):
+\[\alpha = \frac{19.5}{390} = 0.05\]
+Finally, substitute \(c\) and \(\alpha\) into Ostwald's dilution law:
+\[K_a = \frac{0.01 \times (0.05)^2}{1 - 0.05} = \frac{0.01 \times 2.5 \times 10^{-3}}{0.95} = \frac{2.5 \times 10^{-5}}{0.95} \approx 2.63 \times 10^{-5}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The degree of dissociation \(\alpha = 0.05\) is small (\(5\%\)), consistent with a weak acid at \(0.01\text{ M}\), and \(K_a\) is of the expected order of magnitude (\(10^{-5}\)) for acetic acid at \(298\text{ K}\). Thus, the acid dissociation constant is \(2.63 \times 10^{-5}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(1.85 \times 10^{-5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2.50 \times 10^{-4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(3.90 \times 10^{-5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(2.63 \times 10^{-5}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:electrochemistry</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-p-block-elements] JEEADV_CHEMISTRY_PBLOCK_Q02 - Hydrolysis of xenon hexafluoride and interhalogens</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following two statements regarding \(p\)-block compounds:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; Complete hydrolysis of \(\text{XeF}_6\) yields \(\text{XeO}_3\) and \(\text{HF}\), whereas partial hydrolysis of \(\text{XeF}_6\) yields \(\text{XeOF}_4\) or \(\text{XeO}_2\text{F}_2\) without any change in the oxidation state of xenon.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Among the interhalogen compounds \(\text{ClF}_3\), \(\text{BrF}_5\), and \(\text{IF}_7\), the central halogen atom exhibits \(sp^3d\), \(sp^3d^2\), and \(sp^3d^3\) hybridisation, respectively, and all three molecules possess a non-zero net dipole moment.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the correct answer from the options given below:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Hydrolysis of xenon fluorides proceeds either with disproportionation (as in \(\text{XeF}_4\)) or without change in oxidation state (as in \(\text{XeF}_6\)). Meanwhile, the net dipole moment of an interhalogen molecule depends on its VSEPR molecular geometry and the symmetry of its bond dipoles and lone-pair dipoles.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For the first claim regarding \(\text{XeF}_6\) hydrolysis, the reactions are:
+\[\text{XeF}_6 + 3\text{H}_2\text{O} \rightarrow \text{XeO}_3 + 6\text{HF}\]
+\[\text{XeF}_6 + \text{H}_2\text{O} \rightarrow \text{XeOF}_4 + 2\text{HF}\]
+\[\text{XeF}_6 + 2\text{H}_2\text{O} \rightarrow \text{XeO}_2\text{F}_2 + 4\text{HF}\]
+In \(\text{XeF}_6\), \(\text{XeOF}_4\), \(\text{XeO}_2\text{F}_2\), and \(\text{XeO}_3\), the oxidation state of xenon remains \(+6\) throughout. Therefore, the first claim is true.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;For the second claim regarding interhalogen compounds, the central halogen atoms have steric numbers \(5\) (\(\text{ClF}_3\): \(3\) bond pairs, \(2\) lone pairs, \(sp^3d\)), \(6\) (\(\text{BrF}_5\): \(5\) bond pairs, \(1\) lone pair, \(sp^3d^2\)), and \(7\) (\(\text{IF}_7\): \(7\) bond pairs, \(0\) lone pairs, \(sp^3d^3\)). While \(\text{ClF}_3\) (bent T-shaped) and \(\text{BrF}_5\) (square pyramidal) are asymmetric and have non-zero dipole moments, \(\text{IF}_7\) has a symmetrical pentagonal bipyramidal geometry with no lone pairs on iodine, so all \(\text{I–F}\) bond dipoles cancel completely, giving a net dipole moment of zero. Therefore, the second claim is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first claim is correct, whereas the second claim is incorrect.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:p-block-elements</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch016-d-block-elements] JEEADV_CHEMISTRY_DBLOCK_Q03 - Oxoanions of chromium manganese and interstitial compounds</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following three statements regarding \(d\)-block elements and their compounds:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In aqueous solution, chromate (\(\text{CrO}_4^{2-}\)) and dichromate (\(\text{Cr}_2\text{O}_7^{2-}\)) ions exist in a pH-dependent equilibrium, where acidification shifts the equilibrium towards orange \(\text{Cr}_2\text{O}_7^{2-}\) and both species contain chromium in the \(+6\) oxidation state.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Potassium permanganate (\(\text{KMnO}_4\)) acts as a strong oxidising agent in acidic medium by getting reduced to \(\text{Mn}^{2+}\), whereas in neutral or faintly alkaline medium it is reduced to \(\text{MnO}_2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; Interstitial compounds of transition metals generally possess lower melting points and lower electrical conductivity than the pure parent metals because the trapped small atoms disrupt metallic bonding.&lt;/p&gt;
+&lt;p&gt;Which of the above statements are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Transition metal oxoanions in high oxidation states exhibit pH-dependent interconversion and medium-dependent redox behaviour, while interstitial compounds retain metallic character due to non-stoichiometric incorporation of small atoms such as \(\text{H}\), \(\text{B}\), \(\text{C}\), or \(\text{N}\) into crystal lattices.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;For the first claim, chromate and dichromate ions are related by the equilibrium:
+\[2\text{CrO}_4^{2-} + 2\text{H}^+ \rightleftharpoons \text{Cr}_2\text{O}_7^{2-} + \text{H}_2\text{O}\]
+Adding acid increases \([\text{H}^+]\), shifting the equilibrium toward the orange dichromate ion. In both \(\text{CrO}_4^{2-}\) and \(\text{Cr}_2\text{O}_7^{2-}\), chromium has an oxidation state of \(+6\). Thus, the first claim is true.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;For the second claim, in acidic medium \(\text{MnO}_4^-\) gains \(5e^-\) to form \(\text{Mn}^{2+}\), whereas in neutral or faintly alkaline medium it gains \(3e^-\) to form insoluble \(\text{MnO}_2\). Thus, the second claim is true. For the third claim, interstitial compounds such as \(\text{TiC}\) and \(\text{Mn}_4\text{N}\) actually have higher melting points than those of the pure parent metals and retain metallic conductivity. Therefore, the third claim is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the first and second claims regarding chromium oxoanions and potassium permanganate are correct.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only Statements I and II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Only Statements II and III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Only Statements I and III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;All three statements I, II, and III are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:d-block-elements</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch004-chemical-bonding-and-molecular-structure] JEEADV_CHEMISTRY_BONDING_Q04 - Molecular geometry dipole moment and MO theory</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following statements regarding molecular geometry, hybridisation, dipole moment, and molecular orbital theory is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Molecular geometry and bond angles are governed by VSEPR theory (where lone pair–bond pair repulsions exceed bond pair–bond pair repulsions), net dipole moment depends on vector addition of bond and lone-pair dipoles, and magnetic behaviour of homonuclear diatomics follows molecular orbital electron filling.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;In \(\text{ClF}_3\), chlorine has \(3\) bond pairs and \(2\) lone pairs (steric number \(5\), \(sp^3d\) hybridisation). The two lone pairs occupy equatorial positions, giving a bent T-shaped geometry in which lone pair–bond pair repulsion compresses the \(\text{F}_{\text{ax}}\text{–Cl–F}_{\text{eq}}\) bond angle to slightly less than \(90^\circ\) (\(\approx 87.5^\circ\)). Thus, the statement regarding \(\text{ClF}_3\) is correct.&lt;/p&gt;
+&lt;p&gt;For \(\text{O}_2^+\) (\(15\) electrons), the configuration ends in \((\pi^*_{2p_x})^1\), giving bond order \(\frac{10-5}{2} = 2.5\) and paramagnetic behaviour. However, \(\text{N}_2^+\) (\(13\) electrons) has configuration \((\sigma_{1s})^2(\sigma^*_{1s})^2(\sigma_{2s})^2(\sigma^*_{2s})^2(\pi_{2p_x})^2(\pi_{2p_y})^2(\sigma_{2p_z})^1\), which has \(1\) unpaired electron and is paramagnetic, not diamagnetic. Thus, the statement claiming \(\text{N}_2^+\) is diamagnetic is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;In \(\text{NH}_3\), the orbital dipole of the lone pair points in the same direction as the resultant of the three \(\text{N–H}\) bond dipoles, whereas in \(\text{NF}_3\) the orbital dipole opposes the resultant of the three \(\text{N–F}\) bond dipoles; hence \(\mu(\text{NH}_3) &gt; \mu(\text{NF}_3)\). In \(\text{XeF}_4\), xenon has \(4\) bond pairs and \(2\) lone pairs (steric number \(6\), \(sp^3d^2\) hybridisation), with the two lone pairs occupying trans axial positions, resulting in a symmetrical square planar geometry with four equivalent \(\text{Xe–F}\) bonds and zero net dipole moment.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The correct statements are those describing the \(sp^3d\) bent T-shaped geometry of \(\text{ClF}_3\), the greater dipole moment of \(\text{NH}_3\) relative to \(\text{NF}_3\), and the square planar zero-dipole structure of \(\text{XeF}_4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;In \(\text{ClF}_3\), the central chlorine atom is \(sp^3d\) hybridised and the \(\text{F}_{\text{ax}}\text{–Cl–F}_{\text{eq}}\) bond angle is slightly less than \(90^\circ\) due to lone pair–bond pair repulsion.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;According to molecular orbital theory, \(\text{O}_2^+\) has a bond order of \(2.5\) and is paramagnetic, whereas \(\text{N}_2^+\) has a bond order of \(2.5\) and is diamagnetic.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The dipole moment of \(\text{NH}_3\) is greater than that of \(\text{NF}_3\) because the lone-pair orbital dipole reinforces the resultant \(\text{N–H}\) bond dipoles in \(\text{NH}_3\) but opposes the resultant \(\text{N–F}\) bond dipoles in \(\text{NF}_3\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\text{XeF}_4\) has a square planar geometry with \(sp^3d^2\) hybridisation of the central xenon atom, and all four \(\text{Xe–F}\) bonds are equivalent with zero net dipole moment.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:chemical-bonding-and-molecular-structure</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch018-coordination-compounds] JEEADV_CHEMISTRY_COORDINATION_Q05 - Isomerism CFT magnetism and metal carbonyls</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the coordination species \([\text{Co(NH}_3)_4\text{Cl}_2]^+\), \([\text{Fe(CN)}_6]^{4-}\), \([\text{NiCl}_4]^{2-}\), and \([\text{Fe(CO)}_5]\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Octahedral complexes of type \([\text{MA}_4\text{B}_2]\) show geometrical isomerism without optical activity. Crystal field splitting \(\Delta_o\) or \(\Delta_t\) and ligand field strength determine the \(d\)-electron configuration and spin-only magnetic moment \(\mu = \sqrt{n(n+2)}\text{ BM}\), while metal carbonyls exhibit synergic \(\sigma\) and \(d\pi\text{–}\pi^*\) back-bonding.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;In \([\text{Co(NH}_3)_4\text{Cl}_2]^+\), the two \(\text{Cl}^-\) ligands can be adjacent (&lt;em&gt;cis&lt;/em&gt;) or opposite (&lt;em&gt;trans&lt;/em&gt;). The &lt;em&gt;cis&lt;/em&gt; isomer possesses a plane of symmetry passing through \(\text{Co}\) and the two mutually &lt;em&gt;trans&lt;/em&gt; \(\text{NH}_3\) ligands (and bisecting the \(\text{Cl–Co–Cl}\) angle), while the &lt;em&gt;trans&lt;/em&gt; isomer possesses both planes of symmetry and a centre of inversion. Hence both geometrical isomers are optically inactive.&lt;/p&gt;
+&lt;p&gt;In \([\text{Fe(CN)}_6]^{4-}\), iron is in the \(+2\) oxidation state (\(d^6\)), and \(\text{CN}^-\) is a strong-field ligand (\(\Delta_o &gt; P\)), yielding a low-spin \(t_{2g}^6 e_g^0\) configuration with zero unpaired electrons and a spin-only magnetic moment of \(0\text{ BM}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;In \([\text{NiCl}_4]^{2-}\), nickel is in the \(+2\) oxidation state (\(d^8\)) and \(\text{Cl}^-\) is a weak-field ligand; the complex is tetrahedral (\(sp^3\) hybridised) with two unpaired electrons in the \(t_2\) orbitals, making it paramagnetic (\(\mu = \sqrt{8}\text{ BM}\)), rather than square planar and diamagnetic. In \([\text{Fe(CO)}_5]\), donation of \(\sigma\) electron density from \(\text{CO}\) to \(\text{Fe}\) is reinforced by \(d\pi\text{–}\pi^*\) back-donation from filled metal \(d\)-orbitals into the vacant \(\pi^*\) antibonding orbital of \(\text{CO}\), which increases the \(\text{Fe–C}\) bond order and weakens the \(\text{C–O}\) bond.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The correct statements are those concerning the optical inactivity of &lt;em&gt;cis&lt;/em&gt; and &lt;em&gt;trans&lt;/em&gt; \([\text{Co(NH}_3)_4\text{Cl}_2]^+\), the low-spin diamagnetic nature of \([\text{Fe(CN)}_6]^{4-}\), and the \(d\pi\text{–}\pi^*\) back-bonding in \([\text{Fe(CO)}_5]\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\([\text{Co(NH}_3)_4\text{Cl}_2]^+\) exhibits geometrical (&lt;em&gt;cis&lt;/em&gt;–&lt;em&gt;trans&lt;/em&gt;) isomerism, and both its &lt;em&gt;cis&lt;/em&gt; and &lt;em&gt;trans&lt;/em&gt; isomers are optically inactive.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\([\text{Fe(CN)}_6]^{4-}\) is a low-spin octahedral complex with \(t_{2g}^6 e_g^0\) configuration and a spin-only magnetic moment of \(0\text{ BM}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\([\text{NiCl}_4]^{2-}\) is square planar and diamagnetic because \(\text{Cl}^-\) behaves as a strong-field ligand toward \(\text{Ni}^{2+}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;In \([\text{Fe(CO)}_5]\), the \(\text{Fe–C}\) bond acquires partial double-bond character due to \(d\pi\text{–}\pi^*\) back-bonding from filled metal \(d\)-orbitals to the vacant \(\pi^*\) orbital of \(\text{CO}\), which weakens the \(\text{C–O}\) bond.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:coordination-compounds</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch022-basic-principles-of-organic-chemistry] JEEADV_CHEMISTRY_GOC_Q06 - Aromaticity hyperconjugation stereochemistry and basicity</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following statements regarding aromaticity, reactive intermediates, stereochemistry, and basicity is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Aromaticity requires planarity, cyclic complete conjugation, and \((4n+2)\pi\) electrons. Carbocation stability is enhanced by hyperconjugation, &lt;em&gt;meso&lt;/em&gt; compounds are achiral stereoisomers containing asymmetric centres, and basicity of amines in aqueous solution depends on lone-pair availability and solvation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;The cyclopentadienyl anion (\(\text{C}_5\text{H}_5^-\)) has \(5\) \(sp^2\)-hybridised ring carbons, forming a planar, cyclic, completely conjugated system with \(4\) \(\pi\) electrons from two double bonds and \(2\) \(\pi\) electrons from the carbanion lone pair, totalling \(6\pi\) electrons (\(n = 1\) in \(4n+2\)), making it aromatic.&lt;/p&gt;
+&lt;p&gt;In the &lt;em&gt;tert&lt;/em&gt;-butyl carbocation (\((\text{CH}_3)_3\text{C}^+\)), there are \(9\) \(\alpha\)-hydrogen atoms able to donate \(\text{C–H}\) \(\sigma\)-electron density into the vacant \(2p\) orbital of the positively charged carbon via hyperconjugation, compared to only \(3\) \(\alpha\)-hydrogen atoms in the ethyl carbocation (\(\text{CH}_3\text{CH}_2^+\)), making \((\text{CH}_3)_3\text{C}^+\) significantly more stable.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;&lt;em&gt;meso&lt;/em&gt;-Tartaric acid contains two asymmetric carbon centres of opposite configuration and an internal plane of symmetry, rendering it optically inactive by internal compensation; it is a diastereomer of optically active \((+)\)-tartaric acid because they are stereoisomers that are not mirror images. In contrast, aniline (\(\text{C}_6\text{H}_5\text{NH}_2\)) is a much weaker base than methylamine (\(\text{CH}_3\text{NH}_2\)) in aqueous solution because delocalisation of the nitrogen lone pair into the benzene ring reduces its availability for protonation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The correct statements are those describing the aromaticity of \(\text{C}_5\text{H}_5^-\), the hyperconjugative stability of \((\text{CH}_3)_3\text{C}^+\), and the stereochemical nature of &lt;em&gt;meso&lt;/em&gt;-tartaric acid.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The cyclopentadienyl anion (\(\text{C}_5\text{H}_5^-\)) is aromatic because it is planar, cyclic, completely conjugated, and possesses \(6\pi\) electrons obeying Hückel's \((4n+2)\pi\) rule.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The &lt;em&gt;tert&lt;/em&gt;-butyl carbocation (\((\text{CH}_3)_3\text{C}^+\)) is more stable than the ethyl carbocation (\(\text{CH}_3\text{CH}_2^+\)) primarily because it has \(9\) \(\alpha\)-hydrogen atoms participating in hyperconjugation compared to \(3\) \(\alpha\)-hydrogen atoms in \(\text{CH}_3\text{CH}_2^+\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;&lt;em&gt;meso&lt;/em&gt;-Tartaric acid is optically inactive due to internal compensation despite containing two asymmetric carbon centres, and it is a diastereomer of \((+)\)-tartaric acid.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;Aniline (\(\text{C}_6\text{H}_5\text{NH}_2\)) is a stronger base than methylamine (\(\text{CH}_3\text{NH}_2\)) in aqueous solution due to delocalisation of the nitrogen lone pair into the phenyl ring.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:basic-principles-of-organic-chemistry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch024-alkenes-and-alkynes] JEEADV_CHEMISTRY_ALKENES_ALKYNES_Q07 - Addition ozonolysis and polymerisation reactions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following reactions of alkenes and alkynes and their major organic products is/are correctly matched?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Addition of \(\text{HBr}\) in the presence of peroxides proceeds via a free-radical chain mechanism (anti-Markovnikov regioselectivity), reductive ozonolysis cleaves \(\text{C=C}\) double bonds into carbonyl compounds, alkynes undergo thermal cyclic trimerisation to aromatic rings, and \(\text{HOCl}\) addition proceeds via a cyclic chloronium ion with \(\text{Cl}^+\) as the electrophile.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;When propene reacts with \(\text{HBr}\) in the presence of benzoyl peroxide, the bromine radical adds to the terminal carbon to generate the more stable secondary radical (\(\text{CH}_3\dot{\text{C}}\text{HCH}_2\text{Br}\)), yielding \(1\)-bromopropane as the major product. Reductive ozonolysis (\(\text{O}_3\), followed by \(\text{Zn/H}_2\text{O}\)) of \(2\)-methylbut-\(2\)-ene (\((\text{CH}_3)_2\text{C=CHCH}_3\)) cleaves the double bond cleanly to give equimolar amounts of propan-\(2\)-one (\((\text{CH}_3)_2\text{C=O}\)) and ethanal (\(\text{CH}_3\text{CHO}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Passing ethyne (\(\text{HC}\equiv\text{CH}\)) through a red-hot iron tube at \(873\text{ K}\) induces cyclic trimerisation to form benzene (\(\text{C}_6\text{H}_6\)). However, when \(\text{HOCl}\) adds to propene, the electrophilic \(\text{Cl}^+\) forms a bridged chloronium ion, and nucleophilic attack by \(\text{H}_2\text{O}\) occurs at the more substituted internal carbon (C2) to give \(1\)-chloropropan-\(2\)-ol (\(\text{CH}_3\text{CH(OH)CH}_2\text{Cl}\)) as the major product, not \(2\)-chloropropan-\(1\)-ol.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The correctly matched reactions are the peroxide-mediated \(\text{HBr}\) addition to propene giving \(1\)-bromopropane, the reductive ozonolysis of \(2\)-methylbut-\(2\)-ene giving propan-\(2\)-one and ethanal, and the cyclic polymerisation of ethyne giving benzene.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Propene (\(\text{CH}_3\text{CH=CH}_2\)) treated with \(\text{HBr}\) in the presence of benzoyl peroxide (\((\text{C}_6\text{H}_5\text{COO})_2\)) yields \(1\)-bromopropane as the major product.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Reductive ozonolysis (\(\text{O}_3\), followed by \(\text{Zn/H}_2\text{O}\)) of \(2\)-methylbut-\(2\)-ene yields propan-\(2\)-one and ethanal in equimolar amounts.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Passing ethyne (\(\text{HC}\equiv\text{CH}\)) through a red-hot iron tube at \(873\text{ K}\) undergoes cyclic polymerisation to yield benzene.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;Addition of \(\text{HOCl}\) to propene yields \(2\)-chloropropan-\(1\)-ol as the major product.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:alkenes-and-alkynes</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-general-topics] JEEADV_CHEMISTRY_GENERAL_TOPICS_Q08 - Acid base and redox titration of oxalate mixture</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A \(2.50\text{ g}\) sample of a solid mixture containing \(\text{Na}_2\text{C}_2\text{O}_4\) (molar mass \(= 134\text{ g mol}^{-1}\)), \(\text{KHC}_2\text{O}_4 \cdot \text{H}_2\text{C}_2\text{O}_4\) (molar mass \(= 218\text{ g mol}^{-1}\)), and inert impurities is dissolved in water and made up to \(250\text{ mL}\) in a volumetric flask.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A \(25.0\text{ mL}\) aliquot of this solution requires \(20.0\text{ mL}\) of \(0.060\text{ M}\) \(\text{NaOH}\) for complete neutralisation using phenolphthalein indicator.&lt;/li&gt;
+&lt;li&gt;Another \(25.0\text{ mL}\) aliquot of the same solution, after acidification with dilute \(\text{H}_2\text{SO}_4\), requires \(26.0\text{ mL}\) of \(0.020\text{ M}\) \(\text{KMnO}_4\) for complete oxidation of the oxalate ions.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Calculate the mass percentage of \(\text{Na}_2\text{C}_2\text{O}_4\) in the original \(2.50\text{ g}\) sample.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of sample \(= 2.50\text{ g}\); total volume \(= 250\text{ mL}\); aliquot volume \(= 25.0\text{ mL}\) (one-tenth of the total solution). Molar mass of \(\text{Na}_2\text{C}_2\text{O}_4 = 134\text{ g mol}^{-1}\); molar mass of \(\text{KHC}_2\text{O}_4 \cdot \text{H}_2\text{C}_2\text{O}_4 = 218\text{ g mol}^{-1}\). Titration 1: \(20.0\text{ mL}\) of \(0.060\text{ M}\) \(\text{NaOH}\). Titration 2: \(26.0\text{ mL}\) of \(0.020\text{ M}\) \(\text{KMnO}_4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(x\) be the millimoles of \(\text{Na}_2\text{C}_2\text{O}_4\) and \(y\) be the millimoles of \(\text{KHC}_2\text{O}_4 \cdot \text{H}_2\text{C}_2\text{O}_4\) present in each \(25.0\text{ mL}\) aliquot. The inert impurities do not react with either \(\text{NaOH}\) or \(\text{KMnO}_4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In the acid–base titration, only \(\text{KHC}_2\text{O}_4 \cdot \text{H}_2\text{C}_2\text{O}_4\) has replaceable acidic protons (\(n\)-factor \(= 3\)):
+\[3y = M_{\text{NaOH}} \times V_{\text{NaOH}}\]
+In the redox titration in acidic medium, \(\text{MnO}_4^-\) (\(n\)-factor \(= 5\)) oxidises \(\text{C}_2\text{O}_4^{2-}\) (\(n\)-factor \(= 2\)) to \(\text{CO}_2\):
+\[5\text{C}_2\text{O}_4^{2-} + 2\text{MnO}_4^- + 16\text{H}^+ \rightarrow 10\text{CO}_2 + 2\text{Mn}^{2+} + 8\text{H}_2\text{O}\]
+Each mole of \(\text{Na}_2\text{C}_2\text{O}_4\) provides \(1\text{ mol}\) of oxalate, whereas each mole of \(\text{KHC}_2\text{O}_4 \cdot \text{H}_2\text{C}_2\text{O}_4\) provides \(2\text{ mol}\) of oxalate:
+\[2(x + 2y) = 5 \times M_{\text{KMnO}_4} \times V_{\text{KMnO}_4}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the \(\text{NaOH}\) titration:
+\[3y = 0.060 \times 20.0 = 1.20\text{ mmol} \implies y = 0.40\text{ mmol}\]
+From the \(\text{KMnO}_4\) titration:
+\[2(x + 2y) = 5 \times 0.020 \times 26.0 = 2.60\text{ meq} \implies x + 2y = 1.30\text{ mmol}\]
+Substituting \(y = 0.40\text{ mmol}\):
+\[x = 1.30 - 2(0.40) = 0.50\text{ mmol}\]
+In the total \(250\text{ mL}\) solution, the moles of \(\text{Na}_2\text{C}_2\text{O}_4\) are:
+\[n(\text{Na}_2\text{C}_2\text{O}_4) = 10 \times 0.50\text{ mmol} = 5.0\text{ mmol} = 0.0050\text{ mol}\]
+Mass of \(\text{Na}_2\text{C}_2\text{O}_4\):
+\[m(\text{Na}_2\text{C}_2\text{O}_4) = 0.0050\text{ mol} \times 134\text{ g mol}^{-1} = 0.67\text{ g}\]
+Mass percentage in the \(2.50\text{ g}\) sample:
+\[\%\text{ mass} = \frac{0.67}{2.50} \times 100 = 26.8\%\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the mass of \(\text{KHC}_2\text{O}_4 \cdot \text{H}_2\text{C}_2\text{O}_4\): \(10 \times 0.40\text{ mmol} \times 218\text{ g mol}^{-1} = 0.872\text{ g}\). The combined mass is \(0.67 + 0.872 = 1.542\text{ g} &lt; 2.50\text{ g}\), leaving \(0.958\text{ g}\) of inert impurities, which is physically consistent. The mass percentage of \(\text{Na}_2\text{C}_2\text{O}_4\) is \(26.8\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>26.8</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:general-topics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-atomic-structure] JEEADV_CHEMISTRY_ATOMIC_STRUCTURE_Q09 - Quantum numbers and emission wavelength of He plus</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An electron in a singly ionised helium ion (\(\text{He}^+\), \(Z = 2\)) occupies an orbital that has \(2\) radial nodes and \(1\) angular node. If this electron undergoes a transition to the state with principal quantum number \(n = 2\), calculate the wavelength (in \(\text{nm}\)) of the emitted photon. (Take \(R_H = 13.6\text{ eV}\) and \(hc = 1242\text{ eV}\cdot\text{nm}\); truncate your answer to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Species: \(\text{He}^+\) (\(Z = 2\)). Initial orbital has \(2\) radial nodes and \(1\) angular node. Final principal quantum number \(n_f = 2\). Constants: \(R_H = 13.6\text{ eV}\), \(hc = 1242\text{ eV}\cdot\text{nm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a hydrogen-like one-electron ion, the energy of a stationary state depends only on the principal quantum number \(n\) and atomic number \(Z\). The energy of the emitted photon equals the positive difference between the initial and final state energies.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Number of angular nodes \(= l\), and number of radial nodes \(= n - l - 1\).
+The energy of the \(n\)-th state in a hydrogen-like ion is:
+\[E_n = -R_H \frac{Z^2}{n^2}\]
+The wavelength of the emitted photon is given by:
+\[\Delta E = E_{n_i} - E_{n_f} = \frac{hc}{\lambda}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Determine the initial quantum numbers:
+\[l = 1\]
+\[n_i - l - 1 = 2 \implies n_i - 1 - 1 = 2 \implies n_i = 4\]
+Calculate the energy difference for the transition \(n_i = 4 \rightarrow n_f = 2\) in \(\text{He}^+\) (\(Z = 2\)):
+\[\Delta E = 13.6 \times 2^2 \left(\frac{1}{2^2} - \frac{1}{4^2}\right) = 54.4 \left(\frac{1}{4} - \frac{1}{16}\right) = 54.4 \times \frac{3}{16} = 10.2\text{ eV}\]
+Calculate the wavelength \(\lambda\):
+\[\lambda = \frac{hc}{\Delta E} = \frac{1242\text{ eV}\cdot\text{nm}}{10.2\text{ eV}} = 121.7647\ldots\text{ nm}\]
+Truncating to two decimal places gives \(121.76\text{ nm}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The transition \(n=4 \to n=2\) in \(\text{He}^+\) (\(Z=2\)) has the same energy as the Lyman-\(\alpha\) transition (\(n=2 \to n=1\)) in \(\text{H}\) (\(Z=1\)), which is \(10.2\text{ eV}\) in the ultraviolet region near \(121.8\text{ nm}\). Thus, the wavelength is \(121.76\text{ nm}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>121.76</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:atomic-structure</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch008-chemical-kinetics] JEEADV_CHEMISTRY_KINETICS_Q10 - Effective activation energy of parallel first order reactions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A reactant \(\text{A}\) decomposes via two parallel first-order pathways:&lt;/p&gt;
+&lt;p&gt;\[\text{A} \xrightarrow{k_1} \text{B} \quad (E_{a1} = 50.0\text{ kJ mol}^{-1})\]
+\[\text{A} \xrightarrow{k_2} \text{C} \quad (E_{a2} = 70.0\text{ kJ mol}^{-1})\]&lt;/p&gt;
+&lt;p&gt;At \(300\text{ K}\), the overall half-life for the disappearance of \(\text{A}\) is \(86.625\text{ s}\) and the molar percentage yield of \(\text{B}\) among the products is \(25\%\). Calculate the effective activation energy \(E_{a,\text{eff}}\) (in \(\text{kJ mol}^{-1}\)) for the overall disappearance of \(\text{A}\) at \(300\text{ K}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Parallel first-order reactions \(\text{A} \xrightarrow{k_1} \text{B}\) and \(\text{A} \xrightarrow{k_2} \text{C}\) at \(T = 300\text{ K}\). Activation energies: \(E_{a1} = 50.0\text{ kJ mol}^{-1}\), \(E_{a2} = 70.0\text{ kJ mol}^{-1}\). Overall half-life \(t_{1/2} = 86.625\text{ s}\), and fractional yield of \(\text{B}\) is \(0.25\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both parallel steps are elementary first-order processes whose rate constants follow the Arrhenius equation with temperature-independent pre-exponential factors and activation energies.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For parallel first-order reactions, the overall rate constant is \(k_{\text{eff}} = k_1 + k_2\), and the fractional yield of \(\text{B}\) is:
+\[Y_{\text{B}} = \frac{k_1}{k_1 + k_2}\]
+Differentiating \(\ln k_{\text{eff}} = \ln(k_1 + k_2)\) with respect to \(T\) and applying the Arrhenius equation \(\dfrac{d\ln k}{dT} = \dfrac{E_a}{RT^2}\) yields:
+\[E_{a,\text{eff}} = \frac{k_1 E_{a1} + k_2 E_{a2}}{k_1 + k_2} = Y_{\text{B}} E_{a1} + (1 - Y_{\text{B}}) E_{a2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given yield of \(\text{B}\):
+\[\frac{k_1}{k_1 + k_2} = 0.25 \quad \text{and} \quad \frac{k_2}{k_1 + k_2} = 1 - 0.25 = 0.75\]
+(Using \(t_{1/2} = 86.625\text{ s}\) and \(\ln 2 = 0.693\), we can also confirm \(k_{\text{eff}} = \frac{0.693}{86.625} = 8.0 \times 10^{-3}\text{ s}^{-1}\), so \(k_1 = 2.0 \times 10^{-3}\text{ s}^{-1}\) and \(k_2 = 6.0 \times 10^{-3}\text{ s}^{-1}\).)
+Substitute the fractions into the effective activation energy expression:
+\[E_{a,\text{eff}} = (0.25 \times 50.0) + (0.75 \times 70.0) = 12.5 + 52.5 = 65.0\text{ kJ mol}^{-1}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The effective activation energy \(65.0\text{ kJ mol}^{-1}\) lies between \(50.0\) and \(70.0\text{ kJ mol}^{-1}\) and is weighted closer to \(70.0\text{ kJ mol}^{-1}\) because the \(\text{A} \to \text{C}\) pathway dominates (\(75\%\)). Thus, \(E_{a,\text{eff}} = 65\text{ kJ mol}^{-1}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>65</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:chemical-kinetics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch010-solutions] JEEADV_CHEMISTRY_SOLUTIONS_Q11 - Freezing point depression and percentage dissociation of acetic acid</text></name>
+    <questiontext format="html"><text>&lt;p&gt;When \(0.60\text{ g}\) of acetic acid (\(\text{CH}_3\text{COOH}\), molar mass \(= 60.0\text{ g mol}^{-1}\)) is dissolved in \(100\text{ g}\) of water (\(K_f = 1.86\text{ K kg mol}^{-1}\)), the freezing point of the solution is observed to be \(-0.2046^\circ\text{C}\). Calculate the percentage dissociation of acetic acid in this aqueous solution.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of solute (\(\text{CH}_3\text{COOH}\)), \(w_2 = 0.60\text{ g}\); molar mass \(M_2 = 60.0\text{ g mol}^{-1}\); mass of solvent (water), \(w_1 = 100\text{ g} = 0.100\text{ kg}\); cryoscopic constant of water, \(K_f = 1.86\text{ K kg mol}^{-1}\); observed freezing point of solution, \(T_f = -0.2046^\circ\text{C}\); freezing point of pure water, \(T_f^\circ = 0^\circ\text{C}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The solution is dilute and ideal in its colligative behaviour apart from partial ionisation of the weak monobasic acid:
+\[\text{CH}_3\text{COOH}(aq) \rightleftharpoons \text{CH}_3\text{COO}^-(aq) + \text{H}^+(aq)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The depression in freezing point is given by:
+\[\Delta T_f = T_f^\circ - T_f = i K_f m\]
+where \(m\) is the molality of the solution and \(i\) is the van 't Hoff factor. For a binary electrolyte dissociating into \(2\) ions with degree of dissociation \(\alpha\):
+\[i = 1 + (2 - 1)\alpha = 1 + \alpha\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the molality \(m\):
+\[m = \frac{0.60\text{ g} / 60.0\text{ g mol}^{-1}}{0.100\text{ kg}} = \frac{0.010\text{ mol}}{0.100\text{ kg}} = 0.100\text{ mol kg}^{-1}\]
+Calculate the van 't Hoff factor \(i\):
+\[\Delta T_f = 0 - (-0.2046) = 0.2046\text{ K}\]
+\[i = \frac{\Delta T_f}{K_f m} = \frac{0.2046}{1.86 \times 0.100} = \frac{0.2046}{0.186} = 1.10\]
+Determine the degree of dissociation \(\alpha\):
+\[\alpha = i - 1 = 1.10 - 1 = 0.10\]
+Convert to percentage dissociation:
+\[\%\text{ dissociation} = 0.10 \times 100 = 10\%\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;A \(10\%\) dissociation for a \(0.1\text{ m}\) weak acid solution gives \(i = 1.10\), which is physically reasonable (\(1 &lt; i &lt; 2\)). Thus, the percentage dissociation is \(10\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:solutions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch005-chemical-thermodynamics] JEEADV_CHEMISTRY_THERMODYNAMICS_Q12 - Stem 1A temperature for zero standard Gibbs energy</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked thermodynamics and equilibrium questions):&lt;/strong&gt; Consider the gas-phase reversible dimerisation reaction:&lt;/p&gt;
+&lt;p&gt;\[2\text{NO}_2(g) \rightleftharpoons \text{N}_2\text{O}_4(g)\]&lt;/p&gt;
+&lt;p&gt;At \(298\text{ K}\), the standard enthalpy of reaction is \(\Delta H^\circ = -57.2\text{ kJ mol}^{-1}\) and the standard entropy of reaction is \(\Delta S^\circ = -175.8\text{ J K}^{-1}\text{ mol}^{-1}\). Assume \(\Delta H^\circ\) and \(\Delta S^\circ\) are independent of temperature, and take \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\) and standard pressure \(P^\circ = 1\text{ bar}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Calculate the temperature (in \(\text{K}\)) at which the standard Gibbs energy change \(\Delta G^\circ\) for this reaction becomes zero. (Truncate your answer to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Reaction: \(2\text{NO}_2(g) \rightleftharpoons \text{N}_2\text{O}_4(g)\). \(\Delta H^\circ = -57.2\text{ kJ mol}^{-1} = -57200\text{ J mol}^{-1}\), \(\Delta S^\circ = -175.8\text{ J K}^{-1}\text{ mol}^{-1}\), assumed independent of temperature.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\Delta H^\circ &lt; 0\) and \(\Delta S^\circ &lt; 0\), the reaction is spontaneous under standard conditions (\(\Delta G^\circ &lt; 0\)) at low temperatures and becomes non-spontaneous (\(\Delta G^\circ &gt; 0\)) above the crossover temperature \(T\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The standard Gibbs energy change at temperature \(T\) is given by:
+\[\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\]
+Setting \(\Delta G^\circ = 0\) gives:
+\[T = \frac{\Delta H^\circ}{\Delta S^\circ}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(\Delta H^\circ\) and \(\Delta S^\circ\) in consistent units (\(\text{J mol}^{-1}\) and \(\text{J K}^{-1}\text{ mol}^{-1}\)):
+\[T = \frac{-57200\text{ J mol}^{-1}}{-175.8\text{ J K}^{-1}\text{ mol}^{-1}} = 325.3697\ldots\text{ K}\]
+Truncating to two decimal places yields \(325.36\text{ K}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(298\text{ K} &lt; 325.36\text{ K}\), \(\Delta G^\circ &lt; 0\), meaning dimerisation is thermodynamically favoured under standard conditions at room temperature, which matches chemical behaviour. Thus, the temperature is \(325.36\text{ K}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>325.36</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:chemical-thermodynamics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-chemical-and-ionic-equilibrium] JEEADV_CHEMISTRY_EQUILIBRIUM_Q13 - Stem 1B percentage dissociation of N2O4 at 298 K</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked thermodynamics and equilibrium questions):&lt;/strong&gt; Consider the gas-phase reversible dimerisation reaction:&lt;/p&gt;
+&lt;p&gt;\[2\text{NO}_2(g) \rightleftharpoons \text{N}_2\text{O}_4(g)\]&lt;/p&gt;
+&lt;p&gt;At \(298\text{ K}\), the standard enthalpy of reaction is \(\Delta H^\circ = -57.2\text{ kJ mol}^{-1}\) and the standard entropy of reaction is \(\Delta S^\circ = -175.8\text{ J K}^{-1}\text{ mol}^{-1}\). Assume \(\Delta H^\circ\) and \(\Delta S^\circ\) are independent of temperature, and take \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\) and standard pressure \(P^\circ = 1\text{ bar}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; At \(298\text{ K}\), \(1.00\text{ mol}\) of pure \(\text{N}_2\text{O}_4(g)\) is introduced into an evacuated vessel and allowed to reach equilibrium at a total equilibrium pressure of \(1.00\text{ bar}\). Calculate the percentage dissociation of \(\text{N}_2\text{O}_4(g)\) into \(\text{NO}_2(g)\) at equilibrium. (Given: \(e^{1.942} \approx 6.97\); truncate your answer to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Reaction: \(2\text{NO}_2(g) \rightleftharpoons \text{N}_2\text{O}_4(g)\) at \(T = 298\text{ K}\) with \(\Delta H^\circ = -57200\text{ J mol}^{-1}\), \(\Delta S^\circ = -175.8\text{ J K}^{-1}\text{ mol}^{-1}\), \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\), and total equilibrium pressure \(P = 1.00\text{ bar}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both gases behave ideally, and partial pressures are expressed in \(\text{bar}\) relative to \(P^\circ = 1\text{ bar}\). Let \(\alpha\) be the degree of dissociation of \(\text{N}_2\text{O}_4(g)\) for the reverse dissociation process \(\text{N}_2\text{O}_4(g) \rightleftharpoons 2\text{NO}_2(g)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The standard Gibbs energy change at \(298\text{ K}\) is \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\), and the equilibrium constant for dimerisation is:
+\[\Delta G^\circ = -RT \ln K_p(\text{dim})\]
+For the dissociation \(\text{N}_2\text{O}_4(g) \rightleftharpoons 2\text{NO}_2(g)\), \(K_p(\text{diss}) = \dfrac{1}{K_p(\text{dim})}\). Starting with \(1\text{ mol}\) of \(\text{N}_2\text{O}_4\), at equilibrium \(n_{\text{N}_2\text{O}_4} = 1 - \alpha\), \(n_{\text{NO}_2} = 2\alpha\), and \(n_{\text{total}} = 1 + \alpha\), giving:
+\[K_p(\text{diss}) = \frac{p_{\text{NO}_2}^2}{p_{\text{N}_2\text{O}_4}} = \frac{4\alpha^2 P}{1 - \alpha^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First compute \(\Delta G^\circ\) at \(298\text{ K}\):
+\[\Delta G^\circ = -57200 - 298 \times (-175.8) = -57200 + 52388.4 = -4811.6\text{ J mol}^{-1}\]
+Now find \(K_p(\text{dim})\):
+\[\ln K_p(\text{dim}) = \frac{-\Delta G^\circ}{RT} = \frac{4811.6}{8.314 \times 298} = \frac{4811.6}{2477.572} \approx 1.942\]
+\[K_p(\text{dim}) = e^{1.942} \approx 6.97\]
+Therefore, the dissociation equilibrium constant is:
+\[K_p(\text{diss}) = \frac{1}{6.97} \approx 0.14347\]
+Solve for \(\alpha\) at \(P = 1.00\text{ bar}\):
+\[\frac{4\alpha^2(1.00)}{1 - \alpha^2} = 0.14347 \implies 4\alpha^2 = 0.14347 - 0.14347\alpha^2 \implies 4.14347\alpha^2 = 0.14347\]
+\[\alpha^2 = \frac{0.14347}{4.14347} \approx 0.034626 \implies \alpha \approx 0.18608\]
+Thus, the percentage dissociation is \(18.608\%\), which truncates to \(18.60\%\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 &lt; \alpha &lt; 1\) and \(K_p(\text{diss}) \approx 0.143\) is moderate, a dissociation of about \(18.6\%\) at \(1\text{ bar}\) and \(298\text{ K}\) is physically consistent. The percentage dissociation is \(18.60\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18.60</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:chemical-and-ionic-equilibrium</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch030-aldehydes-and-ketones] JEEADV_CHEMISTRY_ALDEHYDES_KETONES_Q14 - Stem 2A mass of benzyl alcohol from Cannizzaro reaction</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked organic synthesis questions):&lt;/strong&gt; Consider the following reaction sequence starting from benzaldehyde (\(\text{C}_6\text{H}_5\text{CHO}\), molar mass \(= 106\text{ g mol}^{-1}\)):&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;\(5.30\text{ g}\) of benzaldehyde is treated with concentrated aqueous \(\text{NaOH}\) (Cannizzaro reaction) to give a carboxylic acid salt \(\mathbf{P}\) (which upon acidification gives carboxylic acid \(\mathbf{Q}\)) and an alcohol \(\mathbf{R}\).&lt;/li&gt;
+&lt;li&gt;Acid \(\mathbf{Q}\) is converted completely to its amide \(\mathbf{S}\) (\(\text{C}_6\text{H}_5\text{CONH}_2\)) in \(100\%\) yield.&lt;/li&gt;
+&lt;li&gt;Amide \(\mathbf{S}\) is treated with \(\text{Br}_2\) and excess aqueous \(\text{KOH}\) (Hoffmann bromamide degradation) to give amine \(\mathbf{T}\) in \(80\%\) yield.&lt;/li&gt;
+&lt;li&gt;Amine \(\mathbf{T}\) is diazotised with \(\text{NaNO}_2/\text{HCl}\) at \(273\text{–}278\text{ K}\) and coupled with phenol in mildly alkaline medium to form an orange azo dye \(\mathbf{U}\).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;(Atomic masses: \(\text{C} = 12, \text{H} = 1, \text{N} = 14, \text{O} = 16\text{ g mol}^{-1}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Assuming \(100\%\) conversion in the Cannizzaro reaction (step 1), calculate the mass (in \(\text{g}\)) of the alcohol \(\mathbf{R}\) formed.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of benzaldehyde (\(\text{C}_6\text{H}_5\text{CHO}\)) \(= 5.30\text{ g}\); molar mass of benzaldehyde \(= 106\text{ g mol}^{-1}\); conversion in step 1 \(= 100\%\); atomic masses: \(\text{C} = 12, \text{H} = 1, \text{N} = 14, \text{O} = 16\text{ g mol}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Benzaldehyde lacks \(\alpha\)-hydrogen atoms, so in concentrated aqueous \(\text{NaOH}\) it undergoes disproportionation (Cannizzaro reaction) exclusively without aldol condensation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The balanced Cannizzaro reaction is:
+\[2\text{C}_6\text{H}_5\text{CHO} + \text{NaOH} \rightarrow \text{C}_6\text{H}_5\text{COONa}\;(\mathbf{P}) + \text{C}_6\text{H}_5\text{CH}_2\text{OH}\;(\mathbf{R})\]
+Thus, \(2\text{ mol}\) of benzaldehyde produces \(1\text{ mol}\) of benzyl alcohol (\(\mathbf{R}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the moles of benzaldehyde used:
+\[n(\text{C}_6\text{H}_5\text{CHO}) = \frac{5.30\text{ g}}{106\text{ g mol}^{-1}} = 0.050\text{ mol}\]
+By stoichiometry, the moles of benzyl alcohol (\(\mathbf{R}\)) formed are:
+\[n(\mathbf{R}) = \frac{0.050}{2} = 0.025\text{ mol}\]
+Calculate the molar mass of benzyl alcohol (\(\text{C}_7\text{H}_8\text{O}\)):
+\[M(\mathbf{R}) = 7(12) + 8(1) + 16 = 84 + 8 + 16 = 108\text{ g mol}^{-1}\]
+Calculate the mass of \(\mathbf{R}\):
+\[m(\mathbf{R}) = 0.025\text{ mol} \times 108\text{ g mol}^{-1} = 2.70\text{ g}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Half of the \(0.050\text{ mol}\) of benzaldehyde is reduced to benzyl alcohol (\(0.025\text{ mol}\)), giving \(2.70\text{ g}\), which is consistent with mass conservation. Thus, the mass of alcohol \(\mathbf{R}\) formed is \(2.70\text{ g}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.70</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:aldehydes-and-ketones</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch032-amines] JEEADV_CHEMISTRY_AMINES_Q15 - Stem 2B mass of azo dye from Hoffmann and coupling sequence</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked organic synthesis questions):&lt;/strong&gt; Consider the following reaction sequence starting from benzaldehyde (\(\text{C}_6\text{H}_5\text{CHO}\), molar mass \(= 106\text{ g mol}^{-1}\)):&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;\(5.30\text{ g}\) of benzaldehyde is treated with concentrated aqueous \(\text{NaOH}\) (Cannizzaro reaction) to give a carboxylic acid salt \(\mathbf{P}\) (which upon acidification gives carboxylic acid \(\mathbf{Q}\)) and an alcohol \(\mathbf{R}\).&lt;/li&gt;
+&lt;li&gt;Acid \(\mathbf{Q}\) is converted completely to its amide \(\mathbf{S}\) (\(\text{C}_6\text{H}_5\text{CONH}_2\)) in \(100\%\) yield.&lt;/li&gt;
+&lt;li&gt;Amide \(\mathbf{S}\) is treated with \(\text{Br}_2\) and excess aqueous \(\text{KOH}\) (Hoffmann bromamide degradation) to give amine \(\mathbf{T}\) in \(80\%\) yield.&lt;/li&gt;
+&lt;li&gt;Amine \(\mathbf{T}\) is diazotised with \(\text{NaNO}_2/\text{HCl}\) at \(273\text{–}278\text{ K}\) and coupled with phenol in mildly alkaline medium to form an orange azo dye \(\mathbf{U}\).&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;(Atomic masses: \(\text{C} = 12, \text{H} = 1, \text{N} = 14, \text{O} = 16\text{ g mol}^{-1}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Calculate the mass (in \(\text{g}\)) of the orange azo dye \(\mathbf{U}\) formed if the diazotisation and coupling sequence in step 4 proceeds with an overall yield of \(75\%\) from amine \(\mathbf{T}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Starting benzaldehyde \(= 5.30\text{ g}\) (\(0.050\text{ mol}\)). Step 1 produces \(0.025\text{ mol}\) of benzoic acid (\(\mathbf{Q}\)) upon acidification. Step 2 converts \(\mathbf{Q}\) to benzamide (\(\mathbf{S}\)) in \(100\%\) yield. Step 3 gives amine \(\mathbf{T}\) in \(80\%\) yield. Step 4 converts \(\mathbf{T}\) to azo dye \(\mathbf{U}\) in \(75\%\) overall yield.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Each reaction proceeds cleanly along the major pathway without side-product contamination of the isolated intermediates.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Hoffmann bromamide degradation of benzamide removes the carbonyl carbon as carbonate, yielding aniline (\(\mathbf{T}\)):
+\[\text{C}_6\text{H}_5\text{CONH}_2 + \text{Br}_2 + 4\text{KOH} \rightarrow \text{C}_6\text{H}_5\text{NH}_2\;(\mathbf{T}) + \text{K}_2\text{CO}_3 + 2\text{KBr} + 2\text{H}_2\text{O}\]
+2. Diazotisation of aniline followed by electrophilic aromatic coupling with phenol at the &lt;em&gt;para&lt;/em&gt; position yields &lt;em&gt;p&lt;/em&gt;-hydroxyazobenzene (\(\mathbf{U}\), \(\text{C}_{12}\text{H}_{10}\text{N}_2\text{O}\)):
+\[\text{C}_6\text{H}_5\text{NH}_2 \xrightarrow{\text{NaNO}_2/\text{HCl}} \text{C}_6\text{H}_5\text{N}_2^+\text{Cl}^- \xrightarrow{\text{C}_6\text{H}_5\text{OH},\; \text{OH}^-} p\text{-HO–C}_6\text{H}_4\text{–N=N–C}_6\text{H}_5\;(\mathbf{U})\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Moles of benzoic acid \(\mathbf{Q}\) and benzamide \(\mathbf{S}\):
+\[n(\mathbf{S}) = n(\mathbf{Q}) = 0.025\text{ mol}\]
+Moles of aniline \(\mathbf{T}\) obtained in step 3 (\(80\%\) yield):
+\[n(\mathbf{T}) = 0.025 \times 0.80 = 0.020\text{ mol}\]
+Moles of azo dye \(\mathbf{U}\) obtained in step 4 (\(75\%\) yield):
+\[n(\mathbf{U}) = 0.020 \times 0.75 = 0.015\text{ mol}\]
+Calculate the molar mass of &lt;em&gt;p&lt;/em&gt;-hydroxyazobenzene (\(\text{C}_{12}\text{H}_{10}\text{N}_2\text{O}\)):
+\[M(\mathbf{U}) = 12(12) + 10(1) + 2(14) + 16 = 144 + 10 + 28 + 16 = 198\text{ g mol}^{-1}\]
+Calculate the mass of \(\mathbf{U}\):
+\[m(\mathbf{U}) = 0.015\text{ mol} \times 198\text{ g mol}^{-1} = 2.97\text{ g}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;With \(0.015\text{ mol}\) of \(\mathbf{U}\) formed from \(0.025\text{ mol}\) of \(\mathbf{S}\) (overall yield \(0.80 \times 0.75 = 60\%\)), the mass \(0.015 \times 198 = 2.97\text{ g}\) is exact and chemically consistent. Thus, the mass of azo dye \(\mathbf{U}\) formed is \(2.97\text{ g}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.97</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:amines</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

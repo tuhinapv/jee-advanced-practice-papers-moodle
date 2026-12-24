@@ -1,0 +1,94 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MCQ_Q01 - Magnitude squared from a vector cross-product equation</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Let \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\) and \(\vec{b} = 3\hat{i} - \hat{j} + 2\hat{k}\) be two vectors. If \(\vec{r}\) is a vector satisfying the equation \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\), then the value of \(|\vec{r}|^2\) is:&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;मान लीजिए \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\) और \(\vec{b} = 3\hat{i} - \hat{j} + 2\hat{k}\) दो सदिश हैं। यदि एक सदिश \(\vec{r}\) समीकरण \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) को संतुष्ट करता है, तो \(|\vec{r}|^2\) का मान है:&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two three-dimensional vectors \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\) and \(\vec{b} = 3\hat{i} - \hat{j} + 2\hat{k}\), and an unknown vector \(\vec{r}\) satisfying the vector equation \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\). We need to find \(|\vec{r}|^2\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in a standard right-handed Cartesian coordinate system with orthonormal basis vectors \(\hat{i}, \hat{j}, \hat{k}\). The cross product follows the standard right-hand rule, so \(\vec{a} \times \vec{r} = -(\vec{r} \times \vec{a})\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Orthogonality of cross product: \(\vec{a} \cdot (\vec{r} \times \vec{a}) = 0\).&lt;br/&gt;2. Vector triple product identity: \(\vec{a} \times (\vec{r} \times \vec{a}) = (\vec{a} \cdot \vec{a})\vec{r} - (\vec{a} \cdot \vec{r})\vec{a} = |\vec{a}|^2 \vec{r} - (\vec{a} \cdot \vec{r})\vec{a}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, take the dot product of the given equation \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) with \(\vec{a}\):
+        \[\vec{a} \cdot \vec{r} + \vec{a} \cdot (\vec{r} \times \vec{a}) = \vec{a} \cdot \vec{b}\]
+        Since \(\vec{a} \cdot (\vec{r} \times \vec{a}) = 0\), we obtain:
+        \[\vec{a} \cdot \vec{r} = \vec{a} \cdot \vec{b}\]
+        Computing \(\vec{a} \cdot \vec{b}\) and \(|\vec{a}|^2\):
+        \[\vec{a} \cdot \vec{b} = (1)(3) + (2)(-1) + (-1)(2) = 3 - 2 - 2 = -1\]
+        \[|\vec{a}|^2 = 1^2 + 2^2 + (-1)^2 = 1 + 4 + 1 = 6\]
+        Next, take the cross product of the given equation with \(\vec{a}\) on the left:
+        \[\vec{a} \times \vec{r} + \vec{a} \times (\vec{r} \times \vec{a}) = \vec{a} \times \vec{b}\]
+        From the given equation, \(\vec{r} \times \vec{a} = \vec{b} - \vec{r}\), which gives \(\vec{a} \times \vec{r} = \vec{r} - \vec{b}\). Substituting this and the vector triple product identity into the equation above:
+        \[(\vec{r} - \vec{b}) + |\vec{a}|^2 \vec{r} - (\vec{a} \cdot \vec{r})\vec{a} = \vec{a} \times \vec{b}\]
+        \[(1 + |\vec{a}|^2)\vec{r} = \vec{b} + (\vec{a} \cdot \vec{b})\vec{a} + (\vec{a} \times \vec{b})\]
+        Now compute \(\vec{a} \times \vec{b}\):
+        \[\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 2 &amp; -1 \\ 3 &amp; -1 &amp; 2 \end{vmatrix} = (4 - 1)\hat{i} - (2 + 3)\hat{j} + (-1 - 6)\hat{k} = 3\hat{i} - 5\hat{j} - 7\hat{k}\]
+        Substitute \(|\vec{a}|^2 = 6\), \(\vec{a} \cdot \vec{b} = -1\), and \(\vec{a} \times \vec{b}\) into the expression for \(\vec{r}\):
+        \[(1 + 6)\vec{r} = (3\hat{i} - \hat{j} + 2\hat{k}) + (-1)(\hat{i} + 2\hat{j} - \hat{k}) + (3\hat{i} - 5\hat{j} - 7\hat{k})\]
+        \[7\vec{r} = (3 - 1 + 3)\hat{i} + (-1 - 2 - 5)\hat{j} + (2 + 1 - 7)\hat{k} = 5\hat{i} - 8\hat{j} - 4\hat{k}\]
+        \[\vec{r} = \frac{1}{7}(5\hat{i} - 8\hat{j} - 4\hat{k})\]
+        Therefore,
+        \[|\vec{r}|^2 = \frac{5^2 + (-8)^2 + (-4)^2}{7^2} = \frac{25 + 64 + 16}{49} = \frac{105}{49} = \frac{15}{7}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;To verify, compute \(\vec{r} \times \vec{a} = \frac{1}{7}(5\hat{i} - 8\hat{j} - 4\hat{k}) \times (\hat{i} + 2\hat{j} - \hat{k}) = \frac{1}{7}(16\hat{i} + \hat{j} + 18\hat{k})\). Adding \(\vec{r}\) gives \(\frac{1}{7}(21\hat{i} - 7\hat{j} + 14\hat{k}) = 3\hat{i} - \hat{j} + 2\hat{k} = \vec{b}\), confirming \(\vec{r}\) is exact. Thus, the value of \(|\vec{r}|^2\) is \(\frac{15}{7}\).&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दो त्रिविमीय सदिश \(\vec{a} = \hat{i} + 2\hat{j} - \hat{k}\) और \(\vec{b} = 3\hat{i} - \hat{j} + 2\hat{k}\) दिए गए हैं, तथा एक अज्ञात सदिश \(\vec{r}\) सदिश समीकरण \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) को संतुष्ट करता है। हमें \(|\vec{r}|^2\) का मान ज्ञात करना है।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम मानक दक्षिणावर्त कार्तीय निर्देशांक प्रणाली में प्रसामान्य लांबिक आधार सदिशों \(\hat{i}, \hat{j}, \hat{k}\) के साथ कार्य करते हैं। सदिश गुणन मानक दाएँ हाथ के नियम का पालन करता है, इसलिए \(\vec{a} \times \vec{r} = -(\vec{r} \times \vec{a})\) होता है।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश गुणन की लांबिकता: \(\vec{a} \cdot (\vec{r} \times \vec{a}) = 0\)।&lt;br/&gt;2. सदिश त्रिक गुणनफल सर्वसमिका: \(\vec{a} \times (\vec{r} \times \vec{a}) = (\vec{a} \cdot \vec{a})\vec{r} - (\vec{a} \cdot \vec{r})\vec{a} = |\vec{a}|^2 \vec{r} - (\vec{a} \cdot \vec{r})\vec{a}\)।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, दिए गए समीकरण \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) का \(\vec{a}\) के साथ अदिश गुणन (dot product) लेने पर:
+        \[\vec{a} \cdot \vec{r} + \vec{a} \cdot (\vec{r} \times \vec{a}) = \vec{a} \cdot \vec{b}\]
+        चूँकि \(\vec{a} \cdot (\vec{r} \times \vec{a}) = 0\), हमें प्राप्त होता है:
+        \[\vec{a} \cdot \vec{r} = \vec{a} \cdot \vec{b}\]
+        \(\vec{a} \cdot \vec{b}\) और \(|\vec{a}|^2\) की गणना करने पर:
+        \[\vec{a} \cdot \vec{b} = (1)(3) + (2)(-1) + (-1)(2) = 3 - 2 - 2 = -1\]
+        \[|\vec{a}|^2 = 1^2 + 2^2 + (-1)^2 = 1 + 4 + 1 = 6\]
+        अब, दिए गए समीकरण का बाईं ओर से \(\vec{a}\) के साथ सदिश गुणन (cross product) लेने पर:
+        \[\vec{a} \times \vec{r} + \vec{a} \times (\vec{r} \times \vec{a}) = \vec{a} \times \vec{b}\]
+        दिए गए समीकरण से, \(\vec{r} \times \vec{a} = \vec{b} - \vec{r}\), जिससे \(\vec{a} \times \vec{r} = \vec{r} - \vec{b}\) प्राप्त होता है। इसे और सदिश त्रिक गुणनफल सर्वसमिका को उपरोक्त समीकरण में रखने पर:
+        \[(\vec{r} - \vec{b}) + |\vec{a}|^2 \vec{r} - (\vec{a} \cdot \vec{r})\vec{a} = \vec{a} \times \vec{b}\]
+        \[(1 + |\vec{a}|^2)\vec{r} = \vec{b} + (\vec{a} \cdot \vec{b})\vec{a} + (\vec{a} \times \vec{b})\]
+        अब \(\vec{a} \times \vec{b}\) की गणना करने पर:
+        \[\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 2 &amp; -1 \\ 3 &amp; -1 &amp; 2 \end{vmatrix} = (4 - 1)\hat{i} - (2 + 3)\hat{j} + (-1 - 6)\hat{k} = 3\hat{i} - 5\hat{j} - 7\hat{k}\]
+        \(\vec{r}\) के व्यंजक में \(|\vec{a}|^2 = 6\), \(\vec{a} \cdot \vec{b} = -1\), और \(\vec{a} \times \vec{b}\) का मान रखने पर:
+        \[(1 + 6)\vec{r} = (3\hat{i} - \hat{j} + 2\hat{k}) + (-1)(\hat{i} + 2\hat{j} - \hat{k}) + (3\hat{i} - 5\hat{j} - 7\hat{k})\]
+        \[7\vec{r} = (3 - 1 + 3)\hat{i} + (-1 - 2 - 5)\hat{j} + (2 + 1 - 7)\hat{k} = 5\hat{i} - 8\hat{j} - 4\hat{k}\]
+        \[\vec{r} = \frac{1}{7}(5\hat{i} - 8\hat{j} - 4\hat{k})\]
+        अतः,
+        \[|\vec{r}|^2 = \frac{5^2 + (-8)^2 + (-4)^2}{7^2} = \frac{25 + 64 + 16}{49} = \frac{105}{49} = \frac{15}{7}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सत्यापन के लिए, \(\vec{r} \times \vec{a} = \frac{1}{7}(5\hat{i} - 8\hat{j} - 4\hat{k}) \times (\hat{i} + 2\hat{j} - \hat{k}) = \frac{1}{7}(16\hat{i} + \hat{j} + 18\hat{k})\) की गणना करने और इसमें \(\vec{r}\) जोड़ने पर \(\frac{1}{7}(21\hat{i} - 7\hat{j} + 14\hat{k}) = 3\hat{i} - \hat{j} + 2\hat{k} = \vec{b}\) प्राप्त होता है, जो \(\vec{r}\) के सही होने की पुष्टि करता है। अतः \(|\vec{r}|^2\) का मान \(\frac{15}{7}\) है।&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{97}{49}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{15}{7}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{101}{49}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{13}{7}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

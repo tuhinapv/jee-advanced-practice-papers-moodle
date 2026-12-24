@@ -1,0 +1,127 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_MCQ_Q01 - Area enclosed between absolute quadratic and linear curves</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the area (in square units) of the region enclosed between the curves \(y = |x^2 - 4x + 3|\) and \(y = 3 - x\) for \(0 \le x \le 3\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two curves \(y_1 = |x^2 - 4x + 3|\) and \(y_2 = 3 - x\) on the interval \(0 \le x \le 3\). We need to compute the total area enclosed between them on this interval.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The area enclosed between two curves \(y = f(x)\) and \(y = g(x)\) over \([a, b]\) is always non-negative and is given by \(\displaystyle\int_a^b |f(x) - g(x)|\,dx\). First, we remove the absolute value sign by factoring \(x^2 - 4x + 3 = (x - 1)(x - 3)\): for \(x \in [0, 1]\), \(x^2 - 4x + 3 \ge 0\), so \(y_1 = x^2 - 4x + 3\); for \(x \in [1, 3]\), \(x^2 - 4x + 3 \le 0\), so \(y_1 = -x^2 + 4x - 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We find the points of intersection by solving \(y_1 = y_2\) on each subinterval and then integrate \((y_{\text{upper}} - y_{\text{lower}})\) over each subinterval where the relative ordering of the curves remains constant.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;On \([0, 1]\), setting \(x^2 - 4x + 3 = 3 - x\) gives \(x^2 - 3x = 0\), so \(x = 0\) (with \(x = 3\) outside \([0, 1]\)). Since \(3 - x \ge x^2 - 4x + 3\) on \([0, 1]\), the first integral is:
+      \[ A_1 = \int_0^1 \left[(3 - x) - (x^2 - 4x + 3)\right]dx = \int_0^1 (3x - x^2)\,dx = \left[\frac{3x^2}{2} - \frac{x^3}{3}\right]_0^1 = \frac{3}{2} - \frac{1}{3} = \frac{7}{6}. \]
+      On \([1, 3]\), setting \(-x^2 + 4x - 3 = 3 - x\) gives \(x^2 - 5x + 6 = 0\), which yields \(x = 2\) and \(x = 3\).&lt;br/&gt;
+      For \(x \in [1, 2]\), \((3 - x) - (-x^2 + 4x - 3) = x^2 - 5x + 6 \ge 0\), so \(y_2 \ge y_1\). Thus:
+      \[ A_2 = \int_1^2 (x^2 - 5x + 6)\,dx = \left[\frac{x^3}{3} - \frac{5x^2}{2} + 6x\right]_1^2 = \left(\frac{8}{3} - 10 + 12\right) - \left(\frac{1}{3} - \frac{5}{2} + 6\right) = \frac{14}{3} - \frac{23}{6} = \frac{5}{6}. \]
+      For \(x \in [2, 3]\), \((-x^2 + 4x - 3) - (3 - x) = -x^2 + 5x - 6 \ge 0\), so \(y_1 \ge y_2\). Thus:
+      \[ A_3 = \int_2^3 (-x^2 + 5x - 6)\,dx = \left[-\frac{x^3}{3} + \frac{5x^2}{2} - 6x\right]_2^3 = \left(-9 + \frac{45}{2} - 18\right) - \left(-\frac{8}{3} + 10 - 12\right) = -\frac{9}{2} + \frac{14}{3} = \frac{1}{6}. \]
+      Summing all three positive contributions:
+      \[ A = A_1 + A_2 + A_3 = \frac{7}{6} + \frac{5}{6} + \frac{1}{6} = \frac{13}{6}. \]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each sub-area \(A_1, A_2, A_3\) is strictly positive, confirming that the correct upper-minus-lower integrand was used on every subinterval. Therefore, the total enclosed area is \(\dfrac{13}{6}\) square units.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{11}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{5}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{13}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{7}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_MULTICORRECT_Q02 - Differentiable function satisfying convolution integral equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a differentiable function satisfying the integral equation
+\[ f(x) = x^2 + \int_{0}^{x} e^{-t} f(x - t)\,dt \quad \text{for all } x \in \mathbb{R}. \]
+Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f(x) = x^2 + \displaystyle\int_0^x e^{-t} f(x - t)\,dt\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using the definite integral substitution property, we transform the integral so that \(x\) appears only in the upper limit and as a factor outside the integral, allowing application of the Fundamental Theorem of Calculus.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By substituting \(u = x - t\) (with \(du = -dt\)), the integral becomes \(\displaystyle\int_0^x e^{-(x - u)} f(u)\,du = e^{-x}\displaystyle\int_0^x e^u f(u)\,du\). By the Fundamental Theorem of Calculus, \(\dfrac{d}{dx}\displaystyle\int_0^x g(u)\,du = g(x)\) for any continuous function \(g\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewriting the given equation:
+      \[ f(x) = x^2 + e^{-x}\int_0^x e^u f(u)\,du. \]
+      Multiplying both sides by \(e^x\):
+      \[ e^x f(x) = x^2 e^x + \int_0^x e^u f(u)\,du. \]
+      Differentiating both sides with respect to \(x\):
+      \[ e^x f'(x) + e^x f(x) = (x^2 + 2x)e^x + e^x f(x). \]
+      Subtracting \(e^x f(x)\) from both sides and dividing by \(e^x &gt; 0\), we obtain:
+      \[ f'(x) = x^2 + 2x. \]
+      Integrating with respect to \(x\) gives \(f(x) = \dfrac{x^3}{3} + x^2 + C\). Substituting \(x = 0\) into the original integral equation yields \(f(0) = 0 + 0 = 0\), so \(C = 0\). Hence:
+      \[ f(x) = \frac{x^3}{3} + x^2. \]
+      Now we evaluate the relevant quantities:&lt;br/&gt;
+      1. At \(x = -2\), \(f(-2) = \dfrac{-8}{3} + 4 = \dfrac{4}{3} \ne \dfrac{2}{3}\).&lt;br/&gt;
+      2. Since \(f'(x) = x(x + 2)\), \(f'(x)\) changes sign from positive to negative at \(x = -2\) and from negative to positive at \(x = 0\). Thus, \(f\) attains a local maximum at \(x = -2\) and a local minimum at \(x = 0\).&lt;br/&gt;
+      3. Evaluating \(\displaystyle\int_0^3 f(x)\,dx\):
+      \[ \int_0^3 \left(\frac{x^3}{3} + x^2\right)dx = \left[\frac{x^4}{12} + \frac{x^3}{3}\right]_0^3 = \frac{81}{12} + \frac{27}{3} = \frac{27}{4} + 9 = \frac{63}{4}. \]
+      4. On \([-3, 0]\), \(f(x) = x^2\left(\dfrac{x}{3} + 1\right) \ge 0\) with \(f(-3) = f(0) = 0\). Thus, the area bounded by \(y = f(x)\) and the \(x\)-axis between \(x = -3\) and \(x = 0\) is:
+      \[ \int_{-3}^0 \left(\frac{x^3}{3} + x^2\right)dx = \left[\frac{x^4}{12} + \frac{x^3}{3}\right]_{-3}^0 = 0 - \left(\frac{81}{12} - 9\right) = 9 - \frac{27}{4} = \frac{9}{4}. \]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(x) = \dfrac{x^3}{3} + x^2\) back into \(f'(x) = x^2 + 2x\) and \(f(0) = 0\) confirms the solution. Therefore, the correct statements are \(\displaystyle\int_0^3 f(x)\,dx = \dfrac{63}{4}\) and that the area bounded by \(y = f(x)\) and the \(x\)-axis between \(x = -3\) and \(x = 0\) is \(\dfrac{9}{4}\) square units.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f(-2) = \dfrac{2}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(\displaystyle\int_{0}^{3} f(x)\,dx = \dfrac{63}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) attains a local minimum at \(x = -2\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The area bounded by the curve \(y = f(x)\) and the \(x\)-axis between \(x = -3\) and \(x = 0\) is \(\dfrac{9}{4}\) square units&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_NUMERICAL_Q03 - Magnitude squared of linear combination of vector triple products</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\), \(\vec{b} \cdot \vec{c} = \dfrac{1}{2}\), and \(\vec{c} \cdot \vec{a} = 0\). If \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\), find the value of \(|\vec{p} + 2\vec{q}|^2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c}\) in \(\mathbb{R}^3\), so \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\). Their pairwise dot products are \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\), \(\vec{b} \cdot \vec{c} = \dfrac{1}{2}\), and \(\vec{c} \cdot \vec{a} = 0\). Also, \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use standard three-dimensional Euclidean vector algebra with the right-hand rule for cross products, noting that the cross product is anti-commutative: \(\vec{u} \times \vec{v} = -(\vec{v} \times \vec{u})\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any three vectors \(\vec{u}, \vec{v}, \vec{w}\), the vector triple product identity states:
+      \[ \vec{u} \times (\vec{v} \times \vec{w}) = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{u} \cdot \vec{v})\vec{w}, \]
+      and
+      \[ (\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u}. \]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding \(\vec{p}\) using the vector triple product identity:
+      \[ \vec{p} = \vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = (0)\vec{b} - \frac{1}{2}\vec{c} = -\frac{1}{2}\vec{c}. \]
+      Expanding \(\vec{q}\) using the second vector triple product identity:
+      \[ \vec{q} = (\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = (0)\vec{b} - \frac{1}{2}\vec{a} = -\frac{1}{2}\vec{a}. \]
+      Substituting these into \(\vec{p} + 2\vec{q}\):
+      \[ \vec{p} + 2\vec{q} = -\frac{1}{2}\vec{c} + 2\left(-\frac{1}{2}\vec{a}\right) = -\vec{a} - \frac{1}{2}\vec{c}. \]
+      Computing the squared magnitude:
+      \[ |\vec{p} + 2\vec{q}|^2 = \left|-\vec{a} - \frac{1}{2}\vec{c}\right|^2 = |\vec{a}|^2 + \frac{1}{4}|\vec{c}|^2 + 2(1)\left(\frac{1}{2}\right)(\vec{a} \cdot \vec{c}) = 1 + \frac{1}{4}(1) + 0 = \frac{5}{4} = 1.25. \]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{a}\) and \(\vec{c}\) are orthogonal unit vectors, the vector \(-\vec{a} - \frac{1}{2}\vec{c}\) forms the hypotenuse of a right triangle with legs \(1\) and \(\frac{1}{2}\), giving squared length \(1^2 + \left(\frac{1}{2}\right)^2 = 1.25\). The final answer is \(1.25\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

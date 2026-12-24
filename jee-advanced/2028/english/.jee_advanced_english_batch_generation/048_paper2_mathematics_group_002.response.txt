@@ -1,0 +1,110 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral from first-order linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;\[x(x^2 + 1)\frac{dy}{dx} + (2x^2 + 1)y = x^3\sqrt{x^2 + 1}\]&lt;p&gt;with the initial condition \(y(1) = \dfrac{1}{4\sqrt{2}}\). Extending \(y(x)\) continuously to \(x = 0\), what is the value of \(\displaystyle \int_{0}^{\sqrt{3}} y(x)\,dx\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x(x^2 + 1)\frac{dy}{dx} + (2x^2 + 1)y = x^3\sqrt{x^2 + 1}\) for \(x \in (0, \infty)\), with the initial condition \(y(1) = \frac{1}{4\sqrt{2}}\). We need to evaluate the definite integral \(\int_{0}^{\sqrt{3}} y(x)\,dx\) after extending \(y(x)\) continuously to \(x = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\), both \(x\) and \(\sqrt{x^2 + 1}\) are strictly positive, so dividing by \(\sqrt{x^2 + 1}\) is valid throughout \((0, \infty)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product rule for differentiation and exact differential recognition for a first-order linear differential equation.&lt;br/&gt;2. Integration by substitution: if \(u = g(x)\), then \(\int_{a}^{b} f(g(x))g'(x)\,dx = \int_{g(a)}^{g(b)} f(u)\,du\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide the given differential equation by \(\sqrt{x^2 + 1}\):\[x\sqrt{x^2 + 1}\frac{dy}{dx} + \frac{2x^2 + 1}{\sqrt{x^2 + 1}}y = x^3.\]Observe that by the product rule,\[\frac{d}{dx}\left(x\sqrt{x^2 + 1}\right) = \sqrt{x^2 + 1} + x \cdot \frac{x}{\sqrt{x^2 + 1}} = \frac{2x^2 + 1}{\sqrt{x^2 + 1}}.\]Hence, the left-hand side is an exact derivative:\[\frac{d}{dx}\left(x\sqrt{x^2 + 1}\,y\right) = x^3.\]Integrating both sides with respect to \(x\) gives\[x\sqrt{x^2 + 1}\,y = \frac{x^4}{4} + C,\]where \(C\) is the constant of integration. Substituting \(x = 1\) and \(y(1) = \frac{1}{4\sqrt{2}}\):\[1 \cdot \sqrt{2} \cdot \frac{1}{4\sqrt{2}} = \frac{1}{4} + C \implies \frac{1}{4} = \frac{1}{4} + C \implies C = 0.\]Therefore, for all \(x &gt; 0\),\[y(x) = \frac{x^3}{4\sqrt{x^2 + 1}}.\]As \(x \to 0^+\), \(y(x) \to 0\), so setting \(y(0) = 0\) extends \(y(x)\) continuously to \([0, \infty)\). Now evaluate the definite integral:\[I = \int_{0}^{\sqrt{3}} \frac{x^3}{4\sqrt{x^2 + 1}}\,dx.\]Let \(u = \sqrt{x^2 + 1}\), so \(u^2 = x^2 + 1\) and \(u\,du = x\,dx\). When \(x = 0\), \(u = 1\); when \(x = \sqrt{3}\), \(u = 2\). Substituting \(x^2 = u^2 - 1\) gives\[I = \frac{1}{4}\int_{1}^{2} \frac{(u^2 - 1)u}{u}\,du = \frac{1}{4}\int_{1}^{2} (u^2 - 1)\,du = \frac{1}{4}\left[\frac{u^3}{3} - u\right]_{1}^{2}.\]Computing the boundary values:\[I = \frac{1}{4}\left[\left(\frac{8}{3} - 2\right) - \left(\frac{1}{3} - 1\right)\right] = \frac{1}{4}\left[\frac{2}{3} - \left(-\frac{2}{3}\right)\right] = \frac{1}{4} \cdot \frac{4}{3} = \frac{1}{3}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{x^3}{4\sqrt{x^2 + 1}}\) confirms that \(x\sqrt{x^2 + 1}\,y = \frac{x^4}{4}\), whose derivative is \(x^3\). Since the integrand is non-negative on \([0, \sqrt{3}]\), the definite integral is positive, and \(\frac{1}{3}\) is consistent with the integrand values. The final value of the definite integral is \(\frac{1}{3}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{2}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{1}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{1}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{4}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_MULTIPLECORRECT_Q02 - Properties of a parametric definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;For \(a &amp;gt; 0\), define the function \(f: (0, \infty) \to \mathbb{R}\) by&lt;/p&gt;\[f(a) = \int_{0}^{\pi} \frac{x \sin x}{1 + a^2 \cos^2 x}\,dx.\]&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the parametric definite integral \(f(a) = \int_{0}^{\pi} \frac{x \sin x}{1 + a^2 \cos^2 x}\,dx\) for all \(a \in (0, \infty)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a &gt; 0\), the denominator \(1 + a^2 \cos^2 x \ge 1 &gt; 0\) for all \(x \in [0, \pi]\), so the integrand is continuous and non-negative on \([0, \pi]\). The principal value of \(\tan^{-1}(u)\) lies in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Reflection property of definite integrals: \(\int_{0}^{L} g(x)\,dx = \int_{0}^{L} g(L - x)\,dx\).&lt;br/&gt;2. Standard integral: \(\int \frac{du}{1 + u^2} = \tan^{-1}(u) + C\).&lt;br/&gt;3. Standard limit: \(\lim_{a \to 0^+} \frac{\tan^{-1}(a)}{a} = 1\) and \(\lim_{a \to \infty} \tan^{-1}(a) = \frac{\pi}{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Apply the reflection substitution \(x \mapsto \pi - x\) in \(f(a)\):\[f(a) = \int_{0}^{\pi} \frac{(\pi - x)\sin(\pi - x)}{1 + a^2 \cos^2(\pi - x)}\,dx = \int_{0}^{\pi} \frac{(\pi - x)\sin x}{1 + a^2 \cos^2 x}\,dx.\]Adding this expression to the original integral gives\[2f(a) = \pi \int_{0}^{\pi} \frac{\sin x}{1 + a^2 \cos^2 x}\,dx.\]Let \(u = a \cos x\), so \(du = -a \sin x\,dx\), or \(\sin x\,dx = -\frac{du}{a}\). When \(x = 0\), \(u = a\); when \(x = \pi\), \(u = -a\). Thus,\[2f(a) = \frac{\pi}{a} \int_{-a}^{a} \frac{du}{1 + u^2} = \frac{2\pi}{a} \int_{0}^{a} \frac{du}{1 + u^2} = \frac{2\pi}{a}\tan^{-1}(a).\]Dividing by \(2\), we obtain the closed-form expression\[f(a) = \frac{\pi \tan^{-1}(a)}{a} \quad \text{for all } a &gt; 0.\]Now evaluate each property:&lt;br/&gt;1. At \(a = 1\): \(f(1) = \frac{\pi \tan^{-1}(1)}{1} = \pi \cdot \frac{\pi}{4} = \frac{\pi^2}{4}\). Thus, \(f(1) = \frac{\pi^2}{4}\) is correct.&lt;br/&gt;2. Limit as \(a \to 0^+\): \(\lim_{a \to 0^+} f(a) = \pi \lim_{a \to 0^+} \frac{\tan^{-1}(a)}{a} = \pi \cdot 1 = \pi\). Hence, the claim that the limit equals \(\frac{\pi}{2}\) is false.&lt;br/&gt;3. Monotonicity on \((0, \infty)\): Differentiating \(f(a)\) gives\[f'(a) = \pi \cdot \frac{\frac{a}{1 + a^2} - \tan^{-1}(a)}{a^2}.\]Consider \(h(a) = \tan^{-1}(a) - \frac{a}{1 + a^2}\) for \(a \ge 0\). Then \(h(0) = 0\) and\[h'(a) = \frac{1}{1 + a^2} - \frac{(1 + a^2) - 2a^2}{(1 + a^2)^2} = \frac{2a^2}{(1 + a^2)^2} &gt; 0 \quad \text{for all } a &gt; 0.\]Therefore, \(h(a) &gt; 0\) for all \(a &gt; 0\), which implies \(f'(a) &lt; 0\) for all \(a &gt; 0\). Hence, \(f(a)\) is strictly decreasing (not strictly increasing) on \((0, \infty)\).&lt;br/&gt;4. Limit of \(a\,f(a)\) as \(a \to \infty\): Since \(a\,f(a) = \pi \tan^{-1}(a)\), we have\[\lim_{a \to \infty} a\,f(a) = \pi \lim_{a \to \infty} \tan^{-1}(a) = \pi \cdot \frac{\pi}{2} = \frac{\pi^2}{2}.\]Thus, \(\lim_{a \to \infty} a\,f(a) = \frac{\pi^2}{2}\) is correct.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;From the integrand \(\frac{x \sin x}{1 + a^2 \cos^2 x}\), increasing \(a\) increases the denominator for every \(x \neq \frac{\pi}{2}\), confirming directly that \(f(a)\) must be strictly decreasing on \((0, \infty)\). Also at \(a = 0\), \(\int_{0}^{\pi} x \sin x\,dx = \pi\), matching \(\lim_{a \to 0^+} f(a) = \pi\). Therefore, the correct statements are \(f(1) = \dfrac{\pi^2}{4}\) and \(\displaystyle\lim_{a \to \infty} a\,f(a) = \dfrac{\pi^2}{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(f(1) = \dfrac{\pi^2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\displaystyle\lim_{a \to 0^+} f(a) = \dfrac{\pi}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(f(a)\) is strictly increasing on \((0, \infty)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\displaystyle\lim_{a \to \infty} a\,f(a) = \dfrac{\pi^2}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_NUMERICALANSWER_Q03 - Magnitude of a vector triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 4\), \(\vec{a}\cdot\vec{b} = 3\), \(\vec{b}\cdot\vec{c} = 6\), and \(\vec{c}\cdot\vec{a} = 4\). Find the value of \(\left|\vec{a} \times (\vec{b} \times \vec{c})\right|\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 4\), and pairwise dot products \(\vec{a}\cdot\vec{b} = 3\), \(\vec{b}\cdot\vec{c} = 6\), and \(\vec{c}\cdot\vec{a} = 4\). We need to find \(\left|\vec{a} \times (\vec{b} \times \vec{c})\right|\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors are in three-dimensional Euclidean space \(\mathbb{R}^3\) equipped with the standard dot product and cross product. Magnitude is non-negative.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}\).&lt;br/&gt;2. Squared norm of a linear combination: \(|\alpha\vec{b} - \beta\vec{c}|^2 = \alpha^2|\vec{b}|^2 + \beta^2|\vec{c}|^2 - 2\alpha\beta(\vec{b}\cdot\vec{c})\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the vector triple product expansion,\[\vec{v} = \vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}.\]Substitute \(\vec{a}\cdot\vec{c} = 4\) and \(\vec{a}\cdot\vec{b} = 3\):\[\vec{v} = 4\vec{b} - 3\vec{c}.\]Now compute the squared magnitude \(|\vec{v}|^2\):\[|\vec{v}|^2 = (4\vec{b} - 3\vec{c})\cdot(4\vec{b} - 3\vec{c}) = 16|\vec{b}|^2 + 9|\vec{c}|^2 - 24(\vec{b}\cdot\vec{c}).\]Substitute \(|\vec{b}| = 3\), \(|\vec{c}| = 4\), and \(\vec{b}\cdot\vec{c} = 6\):\[|\vec{v}|^2 = 16(3^2) + 9(4^2) - 24(6) = 16(9) + 9(16) - 144 = 144 + 144 - 144 = 144.\]Taking the non-negative square root gives\[|\vec{v}| = \sqrt{144} = 12.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We verify that the Gram matrix \(G = \begin{pmatrix} 4 &amp; 3 &amp; 4 \\ 3 &amp; 9 &amp; 6 \\ 4 &amp; 6 &amp; 16 \end{pmatrix}\) has positive leading principal minors (\(4 &gt; 0\), \(36 - 9 = 27 &gt; 0\), and \(\det(G) = 288 &gt; 0\)), confirming that such vectors exist in \(\mathbb{R}^3\). Also, \(|\vec{a} \times (\vec{b} \times \vec{c})| \le |\vec{a}|\,|\vec{b}|\,|\vec{c}| = 2 \cdot 3 \cdot 4 = 24\), and \(12 \le 24\). The final value is \(12\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

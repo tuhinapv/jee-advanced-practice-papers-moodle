@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q01 - Area enclosed by parabola and circle</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the region in the Cartesian plane defined by&lt;/p&gt;
+&lt;p&gt;\[ \left\{ (x, y) \in \mathbb{R}^2 : y^2 \le 6x \text{ and } x^2 + y^2 \le 16 \right\}. \]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region is bounded by the interior (and boundary) of the parabola \(y^2 = 6x\) and the interior (and boundary) of the circle \(x^2 + y^2 = 16\), which is centered at the origin \((0, 0)\) with radius \(R = 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both curves are symmetric about the \(x\)-axis (replacing \(y\) with \(-y\) leaves both inequalities unchanged). Hence, the total area is twice the area of the portion lying in the first quadrant (\(x \ge 0, y \ge 0\)). For \(y^2 \le 6x\), we require \(x \ge 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;To find the intersection of the two curves, substitute \(y^2 = 6x\) into \(x^2 + y^2 = 16\). The area between \(x = a\) and \(x = b\) under a non-negative curve \(y = f(x)\) is given by \(\int_a^b f(x)\,dx\). Also, the standard integral is
+\[ \int \sqrt{a^2 - x^2}\,dx = \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right) + C. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine the points of intersection:
+\[ x^2 + 6x = 16 \implies x^2 + 6x - 16 = 0 \implies (x + 8)(x - 2) = 0. \]
+Since \(x \ge 0\) on the parabola \(y^2 = 6x\), the valid abscissa of intersection is \(x = 2\), giving \(y = \pm 2\sqrt{3}\).&lt;br/&gt;
+In the first quadrant, from \(x = 0\) to \(x = 2\), the upper boundary is the parabola \(y = \sqrt{6x}\), and from \(x = 2\) to \(x = 4\), the upper boundary is the circle \(y = \sqrt{16 - x^2}\). Therefore, the total area \(A\) is
+\[ A = 2 \left[ \int_{0}^{2} \sqrt{6x}\,dx + \int_{2}^{4} \sqrt{16 - x^2}\,dx \right]. \]
+Evaluate the first integral:
+\[ 2 \int_{0}^{2} \sqrt{6}\, x^{1/2}\,dx = 2\sqrt{6} \left[ \frac{2}{3} x^{3/2} \right]_{0}^{2} = \frac{4\sqrt{6}}{3}\left(2\sqrt{2}\right) = \frac{8\sqrt{12}}{3} = \frac{16\sqrt{3}}{3}. \]
+Evaluate the second integral:
+\[ 2 \int_{2}^{4} \sqrt{16 - x^2}\,dx = 2 \left[ \frac{x}{2}\sqrt{16 - x^2} + 8\sin^{-1}\left(\frac{x}{4}\right) \right]_{2}^{4} \]
+At \(x = 4\), the expression evaluates to \(0 + 8\sin^{-1}(1) = 8\left(\frac{\pi}{2}\right) = 4\pi\).&lt;br/&gt;
+At \(x = 2\), the expression evaluates to \(\frac{2}{2}\sqrt{16 - 4} + 8\sin^{-1}\left(\frac{1}{2}\right) = 2\sqrt{3} + 8\left(\frac{\pi}{6}\right) = 2\sqrt{3} + \frac{4\pi}{3}\).&lt;br/&gt;
+Thus, the second contribution is
+\[ 2\left(4\pi - \frac{4\pi}{3} - 2\sqrt{3}\right) = \frac{16\pi}{3} - 4\sqrt{3}. \]
+Adding both parts gives
+\[ A = \frac{16\sqrt{3}}{3} + \frac{16\pi}{3} - 4\sqrt{3} = \frac{16\pi}{3} + \frac{4\sqrt{3}}{3} = \frac{4}{3}\left(4\pi + \sqrt{3}\right). \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a geometric check, the circular segment to the right of \(x = 2\) subtends an angle \(2\theta\) where \(\cos\theta = \frac{2}{4} = \frac{1}{2}\), so \(\theta = \frac{\pi}{3}\). Its area is \(\frac{1}{2}(4^2)\left(\frac{2\pi}{3}\right) - \frac{1}{2}(4^2)\sin\left(\frac{2\pi}{3}\right) = \frac{16\pi}{3} - 4\sqrt{3}\). By Archimedes' theorem, the parabolic segment to the left of \(x = 2\) has area \(\frac{2}{3} \times 2 \times 4\sqrt{3} = \frac{16\sqrt{3}}{3}\). Summing these yields \(\frac{4}{3}(4\pi + \sqrt{3})\) square units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{4}{3}\left(4\pi + 7\sqrt{3}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{4}{3}\left(2\pi + \sqrt{3}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{4}{3}\left(4\pi + \sqrt{3}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{8}{3}\left(\pi + \sqrt{3}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_Q02 - Vector equation and triple product identities</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}, \vec{v}, \vec{w}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{u} \cdot \vec{v} = \vec{v} \cdot \vec{w} = \vec{w} \cdot \vec{u} = \dfrac{1}{2}\). Suppose \(\vec{r}\) is a vector in \(\mathbb{R}^3\) satisfying&lt;/p&gt;
+&lt;p&gt;\[ \vec{r} \times (\vec{u} + \vec{v}) = \vec{u} \times \vec{v} \quad \text{and} \quad \vec{r} \cdot \vec{w} = 1. \]&lt;/p&gt;
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{u}, \vec{v}, \vec{w}\) with \(|\vec{u}| = |\vec{v}| = |\vec{w}| = 1\) and pairwise dot products \(\vec{u} \cdot \vec{v} = \vec{v} \cdot \vec{w} = \vec{w} \cdot \vec{u} = \frac{1}{2}\). The vector \(\vec{r}\) satisfies \(\vec{r} \times (\vec{u} + \vec{v}) = \vec{u} \times \vec{v}\) and \(\vec{r} \cdot \vec{w} = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the pairwise angle between any two of \(\vec{u}, \vec{v}, \vec{w}\) is \(\frac{\pi}{3}\), the vectors are linearly independent (non-coplanar). We use the standard right-handed cross product and scalar/vector triple product conventions in \(\mathbb{R}^3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Two vectors have a zero cross product if and only if they are parallel: \(\vec{p} \times \vec{q} = \vec{0} \implies \vec{p} = \lambda \vec{q}\) (for \(\vec{q} \neq \vec{0}\)).&lt;br/&gt;
+2. The vector triple product identity: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\).&lt;br/&gt;
+3. The square of the scalar triple product is the Gram determinant: \([\vec{u}\;\vec{v}\;\vec{w}]^2 = \det\begin{pmatrix} \vec{u}\cdot\vec{u} &amp; \vec{u}\cdot\vec{v} &amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp; \vec{v}\cdot\vec{v} &amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp; \vec{w}\cdot\vec{v} &amp; \vec{w}\cdot\vec{w} \end{pmatrix}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, rewrite \(\vec{u} \times \vec{v}\) as \(\vec{u} \times (\vec{u} + \vec{v})\) since \(\vec{u} \times \vec{u} = \vec{0}\). Thus,
+\[ \vec{r} \times (\vec{u} + \vec{v}) = \vec{u} \times (\vec{u} + \vec{v}) \implies (\vec{r} - \vec{u}) \times (\vec{u} + \vec{v}) = \vec{0}. \]
+Since \(\vec{u} + \vec{v} \neq \vec{0}\), there exists a scalar \(\lambda \in \mathbb{R}\) such that
+\[ \vec{r} - \vec{u} = \lambda(\vec{u} + \vec{v}) \implies \vec{r} = (1 + \lambda)\vec{u} + \lambda\vec{v}. \]
+Taking the dot product with \(\vec{w}\) and using \(\vec{r} \cdot \vec{w} = 1\):
+\[ (1 + \lambda)(\vec{u} \cdot \vec{w}) + \lambda(\vec{v} \cdot \vec{w}) = 1 \implies \frac{1 + \lambda}{2} + \frac{\lambda}{2} = 1 \implies \frac{1}{2} + \lambda = 1 \implies \lambda = \frac{1}{2}. \]
+Hence,
+\[ \vec{r} = \frac{3}{2}\vec{u} + \frac{1}{2}\vec{v}. \]
+Now evaluate each quantity:&lt;br/&gt;
+1. Magnitude of \(\vec{r}\):
+\[ |\vec{r}|^2 = \left(\frac{3}{2}\right)^2|\vec{u}|^2 + \left(\frac{1}{2}\right)^2|\vec{v}|^2 + 2\left(\frac{3}{2}\right)\left(\frac{1}{2}\right)(\vec{u}\cdot\vec{v}) = \frac{9}{4} + \frac{1}{4} + \frac{3}{4} = \frac{13}{4}, \]
+so \(|\vec{r}| = \frac{\sqrt{13}}{2}\).&lt;br/&gt;
+2. Scalar triple product \(|[\vec{r}\;\vec{v}\;\vec{w}]|\):
+First compute \([\vec{u}\;\vec{v}\;\vec{w}]^2\):
+\[ [\vec{u}\;\vec{v}\;\vec{w}]^2 = \det \begin{pmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{pmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}. \]
+So \(|[\vec{u}\;\vec{v}\;\vec{w}]| = \frac{1}{\sqrt{2}}\). Then
+\[ [\vec{r}\;\vec{v}\;\vec{w}] = \left(\frac{3}{2}\vec{u} + \frac{1}{2}\vec{v}\right) \cdot (\vec{v} \times \vec{w}) = \frac{3}{2}[\vec{u}\;\vec{v}\;\vec{w}], \]
+giving \(|[\vec{r}\;\vec{v}\;\vec{w}]| = \frac{3}{2\sqrt{2}}\) (not \(\frac{1}{2\sqrt{2}}\)).&lt;br/&gt;
+3. Dot product \(\vec{r} \cdot \bigl(\vec{u} \times (\vec{v} \times \vec{w})\bigr)\):
+Using the vector triple product identity,
+\[ \vec{u} \times (\vec{v} \times \vec{w}) = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{u} \cdot \vec{v})\vec{w} = \frac{1}{2}\vec{v} - \frac{1}{2}\vec{w}. \]
+Therefore,
+\[ \vec{r} \cdot \bigl(\vec{u} \times (\vec{v} \times \vec{w})\bigr) = \frac{1}{2}(\vec{r} \cdot \vec{v} - \vec{r} \cdot \vec{w}). \]
+Since \(\vec{r} \cdot \vec{v} = \frac{3}{2}(\vec{u}\cdot\vec{v}) + \frac{1}{2}|\vec{v}|^2 = \frac{3}{4} + \frac{1}{2} = \frac{5}{4}\) and \(\vec{r} \cdot \vec{w} = 1\), we obtain
+\[ \vec{r} \cdot \bigl(\vec{u} \times (\vec{v} \times \vec{w})\bigr) = \frac{1}{2}\left(\frac{5}{4} - 1\right) = \frac{1}{8}. \]
+4. Projection of \(\vec{r}\) onto \(\vec{u} + \vec{v} + \vec{w}\):
+We have
+\[ |\vec{u} + \vec{v} + \vec{w}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 6 \implies |\vec{u} + \vec{v} + \vec{w}| = \sqrt{6}, \]
+and
+\[ \vec{r} \cdot (\vec{u} + \vec{v} + \vec{w}) = \frac{3}{2}\left(1 + \frac{1}{2} + \frac{1}{2}\right) + \frac{1}{2}\left(\frac{1}{2} + 1 + \frac{1}{2}\right) = 3 + 1 = 4. \]
+Thus, the magnitude of the projection is \(\frac{4}{\sqrt{6}} = \frac{2\sqrt{6}}{3}\) (not \(\frac{\sqrt{6}}{3}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(\vec{r} = \frac{3}{2}\vec{u} + \frac{1}{2}\vec{v}\) in the original equations: \(\vec{r} \times (\vec{u} + \vec{v}) = \frac{3}{2}(\vec{u}\times\vec{v}) + \frac{1}{2}(\vec{v}\times\vec{u}) = \vec{u}\times\vec{v}\), and \(\vec{r}\cdot\vec{w} = \frac{3}{4} + \frac{1}{4} = 1\). Thus, the correct statements are \(|\vec{r}| = \frac{\sqrt{13}}{2}\) and \(\vec{r} \cdot \bigl(\vec{u} \times (\vec{v} \times \vec{w})\bigr) = \frac{1}{8}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = \dfrac{\sqrt{13}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\left|[\vec{r}\;\vec{v}\;\vec{w}]\right| = \dfrac{1}{2\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{r} \cdot \bigl(\vec{u} \times (\vec{v} \times \vec{w})\bigr) = \dfrac{1}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of the projection of \(\vec{r}\) onto \(\vec{u} + \vec{v} + \vec{w}\) is \(\dfrac{\sqrt{6}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q03 - Homogeneous differential equation initial value problem</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation&lt;/p&gt;
+&lt;p&gt;\[ (x^2 + y^2)\,dx - 2xy\,dy = 0, \quad x &gt; 0, \]&lt;/p&gt;
+&lt;p&gt;satisfying the initial condition \(y(1) = 2\). Find the value of \(\bigl(y(4)\bigr)^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((x^2 + y^2)\,dx - 2xy\,dy = 0\) for \(x &gt; 0\), with the initial condition \(y(1) = 2\). We need to find the value of \((y(4))^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) and \(y(1) = 2 &gt; 0\), the solution curve is smooth in a neighborhood of \(x = 1\) where \(y(x) \neq 0\). We introduce the homogeneous substitution \(y = vx\), where \(v = v(x)\) is a differentiable function of \(x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order differential equation of the form \(\frac{dy}{dx} = f\left(\frac{y}{x}\right)\) is homogeneous of degree zero. Substituting \(y = vx\) gives \(\frac{dy}{dx} = v + x\frac{dv}{dx}\), which reduces the equation to a separable differential equation in \(v\) and \(x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the differential equation as
+\[ \frac{dy}{dx} = \frac{x^2 + y^2}{2xy}. \]
+Substitute \(y = vx\) and \(\frac{dy}{dx} = v + x\frac{dv}{dx}\):
+\[ v + x\frac{dv}{dx} = \frac{x^2 + v^2 x^2}{2x(vx)} = \frac{1 + v^2}{2v}. \]
+Subtract \(v\) from both sides:
+\[ x\frac{dv}{dx} = \frac{1 + v^2}{2v} - v = \frac{1 - v^2}{2v}. \]
+Separate the variables:
+\[ \frac{2v}{1 - v^2}\,dv = \frac{dx}{x}. \]
+Integrate both sides:
+\[ \int \frac{2v}{1 - v^2}\,dv = \int \frac{dx}{x} \implies -\ln|1 - v^2| = \ln x + C_1, \]
+since \(x &gt; 0\). Exponentiating gives
+\[ \frac{1}{|1 - v^2|} = C_2 x \implies x(1 - v^2) = k, \]
+where \(k\) is a non-zero constant. Substituting \(v = \frac{y}{x}\) back:
+\[ x\left(1 - \frac{y^2}{x^2}\right) = k \implies x^2 - y^2 = kx. \]
+Apply the initial condition \(y(1) = 2\):
+\[ 1^2 - 2^2 = k(1) \implies k = -3. \]
+Thus, the particular solution satisfies
+\[ x^2 - y^2 = -3x \implies y^2 = x^2 + 3x. \]
+Evaluating at \(x = 4\):
+\[ \bigl(y(4)\bigr)^2 = 4^2 + 3(4) = 16 + 12 = 28. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(x^2 - y^2 = -3x\) implicitly with respect to \(x\) gives \(2x - 2y\frac{dy}{dx} = -3\). Replacing \(-3\) by \(\frac{x^2 - y^2}{x}\) yields \(2x^2 - 2xy\frac{dy}{dx} = x^2 - y^2\), or \((x^2 + y^2)\,dx - 2xy\,dy = 0\), confirming the solution. At \(x = 1\), \(y^2 = 1 + 3 = 4\), consistent with \(y(1) = 2\). Hence, \(\bigl(y(4)\bigr)^2 = 28\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>28</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

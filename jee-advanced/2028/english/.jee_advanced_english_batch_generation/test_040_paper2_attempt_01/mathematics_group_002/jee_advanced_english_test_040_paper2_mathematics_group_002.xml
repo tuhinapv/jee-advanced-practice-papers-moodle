@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_SINGLE_CORRECT_OPTION_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Absolute integral of differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;\[x\frac{dy}{dx} + 2y = x^2 \ln x\]&lt;p&gt;with the initial condition \(y(1) = -\dfrac{1}{16}\). Find the value of the definite integral \(\displaystyle \int_{1}^{e} |y(x)| \, dx\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order linear differential equation \(x\dfrac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), with the initial condition \(y(1) = -\dfrac{1}{16}\). We need to evaluate \(I = \displaystyle \int_{1}^{e} |y(x)| \, dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 0\), we can divide or multiply by powers of \(x\) without introducing singularities. The modulus \(|y(x)|\) equals \(-y(x)\) where \(y(x) &amp;lt; 0\) and \(+y(x)\) where \(y(x) \ge 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Linear first-order differential equation \(\dfrac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = \exp\left(\int P(x)\,dx\right)\).&lt;br/&gt;2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the differential equation by \(x\) gives:\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]The integrating factor is \(\text{IF} = \exp\left(\int \frac{2}{x}\,dx\right) = x^2\). Multiplying the standard form by \(x^2\) yields:\[\frac{d}{dx}\big(x^2 y\big) = x^3 \ln x.\]Integrating both sides with respect to \(x\) using integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\):\[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]Applying \(y(1) = -\dfrac{1}{16}\):\[1^2 \left(-\frac{1}{16}\right) = 0 - \frac{1}{16} + C \implies C = 0.\]Hence,\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} = \frac{x^2}{16}(4\ln x - 1).\]On the interval \([1, e]\), \(y(x) = 0\) when \(\ln x = \dfrac{1}{4}\), i.e., \(x = e^{1/4}\). For \(x \in [1, e^{1/4})\), \(4\ln x - 1 &amp;lt; 0\) so \(y(x) &amp;lt; 0\); for \(x \in (e^{1/4}, e]\), \(4\ln x - 1 &amp;gt; 0\) so \(y(x) &amp;gt; 0\).&lt;br/&gt;Let \(F(x)\) be an antiderivative of \(y(x)\):\[F(x) = \frac{1}{4}\int x^2 \ln x\,dx - \frac{1}{16}\int x^2\,dx = \frac{1}{4}\left(\frac{x^3}{3}\ln x - \frac{x^3}{9}\right) - \frac{x^3}{48} = \frac{x^3}{12}\ln x - \frac{7x^3}{144}.\]Splitting the integral at \(x = e^{1/4}\):\[I = -\int_{1}^{e^{1/4}} y(x)\,dx + \int_{e^{1/4}}^{e} y(x)\,dx = F(1) - 2F(e^{1/4}) + F(e).\]Evaluating at the endpoints:\[F(1) = -\frac{7}{144},\]\[F(e^{1/4}) = e^{3/4}\left(\frac{1}{12}\cdot\frac{1}{4} - \frac{7}{144}\right) = e^{3/4}\left(\frac{3 - 7}{144}\right) = -\frac{4e^{3/4}}{144},\]\[F(e) = e^3\left(\frac{1}{12} - \frac{7}{144}\right) = \frac{5e^3}{144}.\]Therefore,\[I = -\frac{7}{144} - 2\left(-\frac{4e^{3/4}}{144}\right) + \frac{5e^3}{144} = \frac{5e^3 + 8e^{3/4} - 7}{144}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(F(x)\) gives \(F'(x) = \dfrac{x^2}{4}\ln x + \dfrac{x^2}{12} - \dfrac{21x^2}{144} = \dfrac{x^2}{4}\ln x - \dfrac{x^2}{16} = y(x)\), confirming the antiderivative. Also \(I &amp;gt; 0\) as required for the integral of a non-negative function. The value of the integral is \(\dfrac{5e^3 + 8e^{3/4} - 7}{144}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 + 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 + 8e^{3/4} - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 - 8e^{3/4} - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 + 8e^{3/4} + 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_ONE_OR_MORE_THAN_ONE_CORRECT_OPTION_VECTORS_MULTIPLE_CORRECT_Q02 - Vector equation with scalar triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \dfrac{1}{2}\) and \([\vec{a}\;\vec{b}\;\vec{c}] &amp;gt; 0\). If \(\vec{v}\) is a vector in \(\mathbb{R}^3\) satisfying&lt;/p&gt;\[\vec{v}\cdot\vec{a} = 1, \quad \vec{v}\cdot\vec{b} = 2, \quad \text{and} \quad [\vec{v}\;\vec{a}\;\vec{b}] = [\vec{a}\;\vec{b}\;\vec{c}],\]&lt;p&gt;then which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), pairwise dot products \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \dfrac{1}{2}\), and \([\vec{a}\;\vec{b}\;\vec{c}] &amp;gt; 0\). The vector \(\vec{v}\) satisfies \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 2\), and \([\vec{v}\;\vec{a}\;\vec{b}] = [\vec{a}\;\vec{b}\;\vec{c}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \([\vec{a}\;\vec{b}\;\vec{c}] &amp;gt; 0\), the vectors \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent and form a right-handed basis of \(\mathbb{R}^3\). Thus \(\vec{v}\) can be uniquely expressed as \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\) for scalars \(x, y, z \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Scalar triple product identity: \([\vec{c}\;\vec{a}\;\vec{b}] = [\vec{a}\;\vec{b}\;\vec{c}]\).&lt;br/&gt;2. Gram determinant for scalar triple product: \([\vec{a}\;\vec{b}\;\vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;3. Lagrange's identity for dot product of two cross products: \((\vec{v}\times\vec{a})\cdot(\vec{b}\times\vec{c}) = (\vec{v}\cdot\vec{b})(\vec{a}\cdot\vec{c}) - (\vec{v}\cdot\vec{c})(\vec{a}\cdot\vec{b})\).&lt;br/&gt;4. Volume of a tetrahedron with coterminous edges \(\vec{v}, \vec{a}, \vec{b}\) is \(\dfrac{1}{6}\big|[\vec{v}\;\vec{a}\;\vec{b}]\big|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\) into \([\vec{v}\;\vec{a}\;\vec{b}] = [\vec{a}\;\vec{b}\;\vec{c}]\) gives:\[z[\vec{c}\;\vec{a}\;\vec{b}] = [\vec{a}\;\vec{b}\;\vec{c}] \implies z = 1.\]Taking dot products of \(\vec{v}\) with \(\vec{a}\) and \(\vec{b}\):\[\vec{v}\cdot\vec{a} = x + \frac{1}{2}y + \frac{1}{2}(1) = 1 \implies 2x + y = 1,\]\[\vec{v}\cdot\vec{b} = \frac{1}{2}x + y + \frac{1}{2}(1) = 2 \implies x + 2y = 3.\]Solving this linear system yields \(x = -\dfrac{1}{3}\) and \(y = \dfrac{5}{3}\), so\[\vec{v} = -\frac{1}{3}\vec{a} + \frac{5}{3}\vec{b} + \vec{c}.\]Now we evaluate each quantity:&lt;br/&gt;1. \(\vec{v}\cdot\vec{c} = -\dfrac{1}{3}\left(\dfrac{1}{2}\right) + \dfrac{5}{3}\left(\dfrac{1}{2}\right) + 1(1) = \dfrac{4}{6} + 1 = \dfrac{5}{3}\).&lt;br/&gt;2. \(|\vec{v}|^2 = \vec{v}\cdot\left(-\dfrac{1}{3}\vec{a} + \dfrac{5}{3}\vec{b} + \vec{c}\right) = -\dfrac{1}{3}(1) + \dfrac{5}{3}(2) + \dfrac{5}{3} = \dfrac{14}{3}\), so \(|\vec{v}| = \sqrt{\dfrac{14}{3}}\).&lt;br/&gt;3. \((\vec{v}\times\vec{a})\cdot(\vec{b}\times\vec{c}) = (\vec{v}\cdot\vec{b})(\vec{a}\cdot\vec{c}) - (\vec{v}\cdot\vec{c})(\vec{a}\cdot\vec{b}) = 2\left(\dfrac{1}{2}\right) - \dfrac{5}{3}\left(\dfrac{1}{2}\right) = 1 - \dfrac{5}{6} = \dfrac{1}{6}\).&lt;br/&gt;4. For the scalar triple product,\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \det\begin{pmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{pmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{1}{2}.\]Since \([\vec{a}\;\vec{b}\;\vec{c}] &amp;gt; 0\), we have \([\vec{a}\;\vec{b}\;\vec{c}] = \dfrac{1}{\sqrt{2}}\). Thus the volume of the tetrahedron with coterminous edges \(\vec{v}, \vec{a}, \vec{b}\) is \(\dfrac{1}{6}|[\vec{v}\;\vec{a}\;\vec{b}]| = \dfrac{1}{6\sqrt{2}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(\vec{v}\cdot\vec{a} = -\frac{1}{3} + \frac{5}{6} + \frac{1}{2} = 1\) and \(\vec{v}\cdot\vec{b} = -\frac{1}{6} + \frac{5}{3} + \frac{1}{2} = 2\) confirms \(\vec{v}\). Therefore, the correct statements are \(\vec{v}\cdot\vec{c} = \dfrac{5}{3}\) and \((\vec{v}\times\vec{a})\cdot(\vec{b}\times\vec{c}) = \dfrac{1}{6}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{v}\cdot\vec{c} = \dfrac{5}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{v}| = \sqrt{\dfrac{16}{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\((\vec{v}\times\vec{a})\cdot(\vec{b}\times\vec{c}) = \dfrac{1}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{v}, \vec{a}, \vec{b}\) is \(\dfrac{1}{3\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_NUMERICAL_VALUE_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Area bounded by parabola and diamond</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the region&lt;/p&gt;\[R = \big\{(x, y) \in \mathbb{R}^2 : |x| + |y| \le 9 \text{ and } y \ge x^2 - 3\big\}.\]</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) in the \(xy\)-plane is defined by the two inequalities \(|x| + |y| \le 9\) and \(y \ge x^2 - 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both inequalities are invariant under replacing \(x\) with \(-x\), so the region \(R\) is symmetric about the \(y\)-axis. Thus, the total area is twice the area of the portion in the right half-plane \(x \ge 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area between an upper curve \(y = f(x)\) and a lower curve \(y = g(x)\) over \([a, b]\) is \(A = \displaystyle \int_{a}^{b} \big(f(x) - g(x)\big)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The inequality \(|x| + |y| \le 9\) is equivalent to \(|x| - 9 \le y \le 9 - |x|\) for \(|x| \le 9\).&lt;br/&gt;For \(x \ge 0\), we find the intersection of the lower boundary of \(R\), \(y = x^2 - 3\), with the upper boundary \(y = 9 - x\):\[x^2 - 3 = 9 - x \implies x^2 + x - 12 = 0 \implies (x + 4)(x - 3) = 0.\]Since \(x \ge 0\), the intersection occurs at \(x = 3\) (where \(y = 6 \ge 0\)).&lt;br/&gt;Next, check whether \(y = x^2 - 3\) intersects the lower boundary \(y = x - 9\) for \(x \ge 0\):\[x^2 - 3 = x - 9 \implies x^2 - x + 6 = 0,\]which has discriminant \(\Delta = 1 - 24 = -23 &amp;lt; 0\) and therefore no real roots. Since at \(x = 0\), \(y = -3 &amp;gt; -9\), the entire arc of \(y = x^2 - 3\) for \(x \in [0, 3]\) lies above \(y = x - 9\). For \(x &amp;gt; 3\), \(x^2 - 3 &amp;gt; 9 - x\), so no points lie in \(R\).&lt;br/&gt;Hence, by symmetry about the \(y\)-axis, the region is \(R = \{(x, y) : -3 \le x \le 3,\; x^2 - 3 \le y \le 9 - |x|\}\), and its area is:\[A = 2 \int_{0}^{3} \big((9 - x) - (x^2 - 3)\big)\,dx = 2 \int_{0}^{3} (12 - x - x^2)\,dx.\]Integrating term by term:\[A = 2\left[12x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{0}^{3} = 2\left(36 - \frac{9}{2} - 9\right) = 2\left(27 - \frac{9}{2}\right) = 54 - 9 = 45.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), the vertical width of \(R\) is \(9 - (-3) = 12\), and at \(x = 3\) it tapers to \(0\). The area is positive and less than the area of the enclosing rectangle \([-3, 3] \times [-3, 9]\) (which has area \(6 \times 12 = 72\)). The area of the region \(R\) is \(45\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>45</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,213 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral from first-order linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : (0, \infty) \to \mathbb{R}\) be a differentiable function satisfying the differential equation
+\[x f'(x) + 2 f(x) = \frac{\ln x}{x^2} \quad \text{for all } x &gt; 0,\]
+with the initial condition \(f(1) = 1\). Then the value of the definite integral \(\displaystyle \int_{1}^{e} x f(x)\,dx\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए कि \(f : (0, \infty) \to \mathbb{R}\) एक अवकलनीय फलन है जो सभी \(x &gt; 0\) के लिए अवकल समीकरण
+\[x f'(x) + 2 f(x) = \frac{\ln x}{x^2}\]
+को प्रारंभिक प्रतिबंध \(f(1) = 1\) के साथ संतुष्ट करता है। तब निश्चित समाकल \(\displaystyle \int_{1}^{e} x f(x)\,dx\) का मान है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f : (0, \infty) \to \mathbb{R}\) satisfying \(x f'(x) + 2 f(x) = \frac{\ln x}{x^2}\) for all \(x &gt; 0\), with \(f(1) = 1\). We need to evaluate \(I = \int_{1}^{e} x f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) on the domain \((0, \infty)\) and the integration limits are \([1, e]\), \(x\) is strictly positive and \(\ln x \ge 0\) throughout the interval of integration. Standard calculus conventions for natural logarithms (\(\ln e = 1\), \(\ln 1 = 0\)) apply.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard form of a first-order linear differential equation: \(f'(x) + P(x)f(x) = Q(x)\), with integrating factor \(\text{IF} = e^{\int P(x)\,dx}\).&lt;br/&gt;2. Power rule for integration: \(\int u^n\,du = \frac{u^{n+1}}{n+1} + C\) for \(n \neq -1\).&lt;br/&gt;3. Fundamental Theorem of Calculus for evaluating definite integrals.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide the differential equation by \(x\) (since \(x &gt; 0\)):
+\[f'(x) + \frac{2}{x} f(x) = \frac{\ln x}{x^3}.\]
+The integrating factor is:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+Multiplying the equation by \(x^2\) gives:
+\[x^2 f'(x) + 2x f(x) = \frac{\ln x}{x} \implies \frac{d}{dx}\left(x^2 f(x)\right) = \frac{\ln x}{x}.\]
+Integrating both sides with respect to \(x\) from \(1\) to \(x\):
+\[x^2 f(x) - 1^2 f(1) = \int_{1}^{x} \frac{\ln t}{t}\,dt.\]
+Substituting \(u = \ln t\), we get \(du = \frac{dt}{t}\), and the limits change from \(0\) to \(\ln x\):
+\[\int_{1}^{x} \frac{\ln t}{t}\,dt = \int_{0}^{\ln x} u\,du = \frac{(\ln x)^2}{2}.\]
+Using \(f(1) = 1\), we obtain:
+\[x^2 f(x) = 1 + \frac{(\ln x)^2}{2} \implies f(x) = \frac{1}{x^2} + \frac{(\ln x)^2}{2x^2}.\]
+Now, the integrand in the required definite integral is:
+\[x f(x) = \frac{1}{x} + \frac{(\ln x)^2}{2x}.\]
+Evaluating the integral from \(1\) to \(e\):
+\[I = \int_{1}^{e} \left(\frac{1}{x} + \frac{(\ln x)^2}{2x}\right) dx = \left[\ln x + \frac{(\ln x)^3}{6}\right]_{1}^{e}.\]
+Substituting the upper and lower limits:
+\[I = \left(\ln e + \frac{(\ln e)^3}{6}\right) - \left(\ln 1 + \frac{(\ln 1)^3}{6}\right) = \left(1 + \frac{1}{6}\right) - 0 = \frac{7}{6}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(f(x) = \frac{1}{x^2} + \frac{(\ln x)^2}{2x^2}\) yields \(x f'(x) + 2f(x) = \frac{1}{x}\frac{d}{dx}(x^2 f(x)) = \frac{1}{x} \cdot \frac{\ln x}{x} = \frac{\ln x}{x^2}\), and \(f(1) = 1 + 0 = 1\). Also, \(x f(x) &gt; \frac{1}{x}\) on \((1, e]\), so \(I &gt; \int_1^e \frac{1}{x}\,dx = 1\), which is consistent with \(\frac{7}{6}\). Therefore, the value of the definite integral is \(\frac{7}{6}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें एक अवकलनीय फलन \(f : (0, \infty) \to \mathbb{R}\) दिया गया है जो सभी \(x &gt; 0\) के लिए \(x f'(x) + 2 f(x) = \frac{\ln x}{x^2}\) तथा प्रारंभिक प्रतिबंध \(f(1) = 1\) को संतुष्ट करता है। हमें \(I = \int_{1}^{e} x f(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि प्रांत \((0, \infty)\) पर \(x &gt; 0\) है और समाकलन की सीमाएँ \([1, e]\) हैं, इसलिए समाकलन के पूरे अंतराल में \(x\) धनात्मक है तथा \(\ln x \ge 0\) है। प्राकृतिक लघुगणक के मानक नियम (\(\ln e = 1\), \(\ln 1 = 0\)) लागू होते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. प्रथम कोटि के रैखिक अवकल समीकरण का मानक रूप: \(f'(x) + P(x)f(x) = Q(x)\), जिसका समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है।&lt;br/&gt;2. समाकलन का घात नियम: \(n \neq -1\) के लिए \(\int u^n\,du = \frac{u^{n+1}}{n+1} + C\)।&lt;br/&gt;3. निश्चित समाकल के मूल्यांकन हेतु कलन का मूलभूत प्रमेय।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;अवकल समीकरण को \(x\) (\(x &gt; 0\)) से भाग देने पर:
+\[f'(x) + \frac{2}{x} f(x) = \frac{\ln x}{x^3}.\]
+समाकलन गुणक है:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+समीकरण को \(x^2\) से गुणा करने पर:
+\[x^2 f'(x) + 2x f(x) = \frac{\ln x}{x} \implies \frac{d}{dx}\left(x^2 f(x)\right) = \frac{\ln x}{x}.\]
+दोनों पक्षों का \(1\) से \(x\) तक \(x\) के सापेक्ष समाकलन करने पर:
+\[x^2 f(x) - 1^2 f(1) = \int_{1}^{x} \frac{\ln t}{t}\,dt.\]
+\(u = \ln t\) प्रतिस्थापित करने पर \(du = \frac{dt}{t}\) प्राप्त होता है और सीमाएँ \(0\) से \(\ln x\) हो जाती हैं:
+\[\int_{1}^{x} \frac{\ln t}{t}\,dt = \int_{0}^{\ln x} u\,du = \frac{(\ln x)^2}{2}.\]
+\(f(1) = 1\) का उपयोग करने पर:
+\[x^2 f(x) = 1 + \frac{(\ln x)^2}{2} \implies f(x) = \frac{1}{x^2} + \frac{(\ln x)^2}{2x^2}.\]
+अब, अभीष्ट निश्चित समाकल का समाकल्य है:
+\[x f(x) = \frac{1}{x} + \frac{(\ln x)^2}{2x}.\]
+\(1\) से \(e\) तक समाकल का मान निकालने पर:
+\[I = \int_{1}^{e} \left(\frac{1}{x} + \frac{(\ln x)^2}{2x}\right) dx = \left[\ln x + \frac{(\ln x)^3}{6}\right]_{1}^{e}.\]
+ऊपरी और निचली सीमाएँ रखने पर:
+\[I = \left(\ln e + \frac{(\ln e)^3}{6}\right) - \left(\ln 1 + \frac{(\ln 1)^3}{6}\right) = \left(1 + \frac{1}{6}\right) - 0 = \frac{7}{6}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(f(x) = \frac{1}{x^2} + \frac{(\ln x)^2}{2x^2}\) का अवकलन करने पर \(x f'(x) + 2f(x) = \frac{1}{x}\frac{d}{dx}(x^2 f(x)) = \frac{1}{x} \cdot \frac{\ln x}{x} = \frac{\ln x}{x^2}\) प्राप्त होता है तथा \(f(1) = 1 + 0 = 1\) है। साथ ही, \((1, e]\) पर \(x f(x) &gt; \frac{1}{x}\) है, इसलिए \(I &gt; \int_1^e \frac{1}{x}\,dx = 1\), जो \(\frac{7}{6}\) से संगत है। अतः निश्चित समाकल का मान \(\frac{7}{6}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{5}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{4}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{7}{6}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{3}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Unit vectors and scalar triple product geometry</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that
+\[\vec{a} \cdot \vec{b} = \frac{1}{2}, \quad \vec{b} \cdot \vec{c} = \frac{1}{2}, \quad \text{and} \quad \vec{c} \cdot \vec{a} = 0.\]
+Let \(\vec{r}\) be a vector in \(\mathbb{R}^3\) satisfying \(\vec{r} \cdot \vec{a} = 1\), \(\vec{r} \cdot \vec{b} = 1\), and \(\vec{r} \cdot \vec{c} = 1\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए कि \(\mathbb{R}^3\) में \(\vec{a}, \vec{b}, \vec{c}\) तीन मात्रक सदिश इस प्रकार हैं कि
+\[\vec{a} \cdot \vec{b} = \frac{1}{2}, \quad \vec{b} \cdot \vec{c} = \frac{1}{2}, \quad \text{और} \quad \vec{c} \cdot \vec{a} = 0.\]
+मान लीजिए कि \(\mathbb{R}^3\) में \(\vec{r}\) एक ऐसा सदिश है जो \(\vec{r} \cdot \vec{a} = 1\), \(\vec{r} \cdot \vec{b} = 1\) और \(\vec{r} \cdot \vec{c} = 1\) को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\), so \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\). Their pairwise dot products are \(\vec{a} \cdot \vec{b} = \frac{1}{2}\), \(\vec{b} \cdot \vec{c} = \frac{1}{2}\), and \(\vec{c} \cdot \vec{a} = 0\). Vector \(\vec{r} \in \mathbb{R}^3\) satisfies \(\vec{r} \cdot \vec{a} = \vec{r} \cdot \vec{b} = \vec{r} \cdot \vec{c} = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in three-dimensional Euclidean space \(\mathbb{R}^3\) with the standard dot and cross products. The volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is non-negative and given by \(\frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\). The angle \(\theta\) between two nonzero vectors lies in \([0, \pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Gram determinant identity for scalar triple product:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\).&lt;br/&gt;3. Lagrange's identity: \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2|\vec{v}|^2 - (\vec{u}\cdot\vec{v})^2\).&lt;br/&gt;4. Angle between vectors: \(\cos\theta = \frac{\vec{r}\cdot\vec{b}}{|\vec{r}||\vec{b}|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 0 \\ 1/2 &amp; 1 &amp; 1/2 \\ 0 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - 0\right) = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}.\]
+Hence \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}} \neq 0\), which shows that \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent and form a basis of \(\mathbb{R}^3\).&lt;br/&gt;Therefore, the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is:
+\[V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{6\sqrt{2}}.\]
+Next, express \(\vec{r}\) as a linear combination \(\vec{r} = x\vec{a} + y\vec{b} + z\vec{c}\). Taking dot products with \(\vec{a}, \vec{b}, \vec{c}\) gives:
+\[x + \frac{1}{2}y = 1, \quad \frac{1}{2}x + y + \frac{1}{2}z = 1, \quad \frac{1}{2}y + z = 1.\]
+From the first and third equations, \(x = z = 1 - \frac{1}{2}y\). Substituting into the second equation:
+\[\frac{1}{2}\left(1 - \frac{1}{2}y\right) + y + \frac{1}{2}\left(1 - \frac{1}{2}y\right) = 1 \implies 1 + \frac{1}{2}y = 1 \implies y = 0.\]
+Thus \(x = 1\), \(y = 0\), \(z = 1\), so \(\vec{r} = \vec{a} + \vec{c}\).&lt;br/&gt;Now compute \(|\vec{r}|\):
+\[|\vec{r}|^2 = |\vec{a} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{c}) = 1 + 1 + 0 = 2 \implies |\vec{r}| = \sqrt{2}.\]
+Next, evaluate \(|\vec{r} \times (\vec{a} + \vec{b} + \vec{c})|\). Since \(\vec{r} = \vec{a} + \vec{c}\) and \(\vec{r} \times \vec{r} = \vec{0}\):
+\[\vec{r} \times (\vec{a} + \vec{b} + \vec{c}) = \vec{r} \times (\vec{r} + \vec{b}) = \vec{r} \times \vec{b}.\]
+Using Lagrange's identity:
+\[|\vec{r} \times \vec{b}|^2 = |\vec{r}|^2|\vec{b}|^2 - (\vec{r}\cdot\vec{b})^2 = 2(1) - 1^2 = 1 \implies |\vec{r} \times (\vec{a} + \vec{b} + \vec{c})| = 1 \neq \sqrt{3}.\]
+Finally, find the angle \(\theta\) between \(\vec{r}\) and \(\vec{b}\):
+\[\cos\theta = \frac{\vec{r}\cdot\vec{b}}{|\vec{r}||\vec{b}|} = \frac{1}{\sqrt{2}\cdot 1} = \frac{1}{\sqrt{2}} \implies \theta = \frac{\pi}{4} \neq \frac{\pi}{3}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(\vec{r} = \vec{a} + \vec{c}\): \(\vec{r}\cdot\vec{a} = 1 + 0 = 1\), \(\vec{r}\cdot\vec{b} = \frac{1}{2} + \frac{1}{2} = 1\), and \(\vec{r}\cdot\vec{c} = 0 + 1 = 1\). Thus the two correct statements are that \(|\vec{r}| = \sqrt{2}\) and that the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{1}{6\sqrt{2}}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें तीन मात्रक सदिश \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) दिए गए हैं, अतः \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\) है। इनके युग्मित अदिश गुणनफल \(\vec{a} \cdot \vec{b} = \frac{1}{2}\), \(\vec{b} \cdot \vec{c} = \frac{1}{2}\) और \(\vec{c} \cdot \vec{a} = 0\) हैं। सदिश \(\vec{r} \in \mathbb{R}^3\) प्रतिबंध \(\vec{r} \cdot \vec{a} = \vec{r} \cdot \vec{b} = \vec{r} \cdot \vec{c} = 1\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी सदिश मानक अदिश और सदिश गुणनफलों के साथ त्रिविमीय यूक्लिडियन समष्टि \(\mathbb{R}^3\) में स्थित हैं। सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन ऋणेतर होता है और \(\frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\) द्वारा दिया जाता है। दो शून्येतर सदिशों के बीच का कोण \(\theta\) अंतराल \([0, \pi]\) में होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक सर्वसमिका:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन: \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\) ।&lt;br/&gt;3. लाग्रांज की सर्वसमिका: \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2|\vec{v}|^2 - (\vec{u}\cdot\vec{v})^2\) ।&lt;br/&gt;4. सदिशों के बीच का कोण: \(\cos\theta = \frac{\vec{r}\cdot\vec{b}}{|\vec{r}||\vec{b}|}\) ।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, ग्राम सारणिक की सहायता से \([\vec{a}\ \vec{b}\ \vec{c}]^2\) की गणना करते हैं:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 0 \\ 1/2 &amp; 1 &amp; 1/2 \\ 0 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - 0\right) = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}.\]
+अतः \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}} \neq 0\), जिससे सिद्ध होता है कि \(\vec{a}, \vec{b}, \vec{c}\) रैखिकतः स्वतंत्र हैं और \(\mathbb{R}^3\) का एक आधार बनाते हैं।&lt;br/&gt;इसलिए, सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन है:
+\[V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{6\sqrt{2}}.\]
+अब \(\vec{r}\) को रैखिक संचय \(\vec{r} = x\vec{a} + y\vec{b} + z\vec{c}\) के रूप में व्यक्त करते हैं। \(\vec{a}, \vec{b}, \vec{c}\) के साथ अदिश गुणनफल लेने पर:
+\[x + \frac{1}{2}y = 1, \quad \frac{1}{2}x + y + \frac{1}{2}z = 1, \quad \frac{1}{2}y + z = 1.\]
+पहले और तीसरे समीकरण से, \(x = z = 1 - \frac{1}{2}y\) । इसे दूसरे समीकरण में रखने पर:
+\[\frac{1}{2}\left(1 - \frac{1}{2}y\right) + y + \frac{1}{2}\left(1 - \frac{1}{2}y\right) = 1 \implies 1 + \frac{1}{2}y = 1 \implies y = 0.\]
+अतः \(x = 1\), \(y = 0\), \(z = 1\), जिससे \(\vec{r} = \vec{a} + \vec{c}\) प्राप्त होता है।&lt;br/&gt;अब \(|\vec{r}|\) की गणना करते हैं:
+\[|\vec{r}|^2 = |\vec{a} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{c}) = 1 + 1 + 0 = 2 \implies |\vec{r}| = \sqrt{2}.\]
+आगे, \(|\vec{r} \times (\vec{a} + \vec{b} + \vec{c})|\) का मान निकालते हैं। चूँकि \(\vec{r} = \vec{a} + \vec{c}\) और \(\vec{r} \times \vec{r} = \vec{0}\) है:
+\[\vec{r} \times (\vec{a} + \vec{b} + \vec{c}) = \vec{r} \times (\vec{r} + \vec{b}) = \vec{r} \times \vec{b}.\]
+लाग्रांज की सर्वसमिका से:
+\[|\vec{r} \times \vec{b}|^2 = |\vec{r}|^2|\vec{b}|^2 - (\vec{r}\cdot\vec{b})^2 = 2(1) - 1^2 = 1 \implies |\vec{r} \times (\vec{a} + \vec{b} + \vec{c})| = 1 \neq \sqrt{3}.\]
+अंततः, \(\vec{r}\) और \(\vec{b}\) के बीच का कोण \(\theta\) ज्ञात करते हैं:
+\[\cos\theta = \frac{\vec{r}\cdot\vec{b}}{|\vec{r}||\vec{b}|} = \frac{1}{\sqrt{2}\cdot 1} = \frac{1}{\sqrt{2}} \implies \theta = \frac{\pi}{4} \neq \frac{\pi}{3}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\vec{r} = \vec{a} + \vec{c}\) की जाँच करने पर: \(\vec{r}\cdot\vec{a} = 1 + 0 = 1\), \(\vec{r}\cdot\vec{b} = \frac{1}{2} + \frac{1}{2} = 1\), तथा \(\vec{r}\cdot\vec{c} = 0 + 1 = 1\) । अतः दोनों सही कथन हैं कि \(|\vec{r}| = \sqrt{2}\) तथा सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन \(\frac{1}{6\sqrt{2}}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(|\vec{r} \times (\vec{a} + \vec{b} + \vec{c})| = \sqrt{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(|\vec{r}| = \sqrt{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The angle between \(\vec{r}\) and \(\vec{b}\) is \(\frac{\pi}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{1}{6\sqrt{2}}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area of region bounded by absolute value parabola and line</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the area of the region
+\[R = \left\{ (x, y) \in \mathbb{R}^2 : \left|x^2 - 4x + 3\right| \le y \le 3 - x \right\}.\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;क्षेत्र
+\[R = \left\{ (x, y) \in \mathbb{R}^2 : \left|x^2 - 4x + 3\right| \le y \le 3 - x \right\}\]
+का क्षेत्रफल ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) in the \(xy\)-plane is defined by the inequality \(|x^2 - 4x + 3| \le y \le 3 - x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is non-negative and computed in square units in the Cartesian \(xy\)-plane by integrating the vertical height \(y_{\text{upper}} - y_{\text{lower}}\) over the interval of \(x\) where \(y_{\text{lower}} \le y_{\text{upper}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Factorization of quadratic expression: \(x^2 - 4x + 3 = (x - 1)(x - 3)\).&lt;br/&gt;2. Area between two curves \(y = g(x)\) and \(y = f(x)\) on \([a, b]\) with \(g(x) \ge f(x)\):
+\[A = \int_{a}^{b} (g(x) - f(x))\,dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine the domain of \(x\) for which \(|x^2 - 4x + 3| \le 3 - x\). Note that this requires \(3 - x \ge 0\), so \(x \le 3\).&lt;br/&gt;Case 1: \(x \le 1\) or \(x = 3\). Here \(x^2 - 4x + 3 = (x - 1)(x - 3) \ge 0\), so \(|x^2 - 4x + 3| = x^2 - 4x + 3\).
+The inequality becomes:
+\[x^2 - 4x + 3 \le 3 - x \implies x^2 - 3x \le 0 \implies x(x - 3) \le 0 \implies 0 \le x \le 3.\]
+Intersecting with \(x \le 1\) or \(x = 3\) gives \(x \in [0, 1] \cup \{3\}\).&lt;br/&gt;Case 2: \(1 &lt; x &lt; 3\). Here \(x^2 - 4x + 3 &lt; 0\), so \(|x^2 - 4x + 3| = -(x^2 - 4x + 3) = -x^2 + 4x - 3\).
+The inequality becomes:
+\[-x^2 + 4x - 3 \le 3 - x \implies x^2 - 5x + 6 \ge 0 \implies (x - 2)(x - 3) \ge 0.\]
+Since \(1 &lt; x &lt; 3\), this holds for \(1 &lt; x \le 2\).&lt;br/&gt;Combining both cases, the region \(R\) has positive vertical thickness on \(x \in [0, 2]\) (with an isolated point \((3, 0)\) of zero area).&lt;br/&gt;Therefore, the area \(A\) is:
+\[A = \int_{0}^{1} \left[(3 - x) - (x^2 - 4x + 3)\right] dx + \int_{1}^{2} \left[(3 - x) - (-x^2 + 4x - 3)\right] dx.\]
+Simplifying each integrand:
+\[A = \int_{0}^{1} (3x - x^2)\,dx + \int_{1}^{2} (x^2 - 5x + 6)\,dx.\]
+Evaluating the first integral:
+\[\int_{0}^{1} (3x - x^2)\,dx = \left[\frac{3x^2}{2} - \frac{x^3}{3}\right]_{0}^{1} = \frac{3}{2} - \frac{1}{3} = \frac{7}{6}.\]
+Evaluating the second integral:
+\[\int_{1}^{2} (x^2 - 5x + 6)\,dx = \left[\frac{x^3}{3} - \frac{5x^2}{2} + 6x\right]_{1}^{2} = \left(\frac{8}{3} - 10 + 12\right) - \left(\frac{1}{3} - \frac{5}{2} + 6\right) = \frac{14}{3} - \frac{23}{6} = \frac{5}{6}.\]
+Adding the two parts:
+\[A = \frac{7}{6} + \frac{5}{6} = \frac{12}{6} = 2.\]
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), \(|3| = 3 = 3 - 0\). At \(x = 1\), \(|0| = 0 &lt; 2\). At \(x = 2\), \(|-1| = 1 = 3 - 2\). Both integrands are non-negative on their respective intervals, and the total area is positive and finite. Thus, the area of the region \(R\) is \(2\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;\(xy\)-तल में क्षेत्र \(R\) असमिका \(|x^2 - 4x + 3| \le y \le 3 - x\) द्वारा परिभाषित है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;क्षेत्रफल ऋणेतर होता है और कार्तीय \(xy\)-तल में \(x\) के उस अंतराल पर ऊर्ध्वाधर ऊँचाई \(y_{\text{upper}} - y_{\text{lower}}\) का समाकलन करके ज्ञात किया जाता है जहाँ \(y_{\text{lower}} \le y_{\text{upper}}\) हो।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. द्विघात व्यंजक का गुणनखंडन: \(x^2 - 4x + 3 = (x - 1)(x - 3)\) ।&lt;br/&gt;2. \([a, b]\) पर \(g(x) \ge f(x)\) के लिए दो वक्रों \(y = g(x)\) और \(y = f(x)\) के बीच का क्षेत्रफल:
+\[A = \int_{a}^{b} (g(x) - f(x))\,dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, \(x\) का वह प्रांत ज्ञात करते हैं जिसके लिए \(|x^2 - 4x + 3| \le 3 - x\) हो। इसके लिए \(3 - x \ge 0\) अर्थात \(x \le 3\) आवश्यक है।&lt;br/&gt;स्थिति 1: \(x \le 1\) या \(x = 3\)। यहाँ \(x^2 - 4x + 3 = (x - 1)(x - 3) \ge 0\), अतः \(|x^2 - 4x + 3| = x^2 - 4x + 3\) ।
+असमिका बनती है:
+\[x^2 - 4x + 3 \le 3 - x \implies x^2 - 3x \le 0 \implies x(x - 3) \le 0 \implies 0 \le x \le 3.\]
+\(x \le 1\) या \(x = 3\) के साथ प्रतिच्छेदन करने पर \(x \in [0, 1] \cup \{3\}\) प्राप्त होता है।&lt;br/&gt;स्थिति 2: \(1 &lt; x &lt; 3\)। यहाँ \(x^2 - 4x + 3 &lt; 0\), अतः \(|x^2 - 4x + 3| = -(x^2 - 4x + 3) = -x^2 + 4x - 3\) ।
+असमिका बनती है:
+\[-x^2 + 4x - 3 \le 3 - x \implies x^2 - 5x + 6 \ge 0 \implies (x - 2)(x - 3) \ge 0.\]
+चूँकि \(1 &lt; x &lt; 3\) है, यह \(1 &lt; x \le 2\) के लिए सत्य है।&lt;br/&gt;दोनों स्थितियों को मिलाने पर, क्षेत्र \(R\) की धनात्मक ऊर्ध्वाधर चौड़ाई \(x \in [0, 2]\) पर है (तथा \((3, 0)\) शून्य क्षेत्रफल वाला एक विलग बिंदु है)।&lt;br/&gt;अतः क्षेत्रफल \(A\) है:
+\[A = \int_{0}^{1} \left[(3 - x) - (x^2 - 4x + 3)\right] dx + \int_{1}^{2} \left[(3 - x) - (-x^2 + 4x - 3)\right] dx.\]
+प्रत्येक समाकल्य को सरल करने पर:
+\[A = \int_{0}^{1} (3x - x^2)\,dx + \int_{1}^{2} (x^2 - 5x + 6)\,dx.\]
+प्रथम समाकल का मान निकालने पर:
+\[\int_{0}^{1} (3x - x^2)\,dx = \left[\frac{3x^2}{2} - \frac{x^3}{3}\right]_{0}^{1} = \frac{3}{2} - \frac{1}{3} = \frac{7}{6}.\]
+द्वितीय समाकल का मान निकालने पर:
+\[\int_{1}^{2} (x^2 - 5x + 6)\,dx = \left[\frac{x^3}{3} - \frac{5x^2}{2} + 6x\right]_{1}^{2} = \left(\frac{8}{3} - 10 + 12\right) - \left(\frac{1}{3} - \frac{5}{2} + 6\right) = \frac{14}{3} - \frac{23}{6} = \frac{5}{6}.\]
+दोनों भागों को जोड़ने पर:
+\[A = \frac{7}{6} + \frac{5}{6} = \frac{12}{6} = 2.\]
+&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x = 0\) पर, \(|3| = 3 = 3 - 0\) । \(x = 1\) पर, \(|0| = 0 &lt; 2\) । \(x = 2\) पर, \(|-1| = 1 = 3 - 2\) । दोनों समाकल्य अपने-अपने अंतरालों पर ऋणेतर हैं और कुल क्षेत्रफल धनात्मक व परिमित है। अतः क्षेत्र \(R\) का क्षेत्रफल \(2\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

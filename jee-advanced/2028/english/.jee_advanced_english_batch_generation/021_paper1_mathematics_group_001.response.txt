@@ -1,0 +1,462 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] Injectivity and surjectivity of composite functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be two functions such that the composite function \(g \circ f: \mathbb{R} \to \mathbb{R}\) is both one-to-one (injective) and onto (surjective). Which of the following statements MUST be true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For two functions \(f: A \to B\) and \(g: B \to C\), the composite function \(g \circ f: A \to C\) is defined by \((g \circ f)(x) = g(f(x))\). Injectivity of \(g \circ f\) requires that distinct inputs in \(A\) map to distinct outputs in \(C\), whereas surjectivity of \(g \circ f\) requires that every element of \(C\) has at least one pre-image in \(A\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Injectivity&lt;/strong&gt;&lt;br/&gt;Suppose \(f(x_1) = f(x_2)\) for some \(x_1, x_2 \in \mathbb{R}\). Applying \(g\) to both sides gives \(g(f(x_1)) = g(f(x_2))\), which means \((g \circ f)(x_1) = (g \circ f)(x_2)\). Since \(g \circ f\) is one-to-one, it follows that \(x_1 = x_2\). Thus, \(f\) must be one-to-one. However, \(g\) need not be one-to-one on its entire domain \(\mathbb{R}\), because \(g\) only needs to be injective on the range \(f(\mathbb{R})\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Surjectivity&lt;/strong&gt;&lt;br/&gt;Let \(z \in \mathbb{R}\) be an arbitrary element in the codomain of \(g \circ f\). Since \(g \circ f\) is onto, there exists \(x \in \mathbb{R}\) such that \(g(f(x)) = z\). Setting \(y = f(x) \in \mathbb{R}\), we obtain \(g(y) = z\). Hence, every \(z \in \mathbb{R}\) has a pre-image under \(g\), so \(g\) must be onto. On the other hand, \(f\) need not be onto; for instance, \(f(x) = e^x\) is injective (not onto \(\mathbb{R}\)), and \(g(y) = \ln y\) for \(y &amp;gt; 0\) with \(g(y) = 0\) for \(y \le 0\) is onto \(\mathbb{R}\) (not injective), yet \((g \circ f)(x) = x\) is bijective.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(f\) must be one-to-one and \(g\) must be onto, while neither \(f\) nor \(g\) is required to be bijective.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f\) is one-to-one and \(g\) is onto.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is onto and \(g\) is one-to-one.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both \(f\) and \(g\) must be bijective.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is one-to-one and \(g\) is one-to-one on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] Maximum and minimum distance between two circles</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1\) and \(z_2\) be two complex numbers satisfying \(|z_1 - 3 - 4i| = 2\) and \(|z_2 + 1 + 2i| = 3\). If \(M\) and \(m\) denote the maximum and minimum possible values of \(|z_1 - z_2|\) respectively, then the value of \(M^2 - m^2\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two loci in the Argand plane: \(|z_1 - (3 + 4i)| = 2\) and \(|z_2 - (-1 - 2i)| = 3\). We need to find \(M^2 - m^2\), where \(M = \max |z_1 - z_2|\) and \(m = \min |z_1 - z_2|\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The equation \(|z - z_0| = r\) represents a circle centered at \(z_0\) with radius \(r &amp;gt; 0\). Let \(C_1 = 3 + 4i\) with radius \(r_1 = 2\), and \(C_2 = -1 - 2i\) with radius \(r_2 = 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The distance between the centers \(C_1\) and \(C_2\) is \(d = |C_1 - C_2|\). If \(d &amp;gt; r_1 + r_2\), the two circles lie completely outside each other, so by the triangle inequality, \(M = d + r_1 + r_2\) and \(m = d - (r_1 + r_2)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the distance between the centers:&lt;br/&gt;\[d = |(3 + 4i) - (-1 - 2i)| = |4 + 6i| = \sqrt{4^2 + 6^2} = \sqrt{16 + 36} = \sqrt{52} = 2\sqrt{13}.\]&lt;br/&gt;Since \(r_1 + r_2 = 2 + 3 = 5\) and \(2\sqrt{13} &amp;gt; 5\) (as \(52 &amp;gt; 25\)), the circles are externally disjoint. Therefore:&lt;br/&gt;\[M = 2\sqrt{13} + 5, \qquad m = 2\sqrt{13} - 5.\]&lt;br/&gt;Now evaluate \(M^2 - m^2\) using the difference of squares:&lt;br/&gt;\[M^2 - m^2 = (M - m)(M + m) = (10)(4\sqrt{13}) = 40\sqrt{13}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(M &amp;gt; m &amp;gt; 0\), \(M^2 - m^2 &amp;gt; 0\), and substituting \(M = 2\sqrt{13} + 5\) and \(m = 2\sqrt{13} - 5\) directly gives \((52 + 25 + 20\sqrt{13}) - (52 + 25 - 20\sqrt{13}) = 40\sqrt{13}\). Thus, the required value is \(40\sqrt{13}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(20\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(24\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(40\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(48\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-analytical-geometry] Distance of origin from intersecting three-dimensional line</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A straight line \(L\) in space passes through the point \(P(1, 1, 1)\) and intersects both of the skew lines&lt;/p&gt;&lt;p&gt;\[L_1: \frac{x - 2}{1} = \frac{y - 3}{1} = \frac{z}{2} \qquad \text{and} \qquad L_2: \frac{x}{2} = \frac{y + 1}{-1} = \frac{z - 2}{1}.\]&lt;/p&gt;&lt;p&gt;What is the perpendicular distance of the origin \((0, 0, 0)\) from the line \(L\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The line \(L\) passes through \(P(1, 1, 1)\) and intersects \(L_1\) passing through \(A_1(2, 3, 0)\) with direction vector \(\vec{d}_1 = (1, 1, 2)\), and \(L_2\) passing through \(A_2(0, -1, 2)\) with direction vector \(\vec{d}_2 = (2, -1, 1)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using vector notation relative to the origin \(O(0, 0, 0)\), the line \(L\) lies simultaneously in the plane \(\Pi_1\) containing \(P\) and \(L_1\), and the plane \(\Pi_2\) containing \(P\) and \(L_2\). Therefore, the direction vector \(\vec{d}\) of \(L\) is perpendicular to the normal vectors \(\vec{n}_1\) of \(\Pi_1\) and \(\vec{n}_2\) of \(\Pi_2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The normal vectors are \(\vec{n}_1 = \overrightarrow{PA_1} \times \vec{d}_1\) and \(\vec{n}_2 = \overrightarrow{PA_2} \times \vec{d}_2\). The direction of the line of intersection \(L\) is \(\vec{d} = \vec{n}_1 \times \vec{n}_2\). The perpendicular distance from the origin \(O\) to \(L\) is given by \(\frac{|\overrightarrow{OP} \times \vec{d}|}{|\vec{d}|}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\overrightarrow{PA_1} = (2 - 1, 3 - 1, 0 - 1) = (1, 2, -1)\) and \(\overrightarrow{PA_2} = (0 - 1, -1 - 1, 2 - 1) = (-1, -2, 1)\).&lt;br/&gt;Compute the normal \(\vec{n}_1\):&lt;br/&gt;\[\vec{n}_1 = (1, 2, -1) \times (1, 1, 2) = (4 - (-1), -(2 - (-1)), 1 - 2) = (5, -3, -1).\]&lt;br/&gt;Compute the normal \(\vec{n}_2\):&lt;br/&gt;\[\vec{n}_2 = (-1, -2, 1) \times (2, -1, 1) = (-2 - (-1), -(-1 - 2), 1 - (-4)) = (-1, 3, 5).\]&lt;br/&gt;Now find the direction vector \(\vec{d}\) of \(L\):&lt;br/&gt;\[\vec{d} = \vec{n}_1 \times \vec{n}_2 = (5, -3, -1) \times (-1, 3, 5) = (-15 - (-3), -(25 - 1), 15 - 3) = (-12, -24, 12).\]&lt;br/&gt;Scaling by \(-12\), a simpler direction vector for \(L\) is \(\vec{u} = (1, 2, -1)\).&lt;br/&gt;Next, compute \(\overrightarrow{OP} \times \vec{u}\):&lt;br/&gt;\[\overrightarrow{OP} \times \vec{u} = (1, 1, 1) \times (1, 2, -1) = (-1 - 2, -(-1 - 1), 2 - 1) = (-3, 2, 1).\]&lt;br/&gt;Thus, the perpendicular distance from the origin to \(L\) is:&lt;br/&gt;\[\text{Distance} = \frac{\sqrt{(-3)^2 + 2^2 + 1^2}}{\sqrt{1^2 + 2^2 + (-1)^2}} = \frac{\sqrt{9 + 4 + 1}}{\sqrt{1 + 4 + 1}} = \frac{\sqrt{14}}{\sqrt{6}} = \sqrt{\frac{7}{3}} = \frac{\sqrt{21}}{3}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(P + \vec{u} = (2, 3, 0) = A_1 \in L_1\) and \(P - \vec{u} = (0, -1, 2) = A_2 \in L_2\), confirming that \(L\) indeed intersects both \(L_1\) and \(L_2\). The perpendicular distance of the origin from \(L\) is \(\frac{\sqrt{21}}{3}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{\sqrt{14}}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{\sqrt{21}}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{\sqrt{21}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{\sqrt{7}}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] Functional equation with invertibility and equivalence classes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a continuous function satisfying \(f(x + y) = f(x) + f(y) + 2xy - 1\) for all \(x, y \in \mathbb{R}\), with \(f(1) = 3\). Define \(h(x) = f(|x|)\) for all \(x \in \mathbb{R}\), and let \(R = \{(a, b) \in \mathbb{R} \times \mathbb{R} : f(a) = f(b)\}\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a continuous function \(f: \mathbb{R} \to \mathbb{R}\) satisfying \(f(x + y) = f(x) + f(y) + 2xy - 1\) for all \(x, y \in \mathbb{R}\), and \(f(1) = 3\). Also \(h(x) = f(|x|)\) and \(R = \{(a, b) \in \mathbb{R} \times \mathbb{R} : f(a) = f(b)\}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;To reduce the functional equation to Cauchy's additive equation, we introduce an auxiliary function \(g(x) = f(x) - x^2 - 1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If a continuous function \(g: \mathbb{R} \to \mathbb{R}\) satisfies \(g(x + y) = g(x) + g(y)\) for all \(x, y \in \mathbb{R}\), then \(g(x) = cx\) for all \(x \in \mathbb{R}\), where \(c = g(1)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(f(x) = g(x) + x^2 + 1\) into the functional equation:&lt;br/&gt;\[g(x + y) + (x + y)^2 + 1 = g(x) + x^2 + 1 + g(y) + y^2 + 1 + 2xy - 1.\]&lt;br/&gt;Simplifying both sides yields \(g(x + y) = g(x) + g(y)\). Since \(f\) is continuous, \(g\) is continuous, so \(g(x) = g(1)x\). Given \(f(1) = 3\), we have \(g(1) = 3 - 1 - 1 = 1\). Thus \(g(x) = x\), which gives:&lt;br/&gt;\[f(x) = x^2 + x + 1.\]&lt;br/&gt;Now examine each property:&lt;br/&gt;1. Solution set of \(f(x) \le 3\): \(x^2 + x + 1 \le 3 \iff x^2 + x - 2 \le 0 \iff (x + 2)(x - 1) \le 0\), which gives the closed interval \([-2, 1]\).&lt;br/&gt;2. Invertibility on \([0, \infty)\): For \(x \ge 0\), \(f(x) = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4}\) is strictly increasing and maps \([0, \infty)\) onto \([1, \infty)\). Solving \(y = x^2 + x + 1\) for \(x \ge 0\) gives \(x = \frac{-1 + \sqrt{4y - 3}}{2}\). Thus, the restriction of \(f\) to \([0, \infty) \to [1, \infty)\) is invertible with inverse \(y \mapsto \frac{-1 + \sqrt{4y - 3}}{2}\).&lt;br/&gt;3. Equivalence class of \(1\) under \(R\): Since \(f(a) = f(b)\) is reflexive, symmetric, and transitive, \(R\) is an equivalence relation. The elements \(x \in \mathbb{R}\) with \(f(x) = f(1) = 3\) satisfy \(x^2 + x - 2 = 0\), so \(x \in \{-2, 1\}\).&lt;br/&gt;4. Range of \(h(x) = f(|x|) = x^2 + |x| + 1\): Since \(x^2 \ge 0\) and \(|x| \ge 0\) with equality at \(x = 0\), the minimum value of \(h(x)\) is \(1\), so its range is \([1, \infty)\), not \([\frac{3}{4}, \infty)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(f(x) = x^2 + x + 1\) in the original equation: \((x+y)^2 + (x+y) + 1 = (x^2+x+1) + (y^2+y+1) + 2xy - 1\), which holds identically. Therefore, the correct statements are that \(\{x \in \mathbb{R} : f(x) \le 3\} = [-2, 1]\), and the restriction of \(f\) from \([0, \infty)\) to \([1, \infty)\) is invertible with inverse \(\frac{-1 + \sqrt{4y - 3}}{2}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The set \(\{x \in \mathbb{R} : f(x) \le 3\}\) is the closed interval \([-2, 1]\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The function \(u: [0, \infty) \to [1, \infty)\) defined by \(u(x) = f(x)\) is invertible, with \(u^{-1}(y) = \dfrac{-1 + \sqrt{4y - 3}}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The equivalence class of \(1\) under the equivalence relation \(R\) is \(\{-1, 1\}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The function \(h(x)\) is an even function whose range is \(\left[\dfrac{3}{4}, \infty\right)\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch002-algebra] Quadratic roots forming an increasing geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\alpha, \beta\) be the roots of the quadratic equation \(x^2 - 6x + p = 0\) and \(\gamma, \delta\) be the roots of the quadratic equation \(x^2 - 54x + q = 0\). If \(\alpha, \beta, \gamma, \delta\) form an increasing geometric progression, which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\alpha, \beta\) are roots of \(x^2 - 6x + p = 0\); \(\gamma, \delta\) are roots of \(x^2 - 54x + q = 0\); and \(\alpha, \beta, \gamma, \delta\) form an increasing geometric progression.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the common ratio of the geometric progression be \(r\), so \(\beta = \alpha r\), \(\gamma = \alpha r^2\), and \(\delta = \alpha r^3\). For the sequence to be strictly increasing, consecutive terms must satisfy \(\alpha &amp;lt; \beta &amp;lt; \gamma &amp;lt; \delta\), which rules out \(r &amp;lt; 0\) (alternating signs) and \(r = 1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas, for \(x^2 - bx + c = 0\), the sum of roots is \(b\) and the product of roots is \(c\). Hence \(\alpha + \beta = 6\), \(\alpha\beta = p\), \(\gamma + \delta = 54\), and \(\gamma\delta = q\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the geometric progression representation:&lt;br/&gt;\[\alpha(1 + r) = 6, \qquad \alpha r^2(1 + r) = 54.\]&lt;br/&gt;Dividing the second equation by the first gives:&lt;br/&gt;\[r^2 = \frac{54}{6} = 9 \implies r = 3 \text{ or } r = -3.\]&lt;br/&gt;If \(r = -3\), then \(\alpha(1 - 3) = 6 \implies \alpha = -3\), giving the sequence \(-3, 9, -27, 81\), which is not increasing. Hence \(r = 3\).&lt;br/&gt;Substituting \(r = 3\) into \(\alpha(1 + r) = 6\) gives \(4\alpha = 6 \implies \alpha = \frac{3}{2}\).&lt;br/&gt;Thus, the four terms are \(\alpha = \frac{3}{2}\), \(\beta = \frac{9}{2}\), \(\gamma = \frac{27}{2}\), and \(\delta = \frac{81}{2}\).&lt;br/&gt;Now compute \(p\) and \(q\):&lt;br/&gt;\[p = \alpha\beta = \frac{3}{2} \cdot \frac{9}{2} = \frac{27}{4}, \qquad q = \gamma\delta = \frac{27}{2} \cdot \frac{81}{2} = \frac{2187}{4}.\]&lt;br/&gt;Checking the derived relations:&lt;br/&gt;- \(4p = 27\).&lt;br/&gt;- \(\dfrac{q}{p} = \dfrac{2187/4}{27/4} = 81\).&lt;br/&gt;- \(p + q = \dfrac{27 + 2187}{4} = \dfrac{2214}{4} = \dfrac{1107}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All four terms \(\frac{3}{2}, \frac{9}{2}, \frac{27}{2}, \frac{81}{2}\) are strictly increasing with common ratio \(3\), \(\alpha + \beta = 6\), and \(\gamma + \delta = 54\). Therefore, the correct conclusions are that the common ratio is \(3\), \(4p = 27\), and \(\frac{q}{p} = 81\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The common ratio of the geometric progression is \(3\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(p + q = 553\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(4p = 27\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{q}{p} = 81\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-probability-and-statistics] Conditional probability and independence in urn model</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An urn contains \(3\) red balls and \(2\) blue balls. A ball is drawn at random from the urn. If it is red, it is returned to the urn along with \(2\) additional red balls; if it is blue, it is returned to the urn along with \(2\) additional blue balls. Next, a second ball is drawn at random from the urn, and without replacing it, a third ball is drawn at random from the urn. Let \(R_i\) denote the event that the \(i\)-th drawn ball is red (\(i = 1, 2, 3\)). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Initially, the urn has \(3\) red and \(2\) blue balls (total \(5\)). Draw 1 is replaced with \(2\) extra balls of the same color, resulting in \(7\) balls. Draws 2 and 3 are made sequentially without replacement from these \(7\) balls.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All balls in the urn at any stage are equally likely to be drawn. Let \(B_1 = R_1^c\) denote the event that the first drawn ball is blue.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Law of Total Probability, \(P(E) = P(R_1)P(E \mid R_1) + P(B_1)P(E \mid B_1)\). By Bayes' Theorem, \(P(R_1 \mid E) = \frac{P(R_1)P(E \mid R_1)}{P(E)}\). Two events \(E\) and \(F\) are independent if and only if \(P(E \cap F) = P(E)P(F)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Initial probabilities: \(P(R_1) = \frac{3}{5}\) and \(P(B_1) = \frac{2}{5}\).&lt;br/&gt;- Given \(R_1\), the urn has \(5\) red and \(2\) blue balls.&lt;br/&gt;- Given \(B_1\), the urn has \(3\) red and \(4\) blue balls.&lt;br/&gt;2. Compute \(P(R_2)\) and \(P(R_3)\):&lt;br/&gt;\[P(R_2) = \frac{3}{5} \cdot \frac{5}{7} + \frac{2}{5} \cdot \frac{3}{7} = \frac{15 + 6}{35} = \frac{21}{35} = \frac{3}{5}.\]&lt;br/&gt;By symmetry of drawing without replacement from a fixed composition, \(P(R_3 \mid R_1) = \frac{5}{7}\) and \(P(R_3 \mid B_1) = \frac{3}{7}\), so \(P(R_3) = \frac{3}{5}\) as well.&lt;br/&gt;3. Compute \(P(R_2 \cap R_3)\):&lt;br/&gt;\[P(R_2 \cap R_3) = \frac{3}{5} \left(\frac{5}{7} \cdot \frac{4}{6}\right) + \frac{2}{5} \left(\frac{3}{7} \cdot \frac{2}{6}\right) = \frac{60 + 12}{210} = \frac{72}{210} = \frac{12}{35}.\]&lt;br/&gt;4. Test independence of \(R_2\) and \(R_3\):&lt;br/&gt;\[P(R_2)P(R_3) = \frac{3}{5} \cdot \frac{3}{5} = \frac{9}{25} = \frac{63}{175} \neq \frac{60}{175} = \frac{12}{35} = P(R_2 \cap R_3).\]&lt;br/&gt;Hence \(R_2\) and \(R_3\) are not independent.&lt;br/&gt;5. Compute \(P(R_1 \mid R_2 \cap R_3)\):&lt;br/&gt;\[P(R_1 \mid R_2 \cap R_3) = \frac{P(R_1 \cap R_2 \cap R_3)}{P(R_2 \cap R_3)} = \frac{60/210}{72/210} = \frac{60}{72} = \frac{5}{6}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Also note \(P(R_1 \mid R_2) = \frac{(3/5)(5/7)}{3/5} = \frac{5}{7}\), not \(\frac{3}{5}\). Therefore, the correct statements are \(P(R_2 \cap R_3) = \frac{12}{35}\) and \(P(R_1 \mid R_2 \cap R_3) = \frac{5}{6}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The events \(R_2\) and \(R_3\) are independent.&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(P(R_2 \cap R_3) = \dfrac{12}{35}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(P(R_1 \mid R_2) = \dfrac{3}{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(P(R_1 \mid R_2 \cap R_3) = \dfrac{5}{6}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] Continuity and differentiability of absolute value product</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f: \mathbb{R} \to \mathbb{R}\) defined by&lt;/p&gt;&lt;p&gt;\[f(x) = (x^2 - 4)|x^2 - 3x + 2| + \cos(|x|).\]&lt;/p&gt;&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = (x^2 - 4)|x^2 - 3x + 2| + \cos(|x|)\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Notice that \(\cos(|x|) = \cos x\) for all \(x \in \mathbb{R}\), because cosine is an even function. Thus \(\cos(|x|)\) is infinitely differentiable on \(\mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A product of polynomials and absolute value functions is everywhere continuous. Non-differentiability can only occur at points where the argument inside the absolute value vanishes, i.e., \(x^2 - 3x + 2 = (x - 1)(x - 2) = 0\), which gives \(x = 1\) and \(x = 2\). If \(g(x) = \phi(x)|x - a|\) where \(\phi\) is differentiable at \(a\), then \(g\) is differentiable at \(a\) if and only if \(\phi(a) = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Continuity: Since \(x^2 - 4\), \(|x^2 - 3x + 2|\), and \(\cos x\) are all continuous on \(\mathbb{R}\), \(f(x)\) is continuous everywhere on \(\mathbb{R}\).&lt;br/&gt;2. Differentiability at \(x = 1\): Near \(x = 1\), write \(f(x) = (x^2 - 4)|x - 2| \cdot |x - 1| + \cos x\). Here \(\phi(x) = (x^2 - 4)|x - 2|\) is differentiable at \(x = 1\) with \(\phi(1) = (-3)(1) = -3 \neq 0\). Since \(|x - 1|\) has a sharp corner at \(x = 1\) and \(\phi(1) \neq 0\), \(f\) is not differentiable at \(x = 1\).&lt;br/&gt;3. Differentiability at \(x = 2\): Near \(x = 2\), \(x - 1 &amp;gt; 0\), so:&lt;br/&gt;\[f(x) = (x + 2)(x - 1)(x - 2)|x - 2| + \cos x.\]&lt;br/&gt;Since \((x - 2)|x - 2|\) is differentiable at \(x = 2\) with derivative \(0\), the product \((x + 2)(x - 1)(x - 2)|x - 2|\) is differentiable at \(x = 2\) with derivative \(0\). Therefore, \(f\) is differentiable at \(x = 2\) and \(f'(2) = -\sin 2\).&lt;br/&gt;4. Derivative at \(x = 0\): In a neighborhood of \(x = 0\), \(x^2 - 3x + 2 &amp;gt; 0\), so \(f(x) = (x^2 - 4)(x^2 - 3x + 2) + \cos x\). Differentiating gives:&lt;br/&gt;\[f'(x) = 2x(x^2 - 3x + 2) + (x^2 - 4)(2x - 3) - \sin x.\]&lt;br/&gt;Evaluating at \(x = 0\): \(f'(0) = 0 + (-4)(-3) - 0 = 12\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;There is only \(1\) point of non-differentiability in \(\mathbb{R}\) (namely \(x = 1\)). Thus, the correct statements are that \(f\) is continuous everywhere on \(\mathbb{R}\) and differentiable at \(x = 2\), \(f'(0) = 12\), and \(f'(2) = -\sin 2\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is continuous everywhere on \(\mathbb{R}\) and differentiable at \(x = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The number of points in \(\mathbb{R}\) where \(f\) is not differentiable is \(2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f'(0) = 12\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f'(2) = -\sin 2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] Counting six-digit sequences with adjacent constraint</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the number of \(6\)-digit positive integers formed using only the digits \(1, 2, 3, 4, 5\) (with repetition allowed) such that no two adjacent digits are equal and the first digit is equal to the last digit.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We form \(6\)-digit numbers \(d_1 d_2 d_3 d_4 d_5 d_6\) where each \(d_i \in \{1, 2, 3, 4, 5\}\), \(d_i \neq d_{i+1}\) for \(i = 1, 2, 3, 4, 5\), and \(d_1 = d_6\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(d_1 = d_6\), the condition \(d_5 \neq d_6\) is equivalent to \(d_5 \neq d_1\). Thus, counting valid \(6\)-digit numbers is equivalent to counting \(5\)-tuples \((d_1, d_2, d_3, d_4, d_5)\) from \(\{1, 2, 3, 4, 5\}\) arranged around a cycle of length \(5\) such that no two adjacent entries are equal.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Let \(a_n\) be the number of valid cyclic sequences \((d_1, d_2, \dots, d_n)\) with \(d_i \neq d_{i+1}\) (indices modulo \(n\)) using \(k = 5\) distinct digits. A recurrence relation is obtained by classifying linear sequences of length \(n\) according to whether \(d_n = d_1\) or \(d_n \neq d_1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The total number of linear sequences \((d_1, d_2, \dots, d_5)\) with no two adjacent digits equal is \(5 \times 4^4 = 1280\).&lt;br/&gt;In any such linear sequence, either \(d_5 \neq d_1\) (counted by \(a_5\)) or \(d_5 = d_1\) (in which case \((d_1, d_2, d_3, d_4)\) is a valid cyclic sequence of length \(4\), counted by \(a_4\)). Thus:&lt;br/&gt;\[a_5 + a_4 = 5 \times 4^4 = 1280.\]&lt;br/&gt;Similarly, for lengths \(4\) and \(3\):&lt;br/&gt;\[a_4 + a_3 = 5 \times 4^3 = 320, \qquad a_3 + a_2 = 5 \times 4^2 = 80.\]&lt;br/&gt;For length \(2\), \(d_1 \neq d_2\) gives \(a_2 = 5 \times 4 = 20\).&lt;br/&gt;Back-substituting:&lt;br/&gt;\[a_3 = 80 - 20 = 60,\]&lt;br/&gt;\[a_4 = 320 - 60 = 260,\]&lt;br/&gt;\[a_5 = 1280 - 260 = 1020.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using the closed-form formula \((k - 1)^n + (-1)^n (k - 1)\) for \(k = 5, n = 5\): \(4^5 - 4 = 1024 - 4 = 1020\). The required number of \(6\)-digit positive integers is \(1020\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1020</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] Trace calculation from matrix polynomial identity</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix satisfying \(A^2 - 5A + 6I = O\), where \(I\) is the \(3 \times 3\) identity matrix and \(O\) is the \(3 \times 3\) zero matrix. If \(\operatorname{tr}(A) = 7\), find the value of \(\operatorname{tr}(A^2) + 6\operatorname{tr}(A^{-1})\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A^2 - 5A + 6I = O\), and \(\operatorname{tr}(A) = 7\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The trace \(\operatorname{tr}(M)\) of a \(3 \times 3\) matrix \(M\) is the sum of its main diagonal entries, so \(\operatorname{tr}(I) = 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Trace is a linear operator: \(\operatorname{tr}(c_1 M_1 + c_2 M_2) = c_1 \operatorname{tr}(M_1) + c_2 \operatorname{tr}(M_2)\) for scalars \(c_1, c_2\). Also, from \(A^2 - 5A + 6I = O\), we can express both \(A^2\) and \(A^{-1}\) linearly in terms of \(A\) and \(I\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, rewrite the matrix equation to isolate \(A^2\):&lt;br/&gt;\[A^2 = 5A - 6I.\]&lt;br/&gt;Taking the trace on both sides:&lt;br/&gt;\[\operatorname{tr}(A^2) = 5\operatorname{tr}(A) - 6\operatorname{tr}(I) = 5(7) - 6(3) = 35 - 18 = 17.\]&lt;br/&gt;Next, rewrite \(A^2 - 5A + 6I = O\) as \(A(5I - A) = 6I\), which shows that \(A\) is invertible and&lt;br/&gt;\[6A^{-1} = 5I - A.\]&lt;br/&gt;Taking the trace on both sides:&lt;br/&gt;\[6\operatorname{tr}(A^{-1}) = 5\operatorname{tr}(I) - \operatorname{tr}(A) = 5(3) - 7 = 15 - 7 = 8.\]&lt;br/&gt;Adding the two results:&lt;br/&gt;\[\operatorname{tr}(A^2) + 6\operatorname{tr}(A^{-1}) = 17 + 8 = 25.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a consistency check, the diagonal matrix \(A = \operatorname{diag}(2, 2, 3)\) satisfies \(A^2 - 5A + 6I = O\) and \(\operatorname{tr}(A) = 7\). For this matrix, \(\operatorname{tr}(A^2) = 4 + 4 + 9 = 17\) and \(6\operatorname{tr}(A^{-1}) = 6(\frac{1}{2} + \frac{1}{2} + \frac{1}{3}) = 8\), giving \(17 + 8 = 25\). The final answer is \(25\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] Product of normal segments to an ellipse</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a point in the first quadrant on the ellipse \(\dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\) such that the tangent to the ellipse at \(P\) is parallel to the line \(3x + 4y = 12\). If the normal to the ellipse at \(P\) intersects the \(x\)-axis at \(G\) and the \(y\)-axis at \(g\), find the value of \(PG \cdot Pg\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse is \(\frac{x^2}{16} + \frac{y^2}{9} = 1\) with semi-major axis \(a = 4\) and semi-minor axis \(b = 3\). The point \(P\) lies in the first quadrant, and the tangent at \(P\) is parallel to \(3x + 4y = 12\). The normal at \(P\) meets the \(x\)-axis at \(G\) and the \(y\)-axis at \(g\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Parametrize \(P\) as \((4\cos\theta, 3\sin\theta)\) where \(\theta \in (0, \frac{\pi}{2})\) since \(P\) is in the first quadrant.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The equation of the tangent at \((a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\), which has slope \(-\frac{b}{a}\cot\theta\). The equation of the normal at \((x_1, y_1)\) is \(\frac{a^2 x}{x_1} - \frac{b^2 y}{y_1} = a^2 - b^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The slope of \(3x + 4y = 12\) is \(-\frac{3}{4}\). Equating this to the tangent slope:&lt;br/&gt;\[-\frac{3}{4}\cot\theta = -\frac{3}{4} \implies \cot\theta = 1 \implies \theta = \frac{\pi}{4}.\]&lt;br/&gt;Thus, the coordinates of \(P\) are:&lt;br/&gt;\[x_1 = 4\cos\frac{\pi}{4} = 2\sqrt{2}, \qquad y_1 = 3\sin\frac{\pi}{4} = \frac{3}{\sqrt{2}}.\]&lt;br/&gt;The equation of the normal at \(P\) is:&lt;br/&gt;\[\frac{16x}{2\sqrt{2}} - \frac{9y}{3/\sqrt{2}} = 16 - 9 \implies 4\sqrt{2}x - 3\sqrt{2}y = 7.\]&lt;br/&gt;Finding the intercepts \(G\) and \(g\):&lt;br/&gt;- Setting \(y = 0\) gives \(G = \left(\frac{7}{4\sqrt{2}}, 0\right)\).&lt;br/&gt;- Setting \(x = 0\) gives \(g = \left(0, -\frac{7}{3\sqrt{2}}\right)\).&lt;br/&gt;Now compute the lengths \(PG\) and \(Pg\):&lt;br/&gt;\[PG = \sqrt{\left(2\sqrt{2} - \frac{7}{4\sqrt{2}}\right)^2 + \left(\frac{3}{\sqrt{2}} - 0\right)^2} = \sqrt{\left(\frac{9}{4\sqrt{2}}\right)^2 + \frac{9}{2}} = \frac{3}{\sqrt{2}} \sqrt{\frac{9}{16} + 1} = \frac{3}{\sqrt{2}} \cdot \frac{5}{4} = \frac{15}{4\sqrt{2}}.\]&lt;br/&gt;\[Pg = \sqrt{\left(2\sqrt{2} - 0\right)^2 + \left(\frac{3}{\sqrt{2}} + \frac{7}{3\sqrt{2}}\right)^2} = \sqrt{8 + \frac{256}{18}} = \sqrt{8 + \frac{128}{9}} = \sqrt{\frac{200}{9}} = \frac{10\sqrt{2}}{3}.\]&lt;br/&gt;Multiply \(PG\) and \(Pg\):&lt;br/&gt;\[PG \cdot Pg = \frac{15}{4\sqrt{2}} \cdot \frac{10\sqrt{2}}{3} = \frac{150}{12} = \frac{25}{2} = 12.5.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using the standard property for an ellipse, \(PG \cdot Pg = a^2 - e^2 x_1^2\), where \(e^2 = 1 - \frac{9}{16} = \frac{7}{16}\) and \(x_1^2 = 8\), we get \(16 - \frac{7}{16}(8) = 16 - 3.5 = 12.5\). Thus, \(PG \cdot Pg = 12.50\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12.50</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch008-integral-calculus] Area bounded by symmetric curve with absolute value</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the area (in square units) of the region in the \(xy\)-plane defined by&lt;/p&gt;&lt;p&gt;\[R = \left\{ (x, y) \in \mathbb{R}^2 : x^2 - 2|x| \le y \le 3 \right\}.\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) is bounded below by \(y = x^2 - 2|x|\) and above by \(y = 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both bounding functions \(y = x^2 - 2|x|\) and \(y = 3\) are even functions of \(x\), so the region \(R\) is symmetric about the \(y\)-axis. We can compute the area in the right half-plane \(x \ge 0\) and multiply by \(2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(f(x) \le g(x)\) on \([a, b]\), the area between the curves is \(\int_a^b (g(x) - f(x)) \, dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(x \ge 0\), \(|x| = x\), so the lower boundary is \(y = x^2 - 2x\). Find the point of intersection with \(y = 3\) for \(x \ge 0\):&lt;br/&gt;\[x^2 - 2x = 3 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0.\]&lt;br/&gt;Since \(x \ge 0\), the intersection occurs at \(x = 3\). For \(x \in [0, 3]\), \(x^2 - 2x \le 3\).&lt;br/&gt;By symmetry about the \(y\)-axis, the total area \(A\) is:&lt;br/&gt;\[A = 2 \int_0^3 \big(3 - (x^2 - 2x)\big) \, dx = 2 \int_0^3 (3 + 2x - x^2) \, dx.\]&lt;br/&gt;Integrating term by term:&lt;br/&gt;\[A = 2 \left[ 3x + x^2 - \frac{x^3}{3} \right]_0^3 = 2 \left( 3(3) + 3^2 - \frac{3^3}{3} - 0 \right) = 2 (9 + 9 - 9) = 18.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(y = x^2 - 2x = (x - 1)^2 - 1\) has its vertex at \((1, -1)\), so the integrand \(3 - (x^2 - 2x)\) is strictly positive on \([0, 3)\), reaching a maximum of \(4\) at \(x = 1\). Thus the area is positive and equals \(18\) square units.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-probability-and-statistics] Matching probability and variance quantities</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each quantity in &lt;strong&gt;List-I&lt;/strong&gt; with its correct value in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;(P) Two fair six-sided dice are rolled. Given that the sum of the numbers is \(7\), the probability that one of the dice shows \(3\)&lt;/td&gt;&lt;td&gt;(1) \(\dfrac{1}{4}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(Q) The variance of a random variable \(X\) having probability distribution \(P(X = k) = ck\) for \(k = 1, 2, 3, 4\) and \(0\) otherwise&lt;/td&gt;&lt;td&gt;(2) \(\dfrac{1}{3}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(R) The variance of the first five positive odd integers \(1, 3, 5, 7, 9\)&lt;/td&gt;&lt;td&gt;(3) \(1\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(S) The value of \(P(B)\) if \(A\) and \(B\) are independent events with \(P(A) = \dfrac{1}{3}\) and \(P(A \cup B) = \dfrac{1}{2}\)&lt;/td&gt;&lt;td&gt;(4) \(8\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(\dfrac{1}{2}\)&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate four quantities from probability and statistics: a conditional probability for two dice, the variance of a discrete random variable \(X\), the variance of the dataset \(\{1, 3, 5, 7, 9\}\), and \(P(B)\) for two independent events \(A\) and \(B\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For fair dice, all \(36\) ordered pairs are equally likely. For a discrete random variable, \(\sum P(X = k) = 1\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Conditional probability: \(P(E \mid F) = \frac{P(E \cap F)}{P(F)}\). Variance: \(\operatorname{Var}(X) = E[X^2] - (E[X])^2\). For independent events: \(P(A \cup B) = P(A) + P(B) - P(A)P(B)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For the two dice problem: The outcomes with sum \(7\) are \((1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)\), giving \(6\) equally likely outcomes. Exactly \(2\) of these, \((3, 4)\) and \((4, 3)\), show a \(3\). Thus the conditional probability is \(\frac{2}{6} = \frac{1}{3}\).&lt;br/&gt;2. For the random variable \(X\): Summing probabilities gives \(c(1 + 2 + 3 + 4) = 10c = 1 \implies c = \frac{1}{10}\). Then&lt;br/&gt;\[E[X] = \frac{1(1) + 2(2) + 3(3) + 4(4)}{10} = \frac{30}{10} = 3, \qquad E[X^2] = \frac{1(1) + 2(4) + 3(9) + 4(16)}{10} = \frac{100}{10} = 10.\]&lt;br/&gt;Hence \(\operatorname{Var}(X) = 10 - 3^2 = 1\).&lt;br/&gt;3. For the dataset \(\{1, 3, 5, 7, 9\}\): The mean is \(\mu = \frac{1+3+5+7+9}{5} = 5\). The squared deviations from the mean are \((-4)^2, (-2)^2, 0^2, 2^2, 4^2\), which sum to \(16 + 4 + 0 + 4 + 16 = 40\). Thus the variance is \(\frac{40}{5} = 8\).&lt;br/&gt;4. For the independent events \(A\) and \(B\):&lt;br/&gt;\[\frac{1}{2} = \frac{1}{3} + P(B) - \frac{1}{3}P(B) \implies \frac{1}{6} = \frac{2}{3}P(B) \implies P(B) = \frac{1}{4}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Summarizing the four exact values: the dice conditional probability is \(\frac{1}{3}\), the variance of \(X\) is \(1\), the variance of the five odd integers is \(8\), and \(P(B) = \frac{1}{4}\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 1, R \(\to\) 4, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 5, Q \(\to\) 3, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 3, R \(\to\) 5, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 3, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] Matching inverse trigonometric and product expressions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each trigonometric expression in &lt;strong&gt;List-I&lt;/strong&gt; with its exact numerical value in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;(P) \(\dfrac{1}{\pi}\left[\sin^{-1}\left(\sin\dfrac{5\pi}{6}\right) + \cos^{-1}\left(\cos\dfrac{7\pi}{6}\right)\right]\)&lt;/td&gt;&lt;td&gt;(1) \(-\dfrac{1}{8}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(Q) \(\tan\left(\tan^{-1}\dfrac{1}{2} + \tan^{-1}\dfrac{1}{3} + \tan^{-1}\dfrac{1}{4}\right)\)&lt;/td&gt;&lt;td&gt;(2) \(1\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(R) \(\cos\dfrac{\pi}{7} \cos\dfrac{2\pi}{7} \cos\dfrac{4\pi}{7}\)&lt;/td&gt;&lt;td&gt;(3) \(\dfrac{5}{3}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(S) \(\dfrac{1}{\pi}\) times the sum of all solutions of \(2\cos^2 x + 3\sin x = 0\) in \([0, 2\pi]\)&lt;/td&gt;&lt;td&gt;(4) \(3\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(\dfrac{1}{8}\)&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We evaluate four expressions involving principal values of inverse trigonometric functions, cosine products, and trigonometric equations on \([0, 2\pi]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The principal value branches are \(\sin^{-1}(u) \in [-\frac{\pi}{2}, \frac{\pi}{2}]\) and \(\cos^{-1}(u) \in [0, \pi]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(xy &amp;lt; 1\), \(\tan^{-1}x + \tan^{-1}y = \tan^{-1}\left(\frac{x+y}{1-xy}\right)\). For cosine products of doubling angles: \(\prod_{k=0}^{n-1} \cos(2^k \theta) = \frac{\sin(2^n \theta)}{2^n \sin\theta}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For the inverse sine and cosine expression: \(\sin\frac{5\pi}{6} = \sin\frac{\pi}{6}\), so \(\sin^{-1}(\sin\frac{5\pi}{6}) = \frac{\pi}{6}\). Similarly, \(\cos\frac{7\pi}{6} = \cos\frac{5\pi}{6}\), so \(\cos^{-1}(\cos\frac{7\pi}{6}) = \frac{5\pi}{6}\). Hence \(\frac{1}{\pi}(\frac{\pi}{6} + \frac{5\pi}{6}) = 1\).&lt;br/&gt;2. For the tangent of inverse tangents: Since \(\frac{1}{2} \cdot \frac{1}{3} = \frac{1}{6} &amp;lt; 1\),&lt;br/&gt;\[\tan^{-1}\frac{1}{2} + \tan^{-1}\frac{1}{3} = \tan^{-1}\left(\frac{1/2 + 1/3}{1 - 1/6}\right) = \tan^{-1}(1) = \frac{\pi}{4}.\]&lt;br/&gt;Then \(\tan\left(\frac{\pi}{4} + \tan^{-1}\frac{1}{4}\right) = \frac{1 + 1/4}{1 - 1/4} = \frac{5/4}{3/4} = \frac{5}{3}\).&lt;br/&gt;3. For the cosine product: Multiplying and dividing by \(2\sin\frac{\pi}{7}\):&lt;br/&gt;\[\cos\frac{\pi}{7}\cos\frac{2\pi}{7}\cos\frac{4\pi}{7} = \frac{\sin\frac{8\pi}{7}}{8\sin\frac{\pi}{7}} = \frac{\sin(\pi + \frac{\pi}{7})}{8\sin\frac{\pi}{7}} = \frac{-\sin\frac{\pi}{7}}{8\sin\frac{\pi}{7}} = -\frac{1}{8}.\]&lt;br/&gt;4. For the trigonometric equation \(2\cos^2 x + 3\sin x = 0\): Substituting \(\cos^2 x = 1 - \sin^2 x\) gives \(2\sin^2 x - 3\sin x - 2 = 0\), or \((2\sin x + 1)(\sin x - 2) = 0\). Since \(\sin x \le 1\), \(\sin x = -\frac{1}{2}\). In \([0, 2\pi]\), the solutions are \(x = \frac{7\pi}{6}\) and \(x = \frac{11\pi}{6}\). Their sum is \(3\pi\), so \(\frac{1}{\pi}(3\pi) = 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four exact values are \(1\), \(\frac{5}{3}\), \(-\frac{1}{8}\), and \(3\) respectively.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 3, R \(\to\) 1, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 3, R \(\to\) 5, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 4, Q \(\to\) 3, R \(\to\) 1, S \(\to\) 2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 4, R \(\to\) 1, S \(\to\) 3&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-analytical-geometry] Matching distances, eccentricity, and circle radius</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each geometric quantity in &lt;strong&gt;List-I&lt;/strong&gt; with its correct value in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;(P) The perpendicular distance between the parallel lines \(3x - 4y + 7 = 0\) and \(6x - 8y - 11 = 0\)&lt;/td&gt;&lt;td&gt;(1) \(1\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(Q) The eccentricity of the hyperbola \(9x^2 - 16y^2 = 144\)&lt;/td&gt;&lt;td&gt;(2) \(\dfrac{5}{4}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(R) The radius of the circle passing through the origin \((0, 0)\) and cutting intercepts of lengths \(6\) and \(8\) on the positive \(x\)-axis and \(y\)-axis respectively&lt;/td&gt;&lt;td&gt;(3) \(\dfrac{5}{2}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(S) The perpendicular distance from the point \((1, -2, 3)\) to the plane \(2x - 2y + z - 6 = 0\)&lt;/td&gt;&lt;td&gt;(4) \(5\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(3\)&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We calculate four geometric quantities: the distance between two parallel lines, the eccentricity of a standard hyperbola, the radius of a circle through three points, and the distance from a point to a plane in 3D.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All distances and radii are non-negative real numbers.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Distance between \(ax + by + c_1 = 0\) and \(ax + by + c_2 = 0\) is \(\frac{|c_1 - c_2|}{\sqrt{a^2 + b^2}}\). For \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), eccentricity is \(e = \sqrt{1 + \frac{b^2}{a^2}}\). Distance from \((x_0, y_0, z_0)\) to \(Ax + By + Cz + D = 0\) is \(\frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Distance between the parallel lines: Divide \(6x - 8y - 11 = 0\) by \(2\) to get \(3x - 4y - \frac{11}{2} = 0\). Then:&lt;br/&gt;\[d = \frac{|7 - (-11/2)|}{\sqrt{3^2 + (-4)^2}} = \frac{25/2}{5} = \frac{5}{2}.\]&lt;br/&gt;2. Eccentricity of \(9x^2 - 16y^2 = 144\): Dividing by \(144\) gives \(\frac{x^2}{16} - \frac{y^2}{9} = 1\), so \(a^2 = 16\) and \(b^2 = 9\). Thus:&lt;br/&gt;\[e = \sqrt{1 + \frac{9}{16}} = \sqrt{\frac{25}{16}} = \frac{5}{4}.\]&lt;br/&gt;3. Radius of the circle: The circle passes through \((0, 0)\), \((6, 0)\), and \((0, 8)\). Since the angle at \((0, 0)\) is \(90^\circ\), the segment joining \((6, 0)\) and \((0, 8)\) is a diameter of length \(\sqrt{6^2 + 8^2} = 10\). Hence the radius is \(\frac{10}{2} = 5\).&lt;br/&gt;4. Distance from \((1, -2, 3)\) to \(2x - 2y + z - 6 = 0\):&lt;br/&gt;\[d = \frac{|2(1) - 2(-2) + 3 - 6|}{\sqrt{2^2 + (-2)^2 + 1^2}} = \frac{|2 + 4 + 3 - 6|}{3} = \frac{3}{3} = 1.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four exact values are \(\frac{5}{2}\), \(\frac{5}{4}\), \(5\), and \(1\) respectively.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 5, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 2, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 3, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 2, R \(\to\) 5, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch007-differential-calculus] Matching limits, mean value theorem, extrema, and normals</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each calculus quantity in &lt;strong&gt;List-I&lt;/strong&gt; with its exact value in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;(P) \(\displaystyle \lim_{x \to 0} \dfrac{e^{x^2} - \cos x - \dfrac{3}{2}x^2}{x^4}\)&lt;/td&gt;&lt;td&gt;(1) \(-\dfrac{7}{6}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(Q) The value of \(c \in (0, 1)\) guaranteed by Lagrange's Mean Value Theorem for \(f(x) = x(x - 1)(x - 2)\) on \([0, 1]\)&lt;/td&gt;&lt;td&gt;(2) \(\dfrac{11}{24}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(R) The minimum value of \(f(x) = x^2 + \dfrac{2}{x}\) for \(x &amp;gt; 0\)&lt;/td&gt;&lt;td&gt;(3) \(1 - \dfrac{1}{\sqrt{3}}\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;(S) The slope of the normal to the parametric curve \(x = t^2 + 3t - 8\), \(y = 2t^2 - 2t - 5\) at the point \((2, -1)\) with \(t &amp;gt; 0\)&lt;/td&gt;&lt;td&gt;(4) \(3\)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(1 + \dfrac{1}{\sqrt{3}}\)&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We evaluate a limit as \(x \to 0\), a Mean Value Theorem point \(c \in (0, 1)\), a global minimum for \(x &amp;gt; 0\), and the slope of a normal to a parametric curve.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the parametric curve, the condition \(t &amp;gt; 0\) uniquely selects the parameter value corresponding to \((2, -1)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Taylor expansions: \(e^u = 1 + u + \frac{u^2}{2} + O(u^3)\) and \(\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + O(x^6)\). Lagrange's Mean Value Theorem: \(f'(c) = \frac{f(b) - f(a)}{b - a}\). Slope of normal: \(-\frac{dx/dt}{dy/dt}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Limit as \(x \to 0\): Using \(e^{x^2} = 1 + x^2 + \frac{x^4}{2} + O(x^6)\) and \(\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + O(x^6)\):&lt;br/&gt;\[e^{x^2} - \cos x - \frac{3}{2}x^2 = \left(\frac{1}{2} - \frac{1}{24}\right)x^4 + O(x^6) = \frac{11}{24}x^4 + O(x^6).\]&lt;br/&gt;Dividing by \(x^4\) and taking \(x \to 0\) gives \(\frac{11}{24}\).&lt;br/&gt;2. Mean Value Theorem on \([0, 1]\): Since \(f(x) = x^3 - 3x^2 + 2x\), we have \(f(0) = 0\) and \(f(1) = 0\), so \(f'(c) = 0\). Differentiating gives \(3c^2 - 6c + 2 = 0\), whose roots are \(c = \frac{6 \pm \sqrt{36 - 24}}{6} = 1 \pm \frac{1}{\sqrt{3}}\). Only \(c = 1 - \frac{1}{\sqrt{3}}\) lies in \((0, 1)\).&lt;br/&gt;3. Minimum of \(f(x) = x^2 + \frac{2}{x}\) for \(x &amp;gt; 0\): Setting \(f'(x) = 2x - \frac{2}{x^2} = 0\) gives \(x^3 = 1 \implies x = 1\). Since \(f''(1) = 2 + \frac{4}{1^3} = 6 &amp;gt; 0\), the minimum value is \(f(1) = 1 + 2 = 3\).&lt;br/&gt;4. Slope of normal: At \((2, -1)\), \(t^2 + 3t - 8 = 2 \implies t^2 + 3t - 10 = 0 \implies (t + 5)(t - 2) = 0\). Since \(t &amp;gt; 0\), \(t = 2\) (which also satisfies \(y(2) = 8 - 4 - 5 = -1\)). The tangent slope is:&lt;br/&gt;\[\frac{dy}{dx} = \frac{4t - 2}{2t + 3}\Bigg|_{t=2} = \frac{6}{7}.\]&lt;br/&gt;Thus, the slope of the normal is \(-\frac{7}{6}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four exact values are \(\frac{11}{24}\), \(1 - \frac{1}{\sqrt{3}}\), \(3\), and \(-\frac{7}{6}\) respectively.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 5, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 3, R \(\to\) 1, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 3, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 4, Q \(\to\) 3, R \(\to\) 2, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

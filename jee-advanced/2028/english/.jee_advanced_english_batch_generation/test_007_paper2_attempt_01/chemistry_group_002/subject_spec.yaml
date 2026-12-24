@@ -1,0 +1,148 @@
+schema_version: '1.0'
+exam_name: JEE Advanced
+paper_title: Paper 2 - Chemistry - Group 2
+duration_minutes: 180
+difficulty_mix: easy:0,medium:0.53,hard:0.47
+chapter_generation:
+  enabled: true
+  max_questions_per_request: 15
+total_marks: 11.0
+paper_instructions:
+- Follow the marking scheme for each question type.
+- Numerical answers must follow the configured two-decimal-place truncation rule.
+- Each numerical-stem set has one shared stem followed by two distinct numerical questions.
+instruction_profile:
+  exam:
+    name: JEE Advanced
+    paper_name: Paper 2 - Chemistry
+    duration_minutes: 180
+    total_marks: 11.0
+  global_instructions:
+  - Follow the section-specific question counts and marking rules below.
+  - For multiple-correct questions, one or more options may be correct; implement
+    the stated partial-credit and negative-marking rules.
+  - Numerical answers must be entered as values truncated to at most two decimal places.
+  - The numerical-stem section contains two distinct stems per subject, with two linked
+    numerical questions per stem.
+  - Only the two linked questions in each numerical-stem set may depend on their shared
+    stem; all other questions must be standalone.
+  - Each linked question must have its own answer and solution.
+  - Generate exactly 3 questions for Chemistry using only the chapter quotas specified
+    in the user request.
+  generation_policy:
+    question_count_mode: exact
+    require_standalone_questions: false
+    require_solution: true
+    randomize_options: true
+    vary_correct_option_position: true
+    allow_question_type_substitution: false
+  calibration:
+    style:
+    - conceptually rigorous
+    - multi-step reasoning
+    - syllabus-bound
+    calculation_level: high
+    avoid:
+    - trivial recall
+    - ambiguous wording
+    - out-of-syllabus concepts
+  sections:
+  - id: chemistry_single_correct
+    name: Single Correct Option
+    subject: Chemistry
+    question_count: 1
+    question_types:
+    - type: conceptual-mcq
+      count: 1
+    scoring:
+      mode: single-choice
+      correct: 3
+      incorrect: -1
+      unanswered: 0
+  - id: multiple_correct
+    name: One or More Than One Correct Option
+    subject: Chemistry
+    question_count: 1
+    question_types:
+    - type: multiple-correct
+      count: 1
+    scoring:
+      mode: conditional-multiple-choice
+      correct: 4
+      incorrect: -1
+      unanswered: 0
+      partial: true
+      partial-per-correct: 1
+  - id: numerical
+    name: Numerical Value
+    subject: Chemistry
+    question_count: 1
+    question_types:
+    - type: numerical-answer
+      count: 1
+    scoring:
+      mode: numerical
+      correct: 4
+      incorrect: 0
+      unanswered: 0
+    answer_format:
+      kind: numeric
+      decimal_places: 2
+      rounding: truncate
+sections:
+- id: chemistry_single_correct
+  name: Single Correct Option
+  subject: Chemistry
+  question_count: 1
+  question_types:
+  - type: conceptual-mcq
+    count: 1
+  scoring:
+    mode: single-choice
+    correct: 3
+    incorrect: -1
+    unanswered: 0
+- id: multiple_correct
+  name: One or More Than One Correct Option
+  subject: Chemistry
+  question_count: 1
+  question_types:
+  - type: multiple-correct
+    count: 1
+  scoring:
+    mode: conditional-multiple-choice
+    correct: 4
+    incorrect: -1
+    unanswered: 0
+    partial: true
+    partial-per-correct: 1
+- id: numerical
+  name: Numerical Value
+  subject: Chemistry
+  question_count: 1
+  question_types:
+  - type: numerical-answer
+    count: 1
+  scoring:
+    mode: numerical
+    correct: 4
+    incorrect: 0
+    unanswered: 0
+  answer_format:
+    kind: numeric
+    decimal_places: 2
+    rounding: truncate
+subjects:
+- name: Chemistry
+  total_questions: 3
+  syllabus_file: group_syllabus.md
+question_types:
+  mode: exact
+  types:
+  - type: conceptual-mcq
+    count: 1
+  - type: multiple-correct
+    count: 1
+  - type: numerical-answer
+    count: 1
+total_questions: 3

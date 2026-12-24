@@ -1,0 +1,41 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Altitude of tetrahedron from scalar triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\). If the angle between each pair of vectors \(\vec{a}\) and \(\vec{b}\), \(\vec{b}\) and \(\vec{c}\), and \(\vec{c}\) and \(\vec{a}\) is \(\frac{\pi}{3}\), then what is the perpendicular distance (in units) from the terminal point of \(\vec{c}\) to the plane containing \(\vec{a}\) and \(\vec{b}\) (when all three vectors are drawn from the origin)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\). All three vectors originate from the origin \(O\). The pairwise angles between \(\vec{a}\) and \(\vec{b}\), \(\vec{b}\) and \(\vec{c}\), and \(\vec{c}\) and \(\vec{a}\) are each equal to \(\theta = \frac{\pi}{3}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The plane containing \(\vec{a}\) and \(\vec{b}\) passes through the origin and is spanned by the linearly independent vectors \(\vec{a}\) and \(\vec{b}\). The perpendicular distance \(h\) from the terminal point of \(\vec{c}\) to this plane is a non-negative scalar quantity representing the height of the parallelepiped (and the tetrahedron) formed by \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) relative to the base spanned by \(\vec{a}\) and \(\vec{b}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The dot product of two vectors \(\vec{u}\) and \(\vec{v}\) at an angle \(\theta\) is \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).&lt;br/&gt;2. The magnitude of the cross product is \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\), which represents the area of the parallelogram spanned by \(\vec{a}\) and \(\vec{b}\).&lt;br/&gt;3. The square of the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}]\) is given by the Gram determinant:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} |\vec{a}|^2 &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; |\vec{b}|^2 &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; |\vec{c}|^2 \end{vmatrix}\]&lt;br/&gt;4. Geometrically, the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = |[\vec{a}\ \vec{b}\ \vec{c}]| = |\vec{a} \times \vec{b}| \cdot h\), so the perpendicular distance \(h\) is:&lt;br/&gt;\[h = \frac{|[\vec{a}\ \vec{b}\ \vec{c}]|}{|\vec{a} \times \vec{b}|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the pairwise dot products using \(\cos\left(\frac{\pi}{3}\right) = \frac{1}{2}\):&lt;br/&gt;\[\vec{a}\cdot\vec{b} = (2)(3)\left(\frac{1}{2}\right) = 3\]&lt;br/&gt;\[\vec{b}\cdot\vec{c} = (3)(4)\left(\frac{1}{2}\right) = 6\]&lt;br/&gt;\[\vec{c}\cdot\vec{a} = (4)(2)\left(\frac{1}{2}\right) = 4\]&lt;br/&gt;Next, evaluate the square of the scalar triple product using the Gram determinant:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp; 3 &amp; 4 \\ 3 &amp; 9 &amp; 6 \\ 4 &amp; 6 &amp; 16 \end{vmatrix}\]&lt;br/&gt;Expanding along the first row:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = 4(9 \cdot 16 - 6 \cdot 6) - 3(3 \cdot 16 - 6 \cdot 4) + 4(3 \cdot 6 - 9 \cdot 4)\]&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = 4(144 - 36) - 3(48 - 24) + 4(18 - 36)\]&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = 4(108) - 3(24) + 4(-18) = 432 - 72 - 72 = 288\]&lt;br/&gt;Taking the positive square root gives the volume of the parallelepiped:&lt;br/&gt;\[|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{288} = \sqrt{144 \times 2} = 12\sqrt{2}\]&lt;br/&gt;Now, compute the area of the base parallelogram spanned by \(\vec{a}\) and \(\vec{b}\):&lt;br/&gt;\[|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\left(\frac{\pi}{3}\right) = (2)(3)\left(\frac{\sqrt{3}}{2}\right) = 3\sqrt{3}\]&lt;br/&gt;Finally, calculate the perpendicular distance \(h\):&lt;br/&gt;\[h = \frac{|[\vec{a}\ \vec{b}\ \vec{c}]|}{|\vec{a} \times \vec{b}|} = \frac{12\sqrt{2}}{3\sqrt{3}} = \frac{4\sqrt{2}}{\sqrt{3}} = \frac{4\sqrt{6}}{3}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check bounds: the perpendicular distance \(h\) from the terminal point of \(\vec{c}\) to the plane must satisfy \(0 &amp;lt; h \le |\vec{c}| = 4\). Here, \(\frac{4\sqrt{6}}{3} \approx \frac{4 \times 2.449}{3} \approx 3.266\), which satisfies \(0 &amp;lt; 3.266 \le 4\). Also, the Gram determinant is strictly positive (\(288 &amp;gt; 0\)), confirming that the three vectors are indeed non-coplanar and realizable in \(\mathbb{R}^3\). Thus, the required perpendicular distance is \(\frac{4\sqrt{6}}{3}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{4\sqrt{6}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{2\sqrt{6}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(4\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

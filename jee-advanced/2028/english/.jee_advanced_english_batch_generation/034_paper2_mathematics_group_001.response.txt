@@ -1,0 +1,354 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q01 - Equivalence relations intersection and composition properties</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a non-empty set, and let \(R_1\) and \(R_2\) be two equivalence relations on \(A\). Which of the following statements is always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;An equivalence relation on a set \(A\) is a relation that is reflexive, symmetric, and transitive. To determine which derived relation is always an equivalence relation, we test each of the three defining properties for \(R_1 \cup R_2\), \(R_1 \cap R_2\), \(R_1 \circ R_2\), and \((A \times A) \setminus R_1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Intersection&lt;/strong&gt;&lt;br/&gt;Consider \(R_1 \cap R_2\):&lt;br/&gt;1. &lt;em&gt;Reflexivity:&lt;/em&gt; For every \(a \in A\), \((a, a) \in R_1\) and \((a, a) \in R_2\), so \((a, a) \in R_1 \cap R_2\).&lt;br/&gt;2. &lt;em&gt;Symmetry:&lt;/em&gt; If \((a, b) \in R_1 \cap R_2\), then \((a, b) \in R_1\) and \((a, b) \in R_2\). By symmetry of \(R_1\) and \(R_2\), \((b, a) \in R_1\) and \((b, a) \in R_2\), so \((b, a) \in R_1 \cap R_2\).&lt;br/&gt;3. &lt;em&gt;Transitivity:&lt;/em&gt; If \((a, b), (b, c) \in R_1 \cap R_2\), then \((a, c) \in R_1\) and \((a, c) \in R_2\) by transitivity of each relation, so \((a, c) \in R_1 \cap R_2\).&lt;br/&gt;Moreover, for any \(x \in A\), the equivalence class of \(x\) under \(R_1 \cap R_2\) is \(\{y \in A : (x, y) \in R_1 \text{ and } (x, y) \in R_2\} = [x]_{R_1} \cap [x]_{R_2}\), which is the intersection of the equivalence classes of \(x\) under \(R_1\) and \(R_2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Other Relations&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Union \(R_1 \cup R_2\):&lt;/em&gt; Although reflexive and symmetric, it need not be transitive. For example, on \(A = \{1, 2, 3\}\), if \(R_1\) partitions \(A\) as \(\{\{1, 2\}, \{3\}\}\) and \(R_2\) partitions \(A\) as \(\{\{1\}, \{2, 3\}\}\), then \((1, 2) \in R_1 \cup R_2\) and \((2, 3) \in R_1 \cup R_2\), but \((1, 3) \notin R_1 \cup R_2\).&lt;br/&gt;2. &lt;em&gt;Composition \(R_1 \circ R_2\):&lt;/em&gt; Using the same counterexample, \((1, 2) \in R_1\) and \((2, 3) \in R_2\) implies \((1, 3) \in R_2 \circ R_1\), whereas \((3, 1)\) may fail to belong to the composition, so symmetry fails unless \(R_1 \circ R_2 = R_2 \circ R_1\).&lt;br/&gt;3. &lt;em&gt;Complement \((A \times A) \setminus R_1\):&lt;/em&gt; Since \((a, a) \in R_1\) for all \(a \in A\), no diagonal pair \((a, a)\) belongs to the complement, so it is never reflexive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The intersection \(R_1 \cap R_2\) is always an equivalence relation on \(A\), and its equivalence classes are the non-empty intersections of the equivalence classes of \(R_1\) and \(R_2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R_1 \cup R_2\) is always an equivalence relation on \(A\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R_1 \cap R_2\) is always an equivalence relation on \(A\), and its equivalence classes are the non-empty intersections of the equivalence classes of \(R_1\) and \(R_2\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R_1 \circ R_2\) is always an equivalence relation on \(A\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\((A \times A) \setminus R_1\) is an equivalence relation on \(A\) whenever \(R_1 \neq A \times A\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch001-sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q02 - Telescoping sum of rational algebraic series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The value of the sum \[S = \sum_{k=1}^{20} \frac{k}{k^4 + k^2 + 1}\] is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the finite series \(S = \sum_{k=1}^{20} \frac{k}{k^4 + k^2 + 1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All terms in the sum are positive real numbers for \(k \in \{1, 2, \dots, 20\}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the Sophie Germain algebraic factorization:&lt;br/&gt;\[k^4 + k^2 + 1 = (k^2 + 1)^2 - k^2 = (k^2 + k + 1)(k^2 - k + 1).\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Notice that the difference between the two factors in the denominator is:&lt;br/&gt;\[(k^2 + k + 1) - (k^2 - k + 1) = 2k.\]&lt;br/&gt;Therefore, the general term can be decomposed as:&lt;br/&gt;\[\frac{k}{k^4 + k^2 + 1} = \frac{1}{2} \left( \frac{1}{k^2 - k + 1} - \frac{1}{k^2 + k + 1} \right).\]&lt;br/&gt;Let \(f(k) = k^2 - k + 1\). Observe that \(f(k + 1) = (k + 1)^2 - (k + 1) + 1 = k^2 + k + 1\). Thus:&lt;br/&gt;\[S = \frac{1}{2} \sum_{k=1}^{20} \left( \frac{1}{f(k)} - \frac{1}{f(k + 1)} \right).\]&lt;br/&gt;This is a telescoping sum, which simplifies to:&lt;br/&gt;\[S = \frac{1}{2} \left( \frac{1}{f(1)} - \frac{1}{f(21)} \right).\]&lt;br/&gt;Evaluating \(f(1) = 1^2 - 1 + 1 = 1\) and \(f(21) = 21^2 - 21 + 1 = 441 - 21 + 1 = 421\), we obtain:&lt;br/&gt;\[S = \frac{1}{2} \left( 1 - \frac{1}{421} \right) = \frac{1}{2} \left( \frac{420}{421} \right) = \frac{210}{421}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the first term is \(\frac{1}{3}\) and all terms are positive, \(S &amp;gt; \frac{1}{3}\) and \(S &amp;lt; \frac{1}{2}\). Indeed, \(\frac{210}{421} \approx 0.4988\) lies in this range. The value of the sum is \(\frac{210}{421}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{200}{401}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{420}{421}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{210}{421}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{190}{381}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch002-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEEADVANCED_MATHEMATICS_Q03 - Sum of solutions of trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The sum of all distinct solutions of the equation \[\cos(3x) + \cos(2x) = \sin\left(\frac{3x}{2}\right) + \sin\left(\frac{x}{2}\right)\] in the interval \([0, 2\pi]\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the sum of all distinct solutions \(x \in [0, 2\pi]\) of the trigonometric equation \(\cos(3x) + \cos(2x) = \sin\left(\frac{3x}{2}\right) + \sin\left(\frac{x}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The variable \(x\) is measured in radians and restricted to the closed interval \([0, 2\pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the sum-to-product identities:&lt;br/&gt;\[\cos A + \cos B = 2\cos\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right), \qquad \sin A + \sin B = 2\sin\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right).\]&lt;br/&gt;Also, \(\cos\theta = \cos\alpha \implies \theta = 2k\pi \pm \alpha\) for \(k \in \mathbb{Z}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the sum-to-product identities to both sides:&lt;br/&gt;\[2\cos\left(\frac{5x}{2}\right)\cos\left(\frac{x}{2}\right) = 2\sin(x)\cos\left(\frac{x}{2}\right).\]&lt;br/&gt;Rearranging gives:&lt;br/&gt;\[\cos\left(\frac{x}{2}\right)\left[\cos\left(\frac{5x}{2}\right) - \sin(x)\right] = 0.\]&lt;br/&gt;&lt;strong&gt;Case 1:&lt;/strong&gt; \(\cos\left(\frac{x}{2}\right) = 0\).&lt;br/&gt;Since \(\frac{x}{2} \in [0, \pi]\), we get \(\frac{x}{2} = \frac{\pi}{2} \implies x = \pi\).&lt;br/&gt;&lt;strong&gt;Case 2:&lt;/strong&gt; \(\cos\left(\frac{5x}{2}\right) = \sin(x) = \cos\left(\frac{\pi}{2} - x\right)\).&lt;br/&gt;Thus, \(\frac{5x}{2} = 2k\pi \pm \left(\frac{\pi}{2} - x\right)\) for \(k \in \mathbb{Z}\).&lt;br/&gt;Subcase 2a (taking the \(+\) sign):&lt;br/&gt;\[\frac{7x}{2} = 2k\pi + \frac{\pi}{2} \implies x = \frac{(4k + 1)\pi}{7}.\]&lt;br/&gt;For \(x \in [0, 2\pi]\), we need \(0 \le 4k + 1 \le 14\), giving \(k \in \{0, 1, 2, 3\}\), which yields:&lt;br/&gt;\[x = \frac{\pi}{7}, \frac{5\pi}{7}, \frac{9\pi}{7}, \frac{13\pi}{7}.\]&lt;br/&gt;Subcase 2b (taking the \(-\) sign):&lt;br/&gt;\[\frac{3x}{2} = 2k\pi - \frac{\pi}{2} \implies x = \frac{(4k - 1)\pi}{3}.\]&lt;br/&gt;For \(x \in [0, 2\pi]\), we need \(0 \le 4k - 1 \le 6\), giving \(k = 1\) only, which yields \(x = \pi\) (already obtained in Case 1).&lt;br/&gt;Collecting all distinct solutions in \([0, 2\pi]\), we have \(\left\{\frac{\pi}{7}, \frac{5\pi}{7}, \pi, \frac{9\pi}{7}, \frac{13\pi}{7}\right\}\).&lt;br/&gt;Their sum is:&lt;br/&gt;\[\frac{\pi + 5\pi + 9\pi + 13\pi}{7} + \pi = \frac{28\pi}{7} + \pi = 4\pi + \pi = 5\pi.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that the solutions from Subcase 2a pair up symmetrically around \(\pi\) (since \(\frac{\pi}{7} + \frac{13\pi}{7} = 2\pi\) and \(\frac{5\pi}{7} + \frac{9\pi}{7} = 2\pi\)), confirming the sum \(5\pi\). Thus, the sum of all distinct solutions is \(5\pi\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(5\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(4\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{9\pi}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch005-trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q04 - Properties of 3x3 orthogonal matrix with unit determinant</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix such that \(A^T A = I_3\) and \(\det(A) = 1\), where \(I_3\) is the \(3 \times 3\) identity matrix. Which of the following statements is/are always correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A real square matrix \(A\) satisfying \(A^T A = I_3\) is an orthogonal matrix, meaning \(A\) is invertible with \(A^{-1} = A^T\). We test each stated property using matrix transpose and determinant rules.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of \(\det(A - I_3)\)&lt;/strong&gt;&lt;br/&gt;Using \(A^T A = I_3\) and \(\det(A) = 1\):&lt;br/&gt;\[\det(A - I_3) = \det(A - A^T A) = \det(A(I_3 - A^T)) = \det(A)\det((I_3 - A)^T) = 1 \cdot \det(I_3 - A).\]&lt;br/&gt;Since \(I_3 - A = -(A - I_3)\) is a \(3 \times 3\) matrix (odd order \(n = 3\)), we have:&lt;br/&gt;\[\det(I_3 - A) = (-1)^3 \det(A - I_3) = -\det(A - I_3).\]&lt;br/&gt;Thus \(\det(A - I_3) = -\det(A - I_3)\), which implies \(\det(A - I_3) = 0\). So \(\det(A - I_3) = 0\) is always true.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Symmetry and Adjoint&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Symmetry:&lt;/em&gt; \(A\) need not be symmetric. For instance, the rotation matrix \(A = \begin{pmatrix} 0 &amp;amp; -1 &amp;amp; 0 \\ 1 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\) satisfies \(A^T A = I_3\) and \(\det(A) = 1\), yet \(A^T \neq A\).&lt;br/&gt;2. &lt;em&gt;Adjoint:&lt;/em&gt; Since \(A\) is invertible, \(\operatorname{adj}(A) = \det(A) A^{-1}\). Given \(\det(A) = 1\) and \(A^{-1} = A^T\), we obtain \(\operatorname{adj}(A) = A^T\), which is always true.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Evaluation of \(A^T B A\) for Skew-Symmetric \(B\)&lt;/strong&gt;&lt;br/&gt;If \(B\) is a \(3 \times 3\) skew-symmetric matrix, then \(B^T = -B\). Taking the transpose of \(A^T B A\):&lt;br/&gt;\[(A^T B A)^T = A^T B^T (A^T)^T = A^T (-B) A = -(A^T B A).\]&lt;br/&gt;Hence \(A^T B A\) is always skew-symmetric.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements \(\det(A - I_3) = 0\), \(\operatorname{adj}(A) = A^T\), and that \(A^T B A\) is skew-symmetric for any \(3 \times 3\) skew-symmetric matrix \(B\) are always correct.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(A - I_3) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(A\) is necessarily a symmetric matrix&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\operatorname{adj}(A) = A^T\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;For any \(3 \times 3\) skew-symmetric matrix \(B\), the matrix \(A^T B A\) is also skew-symmetric&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch003-matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q05 - Conditional probabilities in Polya urn scheme</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An urn initially contains \(3\) red balls and \(5\) black balls. A ball is drawn at random, its colour is noted, and it is returned to the urn along with \(2\) additional balls of the same colour. This process is repeated for a second draw (again returning the drawn ball with \(2\) additional balls of its colour), and then a third ball is drawn. Let \(R_i\) denote the event that the \(i\)-th ball drawn is red (\(i = 1, 2, 3\)). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Initially, the urn has \(3\) red and \(5\) black balls (total \(8\)). After each draw, the drawn ball and \(2\) more of the same colour are placed in the urn, increasing the total number of balls by \(2\) each time (so \(8\), then \(10\), then \(12\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;At each draw, every ball currently in the urn is equally likely to be selected.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the Law of Total Probability, multiplication rule for conditional probability, and Bayes' Theorem:&lt;br/&gt;\[P(A \mid B) = \frac{P(A \cap B)}{P(B)}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Probability \(P(R_2)\):&lt;/em&gt;&lt;br/&gt;\[P(R_2) = P(R_1)P(R_2 \mid R_1) + P(R_1^c)P(R_2 \mid R_1^c) = \frac{3}{8} \cdot \frac{5}{10} + \frac{5}{8} \cdot \frac{3}{10} = \frac{15 + 15}{80} = \frac{30}{80} = \frac{3}{8}.\]&lt;br/&gt;2. &lt;em&gt;Conditional probability \(P(R_1 \mid R_2)\):&lt;/em&gt;&lt;br/&gt;\[P(R_1 \cap R_2) = \frac{3}{8} \cdot \frac{5}{10} = \frac{3}{16}.\]&lt;br/&gt;Hence,&lt;br/&gt;\[P(R_1 \mid R_2) = \frac{P(R_1 \cap R_2)}{P(R_2)} = \frac{3/16}{3/8} = \frac{1}{2}.\]&lt;br/&gt;3. &lt;em&gt;Joint probability \(P(R_1 \cap R_2 \cap R_3)\):&lt;/em&gt;&lt;br/&gt;\[P(R_1 \cap R_2 \cap R_3) = \frac{3}{8} \cdot \frac{5}{10} \cdot \frac{7}{12} = \frac{105}{960} = \frac{7}{64}.\]&lt;br/&gt;4. &lt;em&gt;Conditional probability \(P(R_1 \mid R_2 \cap R_3)\):&lt;/em&gt;&lt;br/&gt;First, compute \(P(R_2 \cap R_3)\):&lt;br/&gt;\[P(R_2 \cap R_3) = P(R_1 \cap R_2 \cap R_3) + P(R_1^c \cap R_2 \cap R_3) = \frac{7}{64} + \frac{5}{8} \cdot \frac{3}{10} \cdot \frac{5}{12} = \frac{7}{64} + \frac{5}{64} = \frac{12}{64} = \frac{3}{16}.\]&lt;br/&gt;Therefore,&lt;br/&gt;\[P(R_1 \mid R_2 \cap R_3) = \frac{7/64}{12/64} = \frac{7}{12}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All probabilities lie in \([0, 1]\), and by exchangeability of Pólya's urn, \(P(R_2) = P(R_1) = \frac{3}{8}\) and \(P(R_2 \cap R_3) = P(R_1 \cap R_2) = \frac{3}{16}\). Thus, \(P(R_2) = \frac{3}{8}\), \(P(R_1 \mid R_2) = \frac{1}{2}\), and \(P(R_1 \cap R_2 \cap R_3) = \frac{7}{64}\) are correct.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(P(R_2) = \dfrac{3}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(P(R_1 \mid R_2) = \dfrac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(P(R_1 \cap R_2 \cap R_3) = \dfrac{7}{64}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(P(R_1 \mid R_2 \cap R_3) = \dfrac{5}{12}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch004-probability-and-statistics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q06 - Tangent to ellipse and coordinate axis intercepts</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the ellipse \(\dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\) with origin \(O\). A tangent is drawn to the ellipse at a point \(P\) in the first quadrant, meeting the positive \(x\)-axis at \(A\) and the positive \(y\)-axis at \(B\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse is \(\frac{x^2}{16} + \frac{y^2}{9} = 1\), so \(a = 4\) and \(b = 3\). The point \(P\) lies in the first quadrant, so its parametric coordinates are \(P(4\cos\theta, 3\sin\theta)\) with \(\theta \in \left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both \(\sin\theta &amp;gt; 0\) and \(\cos\theta &amp;gt; 0\) for \(\theta \in \left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The equation of the tangent at \((a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\).&lt;br/&gt;2. For any tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\), the product of the perpendicular distances from the two foci \((\pm ae, 0)\) to the tangent equals \(b^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The tangent at \(P\) is \(\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} = 1\), which meets the axes at \(A(4\sec\theta, 0)\) and \(B(0, 3\csc\theta)\).&lt;br/&gt;1. &lt;em&gt;Minimum area of \(\triangle OAB\):&lt;/em&gt;&lt;br/&gt;\[\text{Area}(\triangle OAB) = \frac{1}{2} (4\sec\theta)(3\csc\theta) = \frac{6}{\sin\theta\cos\theta} = \frac{12}{\sin(2\theta)}.\]&lt;br/&gt;Since \(\sin(2\theta) \le 1\) with equality at \(\theta = \frac{\pi}{4}\), the minimum area is \(12\).&lt;br/&gt;2. &lt;em&gt;Minimum length of segment \(AB\):&lt;/em&gt;&lt;br/&gt;\[AB^2 = 16\sec^2\theta + 9\csc^2\theta = 16(1 + \tan^2\theta) + 9(1 + \cot^2\theta) = 25 + 16\tan^2\theta + 9\cot^2\theta.\]&lt;br/&gt;By AM-GM, \(16\tan^2\theta + 9\cot^2\theta \ge 2\sqrt{144} = 24\), with equality when \(16\tan^2\theta = 9\cot^2\theta \implies \tan\theta = \frac{\sqrt{3}}{2}\). Thus \(\min(AB^2) = 25 + 24 = 49\), so the minimum length of \(AB\) is \(7\) (not \(8\)).&lt;br/&gt;3. &lt;em&gt;Comparison of attainment:&lt;/em&gt;&lt;br/&gt;The minimum area occurs at \(\tan\theta = 1\), whereas the minimum length of \(AB\) occurs at \(\tan\theta = \frac{\sqrt{3}}{2} \neq 1\). Hence they do not occur at the same point \(P\).&lt;br/&gt;4. &lt;em&gt;Product of perpendiculars from foci:&lt;/em&gt;&lt;br/&gt;For the given ellipse, \(b^2 = 9\), so the product of the perpendicular distances from the two foci to any tangent is \(9\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The correct statements are that the minimum area of \(\triangle OAB\) is \(12\) and the product of the perpendicular distances from the two foci to the tangent \(AB\) is \(9\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The minimum area of \(\triangle OAB\) is \(12\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The minimum length of the segment \(AB\) is \(8\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The product of the perpendicular distances from the two foci of the ellipse to the tangent \(AB\) is \(9\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The minimum length of \(AB\) is attained when the area of \(\triangle OAB\) is minimum.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch006-analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q07 - Continuity and differentiability of piecewise absolute function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f : \mathbb{R} \to \mathbb{R}\) defined by \[f(x) = (x^2 - 1)|x^2 - 3x + 2| + \cos(|x|).\] Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = (x^2 - 1)|x^2 - 3x + 2| + \cos(|x|)\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\cos(-x) = \cos(x)\) for all \(x \in \mathbb{R}\), we have \(\cos(|x|) = \cos(x)\) everywhere on \(\mathbb{R}\), which is infinitely differentiable on \(\mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A product \(g(x)|x - c|\) where \(g(x)\) is differentiable at \(x = c\) is differentiable at \(x = c\) if and only if \(g(c) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Continuity:&lt;/em&gt; Polynomials, absolute value functions, and the cosine function are continuous everywhere on \(\mathbb{R}\), so \(f(x)\) is continuous for all \(x \in \mathbb{R}\).&lt;br/&gt;2. &lt;em&gt;Differentiability analysis:&lt;/em&gt; Factoring the quadratic inside the absolute value gives \(x^2 - 3x + 2 = (x - 1)(x - 2)\). Thus, the first term is:&lt;br/&gt;\[h(x) = (x + 1)(x - 1)|x - 1||x - 2|.\]&lt;br/&gt;- At \(x = 0\) and \(x = -1\): Both \(x^2 - 3x + 2\) and \(|x|\) are non-zero in neighbourhoods of \(0\) and \(-1\) (for \(x^2 - 3x + 2\), its values at \(0\) and \(-1\) are \(2\) and \(6\)), while \(\cos(|x|) = \cos(x)\) is smooth everywhere. Hence \(f\) is differentiable at \(x = 0\) and \(x = -1\).&lt;br/&gt;- At \(x = 1\): Near \(x = 1\), \(|x - 2| = 2 - x\), so \(h(x) = (x + 1)(2 - x)(x - 1)|x - 1|\). Since \((x - 1)|x - 1|\) is differentiable at \(x = 1\) with derivative \(0\), \(h(x)\) and hence \(f(x)\) is differentiable at \(x = 1\).&lt;br/&gt;- At \(x = 2\): Near \(x = 2\), \(h(x) = (x^2 - 1)(x - 1)|x - 2| = g(x)|x - 2|\), where \(g(x) = (x^2 - 1)(x - 1)\). Since \(g(2) = 3 \cdot 1 = 3 \neq 0\), the left-hand derivative and right-hand derivative of \(h(x)\) at \(x = 2\) differ by \(2g(2) = 6 \neq 0\). Therefore, \(f\) is not differentiable at \(x = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The function \(f\) is continuous for all \(x \in \mathbb{R}\), differentiable at \(x = 0\) and \(x = 1\) (and also at \(x = -1\)), and not differentiable at \(x = 2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is continuous for all \(x \in \mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is differentiable at \(x = 0\) and \(x = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is not differentiable at \(x = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is not differentiable at \(x = -1\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch007-differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q08 - Counting onto functions with restriction</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\) and \(B = \{1, 2, 3, 4\}\). Find the number of onto (surjective) functions \(f : A \to B\) such that \(f(1) \neq 1\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have finite sets \(A = \{1, 2, 3, 4, 5\}\) with \(|A| = 5\) and \(B = \{1, 2, 3, 4\}\) with \(|B| = 4\). We seek the number of surjective functions \(f : A \to B\) satisfying \(f(1) \neq 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A function \(f : A \to B\) is onto if every element of \(B\) has at least one preimage in \(A\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Principle of Inclusion-Exclusion, the number of onto functions from a set of size \(m\) to a set of size \(n\) (\(m \ge n\)) is:&lt;br/&gt;\[\sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, the total number of onto functions from \(A\) to \(B\) is:&lt;br/&gt;\[N_{\text{total}} = 4^5 - \binom{4}{1}3^5 + \binom{4}{2}2^5 - \binom{4}{3}1^5 = 1024 - 4(243) + 6(32) - 4(1) = 1024 - 972 + 192 - 4 = 240.\]&lt;br/&gt;By symmetry among the \(4\) elements of \(B\), in the set of all \(240\) onto functions, \(f(1)\) takes each value \(1, 2, 3, 4\) equally often.&lt;br/&gt;Thus, the number of onto functions with \(f(1) = 1\) is \(\frac{240}{4} = 60\).&lt;br/&gt;Therefore, the number of onto functions with \(f(1) \neq 1\) is:&lt;br/&gt;\[240 - 60 = 180.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, there are \(3\) choices for \(f(1) \in \{2, 3, 4\}\). If \(f(1)\) is repeated later in \(A\) (which happens when the preimage of \(f(1)\) has size \(2\)), the remaining \(4\) elements map to \(\{1, 2, 3, 4\}\) in \(4! = 24\) ways; if \(f(1)\) is not repeated, one of the other \(3\) elements of \(B\) has \(2\) preimages among the remaining \(4\) elements of \(A\), giving \(3 \times \binom{4}{2} \times 2! = 36\) ways. Total \(= 3 \times (24 + 36) = 180\). The final answer is \(180\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>180</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch001-sets-relations-and-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q09 - Bounded non-negative integer solutions of linear equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the number of non-negative integer solutions \((x_1, x_2, x_3, x_4)\) to the equation \[x_1 + x_2 + x_3 + x_4 = 15\] subject to the conditions \(x_1 \le 4\), \(x_2 \le 5\), \(x_3 \le 6\), and \(x_4 \le 7\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We want to count the number of integer tuples \((x_1, x_2, x_3, x_4)\) satisfying \(x_1 + x_2 + x_3 + x_4 = 15\) with \(0 \le x_1 \le 4\), \(0 \le x_2 \le 5\), \(0 \le x_3 \le 6\), and \(0 \le x_4 \le 7\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All variables \(x_i\) are non-negative integers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of non-negative integer solutions to \(y_1 + y_2 + \dots + y_k = n\) is \(\binom{n + k - 1}{k - 1}\). We can also apply a complementary change of variables.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Introduce the complementary variables:&lt;br/&gt;\[y_1 = 4 - x_1, \quad y_2 = 5 - x_2, \quad y_3 = 6 - x_3, \quad y_4 = 7 - x_4.\]&lt;br/&gt;Then \(0 \le y_1 \le 4\), \(0 \le y_2 \le 5\), \(0 \le y_3 \le 6\), \(0 \le y_4 \le 7\), and summing the equations gives:&lt;br/&gt;\[y_1 + y_2 + y_3 + y_4 = (4 + 5 + 6 + 7) - 15 = 22 - 15 = 7.\]&lt;br/&gt;Without upper bounds, the total number of non-negative integer solutions to \(y_1 + y_2 + y_3 + y_4 = 7\) is:&lt;br/&gt;\[\binom{7 + 4 - 1}{4 - 1} = \binom{10}{3} = 120.\]&lt;br/&gt;Now we subtract the solutions that violate any upper bound:&lt;br/&gt;- If \(y_1 \ge 5\): Let \(y_1' = y_1 - 5 \ge 0\), so \(y_1' + y_2 + y_3 + y_4 = 2\), giving \(\binom{2 + 3}{3} = \binom{5}{3} = 10\) solutions.&lt;br/&gt;- If \(y_2 \ge 6\): Let \(y_2' = y_2 - 6 \ge 0\), so \(y_1 + y_2' + y_3 + y_4 = 1\), giving \(\binom{1 + 3}{3} = \binom{4}{3} = 4\) solutions.&lt;br/&gt;- If \(y_3 \ge 7\): Let \(y_3' = y_3 - 7 \ge 0\), so \(y_1 + y_2 + y_3' + y_4 = 0\), giving \(\binom{0 + 3}{3} = \binom{3}{3} = 1\) solution.&lt;br/&gt;- \(y_4 \ge 8\) is impossible since the sum is \(7\).&lt;br/&gt;Furthermore, no two upper bounds can be violated simultaneously because \(5 + 6 = 11 &amp;gt; 7\).&lt;br/&gt;Thus, the required number of solutions is:&lt;br/&gt;\[120 - (10 + 4 + 1) = 105.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking directly via inclusion-exclusion on \(x_i\) gives \(\binom{18}{3} - \left[\binom{13}{3} + \binom{12}{3} + \binom{11}{3} + \binom{10}{3}\right] + \left[\binom{7}{3} + \binom{6}{3} + \binom{5}{3} + \binom{5}{3} + \binom{4}{3} + \binom{3}{3}\right] = 816 - 791 + 80 = 105\). The final answer is \(105\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>105</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch002-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q10 - Sum of entries of inverse matrix power</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \[M = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 3 \\ 0 &amp;amp; 1 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}.\] Find the sum of all \(9\) entries of the matrix \((M^{10})^{-1}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the upper-triangular matrix \(M = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 3 \\ 0 &amp;amp; 1 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\) and need the sum of all entries of \((M^{10})^{-1} = M^{-10}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\det(M) = 1 \neq 0\), \(M\) is invertible.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Write \(M = I_3 + N\) where \(N\) is strictly upper triangular. Since \(I_3\) and \(N\) commute and \(N^3 = O\), we can expand \((I_3 + N)^k\) for any integer \(k\) using the binomial expansion:&lt;br/&gt;\[(I_3 + N)^k = I_3 + kN + \frac{k(k-1)}{2}N^2.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(N = \begin{pmatrix} 0 &amp;amp; 2 &amp;amp; 3 \\ 0 &amp;amp; 0 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\). Computing \(N^2\) and \(N^3\):&lt;br/&gt;\[N^2 = \begin{pmatrix} 0 &amp;amp; 2 &amp;amp; 3 \\ 0 &amp;amp; 0 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\begin{pmatrix} 0 &amp;amp; 2 &amp;amp; 3 \\ 0 &amp;amp; 0 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix} = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 4 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}, \qquad N^3 = O.\]&lt;br/&gt;First, for \(M^{10} = (I_3 + N)^{10}\):&lt;br/&gt;\[M^{10} = I_3 + 10N + 45N^2 = \begin{pmatrix} 1 &amp;amp; 20 &amp;amp; 210 \\ 0 &amp;amp; 1 &amp;amp; 20 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}.\]&lt;br/&gt;To find \((M^{10})^{-1}\), write \(M^{10} = I_3 + P\) where \(P = \begin{pmatrix} 0 &amp;amp; 20 &amp;amp; 210 \\ 0 &amp;amp; 0 &amp;amp; 20 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\) and \(P^2 = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 400 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\), \(P^3 = O\).&lt;br/&gt;Then:&lt;br/&gt;\[(M^{10})^{-1} = (I_3 + P)^{-1} = I_3 - P + P^2 = \begin{pmatrix} 1 &amp;amp; -20 &amp;amp; -210 + 400 \\ 0 &amp;amp; 1 &amp;amp; -20 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix} = \begin{pmatrix} 1 &amp;amp; -20 &amp;amp; 190 \\ 0 &amp;amp; 1 &amp;amp; -20 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}.\]&lt;br/&gt;The sum of all \(9\) entries is:&lt;br/&gt;\[1 + (-20) + 190 + 0 + 1 + (-20) + 0 + 0 + 1 = 153.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using \(k = -10\) directly in \((I_3 + N)^k\) gives \(I_3 - 10N + 55N^2\), whose \((1,3)\)-entry is \(-30 + 55(4) = 190\), confirming the matrix and the sum \(153\). The final answer is \(153\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>153</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch003-matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q11 - Limit evaluation using logarithmic differentiation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the limit \[L = \lim_{x \to 0} \frac{1 - \cos(x) \sqrt{\cos(2x)} \sqrt[3]{\cos(3x)}}{x^2}.\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \frac{1 - \cos(x) \sqrt{\cos(2x)} \sqrt[3]{\cos(3x)}}{x^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In a sufficiently small neighbourhood of \(x = 0\), \(\cos(x) &amp;gt; 0\), \(\cos(2x) &amp;gt; 0\), and \(\cos(3x) &amp;gt; 0\), so the roots and logarithms are well-defined and real.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), both numerator and denominator approach \(0\) (an indeterminate form \(\frac{0}{0}\)). We apply L'Hospital's rule and logarithmic differentiation, along with \(\lim_{x \to 0} \frac{\tan(kx)}{x} = k\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(g(x) = \cos(x) (\cos 2x)^{1/2} (\cos 3x)^{1/3}\). Clearly \(\lim_{x \to 0} g(x) = 1\).&lt;br/&gt;Taking the natural logarithm:&lt;br/&gt;\[\ln g(x) = \ln(\cos x) + \frac{1}{2}\ln(\cos 2x) + \frac{1}{3}\ln(\cos 3x).\]&lt;br/&gt;Differentiating with respect to \(x\):&lt;br/&gt;\[\frac{g'(x)}{g(x)} = -\tan x - \frac{1}{2}(2\tan 2x) - \frac{1}{3}(3\tan 3x) = -(\tan x + \tan 2x + \tan 3x).\]&lt;br/&gt;Applying L'Hospital's rule to the given limit:&lt;br/&gt;\[L = \lim_{x \to 0} \frac{1 - g(x)}{x^2} = \lim_{x \to 0} \frac{-g'(x)}{2x} = \lim_{x \to 0} g(x) \cdot \frac{\tan x + \tan 2x + \tan 3x}{2x}.\]&lt;br/&gt;Evaluating the limit term by term:&lt;br/&gt;\[L = 1 \cdot \frac{1}{2} \left( \lim_{x \to 0}\frac{\tan x}{x} + \lim_{x \to 0}\frac{\tan 2x}{x} + \lim_{x \to 0}\frac{\tan 3x}{x} \right) = \frac{1 + 2 + 3}{2} = \frac{6}{2} = 3.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using Taylor approximations near \(x = 0\): \(\cos x \approx 1 - \frac{x^2}{2}\), \(\sqrt{\cos 2x} \approx 1 - x^2\), and \(\sqrt[3]{\cos 3x} \approx 1 - \frac{3}{2}x^2\), so their product is \(1 - 3x^2 + O(x^4)\), giving \(L = 3\). The final answer is \(3\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch007-differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q12 - Counting quadratic equations with root above two</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (Questions 12 and 13):&lt;/strong&gt; A bag contains \(5\) cards numbered \(1, 2, 3, 4, 5\). Two cards are drawn one after another with replacement, and the numbers obtained are denoted by \(b\) and \(c\), respectively, forming the quadratic equation \(x^2 - bx + c = 0\).&lt;/p&gt;&lt;p&gt;Find the number of ordered pairs \((b, c)\) for which both roots of the equation \(x^2 - bx + c = 0\) are real and at least one root is strictly greater than \(2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Here \(b, c \in \{1, 2, 3, 4, 5\}\), and we consider the quadratic equation \(x^2 - bx + c = 0\). We require both roots to be real and at least one root to satisfy \(x &amp;gt; 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the roots be \(\alpha \le \beta\). Both roots are real if and only if the discriminant \(\Delta = b^2 - 4c \ge 0\). At least one root is strictly greater than \(2\) if and only if \(\beta = \frac{b + \sqrt{b^2 - 4c}}{2} &amp;gt; 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The larger root of \(x^2 - bx + c = 0\) (when real) is \(\beta = \frac{b + \sqrt{b^2 - 4c}}{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;We check each possible value of \(b \in \{1, 2, 3, 4, 5\}\) subject to \(c \le \frac{b^2}{4}\):&lt;br/&gt;- For \(b = 1\): \(c \le \frac{1}{4}\), no valid \(c \in \{1, 2, 3, 4, 5\}\). (\(0\) pairs)&lt;br/&gt;- For \(b = 2\): \(c \le 1 \implies c = 1\). The equation is \((x - 1)^2 = 0\), whose roots are \(1, 1\) (neither is \(&amp;gt; 2\)). (\(0\) pairs)&lt;br/&gt;- For \(b = 3\): \(c \le \frac{9}{4} \implies c \in \{1, 2\}\). For \(c = 1\), \(\beta = \frac{3 + \sqrt{5}}{2} &amp;gt; \frac{3 + 2}{2} = 2.5 &amp;gt; 2\). For \(c = 2\), the roots are \(1, 2\) (neither is strictly greater than \(2\)). (\(1\) pair: \((3, 1)\))&lt;br/&gt;- For \(b = 4\): \(c \le 4 \implies c \in \{1, 2, 3, 4\}\). Here \(\beta = 2 + \frac{\sqrt{16 - 4c}}{2}\), which is strictly greater than \(2\) whenever \(16 - 4c &amp;gt; 0\), i.e., \(c \in \{1, 2, 3\}\). (\(3\) pairs)&lt;br/&gt;- For \(b = 5\): \(c \le \frac{25}{4} \implies c \in \{1, 2, 3, 4, 5\}\). Here \(\beta = \frac{5 + \sqrt{25 - 4c}}{2} \ge \frac{5}{2} &amp;gt; 2\) for all \(c \in \{1, 2, 3, 4, 5\}\). (\(5\) pairs)&lt;br/&gt;Summing the valid pairs gives \(0 + 0 + 1 + 3 + 5 = 9\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All \(9\) pairs satisfy \(b^2 - 4c \ge 0\) and have larger root strictly greater than \(2\). The final answer is \(9\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch002-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q13 - Conditional probability of integer quadratic roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (Questions 12 and 13):&lt;/strong&gt; A bag contains \(5\) cards numbered \(1, 2, 3, 4, 5\). Two cards are drawn one after another with replacement, and the numbers obtained are denoted by \(b\) and \(c\), respectively, forming the quadratic equation \(x^2 - bx + c = 0\).&lt;/p&gt;&lt;p&gt;Given that the equation \(x^2 - bx + c = 0\) has real roots, find the probability that both roots are integers. (Enter your answer as a decimal value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The parameters \((b, c)\) are chosen uniformly at random from \(\{1, 2, 3, 4, 5\} \times \{1, 2, 3, 4, 5\}\). We are given the condition that \(x^2 - bx + c = 0\) has real roots, and we want the conditional probability that both roots are integers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since all \(25\) pairs \((b, c)\) are equally likely, the conditional probability equals the ratio of the number of favourable pairs to the number of pairs yielding real roots.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a monic quadratic \(x^2 - bx + c = 0\) with integer coefficients, the roots are real if and only if \(\Delta = b^2 - 4c \ge 0\), and both roots are integers if and only if \(\Delta = b^2 - 4c\) is a non-negative perfect square.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, count the pairs \((b, c) \in \{1, 2, 3, 4, 5\}^2\) with \(b^2 - 4c \ge 0\):&lt;br/&gt;- \(b = 1\): \(0\) pairs.&lt;br/&gt;- \(b = 2\): \(c = 1\) (\(1\) pair, \(\Delta = 0\)).&lt;br/&gt;- \(b = 3\): \(c \in \{1, 2\}\) (\(2\) pairs, \(\Delta = 5, 1\)).&lt;br/&gt;- \(b = 4\): \(c \in \{1, 2, 3, 4\}\) (\(4\) pairs, \(\Delta = 12, 8, 4, 0\)).&lt;br/&gt;- \(b = 5\): \(c \in \{1, 2, 3, 4, 5\}\) (\(5\) pairs, \(\Delta = 21, 17, 13, 9, 5\)).&lt;br/&gt;Thus, the total number of pairs with real roots is \(0 + 1 + 2 + 4 + 5 = 12\).&lt;br/&gt;Among these \(12\) pairs, those for which \(\Delta\) is a perfect square are:&lt;br/&gt;\((2, 1)\) with \(\Delta = 0\); \((3, 2)\) with \(\Delta = 1\); \((4, 3)\) with \(\Delta = 4\); \((4, 4)\) with \(\Delta = 0\); and \((5, 4)\) with \(\Delta = 9\).&lt;br/&gt;There are \(5\) such pairs.&lt;br/&gt;Therefore, the conditional probability is:&lt;br/&gt;\[P = \frac{5}{12} = 0.4166\ldots\]&lt;br/&gt;Truncated to two decimal places, this is \(0.41\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The pairs with integer roots correspond to \((1,1), (1,2), (1,3), (2,2), (1,4)\) as root pairs, confirming \(5\) pairs out of \(12\). The final answer is \(0.41\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.41</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch004-probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q14 - Square of shortest distance between skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (Questions 14 and 15):&lt;/strong&gt; Consider two skew lines in \(\mathbb{R}^3\): \[L_1: \frac{x - 1}{1} = \frac{y - 2}{-1} = \frac{z - 1}{1} \quad \text{and} \quad L_2: \frac{x - 2}{2} = \frac{y - 1}{1} = \frac{z + 1}{-1}.\] Let \(P\) be the point on \(L_1\) and \(Q\) be the point on \(L_2\) such that the segment \(PQ\) represents the shortest distance between \(L_1\) and \(L_2\).&lt;/p&gt;&lt;p&gt;Find the value of \(PQ^2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\) passes through \(A(1, 2, 1)\) with direction vector \(\vec{d}_1 = (1, -1, 1)\). Line \(L_2\) passes through \(B(2, 1, -1)\) with direction vector \(\vec{d}_2 = (2, 1, -1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The shortest-distance segment \(PQ\) between two skew lines is perpendicular to both \(L_1\) and \(L_2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d = PQ\) between two skew lines \(\vec{r} = \vec{a} + t\vec{d}_1\) and \(\vec{r} = \vec{b} + s\vec{d}_2\) is:&lt;br/&gt;\[d = \frac{|(\vec{b} - \vec{a}) \cdot (\vec{d}_1 \times \vec{d}_2)|}{|\vec{d}_1 \times \vec{d}_2|}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{b} - \vec{a} = (2 - 1, 1 - 2, -1 - 1) = (1, -1, -2)\).&lt;br/&gt;Compute the cross product \(\vec{d}_1 \times \vec{d}_2\):&lt;br/&gt;\[\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; -1 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = (1 - 1)\hat{i} - (-1 - 2)\hat{j} + (1 + 2)\hat{k} = (0, 3, 3).\]&lt;br/&gt;Its magnitude is \(|\vec{d}_1 \times \vec{d}_2| = \sqrt{0^2 + 3^2 + 3^2} = 3\sqrt{2}\).&lt;br/&gt;Now compute the scalar triple product:&lt;br/&gt;\[(\vec{b} - \vec{a}) \cdot (\vec{d}_1 \times \vec{d}_2) = 1(0) + (-1)(3) + (-2)(3) = -9.\]&lt;br/&gt;Hence, the shortest distance is:&lt;br/&gt;\[PQ = \frac{|-9|}{3\sqrt{2}} = \frac{3}{\sqrt{2}}.\]&lt;br/&gt;Squaring both sides gives:&lt;br/&gt;\[PQ^2 = \frac{9}{2} = 4.5.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \((\vec{b} - \vec{a}) \cdot (\vec{d}_1 \times \vec{d}_2) \neq 0\), the lines are indeed skew, and \(PQ^2 = 4.5 &amp;gt; 0\). The final answer is \(4.5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch006-analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q15 - Distance from origin to perpendicular bisector plane</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (Questions 14 and 15):&lt;/strong&gt; Consider two skew lines in \(\mathbb{R}^3\): \[L_1: \frac{x - 1}{1} = \frac{y - 2}{-1} = \frac{z - 1}{1} \quad \text{and} \quad L_2: \frac{x - 2}{2} = \frac{y - 1}{1} = \frac{z + 1}{-1}.\] Let \(P\) be the point on \(L_1\) and \(Q\) be the point on \(L_2\) such that the segment \(PQ\) represents the shortest distance between \(L_1\) and \(L_2\).&lt;/p&gt;&lt;p&gt;Let \(\Pi\) be the plane passing through the midpoint of \(PQ\) and perpendicular to the line \(PQ\). Find the perpendicular distance from the origin \((0, 0, 0)\) to the plane \(\Pi\). (Enter your answer as a decimal value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the lines \(L_1\) and \(L_2\), general points on the two lines are \(P(1 + t, 2 - t, 1 + t)\) and \(Q(2 + 2s, 1 + s, -1 - s)\) for \(t, s \in \mathbb{R}\). The normal direction to both lines is \(\vec{n} = (0, 1, 1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(PQ\) is the line of shortest distance, \(\overrightarrow{PQ}\) is parallel to \(\vec{n} = (0, 1, 1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The perpendicular distance from the origin \((0, 0, 0)\) to a plane \(ax + by + cz = d\) is \(\frac{|d|}{\sqrt{a^2 + b^2 + c^2}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;We have \(\overrightarrow{PQ} = (1 + 2s - t, -1 + s + t, -2 - s - t)\). Since \(\overrightarrow{PQ} \parallel (0, 1, 1)\):&lt;br/&gt;1. The \(x\)-component must be \(0\): \(1 + 2s - t = 0 \implies t = 1 + 2s\).&lt;br/&gt;2. The \(y\)- and \(z\)-components must be equal: \(-1 + s + t = -2 - s - t \implies 2s + 2t = -1\).&lt;br/&gt;Substituting \(t = 1 + 2s\) into the second equation:&lt;br/&gt;\[2s + 2(1 + 2s) = -1 \implies 6s = -3 \implies s = -\frac{1}{2}, \qquad t = 0.\]&lt;br/&gt;Thus, the endpoints of the shortest-distance segment are:&lt;br/&gt;\[P = (1, 2, 1), \qquad Q = \left(1, \frac{1}{2}, -\frac{1}{2}\right).\]&lt;br/&gt;The midpoint \(M\) of \(PQ\) is:&lt;br/&gt;\[M = \left(1, \frac{2 + \frac{1}{2}}{2}, \frac{1 - \frac{1}{2}}{2}\right) = \left(1, \frac{5}{4}, \frac{1}{4}\right).\]&lt;br/&gt;The plane \(\Pi\) passes through \(M\) and has normal \(\vec{n} = (0, 1, 1)\), so its equation is:&lt;br/&gt;\[0(x - 1) + 1\left(y - \frac{5}{4}\right) + 1\left(z - \frac{1}{4}\right) = 0 \implies y + z = \frac{3}{2}.\]&lt;br/&gt;The perpendicular distance from the origin \((0, 0, 0)\) to \(\Pi\) is:&lt;br/&gt;\[D = \frac{\left|\frac{3}{2}\right|}{\sqrt{0^2 + 1^2 + 1^2}} = \frac{3}{2\sqrt{2}} = \frac{3\sqrt{2}}{4} \approx 1.06066\ldots\]&lt;br/&gt;Truncated to two decimal places, this is \(1.06\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(\overrightarrow{PQ} = \left(0, -\frac{3}{2}, -\frac{3}{2}\right)\): its dot products with \(\vec{d}_1 = (1, -1, 1)\) and \(\vec{d}_2 = (2, 1, -1)\) are both \(0\), and \(|\overrightarrow{PQ}|^2 = \frac{9}{2} = 4.5\). The final answer is \(1.06\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.06</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:ch006-analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

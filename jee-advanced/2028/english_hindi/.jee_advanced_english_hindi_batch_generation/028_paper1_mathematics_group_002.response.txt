@@ -1,0 +1,100 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Volume of tetrahedron using scalar triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), \(\vec{c} \cdot \vec{a} = 1\). Suppose \(\vec{u}\) is a vector coplanar with \(\vec{a}\) and \(\vec{b}\), perpendicular to \(\vec{c}\), and satisfying \(\vec{u} \cdot (\vec{a} + \vec{b}) = 3\). Then the volume of the tetrahedron having \(\vec{u}\), \(\vec{b}\), and \(\vec{c}\) as coterminous edges is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}\), \(\vec{b}\) तथा \(\vec{c}\) तीन सदिश इस प्रकार हैं कि \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), तथा \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), \(\vec{c} \cdot \vec{a} = 1\) हैं। मान लीजिए \(\vec{u}\) एक ऐसा सदिश है जो \(\vec{a}\) और \(\vec{b}\) के समतलीय है, \(\vec{c}\) के लंबवत है, और \(\vec{u} \cdot (\vec{a} + \vec{b}) = 3\) को संतुष्ट करता है। तब \(\vec{u}\), \(\vec{b}\) और \(\vec{c}\) को सह-प्रारंभिक (coterminous) कोरों के रूप में रखने वाले चतुष्फलक (tetrahedron) का आयतन है:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given three vectors \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), \(\vec{c} \cdot \vec{a} = 1\).&lt;br/&gt;
+Vector \(\vec{u}\) is coplanar with \(\vec{a}\) and \(\vec{b}\), satisfies \(\vec{u} \cdot \vec{c} = 0\), and satisfies \(\vec{u} \cdot (\vec{a} + \vec{b}) = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Since \(\vec{u}\) is coplanar with \(\vec{a}\) and \(\vec{b}\), and \(\vec{a}\) and \(\vec{b}\) are linearly independent (as \(|\vec{a} \cdot \vec{b}| = 1 &amp;lt; |\vec{a}||\vec{b}| = 2\)), we can express \(\vec{u}\) as a linear combination \(\vec{u} = \alpha\vec{a} + \beta\vec{b}\) for some real scalars \(\alpha, \beta\). Volume is a non-negative scalar quantity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Coplanarity representation: \(\vec{u} = \alpha\vec{a} + \beta\vec{b}\).&lt;br/&gt;
+2. Gram determinant for the square of the scalar triple product:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+3. Volume of a tetrahedron with coterminous edges \(\vec{u}\), \(\vec{b}\), \(\vec{c}\):
+\[V = \frac{1}{6}\left|[\vec{u}\ \vec{b}\ \vec{c}]\right|\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Using \(\vec{u} \cdot \vec{c} = 0\):
+\[(\alpha\vec{a} + \beta\vec{b}) \cdot \vec{c} = 0 \implies \alpha(\vec{a} \cdot \vec{c}) + \beta(\vec{b} \cdot \vec{c}) = 0 \implies \alpha(1) + \beta(3) = 0 \implies \alpha = -3\beta.\]
+Using \(\vec{u} \cdot (\vec{a} + \vec{b}) = 3\):
+\[(\alpha\vec{a} + \beta\vec{b}) \cdot (\vec{a} + \vec{b}) = 3\]
+\[\alpha\left(|\vec{a}|^2 + \vec{a}\cdot\vec{b}\right) + \beta\left(\vec{b}\cdot\vec{a} + |\vec{b}|^2\right) = 3\]
+\[\alpha(1 + 1) + \beta(1 + 4) = 3 \implies 2\alpha + 5\beta = 3.\]
+Substituting \(\alpha = -3\beta\):
+\[2(-3\beta) + 5\beta = 3 \implies -\beta = 3 \implies \beta = -3, \quad \alpha = 9.\]
+Hence, \(\vec{u} = 9\vec{a} - 3\vec{b}\).&lt;br/&gt;
+Next, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\):
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 4 &amp;amp; 3 \\ 1 &amp;amp; 3 &amp;amp; 9 \end{vmatrix} = 1(36 - 9) - 1(9 - 3) + 1(3 - 4) = 27 - 6 - 1 = 20.\]
+Therefore, \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \sqrt{20} = 2\sqrt{5}\).&lt;br/&gt;
+Now compute the scalar triple product \([\vec{u}\ \vec{b}\ \vec{c}]\):
+\[[\vec{u}\ \vec{b}\ \vec{c}] = [9\vec{a} - 3\vec{b}\ \vec{b}\ \vec{c}] = 9[\vec{a}\ \vec{b}\ \vec{c}] - 3[\vec{b}\ \vec{b}\ \vec{c}] = 9[\vec{a}\ \vec{b}\ \vec{c}].\]
+Thus, the volume of the tetrahedron is:
+\[V = \frac{1}{6}\left|9[\vec{a}\ \vec{b}\ \vec{c}]\right| = \frac{9}{6} \times 2\sqrt{5} = 3\sqrt{5}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Check: \(\vec{u} \cdot \vec{c} = (9\vec{a} - 3\vec{b}) \cdot \vec{c} = 9(1) - 3(3) = 0\), and \(\vec{u} \cdot (\vec{a} + \vec{b}) = 9(1 + 1) - 3(1 + 4) = 18 - 15 = 3\). Both conditions hold, and the Gram determinant is positive (\(20 &amp;gt; 0\)), confirming non-coplanarity of \(\vec{a}, \vec{b}, \vec{c}\). The required volume of the tetrahedron is \(3\sqrt{5}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें तीन सदिश \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) दिए गए हैं जिनके परिमाण \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\) हैं, तथा अदिश गुणनफल \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), \(\vec{c} \cdot \vec{a} = 1\) हैं।&lt;br/&gt;
+सदिश \(\vec{u}\), \(\vec{a}\) और \(\vec{b}\) के समतलीय है, \(\vec{u} \cdot \vec{c} = 0\) को संतुष्ट करता है, और \(\vec{u} \cdot (\vec{a} + \vec{b}) = 3\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+चूँकि \(\vec{u}\), \(\vec{a}\) और \(\vec{b}\) के समतलीय है, तथा \(\vec{a}\) और \(\vec{b}\) रैखिकतः स्वतंत्र हैं (क्योंकि \(|\vec{a} \cdot \vec{b}| = 1 &amp;lt; |\vec{a}||\vec{b}| = 2\)), इसलिए हम किन्हीं वास्तविक अदिशों \(\alpha, \beta\) के लिए \(\vec{u}\) को रैखिक संचय \(\vec{u} = \alpha\vec{a} + \beta\vec{b}\) के रूप में व्यक्त कर सकते हैं। आयतन एक ऋणेतर अदिश राशि है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. समतलीय निरूपण: \(\vec{u} = \alpha\vec{a} + \beta\vec{b}\)।&lt;br/&gt;
+2. अदिश त्रिक गुणनफल के वर्ग के लिए ग्राम सारणिक (Gram determinant):
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+3. सह-प्रारंभिक कोरों \(\vec{u}\), \(\vec{b}\), \(\vec{c}\) वाले चतुष्फलक का आयतन:
+\[V = \frac{1}{6}\left|[\vec{u}\ \vec{b}\ \vec{c}]\right|\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;
+\(\vec{u} \cdot \vec{c} = 0\) का उपयोग करने पर:
+\[(\alpha\vec{a} + \beta\vec{b}) \cdot \vec{c} = 0 \implies \alpha(\vec{a} \cdot \vec{c}) + \beta(\vec{b} \cdot \vec{c}) = 0 \implies \alpha(1) + \beta(3) = 0 \implies \alpha = -3\beta.\]
+\(\vec{u} \cdot (\vec{a} + \vec{b}) = 3\) का उपयोग करने पर:
+\[(\alpha\vec{a} + \beta\vec{b}) \cdot (\vec{a} + \vec{b}) = 3\]
+\[\alpha\left(|\vec{a}|^2 + \vec{a}\cdot\vec{b}\right) + \beta\left(\vec{b}\cdot\vec{a} + |\vec{b}|^2\right) = 3\]
+\[\alpha(1 + 1) + \beta(1 + 4) = 3 \implies 2\alpha + 5\beta = 3.\]
+\(\alpha = -3\beta\) प्रतिस्थापित करने पर:
+\[2(-3\beta) + 5\beta = 3 \implies -\beta = 3 \implies \beta = -3, \quad \alpha = 9.\]
+अतः \(\vec{u} = 9\vec{a} - 3\vec{b}\)।&lt;br/&gt;
+अब \([\vec{a}\ \vec{b}\ \vec{c}]^2\) की गणना करते हैं:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 4 &amp;amp; 3 \\ 1 &amp;amp; 3 &amp;amp; 9 \end{vmatrix} = 1(36 - 9) - 1(9 - 3) + 1(3 - 4) = 27 - 6 - 1 = 20.\]
+इसलिए, \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \sqrt{20} = 2\sqrt{5}\)।&lt;br/&gt;
+अब अदिश त्रिक गुणनफल \([\vec{u}\ \vec{b}\ \vec{c}]\) की गणना करते हैं:
+\[[\vec{u}\ \vec{b}\ \vec{c}] = [9\vec{a} - 3\vec{b}\ \vec{b}\ \vec{c}] = 9[\vec{a}\ \vec{b}\ \vec{c}] - 3[\vec{b}\ \vec{b}\ \vec{c}] = 9[\vec{a}\ \vec{b}\ \vec{c}].\]
+अतः चतुष्फलक का आयतन है:
+\[V = \frac{1}{6}\left|9[\vec{a}\ \vec{b}\ \vec{c}]\right| = \frac{9}{6} \times 2\sqrt{5} = 3\sqrt{5}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+जाँच: \(\vec{u} \cdot \vec{c} = (9\vec{a} - 3\vec{b}) \cdot \vec{c} = 9(1) - 3(3) = 0\), तथा \(\vec{u} \cdot (\vec{a} + \vec{b}) = 9(1 + 1) - 3(1 + 4) = 18 - 15 = 3\)। दोनों शर्तें संतुष्ट होती हैं, और ग्राम सारणिक धनात्मक (\(20 &amp;gt; 0\)) है, जो \(\vec{a}, \vec{b}, \vec{c}\) के असमतलीय होने की पुष्टि करता है। चतुष्फलक का अभीष्ट आयतन \(3\sqrt{5}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(6\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(18\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(3\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3\sqrt{5}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

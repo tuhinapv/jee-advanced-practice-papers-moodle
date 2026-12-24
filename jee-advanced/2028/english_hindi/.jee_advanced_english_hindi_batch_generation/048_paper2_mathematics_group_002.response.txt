@@ -1,0 +1,309 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Definite integral of differential equation solution</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function defined for \(x &amp;gt; 0\) that satisfies the differential equation&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x\]
+&lt;p&gt;along with the initial condition \(y(1) = -\dfrac{1}{16}\). Find the value of \(\displaystyle \int_{1}^{e} y(x)\,dx\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y(x)\), \(x &amp;gt; 0\) के लिए परिभाषित एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x\]
+&lt;p&gt;तथा प्रारंभिक प्रतिबंध \(y(1) = -\dfrac{1}{16}\) को संतुष्ट करता है। \(\displaystyle \int_{1}^{e} y(x)\,dx\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given a first-order differential equation \(x\frac{dy}{dx} + 2y = x^2 \ln x\) for \(x &amp;gt; 0\), with the initial condition \(y(1) = -\dfrac{1}{16}\). We need to evaluate the definite integral \(I = \displaystyle \int_{1}^{e} y(x)\,dx\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Since \(x &amp;gt; 0\), we can divide the differential equation by \(x\) without losing any solutions or encountering division by zero. The natural logarithm \(\ln x\) is real and continuous on \([1, e]\), and \(y(x)\) is continuous on \([1, e]\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Linear first-order differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is \(y \cdot (\text{IF}) = \displaystyle \int Q(x) \cdot (\text{IF})\,dx + C\).&lt;br/&gt;
+2. Integration by parts: \(\displaystyle \int u\,dv = uv - \displaystyle \int v\,du\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Dividing the given differential equation by \(x\) (since \(x &amp;gt; 0\)), we get:&lt;br/&gt;
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+Here, \(P(x) = \frac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is:&lt;br/&gt;
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\]
+Multiplying the equation by \(x^2\), we obtain:&lt;br/&gt;
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x\]
+Integrating both sides with respect to \(x\) using integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\) (so \(du = \frac{1}{x}\,dx\) and \(v = \frac{x^4}{4}\)):&lt;br/&gt;
+\[x^2 y = \int x^3 \ln x\,dx = \frac{x^4}{4}\ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+Applying the initial condition \(y(1) = -\dfrac{1}{16}\):&lt;br/&gt;
+\[(1)^2 \left(-\frac{1}{16}\right) = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies -\frac{1}{16} = 0 - \frac{1}{16} + C \implies C = 0\]
+Thus, the particular solution is:&lt;br/&gt;
+\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]
+Now we compute the definite integral \(I = \displaystyle \int_{1}^{e} y(x)\,dx\):&lt;br/&gt;
+\[I = \frac{1}{4}\int_{1}^{e} x^2 \ln x\,dx - \frac{1}{16}\int_{1}^{e} x^2\,dx\]
+Using integration by parts on \(\displaystyle \int_{1}^{e} x^2 \ln x\,dx\) with \(u = \ln x\) and \(dv = x^2\,dx\):&lt;br/&gt;
+\[\int_{1}^{e} x^2 \ln x\,dx = \left[\frac{x^3}{3}\ln x\right]_{1}^{e} - \int_{1}^{e} \frac{x^3}{3}\cdot\frac{1}{x}\,dx = \frac{e^3}{3} - \left[\frac{x^3}{9}\right]_{1}^{e} = \frac{e^3}{3} - \frac{e^3 - 1}{9} = \frac{2e^3 + 1}{9}\]
+Also, \(\displaystyle \int_{1}^{e} x^2\,dx = \left[\frac{x^3}{3}\right]_{1}^{e} = \frac{e^3 - 1}{3}\).&lt;br/&gt;
+Substituting both results into \(I\):&lt;br/&gt;
+\[I = \frac{1}{4}\left(\frac{2e^3 + 1}{9}\right) - \frac{1}{16}\left(\frac{e^3 - 1}{3}\right) = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48}\]
+Taking the common denominator \(144\):&lt;br/&gt;
+\[I = \frac{4(2e^3 + 1) - 3(e^3 - 1)}{144} = \frac{8e^3 + 4 - 3e^3 + 3}{144} = \frac{5e^3 + 7}{144}\]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Differentiating \(y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) gives \(\frac{dy}{dx} = \frac{x}{2}\ln x + \frac{x}{4} - \frac{x}{8} = \frac{x}{2}\ln x + \frac{x}{8}\). Then \(x\frac{dy}{dx} + 2y = \frac{x^2}{2}\ln x + \frac{x^2}{8} + \frac{x^2}{2}\ln x - \frac{x^2}{8} = x^2\ln x\), and \(y(1) = -\frac{1}{16}\), which confirms the solution. Moreover, on \([1, e]\), \(y(x)\) is bounded and the numerical value \(\frac{5e^3 + 7}{144} \approx 0.746\) is consistent. Therefore, the required value of the definite integral is \(\dfrac{5e^3 + 7}{144}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें \(x &amp;gt; 0\) के लिए प्रथम कोटि का अवकल समीकरण \(x\frac{dy}{dx} + 2y = x^2 \ln x\) तथा प्रारंभिक प्रतिबंध \(y(1) = -\dfrac{1}{16}\) दिया गया है। हमें निश्चित समाकल \(I = \displaystyle \int_{1}^{e} y(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+चूँकि \(x &amp;gt; 0\) है, हम शून्य से भाग दिए बिना पूरे समीकरण को \(x\) से विभाजित कर सकते हैं। अंतराल \([1, e]\) पर \(\ln x\) और \(y(x)\) दोनों वास्तविक तथा संतत हैं।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. रैखिक प्रथम कोटि अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) का समाकलन गुणांक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, तथा इसका व्यापक हल \(y \cdot (\text{IF}) = \displaystyle \int Q(x) \cdot (\text{IF})\,dx + C\) होता है।&lt;br/&gt;
+2. खंडशः समाकलन: \(\displaystyle \int u\,dv = uv - \displaystyle \int v\,du\)।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+दिए गए अवकल समीकरण को \(x\) से विभाजित करने पर (\(x &amp;gt; 0\)):&lt;br/&gt;
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+यहाँ \(P(x) = \frac{2}{x}\) और \(Q(x) = x \ln x\) है। समाकलन गुणांक है:&lt;br/&gt;
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\]
+समीकरण को \(x^2\) से गुणा करने पर:&lt;br/&gt;
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x\]
+दोनों पक्षों का \(x\) के सापेक्ष खंडशः समाकलन करने पर (\(u = \ln x\) और \(dv = x^3\,dx\) लेने पर, जहाँ \(du = \frac{1}{x}\,dx\) और \(v = \frac{x^4}{4}\)):&lt;br/&gt;
+\[x^2 y = \int x^3 \ln x\,dx = \frac{x^4}{4}\ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+प्रारंभिक प्रतिबंध \(y(1) = -\dfrac{1}{16}\) रखने पर:&lt;br/&gt;
+\[(1)^2 \left(-\frac{1}{16}\right) = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies -\frac{1}{16} = 0 - \frac{1}{16} + C \implies C = 0\]
+अतः विशिष्ट हल है:&lt;br/&gt;
+\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]
+अब निश्चित समाकल \(I = \displaystyle \int_{1}^{e} y(x)\,dx\) की गणना करते हैं:&lt;br/&gt;
+\[I = \frac{1}{4}\int_{1}^{e} x^2 \ln x\,dx - \frac{1}{16}\int_{1}^{e} x^2\,dx\]
+\(\displaystyle \int_{1}^{e} x^2 \ln x\,dx\) पर \(u = \ln x\) और \(dv = x^2\,dx\) के साथ खंडशः समाकलन लगाने पर:&lt;br/&gt;
+\[\int_{1}^{e} x^2 \ln x\,dx = \left[\frac{x^3}{3}\ln x\right]_{1}^{e} - \int_{1}^{e} \frac{x^3}{3}\cdot\frac{1}{x}\,dx = \frac{e^3}{3} - \left[\frac{x^3}{9}\right]_{1}^{e} = \frac{e^3}{3} - \frac{e^3 - 1}{9} = \frac{2e^3 + 1}{9}\]
+साथ ही, \(\displaystyle \int_{1}^{e} x^2\,dx = \left[\frac{x^3}{3}\right]_{1}^{e} = \frac{e^3 - 1}{3}\)।&lt;br/&gt;
+दोनों मान \(I\) में रखने पर:&lt;br/&gt;
+\[I = \frac{1}{4}\left(\frac{2e^3 + 1}{9}\right) - \frac{1}{16}\left(\frac{e^3 - 1}{3}\right) = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48}\]
+लघुत्तम समापवर्त्य \(144\) लेने पर:&lt;br/&gt;
+\[I = \frac{4(2e^3 + 1) - 3(e^3 - 1)}{144} = \frac{8e^3 + 4 - 3e^3 + 3}{144} = \frac{5e^3 + 7}{144}\]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) का अवकलन करने पर \(\frac{dy}{dx} = \frac{x}{2}\ln x + \frac{x}{8}\) प्राप्त होता है, जिससे \(x\frac{dy}{dx} + 2y = x^2\ln x\) तथा \(y(1) = -\frac{1}{16}\) सत्यापित होता है। अतः निश्चित समाकल का अभीष्ट मान \(\dfrac{5e^3 + 7}{144}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{7e^3 + 5}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 + 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^3 + 5}{72}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_MULTIPLE_CORRECT_Q02 - Properties of vector satisfying dot product conditions</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three unit vectors in space such that \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\), \(\vec{b} \cdot \vec{c} = \dfrac{1}{2}\), \(\vec{c} \cdot \vec{a} = 0\), and the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). If \(\vec{v}\) is a vector satisfying \(\vec{v} \cdot \vec{a} = 1\), \(\vec{v} \cdot \vec{b} = 2\), and \(\vec{v} \cdot \vec{c} = 0\), then which of the following relations is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) आकाश में तीन मात्रक सदिश इस प्रकार हैं कि \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\), \(\vec{b} \cdot \vec{c} = \dfrac{1}{2}\), \(\vec{c} \cdot \vec{a} = 0\) तथा अदिश त्रिक गुणनफल \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है। यदि एक सदिश \(\vec{v}\) प्रतिबंधों \(\vec{v} \cdot \vec{a} = 1\), \(\vec{v} \cdot \vec{b} = 2\) और \(\vec{v} \cdot \vec{c} = 0\) को संतुष्ट करता है, तो निम्नलिखित में से कौन-सा/से संबंध सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given unit vectors \(\vec{a}, \vec{b}, \vec{c}\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), dot products \(\vec{a}\cdot\vec{b} = \frac{1}{2}\), \(\vec{b}\cdot\vec{c} = \frac{1}{2}\), \(\vec{c}\cdot\vec{a} = 0\), and \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Vector \(\vec{v}\) satisfies \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 2\), and \(\vec{v}\cdot\vec{c} = 0\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Since \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\), the vectors \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent and form a basis of \(\mathbb{R}^3\). Thus \(\vec{v}\) can be uniquely expressed as \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\) for real scalars \(x, y, z\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Scalar triple product squared using the Gram determinant:&lt;br/&gt;
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+2. Lagrange's identity for four vectors: \((\vec{p}\times\vec{q})\cdot(\vec{r}\times\vec{s}) = (\vec{p}\cdot\vec{r})(\vec{q}\cdot\vec{s}) - (\vec{p}\cdot\vec{s})(\vec{q}\cdot\vec{r})\).&lt;br/&gt;
+3. Cross product magnitude squared: \(|\vec{p}\times\vec{q}|^2 = |\vec{p}|^2|\vec{q}|^2 - (\vec{p}\cdot\vec{q})^2\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, compute \([\vec{a}\ \vec{b}\ \vec{c}]\):&lt;br/&gt;
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; \frac{1}{2} &amp;amp; 0 \\ \frac{1}{2} &amp;amp; 1 &amp;amp; \frac{1}{2} \\ 0 &amp;amp; \frac{1}{2} &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - 0\right) + 0 = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}\]
+Since \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\), we get \([\vec{a}\ \vec{b}\ \vec{c}] = \dfrac{1}{\sqrt{2}}\).&lt;br/&gt;&lt;br/&gt;
+Next, let \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\). Taking dot products with \(\vec{a}, \vec{b}, \vec{c}\):&lt;br/&gt;
+\(\vec{v}\cdot\vec{a} = x + \frac{1}{2}y = 1 \implies 2x + y = 2\)&lt;br/&gt;
+\(\vec{v}\cdot\vec{b} = \frac{1}{2}x + y + \frac{1}{2}z = 2\)&lt;br/&gt;
+\(\vec{v}\cdot\vec{c} = \frac{1}{2}y + z = 0 \implies z = -\frac{1}{2}y\)&lt;br/&gt;
+Substituting \(z = -\frac{1}{2}y\) into the second equation gives \(\frac{1}{2}x + \frac{3}{4}y = 2 \implies 2x + 3y = 8\).&lt;br/&gt;
+Subtracting \(2x + y = 2\) from \(2x + 3y = 8\) gives \(2y = 6 \implies y = 3\). Then \(x = -\frac{1}{2}\) and \(z = -\frac{3}{2}\).&lt;br/&gt;
+Hence, \(\vec{v} = -\dfrac{1}{2}\vec{a} + 3\vec{b} - \dfrac{3}{2}\vec{c}\).&lt;br/&gt;&lt;br/&gt;
+Now evaluate each quantity:&lt;br/&gt;
+1. \(|\vec{v}|^2 = \vec{v}\cdot\left(-\frac{1}{2}\vec{a} + 3\vec{b} - \frac{3}{2}\vec{c}\right) = -\frac{1}{2}(1) + 3(2) - \frac{3}{2}(0) = \dfrac{11}{2}\). Thus \(|\vec{v}|^2 = \dfrac{11}{2}\) is correct.&lt;br/&gt;
+2. \([\vec{v}\ \vec{a}\ \vec{b}] = \vec{v}\cdot(\vec{a}\times\vec{b}) = \left(-\frac{1}{2}\vec{a} + 3\vec{b} - \frac{3}{2}\vec{c}\right)\cdot(\vec{a}\times\vec{b}) = -\frac{3}{2}[\vec{c}\ \vec{a}\ \vec{b}] = -\frac{3}{2}[\vec{a}\ \vec{b}\ \vec{c}] = -\dfrac{3}{2\sqrt{2}}\). Therefore, the positive value \(\dfrac{3}{2\sqrt{2}}\) is incorrect.&lt;br/&gt;
+3. Using Lagrange's identity:&lt;br/&gt;
+\((\vec{v}\times\vec{c})\cdot(\vec{a}\times\vec{b}) = (\vec{v}\cdot\vec{a})(\vec{c}\cdot\vec{b}) - (\vec{v}\cdot\vec{b})(\vec{c}\cdot\vec{a}) = (1)\left(\frac{1}{2}\right) - (2)(0) = \dfrac{1}{2}\). Thus \((\vec{v}\times\vec{c})\cdot(\vec{a}\times\vec{b}) = \dfrac{1}{2}\) is correct.&lt;br/&gt;
+4. \(|\vec{v}\times\vec{b}|^2 = |\vec{v}|^2|\vec{b}|^2 - (\vec{v}\cdot\vec{b})^2 = \frac{11}{2}(1) - 2^2 = \frac{3}{2}\), so \(|\vec{v}\times\vec{b}| = \sqrt{\dfrac{3}{2}}\), not \(\dfrac{\sqrt{3}}{2}\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Checking the dot products of \(\vec{v} = -\frac{1}{2}\vec{a} + 3\vec{b} - \frac{3}{2}\vec{c}\): \(\vec{v}\cdot\vec{a} = -\frac{1}{2} + \frac{3}{2} = 1\), \(\vec{v}\cdot\vec{b} = -\frac{1}{4} + 3 - \frac{3}{4} = 2\), and \(\vec{v}\cdot\vec{c} = \frac{3}{2} - \frac{3}{2} = 0\). All conditions hold. Hence, the correct relations are \(|\vec{v}|^2 = \dfrac{11}{2}\) and \((\vec{v}\times\vec{c})\cdot(\vec{a}\times\vec{b}) = \dfrac{1}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें तीन मात्रक सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जहाँ \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), अदिश गुणनफल \(\vec{a}\cdot\vec{b} = \frac{1}{2}\), \(\vec{b}\cdot\vec{c} = \frac{1}{2}\), \(\vec{c}\cdot\vec{a} = 0\) तथा \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है। सदिश \(\vec{v}\) शर्तों \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 2\) तथा \(\vec{v}\cdot\vec{c} = 0\) को संतुष्ट करता है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+चूँकि \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\) है, सदिश \(\vec{a}, \vec{b}, \vec{c}\) रैखिकतः स्वतंत्र हैं और \(\mathbb{R}^3\) का एक आधार बनाते हैं। अतः \(\vec{v}\) को अद्वितीय रूप से \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\) के रूप में लिखा जा सकता है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. ग्राम सारणिक द्वारा अदिश त्रिक गुणनफल का वर्ग:&lt;br/&gt;
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+2. चार सदिशों के लिए लग्रांज की सर्वसमिका: \((\vec{p}\times\vec{q})\cdot(\vec{r}\times\vec{s}) = (\vec{p}\cdot\vec{r})(\vec{q}\cdot\vec{s}) - (\vec{p}\cdot\vec{s})(\vec{q}\cdot\vec{r})\)।&lt;br/&gt;
+3. सदिश गुणनफल के परिमाण का वर्ग: \(|\vec{p}\times\vec{q}|^2 = |\vec{p}|^2|\vec{q}|^2 - (\vec{p}\cdot\vec{q})^2\)।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+सर्वप्रथम \([\vec{a}\ \vec{b}\ \vec{c}]\) की गणना करते हैं:&lt;br/&gt;
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; \frac{1}{2} &amp;amp; 0 \\ \frac{1}{2} &amp;amp; 1 &amp;amp; \frac{1}{2} \\ 0 &amp;amp; \frac{1}{2} &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - 0\right) + 0 = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}\]
+चूँकि \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है, इसलिए \([\vec{a}\ \vec{b}\ \vec{c}] = \dfrac{1}{\sqrt{2}}\) प्राप्त होता है।&lt;br/&gt;&lt;br/&gt;
+अब \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\) मानकर \(\vec{a}, \vec{b}, \vec{c}\) के साथ अदिश गुणनफल लेने पर:&lt;br/&gt;
+\(\vec{v}\cdot\vec{a} = x + \frac{1}{2}y = 1 \implies 2x + y = 2\)&lt;br/&gt;
+\(\vec{v}\cdot\vec{b} = \frac{1}{2}x + y + \frac{1}{2}z = 2\)&lt;br/&gt;
+\(\vec{v}\cdot\vec{c} = \frac{1}{2}y + z = 0 \implies z = -\frac{1}{2}y\)&lt;br/&gt;
+दूसरे समीकरण में \(z = -\frac{1}{2}y\) रखने पर \(\frac{1}{2}x + \frac{3}{4}y = 2 \implies 2x + 3y = 8\) मिलता है।&lt;br/&gt;
+\(2x + 3y = 8\) में से \(2x + y = 2\) घटाने पर \(2y = 6 \implies y = 3\) प्राप्त होता है। तब \(x = -\frac{1}{2}\) और \(z = -\frac{3}{2}\) होगा।&lt;br/&gt;
+अतः \(\vec{v} = -\dfrac{1}{2}\vec{a} + 3\vec{b} - \dfrac{3}{2}\vec{c}\)।&lt;br/&gt;&lt;br/&gt;
+अब प्रत्येक राशि का मान निकालते हैं:&lt;br/&gt;
+1. \(|\vec{v}|^2 = \vec{v}\cdot\left(-\frac{1}{2}\vec{a} + 3\vec{b} - \frac{3}{2}\vec{c}\right) = -\frac{1}{2}(1) + 3(2) - \frac{3}{2}(0) = \dfrac{11}{2}\)। अतः \(|\vec{v}|^2 = \dfrac{11}{2}\) सही है।&lt;br/&gt;
+2. \([\vec{v}\ \vec{a}\ \vec{b}] = \vec{v}\cdot(\vec{a}\times\vec{b}) = -\frac{3}{2}[\vec{c}\ \vec{a}\ \vec{b}] = -\frac{3}{2}[\vec{a}\ \vec{b}\ \vec{c}] = -\dfrac{3}{2\sqrt{2}}\)। अतः धनात्मक मान \(\dfrac{3}{2\sqrt{2}}\) गलत है।&lt;br/&gt;
+3. लग्रांज की सर्वसमिका से:&lt;br/&gt;
+\((\vec{v}\times\vec{c})\cdot(\vec{a}\times\vec{b}) = (\vec{v}\cdot\vec{a})(\vec{c}\cdot\vec{b}) - (\vec{v}\cdot\vec{b})(\vec{c}\cdot\vec{a}) = (1)\left(\frac{1}{2}\right) - (2)(0) = \dfrac{1}{2}\)। अतः \((\vec{v}\times\vec{c})\cdot(\vec{a}\times\vec{b}) = \dfrac{1}{2}\) सही है।&lt;br/&gt;
+4. \(|\vec{v}\times\vec{b}|^2 = |\vec{v}|^2|\vec{b}|^2 - (\vec{v}\cdot\vec{b})^2 = \frac{11}{2}(1) - 2^2 = \frac{3}{2}\), इसलिए \(|\vec{v}\times\vec{b}| = \sqrt{\dfrac{3}{2}}\), न कि \(\dfrac{\sqrt{3}}{2}\)।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(\vec{v} = -\frac{1}{2}\vec{a} + 3\vec{b} - \frac{3}{2}\vec{c}\) के अदिश गुणनफलों की जाँच करने पर \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 2\) तथा \(\vec{v}\cdot\vec{c} = 0\) पूर्णतः सत्य हैं। अतः सही संबंध \(|\vec{v}|^2 = \dfrac{11}{2}\) और \((\vec{v}\times\vec{c})\cdot(\vec{a}\times\vec{b}) = \dfrac{1}{2}\) हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{v}|^2 = \dfrac{11}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\([\vec{v}\ \vec{a}\ \vec{b}] = \dfrac{3}{2\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\((\vec{v} \times \vec{c}) \cdot (\vec{a} \times \vec{b}) = \dfrac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{v} \times \vec{b}| = \dfrac{\sqrt{3}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Total area bounded by modulus quadratic curve</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the total area (in square units, truncated to two decimal places) of all finite regions bounded between the curve \(y = |x^2 - 4|\) and the line \(y = 2x + 4\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;वक्र \(y = |x^2 - 4|\) तथा रेखा \(y = 2x + 4\) के बीच परिबद्ध सभी परिमित क्षेत्रों का कुल क्षेत्रफल (वर्ग इकाइयों में, दशमलव के दो स्थानों तक ट्रंकेट किया हुआ) ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given two curves in the \(xy\)-plane: \(y = |x^2 - 4|\) and \(y = 2x + 4\). We need to find the total area of the finite regions enclosed between them.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Area is always non-negative, so over any interval \([a, b]\) between consecutive intersection points, the enclosed area is \(\displaystyle \int_{a}^{b} \left(y_{\text{upper}} - y_{\text{lower}}\right)\,dx\). We split the domain according to the sign of \(x^2 - 4\):&lt;br/&gt;
+- For \(|x| \le 2\), \(|x^2 - 4| = 4 - x^2\).&lt;br/&gt;
+- For \(|x| &amp;gt; 2\), \(|x^2 - 4| = x^2 - 4\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+The area bounded by two continuous curves \(y = f(x)\) and \(y = g(x)\) between \(x = a\) and \(x = b\) is given by:&lt;br/&gt;
+\[A = \int_{a}^{b} |f(x) - g(x)|\,dx\]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, find all points of intersection:&lt;br/&gt;
+1. For \(|x| \le 2\): \(4 - x^2 = 2x + 4 \implies x^2 + 2x = 0 \implies x(x + 2) = 0\), which gives \(x = -2\) and \(x = 0\). Both lie in \([-2, 2]\).&lt;br/&gt;
+2. For \(|x| &amp;gt; 2\): \(x^2 - 4 = 2x + 4 \implies x^2 - 2x - 8 = 0 \implies (x - 4)(x + 2) = 0\), which gives \(x = 4\) (valid since \(|4| &amp;gt; 2\)) and \(x = -2\) (boundary point).&lt;br/&gt;&lt;br/&gt;
+Thus, the two curves intersect at \(x = -2\), \(x = 0\), and \(x = 4\), forming two closed regions: one over \([-2, 0]\) and another over \([0, 4]\).&lt;br/&gt;
+- On \([-2, 0]\): Testing \(x = -1\) gives \(4 - (-1)^2 = 3\) and \(2(-1) + 4 = 2\), so \(4 - x^2 \ge 2x + 4\).&lt;br/&gt;
+\[A_1 = \int_{-2}^{0} \left((4 - x^2) - (2x + 4)\right)\,dx = \int_{-2}^{0} (-x^2 - 2x)\,dx = \left[-\frac{x^3}{3} - x^2\right]_{-2}^{0} = 0 - \left(\frac{8}{3} - 4\right) = \frac{4}{3}\]
+- On \([0, 2]\): Testing \(x = 1\) gives \(2(1) + 4 = 6 &amp;gt; 4 - 1^2 = 3\), so \(2x + 4 \ge 4 - x^2\).&lt;br/&gt;
+\[A_2 = \int_{0}^{2} \left((2x + 4) - (4 - x^2)\right)\,dx = \int_{0}^{2} (x^2 + 2x)\,dx = \left[\frac{x^3}{3} + x^2\right]_{0}^{2} = \frac{8}{3} + 4 = \frac{20}{3}\]
+- On \([2, 4]\): Testing \(x = 3\) gives \(2(3) + 4 = 10 &amp;gt; 3^2 - 4 = 5\), so \(2x + 4 \ge x^2 - 4\).&lt;br/&gt;
+\[A_3 = \int_{2}^{4} \left((2x + 4) - (x^2 - 4)\right)\,dx = \int_{2}^{4} (-x^2 + 2x + 8)\,dx = \left[-\frac{x^3}{3} + x^2 + 8x\right]_{2}^{4}\]
+\[A_3 = \left(-\frac{64}{3} + 16 + 32\right) - \left(-\frac{8}{3} + 4 + 16\right) = \left(48 - \frac{64}{3}\right) - \left(20 - \frac{8}{3}\right) = 28 - \frac{56}{3} = \frac{28}{3}\]
+Adding the areas of all parts:&lt;br/&gt;
+\[A = A_1 + A_2 + A_3 = \frac{4}{3} + \frac{20}{3} + \frac{28}{3} = \frac{52}{3} = 17.3333\ldots\]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Each sub-area \(A_1, A_2, A_3\) is strictly positive, and the intersection points \(x = -2, 0, 4\) are exact roots. Truncating \(\frac{52}{3} = 17.3333\ldots\) to two decimal places gives \(17.33\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें \(xy\)-समतल में दो वक्र \(y = |x^2 - 4|\) तथा \(y = 2x + 4\) दिए गए हैं। हमें इनके बीच परिबद्ध सभी परिमित क्षेत्रों का कुल क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+क्षेत्रफल सदैव ऋणेतर होता है, इसलिए दो क्रमागत प्रतिच्छेदन बिंदुओं के बीच किसी भी अंतराल \([a, b]\) पर परिबद्ध क्षेत्रफल \(\displaystyle \int_{a}^{b} \left(y_{\text{ऊपरी}} - y_{\text{निचला}}\right)\,dx\) होता है। \(x^2 - 4\) के चिह्न के अनुसार:&lt;br/&gt;
+- \(|x| \le 2\) के लिए, \(|x^2 - 4| = 4 - x^2\)।&lt;br/&gt;
+- \(|x| &amp;gt; 2\) के लिए, \(|x^2 - 4| = x^2 - 4\)।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+\(x = a\) और \(x = b\) के बीच दो संतत वक्रों \(y = f(x)\) तथा \(y = g(x)\) से घिरा क्षेत्रफल निम्न सूत्र से दिया जाता है:&lt;br/&gt;
+\[A = \int_{a}^{b} |f(x) - g(x)|\,dx\]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+सर्वप्रथम सभी प्रतिच्छेदन बिंदु ज्ञात करते हैं:&lt;br/&gt;
+1. \(|x| \le 2\) के लिए: \(4 - x^2 = 2x + 4 \implies x^2 + 2x = 0 \implies x(x + 2) = 0\), जिससे \(x = -2\) तथा \(x = 0\) प्राप्त होते हैं।&lt;br/&gt;
+2. \(|x| &amp;gt; 2\) के लिए: \(x^2 - 4 = 2x + 4 \implies x^2 - 2x - 8 = 0 \implies (x - 4)(x + 2) = 0\), जिससे \(x = 4\) (मान्य, क्योंकि \(|4| &amp;gt; 2\)) तथा \(x = -2\) प्राप्त होते हैं।&lt;br/&gt;&lt;br/&gt;
+इस प्रकार दोनों वक्र \(x = -2\), \(x = 0\) और \(x = 4\) पर प्रतिच्छेद करते हैं तथा \([-2, 0]\) और \([0, 4]\) पर दो बंद क्षेत्र बनाते हैं:&lt;br/&gt;
+- \([-2, 0]\) पर: \(x = -1\) रखने पर \(4 - (-1)^2 = 3 &amp;gt; 2(-1) + 4 = 2\), अतः \(4 - x^2 \ge 2x + 4\)।&lt;br/&gt;
+\[A_1 = \int_{-2}^{0} \left((4 - x^2) - (2x + 4)\right)\,dx = \int_{-2}^{0} (-x^2 - 2x)\,dx = \left[-\frac{x^3}{3} - x^2\right]_{-2}^{0} = 0 - \left(\frac{8}{3} - 4\right) = \frac{4}{3}\]
+- \([0, 2]\) पर: \(x = 1\) रखने पर \(2(1) + 4 = 6 &amp;gt; 4 - 1^2 = 3\), अतः \(2x + 4 \ge 4 - x^2\)।&lt;br/&gt;
+\[A_2 = \int_{0}^{2} \left((2x + 4) - (4 - x^2)\right)\,dx = \int_{0}^{2} (x^2 + 2x)\,dx = \left[\frac{x^3}{3} + x^2\right]_{0}^{2} = \frac{8}{3} + 4 = \frac{20}{3}\]
+- \([2, 4]\) पर: \(x = 3\) रखने पर \(2(3) + 4 = 10 &amp;gt; 3^2 - 4 = 5\), अतः \(2x + 4 \ge x^2 - 4\)।&lt;br/&gt;
+\[A_3 = \int_{2}^{4} \left((2x + 4) - (x^2 - 4)\right)\,dx = \int_{2}^{4} (-x^2 + 2x + 8)\,dx = \left[-\frac{x^3}{3} + x^2 + 8x\right]_{2}^{4}\]
+\[A_3 = \left(-\frac{64}{3} + 16 + 32\right) - \left(-\frac{8}{3} + 4 + 16\right) = \left(48 - \frac{64}{3}\right) - \left(20 - \frac{8}{3}\right) = 28 - \frac{56}{3} = \frac{28}{3}\]
+सभी भागों का योग करने पर:&lt;br/&gt;
+\[A = A_1 + A_2 + A_3 = \frac{4}{3} + \frac{20}{3} + \frac{28}{3} = \frac{52}{3} = 17.3333\ldots\]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+प्रत्येक उप-क्षेत्रफल \(A_1, A_2, A_3\) धनात्मक है तथा प्रतिच्छेदन बिंदु \(x = -2, 0, 4\) सटीक हैं। \(\frac{52}{3} = 17.3333\ldots\) को दशमलव के दो स्थानों तक ट्रंकेट करने पर अंतिम उत्तर \(17.33\) प्राप्त होता है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>17.33</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

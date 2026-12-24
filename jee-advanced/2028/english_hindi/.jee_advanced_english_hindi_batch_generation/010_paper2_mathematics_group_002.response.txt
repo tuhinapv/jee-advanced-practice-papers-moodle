@@ -1,0 +1,300 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Solution of linear first order differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function for \(x &gt; 1\) satisfying the differential equation&lt;/p&gt;
+\[ (x \ln x)\frac{dy}{dx} + y = 2x \ln x \]
+&lt;p&gt;with the initial condition \(y(e) = 1\). Then the value of \(y(e^2)\) is equal to:&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(x &gt; 1\) के लिए \(y = y(x)\) एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+\[ (x \ln x)\frac{dy}{dx} + y = 2x \ln x \]
+&lt;p&gt;को प्रारंभिक स्थिति \(y(e) = 1\) के साथ संतुष्ट करता है। तब \(y(e^2)\) का मान बराबर है:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given the first-order differential equation \((x \ln x)\dfrac{dy}{dx} + y = 2x \ln x\) for \(x &gt; 1\), along with the initial condition \(y(e) = 1\). We need to find \(y(e^2)\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Since \(x &gt; 1\), we have \(x \neq 0\) and \(\ln x &gt; 0\). Therefore, dividing the differential equation by \(x \ln x\) is valid and preserves all solutions on the domain \((1, \infty)\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+A linear first-order differential equation of the form \(\dfrac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by:
+\[ y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C \]
+Also, integration by parts states that \(\int u\,dv = uv - \int v\,du\), which yields \(\int \ln x\,dx = x\ln x - x + C\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Dividing both sides of the given differential equation by \(x \ln x\):
+\[ \frac{dy}{dx} + \frac{1}{x \ln x} y = 2 \]
+This is a linear differential equation with \(P(x) = \dfrac{1}{x \ln x}\) and \(Q(x) = 2\).&lt;br/&gt;
+Computing the integrating factor:
+\[ \text{IF} = \exp\left(\int \frac{1}{x \ln x}\,dx\right) = \exp\big(\ln(\ln x)\big) = \ln x \]
+Multiplying the standard form by \(\ln x\), we get:
+\[ \frac{d}{dx}(y \ln x) = 2 \ln x \]
+Integrating both sides with respect to \(x\):
+\[ y \ln x = 2 \int \ln x\,dx = 2(x \ln x - x) + C \]
+Applying the initial condition \(y(e) = 1\):
+\[ (1)\ln(e) = 2(e \ln e - e) + C \implies 1 = 2(e - e) + C \implies C = 1 \]
+Thus, the particular solution is:
+\[ y \ln x = 2x(\ln x - 1) + 1 \implies y(x) = 2x - \frac{2x - 1}{\ln x} \]
+Now, substituting \(x = e^2\) (where \(\ln(e^2) = 2\)):
+\[ y(e^2) = 2e^2 - \frac{2e^2 - 1}{2} = \frac{4e^2 - 2e^2 + 1}{2} = e^2 + \frac{1}{2} \]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Differentiating \(y(x) = 2x - \dfrac{2x - 1}{\ln x}\) confirms that \((x \ln x)y'(x) + y(x) = 2x \ln x\), and \(y(e) = 2e - (2e - 1) = 1\). Thus, the value of \(y(e^2)\) is \(e^2 + \dfrac{1}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें \(x &gt; 1\) के लिए प्रथम कोटि का अवकल समीकरण \((x \ln x)\dfrac{dy}{dx} + y = 2x \ln x\) तथा प्रारंभिक स्थिति \(y(e) = 1\) दी गई है। हमें \(y(e^2)\) का मान ज्ञात करना है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+चूँकि \(x &gt; 1\), इसलिए \(x \neq 0\) और \(\ln x &gt; 0\) है। अतः, अवकल समीकरण को \(x \ln x\) से विभाजित करना वैध है और यह प्रांत \((1, \infty)\) पर सभी हलों को सुरक्षित रखता है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+\(\dfrac{dy}{dx} + P(x)y = Q(x)\) के रूप के रैखिक प्रथम कोटि अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका व्यापक हल होता है:
+\[ y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C \]
+साथ ही, खंडशः समाकलन का सूत्र \(\int u\,dv = uv - \int v\,du\) है, जिससे \(\int \ln x\,dx = x\ln x - x + C\) प्राप्त होता है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+दिए गए अवकल समीकरण के दोनों पक्षों को \(x \ln x\) से विभाजित करने पर:
+\[ \frac{dy}{dx} + \frac{1}{x \ln x} y = 2 \]
+यह \(P(x) = \dfrac{1}{x \ln x}\) और \(Q(x) = 2\) के साथ एक रैखिक अवकल समीकरण है।&lt;br/&gt;
+समाकलन गुणक की गणना करने पर:
+\[ \text{IF} = \exp\left(\int \frac{1}{x \ln x}\,dx\right) = \exp\big(\ln(\ln x)\big) = \ln x \]
+मानक रूप को \(\ln x\) से गुणा करने पर हमें प्राप्त होता है:
+\[ \frac{d}{dx}(y \ln x) = 2 \ln x \]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[ y \ln x = 2 \int \ln x\,dx = 2(x \ln x - x) + C \]
+प्रारंभिक स्थिति \(y(e) = 1\) लागू करने पर:
+\[ (1)\ln(e) = 2(e \ln e - e) + C \implies 1 = 2(e - e) + C \implies C = 1 \]
+अतः, विशिष्ट हल है:
+\[ y \ln x = 2x(\ln x - 1) + 1 \implies y(x) = 2x - \frac{2x - 1}{\ln x} \]
+अब, \(x = e^2\) रखने पर (जहाँ \(\ln(e^2) = 2\)):
+\[ y(e^2) = 2e^2 - \frac{2e^2 - 1}{2} = \frac{4e^2 - 2e^2 + 1}{2} = e^2 + \frac{1}{2} \]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(y(x) = 2x - \dfrac{2x - 1}{\ln x}\) का अवकलन करने पर पुष्टि होती है कि \((x \ln x)y'(x) + y(x) = 2x \ln x\), और \(y(e) = 2e - (2e - 1) = 1\) है। इस प्रकार, \(y(e^2)\) का मान \(e^2 + \dfrac{1}{2}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(e^2 - \dfrac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2e^2 + 1\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(e^2 + \dfrac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(3e^2 + \dfrac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_Q02 - Properties of tetrahedron using vector products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(OABC\) be a tetrahedron with \(O\) as the origin, and let the position vectors of vertices \(A\), \(B\), and \(C\) be \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) respectively. Suppose \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 4\), \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = 0\), and the angle between \(\vec{a}\) and \(\vec{c}\) is \(\dfrac{\pi}{3}\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(OABC\) एक चतुष्फलक है जिसका मूल बिंदु \(O\) है, और शीर्षों \(A\), \(B\), तथा \(C\) के स्थिति सदिश क्रमशः \(\vec{a}\), \(\vec{b}\), और \(\vec{c}\) हैं। मान लीजिए कि \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 4\), \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = 0\), और \(\vec{a}\) तथा \(\vec{c}\) के बीच का कोण \(\dfrac{\pi}{3}\) है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given position vectors \(\vec{a}, \vec{b}, \vec{c}\) of vertices \(A, B, C\) relative to origin \(O\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\). Further, \(\vec{a} \cdot \vec{b} = 0\), \(\vec{b} \cdot \vec{c} = 0\), and the angle between \(\vec{a}\) and \(\vec{c}\) is \(\theta = \dfrac{\pi}{3}\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Since \(\vec{b}\) is perpendicular to both \(\vec{a}\) and \(\vec{c}\), and \(\vec{a}, \vec{c}\) are non-collinear (angle \(\dfrac{\pi}{3}\)), \(\vec{b}\) is parallel to the normal vector \(\vec{a} \times \vec{c}\) of the plane containing \(O, A, C\). All geometric areas, volumes, and distances are non-negative.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Dot and cross products: \(\vec{a} \cdot \vec{c} = |\vec{a}||\vec{c}|\cos\theta\) and \(|\vec{a} \times \vec{c}| = |\vec{a}||\vec{c}|\sin\theta\).&lt;br/&gt;
+2. Area of \(\triangle ABC\): \(\Delta = \dfrac{1}{2}|(\vec{b} - \vec{a}) \times (\vec{c} - \vec{a})| = \dfrac{1}{2}|\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}|\).&lt;br/&gt;
+3. Volume of tetrahedron \(OABC\): \(V = \dfrac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \dfrac{1}{3}\Delta \cdot h\), where \(h\) is the perpendicular distance from \(O\) to plane \(ABC\).&lt;br/&gt;
+4. Vector triple product identity: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, compute \(\vec{a} \cdot \vec{c}\) and \(|\vec{a} \times \vec{c}|\):
+\[ \vec{a} \cdot \vec{c} = 2 \cdot 4 \cdot \cos\frac{\pi}{3} = 4, \qquad |\vec{a} \times \vec{c}| = 2 \cdot 4 \cdot \sin\frac{\pi}{3} = 4\sqrt{3} \]
+Next, compute the volume of tetrahedron \(OABC\). Since \(\vec{b}\) is parallel to \(\vec{c} \times \vec{a}\):
+\[ |[\vec{a}\ \vec{b}\ \vec{c}]| = |\vec{b} \cdot (\vec{c} \times \vec{a})| = |\vec{b}||\vec{c} \times \vec{a}| = 3 \cdot 4\sqrt{3} = 12\sqrt{3} \]
+Thus, the volume of tetrahedron \(OABC\) is:
+\[ V = \frac{1}{6}(12\sqrt{3}) = 2\sqrt{3}\text{ cubic units} \]
+Now, compute the area of \(\triangle ABC\). Let \(\vec{N} = \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}\). Since \(\vec{c} \times \vec{a}\) is parallel to \(\vec{b}\), while \(\vec{a} \times \vec{b}\) and \(\vec{b} \times \vec{c}\) are both perpendicular to \(\vec{b}\), we have \((\vec{c} \times \vec{a}) \cdot (\vec{a} \times \vec{b}) = 0\) and \((\vec{c} \times \vec{a}) \cdot (\vec{b} \times \vec{c}) = 0\). Also, using Lagrange's identity:
+\[ (\vec{a} \times \vec{b}) \cdot (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{b})(\vec{b} \cdot \vec{c}) - (\vec{a} \cdot \vec{c})(\vec{b} \cdot \vec{b}) = 0 - 4(9) = -36 \]
+Since \(|\vec{a} \times \vec{b}| = 2 \cdot 3 = 6\) and \(|\vec{b} \times \vec{c}| = 3 \cdot 4 = 12\):
+\[ |\vec{N}|^2 = 6^2 + 12^2 + (4\sqrt{3})^2 + 2(-36) = 36 + 144 + 48 - 72 = 156 \implies |\vec{N}| = 2\sqrt{39} \]
+Therefore, the area of \(\triangle ABC\) is:
+\[ \Delta = \frac{1}{2}|\vec{N}| = \sqrt{39}\text{ square units} \]
+Using \(V = \dfrac{1}{3}\Delta \cdot h\), the length of the perpendicular from \(O\) to the plane \(ABC\) is:
+\[ h = \frac{3V}{\Delta} = \frac{3(2\sqrt{3})}{\sqrt{39}} = \frac{6}{\sqrt{13}}\text{ units} \]
+Finally, evaluate the vector triple product \(\vec{a} \times (\vec{b} \times \vec{c})\):
+\[ \vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 4\vec{b} - 0 = 4\vec{b} \]
+Its magnitude is \(|\vec{a} \times (\vec{b} \times \vec{c})| = 4|\vec{b}| = 4(3) = 12\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Checking against explicit coordinates \(\vec{a} = (2, 0, 0)\), \(\vec{c} = (2, 2\sqrt{3}, 0)\), and \(\vec{b} = (0, 0, 3)\) confirms \(\vec{AB} \times \vec{AC} = (-6\sqrt{3}, 0, -4\sqrt{3})\), giving area \(\sqrt{39}\), volume \(2\sqrt{3}\), altitude \(\dfrac{6}{\sqrt{13}}\), and \(|\vec{a} \times (\vec{b} \times \vec{c})| = 12\). Hence, the correct statements are that the area of \(\triangle ABC\) is \(\sqrt{39}\) square units and the length of the perpendicular from \(O\) to the plane \(ABC\) is \(\dfrac{6}{\sqrt{13}}\) units.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें मूल बिंदु \(O\) के सापेक्ष शीर्षों \(A, B, C\) के स्थिति सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं, जिनके परिमाण \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), और \(|\vec{c}| = 4\) हैं। इसके अतिरिक्त, \(\vec{a} \cdot \vec{b} = 0\), \(\vec{b} \cdot \vec{c} = 0\), तथा \(\vec{a}\) और \(\vec{c}\) के बीच का कोण \(\theta = \dfrac{\pi}{3}\) है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+चूँकि \(\vec{b}\), \(\vec{a}\) और \(\vec{c}\) दोनों के लंबवत है, और \(\vec{a}, \vec{c}\) असंरेखीय हैं (कोण \(\dfrac{\pi}{3}\)), इसलिए \(\vec{b}\) बिंदु \(O, A, C\) को समाहित करने वाले समतल के अभिलंब सदिश \(\vec{a} \times \vec{c}\) के समानांतर है। सभी ज्यामितीय क्षेत्रफल, आयतन और दूरियाँ अऋणात्मक हैं।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. अदिश एवं सदिश गुणनफल: \(\vec{a} \cdot \vec{c} = |\vec{a}||\vec{c}|\cos\theta\) तथा \(|\vec{a} \times \vec{c}| = |\vec{a}||\vec{c}|\sin\theta\)।&lt;br/&gt;
+2. \(\triangle ABC\) का क्षेत्रफल: \(\Delta = \dfrac{1}{2}|(\vec{b} - \vec{a}) \times (\vec{c} - \vec{a})| = \dfrac{1}{2}|\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}|\)।&lt;br/&gt;
+3. चतुष्फलक \(OABC\) का आयतन: \(V = \dfrac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \dfrac{1}{3}\Delta \cdot h\), जहाँ \(h\) बिंदु \(O\) से समतल \(ABC\) पर डाले गए लंब की लंबाई है।&lt;br/&gt;
+4. सदिश त्रिक गुणनफल सर्वसमिका: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\)।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+सर्वप्रथम, \(\vec{a} \cdot \vec{c}\) और \(|\vec{a} \times \vec{c}|\) की गणना करते हैं:
+\[ \vec{a} \cdot \vec{c} = 2 \cdot 4 \cdot \cos\frac{\pi}{3} = 4, \qquad |\vec{a} \times \vec{c}| = 2 \cdot 4 \cdot \sin\frac{\pi}{3} = 4\sqrt{3} \]
+अब, चतुष्फलक \(OABC\) के आयतन की गणना करते हैं। चूँकि \(\vec{b}\), \(\vec{c} \times \vec{a}\) के समानांतर है:
+\[ |[\vec{a}\ \vec{b}\ \vec{c}]| = |\vec{b} \cdot (\vec{c} \times \vec{a})| = |\vec{b}||\vec{c} \times \vec{a}| = 3 \cdot 4\sqrt{3} = 12\sqrt{3} \]
+अतः, चतुष्फलक \(OABC\) का आयतन है:
+\[ V = \frac{1}{6}(12\sqrt{3}) = 2\sqrt{3}\text{ घन इकाई} \]
+अब, \(\triangle ABC\) के क्षेत्रफल की गणना करते हैं। मान लीजिए \(\vec{N} = \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}\)। चूँकि \(\vec{c} \times \vec{a}\), \(\vec{b}\) के समानांतर है, जबकि \(\vec{a} \times \vec{b}\) और \(\vec{b} \times \vec{c}\) दोनों \(\vec{b}\) के लंबवत हैं, इसलिए \((\vec{c} \times \vec{a}) \cdot (\vec{a} \times \vec{b}) = 0\) और \((\vec{c} \times \vec{a}) \cdot (\vec{b} \times \vec{c}) = 0\) है। साथ ही, लाग्रांज की सर्वसमिका से:
+\[ (\vec{a} \times \vec{b}) \cdot (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{b})(\vec{b} \cdot \vec{c}) - (\vec{a} \cdot \vec{c})(\vec{b} \cdot \vec{b}) = 0 - 4(9) = -36 \]
+चूँकि \(|\vec{a} \times \vec{b}| = 2 \cdot 3 = 6\) और \(|\vec{b} \times \vec{c}| = 3 \cdot 4 = 12\):
+\[ |\vec{N}|^2 = 6^2 + 12^2 + (4\sqrt{3})^2 + 2(-36) = 36 + 144 + 48 - 72 = 156 \implies |\vec{N}| = 2\sqrt{39} \]
+अतः, \(\triangle ABC\) का क्षेत्रफल है:
+\[ \Delta = \frac{1}{2}|\vec{N}| = \sqrt{39}\text{ वर्ग इकाई} \]
+\(V = \dfrac{1}{3}\Delta \cdot h\) का उपयोग करने पर, \(O\) से समतल \(ABC\) पर डाले गए लंब की लंबाई है:
+\[ h = \frac{3V}{\Delta} = \frac{3(2\sqrt{3})}{\sqrt{39}} = \frac{6}{\sqrt{13}}\text{ इकाई} \]
+अंत में, सदिश त्रिक गुणनफल \(\vec{a} \times (\vec{b} \times \vec{c})\) का मान ज्ञात करते हैं:
+\[ \vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 4\vec{b} - 0 = 4\vec{b} \]
+इसका परिमाण \(|\vec{a} \times (\vec{b} \times \vec{c})| = 4|\vec{b}| = 4(3) = 12\) है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+स्पष्ट निर्देशांकों \(\vec{a} = (2, 0, 0)\), \(\vec{c} = (2, 2\sqrt{3}, 0)\), और \(\vec{b} = (0, 0, 3)\) से जाँच करने पर \(\vec{AB} \times \vec{AC} = (-6\sqrt{3}, 0, -4\sqrt{3})\) प्राप्त होता है, जिससे क्षेत्रफल \(\sqrt{39}\), आयतन \(2\sqrt{3}\), शीर्षलंब \(\dfrac{6}{\sqrt{13}}\), और \(|\vec{a} \times (\vec{b} \times \vec{c})| = 12\) की पुष्टि होती है। अतः, सही कथन हैं कि \(\triangle ABC\) का क्षेत्रफल \(\sqrt{39}\) वर्ग इकाई है और \(O\) से समतल \(ABC\) पर डाले गए लंब की लंबाई \(\dfrac{6}{\sqrt{13}}\) इकाई है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The area of \(\triangle ABC\) is \(\sqrt{39}\) square units.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron \(OABC\) is \(4\sqrt{3}\) cubic units.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The length of the perpendicular from \(O\) to the plane \(ABC\) is \(\dfrac{6}{\sqrt{13}}\) units.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{a} \times (\vec{b} \times \vec{c})| = 8\sqrt{3}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Area bounded by modulus and parabola</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the region enclosed between the curves \(y = |x^2 - 1|\) and \(y = 7 - x^2\) (truncated to two decimal places).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;वक्रों \(y = |x^2 - 1|\) और \(y = 7 - x^2\) के बीच घिरे क्षेत्र का क्षेत्रफल (वर्ग इकाइयों में) ज्ञात कीजिए (दशमलव के दो स्थानों तक मान)।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We need to find the area enclosed by the two curves \(y_1 = |x^2 - 1|\) and \(y_2 = 7 - x^2\) in the \(xy\)-plane.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Both \(y_1(x) = |x^2 - 1|\) and \(y_2(x) = 7 - x^2\) are even functions of \(x\), meaning the enclosed region is symmetric about the \(y\)-axis. Therefore, the total area is twice the area in the right half-plane (\(x \ge 0\)). Within the enclosed region, \(y_2 \ge y_1\).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+The area \(A\) bounded between two continuous curves \(y_{\text{upper}}(x)\) and \(y_{\text{lower}}(x)\) on \([-a, a]\), when both are even functions, is given by:
+\[ A = 2 \int_{0}^{a} \big(y_{\text{upper}}(x) - y_{\text{lower}}(x)\big)\,dx \]
+Also, for \(x \ge 0\):
+\[ |x^2 - 1| = \begin{cases} 1 - x^2, &amp; 0 \le x \le 1 \\ x^2 - 1, &amp; x &gt; 1 \end{cases} \]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, find the points of intersection for \(x \ge 0\):&lt;br/&gt;
+- For \(0 \le x \le 1\): \(1 - x^2 = 7 - x^2 \implies 1 = 7\), which has no solution. Here \(7 - x^2 &gt; 1 - x^2\).&lt;br/&gt;
+- For \(x &gt; 1\): \(x^2 - 1 = 7 - x^2 \implies 2x^2 = 8 \implies x^2 = 4 \implies x = 2\) (since \(x &gt; 1\)).&lt;br/&gt;
+Thus, the curves intersect at \(x = -2\) and \(x = 2\). Splitting the integral at \(x = 1\):
+\[ A = 2 \left[ \int_{0}^{1} \big((7 - x^2) - (1 - x^2)\big)\,dx + \int_{1}^{2} \big((7 - x^2) - (x^2 - 1)\big)\,dx \right] \]
+Evaluate the first integral:
+\[ \int_{0}^{1} 6\,dx = \big[6x\big]_{0}^{1} = 6 \]
+Evaluate the second integral:
+\[ \int_{1}^{2} (8 - 2x^2)\,dx = \left[8x - \frac{2}{3}x^3\right]_{1}^{2} = \left(16 - \frac{16}{3}\right) - \left(8 - \frac{2}{3}\right) = 8 - \frac{14}{3} = \frac{10}{3} \]
+Adding the two parts and multiplying by \(2\):
+\[ A = 2\left(6 + \frac{10}{3}\right) = 2\left(\frac{28}{3}\right) = \frac{56}{3} \approx 18.6666\ldots \]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+For \(x \in [0, 2]\), \(7 - x^2 \ge |x^2 - 1|\) holds everywhere, and at \(x = 0\) the vertical width is \(7 - 1 = 6\), while at \(x = 2\) it is \(3 - 3 = 0\), confirming the integrand is non-negative. Truncating \(\dfrac{56}{3} = 18.6666\ldots\) to two decimal places gives \(18.66\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+हमें \(xy\)-समतल में दो वक्रों \(y_1 = |x^2 - 1|\) और \(y_2 = 7 - x^2\) के बीच घिरे क्षेत्र का क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+\(y_1(x) = |x^2 - 1|\) और \(y_2(x) = 7 - x^2\) दोनों \(x\) के सम फलन हैं, जिसका अर्थ है कि घिरा हुआ क्षेत्र \(y\)-अक्ष के परितः सममित है। इसलिए, कुल क्षेत्रफल दाएँ अर्ध-समतल (\(x \ge 0\)) में क्षेत्रफल का दोगुना होगा। घिरे हुए क्षेत्र के भीतर, \(y_2 \ge y_1\) है।&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+\([-a, a]\) पर दो संतत वक्रों \(y_{\text{upper}}(x)\) और \(y_{\text{lower}}(x)\) के बीच का क्षेत्रफल \(A\), जब दोनों सम फलन हों, निम्नलिखित सूत्र द्वारा दिया जाता है:
+\[ A = 2 \int_{0}^{a} \big(y_{\text{upper}}(x) - y_{\text{lower}}(x)\big)\,dx \]
+साथ ही, \(x \ge 0\) के लिए:
+\[ |x^2 - 1| = \begin{cases} 1 - x^2, &amp; 0 \le x \le 1 \\ x^2 - 1, &amp; x &gt; 1 \end{cases} \]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+सर्वप्रथम, \(x \ge 0\) के लिए प्रतिच्छेदन बिंदु ज्ञात करते हैं:&lt;br/&gt;
+- \(0 \le x \le 1\) के लिए: \(1 - x^2 = 7 - x^2 \implies 1 = 7\), जिसका कोई हल नहीं है। यहाँ \(7 - x^2 &gt; 1 - x^2\) है।&lt;br/&gt;
+- \(x &gt; 1\) के लिए: \(x^2 - 1 = 7 - x^2 \implies 2x^2 = 8 \implies x^2 = 4 \implies x = 2\) (चूँकि \(x &gt; 1\))।&lt;br/&gt;
+अतः, दोनों वक्र \(x = -2\) और \(x = 2\) पर प्रतिच्छेद करते हैं। \(x = 1\) पर समाकलन को विभाजित करने पर:
+\[ A = 2 \left[ \int_{0}^{1} \big((7 - x^2) - (1 - x^2)\big)\,dx + \int_{1}^{2} \big((7 - x^2) - (x^2 - 1)\big)\,dx \right] \]
+पहले समाकल का मान ज्ञात करने पर:
+\[ \int_{0}^{1} 6\,dx = \big[6x\big]_{0}^{1} = 6 \]
+दूसरे समाकल का मान ज्ञात करने पर:
+\[ \int_{1}^{2} (8 - 2x^2)\,dx = \left[8x - \frac{2}{3}x^3\right]_{1}^{2} = \left(16 - \frac{16}{3}\right) - \left(8 - \frac{2}{3}\right) = 8 - \frac{14}{3} = \frac{10}{3} \]
+दोनों भागों को जोड़ने और \(2\) से गुणा करने पर:
+\[ A = 2\left(6 + \frac{10}{3}\right) = 2\left(\frac{28}{3}\right) = \frac{56}{3} \approx 18.6666\ldots \]&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(x \in [0, 2]\) के लिए प्रत्येक बिंदु पर \(7 - x^2 \ge |x^2 - 1|\) सत्य है, तथा \(x = 0\) पर ऊर्ध्वाधर चौड़ाई \(7 - 1 = 6\) और \(x = 2\) पर \(3 - 3 = 0\) है, जो पुष्टि करता है कि समाकल्य अऋणात्मक है। \(\dfrac{56}{3} = 18.6666\ldots\) को दशमलव के दो स्थानों तक संक्षिप्त (truncate) करने पर उत्तर \(18.66\) प्राप्त होता है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18.66</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,949 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-chemical-kinetics] JEE_ADVANCED_CHEMISTRY_Q01 - Parallel first-order reaction concentration-time graph</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A reactant \(\text{A}\) undergoes two parallel first-order reactions simultaneously to form products \(\text{B}\) and \(\text{C}\) with rate constants \(k_1\) and \(k_2\), respectively:&lt;/p&gt;
+&lt;p&gt;\[\text{A} \xrightarrow{k_1} \text{B}, \qquad \text{A} \xrightarrow{k_2} \text{C}\]&lt;/p&gt;
+&lt;p&gt;Starting with pure \(\text{A}\) at an initial concentration \([\text{A}]_0 = 1.00\text{ M}\) at \(t = 0\), the concentration-time profiles of \(\text{A}\), \(\text{B}\), and \(\text{C}\) are shown in the graph below. At \(t = 10\text{ min}\), the concentration of \(\text{A}\) drops to \(0.50\text{ M}\), and as \(t \to \infty\), the concentrations of \(\text{B}\) and \(\text{C}\) approach \(0.75\text{ M}\) and \(0.25\text{ M}\), respectively. What are the values of \(k_1\) and \(k_2\) (in \(\text{min}^{-1}\))?&lt;/p&gt;
+&lt;p&gt;&lt;svg viewBox="0 0 520 320" width="520" height="320" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff;border:1px solid #cccccc;"&gt;
+  &lt;defs&gt;
+    &lt;marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"&gt;
+      &lt;path d="M 0 1 L 10 5 L 0 9 z" fill="#222222"/&gt;
+    &lt;/marker&gt;
+  &lt;/defs&gt;
+  &lt;!-- Axes --&gt;
+  &lt;line x1="65" y1="270" x2="485" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/&gt;
+  &lt;line x1="65" y1="270" x2="65" y2="25" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/&gt;
+  &lt;!-- Axis labels --&gt;
+  &lt;text x="275" y="305" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#222222"&gt;Time t (min)&lt;/text&gt;
+  &lt;text x="20" y="150" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" transform="rotate(-90 20 150)" fill="#222222"&gt;Concentration (M)&lt;/text&gt;
+  &lt;!-- Grid and Ticks on Y-axis: 0 at 270, 1.00 at 50 (scale: 220px = 1.00 M) --&gt;
+  &lt;line x1="65" y1="50" x2="465" y2="50" stroke="#e0e0e0" stroke-dasharray="4,4"/&gt;
+  &lt;text x="55" y="55" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#222222"&gt;1.00&lt;/text&gt;
+  &lt;line x1="65" y1="105" x2="465" y2="105" stroke="#e0e0e0" stroke-dasharray="4,4"/&gt;
+  &lt;text x="55" y="110" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#222222"&gt;0.75&lt;/text&gt;
+  &lt;line x1="65" y1="160" x2="465" y2="160" stroke="#e0e0e0" stroke-dasharray="4,4"/&gt;
+  &lt;text x="55" y="165" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#222222"&gt;0.50&lt;/text&gt;
+  &lt;line x1="65" y1="215" x2="465" y2="215" stroke="#e0e0e0" stroke-dasharray="4,4"/&gt;
+  &lt;text x="55" y="220" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#222222"&gt;0.25&lt;/text&gt;
+  &lt;text x="55" y="275" font-family="Arial, sans-serif" font-size="12" text-anchor="end" fill="#222222"&gt;0&lt;/text&gt;
+  &lt;!-- X-axis tick at t = 10 min (x = 145) --&gt;
+  &lt;line x1="145" y1="270" x2="145" y2="160" stroke="#888888" stroke-dasharray="4,4"/&gt;
+  &lt;text x="145" y="287" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#222222"&gt;10&lt;/text&gt;
+  &lt;!-- Curve [A]: 1.00 * exp(-0.0693*t), scale t: 10 min = 80px (1 min = 8px) --&gt;
+  &lt;path d="M 65 50 Q 105 115, 145 160 T 225 215 T 305 242.5 T 385 256.25 T 465 263.1" fill="none" stroke="#d93025" stroke-width="2.5"/&gt;
+  &lt;!-- Curve [B]: 0.75 * (1 - exp(-0.0693*t)) --&gt;
+  &lt;path d="M 65 270 Q 105 221, 145 187.5 T 225 146.25 T 305 125.6 T 385 115.3 T 465 110.2" fill="none" stroke="#1a73e8" stroke-width="2.5"/&gt;
+  &lt;!-- Curve [C]: 0.25 * (1 - exp(-0.0693*t)) --&gt;
+  &lt;path d="M 65 270 Q 105 253.7, 145 242.5 T 225 228.75 T 305 221.9 T 385 218.4 T 465 216.7" fill="none" stroke="#188038" stroke-width="2.5"/&gt;
+  &lt;!-- Point at t=10, [A]=0.50 --&gt;
+  &lt;circle cx="145" cy="160" r="4" fill="#d93025"/&gt;
+  &lt;!-- Curve labels --&gt;
+  &lt;text x="415" y="98" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1a73e8"&gt;[B]&lt;/text&gt;
+  &lt;text x="415" y="207" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#188038"&gt;[C]&lt;/text&gt;
+  &lt;text x="415" y="250" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#d93025"&gt;[A]&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक अभिकारक \(\text{A}\) एक साथ दो समानांतर प्रथम-कोटि अभिक्रियाओं द्वारा क्रमशः उत्पाद \(\text{B}\) और \(\text{C}\) बनाता है, जिनके वेग स्थिरांक क्रमशः \(k_1\) और \(k_2\) हैं:&lt;/p&gt;
+&lt;p&gt;\[\text{A} \xrightarrow{k_1} \text{B}, \qquad \text{A} \xrightarrow{k_2} \text{C}\]&lt;/p&gt;
+&lt;p&gt;\(t = 0\) पर शुद्ध \(\text{A}\) की प्रारंभिक सांद्रता \([\text{A}]_0 = 1.00\text{ M}\) से प्रारंभ करने पर, \(\text{A}\), \(\text{B}\) और \(\text{C}\) के सांद्रता-समय वक्र ऊपर दिए गए ग्राफ में दर्शाए गए हैं। \(t = 10\text{ min}\) पर \(\text{A}\) की सांद्रता घटकर \(0.50\text{ M}\) हो जाती है, तथा \(t \to \infty\) पर \(\text{B}\) और \(\text{C}\) की सांद्रताएँ क्रमशः \(0.75\text{ M}\) और \(0.25\text{ M}\) की ओर अग्रसर होती हैं। \(k_1\) और \(k_2\) के मान (\(\text{min}^{-1}\) में) क्या हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the concentration-time graph, the initial concentration of reactant \(\text{A}\) at \(t = 0\) is \([\text{A}]_0 = 1.00\text{ M}\), while \([\text{B}]_0 = 0\text{ M}\) and \([\text{C}]_0 = 0\text{ M}\). At \(t = 10\text{ min}\), the curve for \(\text{A}\) passes through \([\text{A}] = 0.50\text{ M}\). As \(t \to \infty\), the product curves approach \([\text{B}]_\infty = 0.75\text{ M}\) and \([\text{C}]_\infty = 0.25\text{ M}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both parallel pathways follow first-order kinetics with rate constants \(k_1 &gt; 0\) and \(k_2 &gt; 0\). No reverse reactions or side reactions occur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For parallel first-order reactions \(\text{A} \xrightarrow{k_1} \text{B}\) and \(\text{A} \xrightarrow{k_2} \text{C}\):&lt;br/&gt;
+1. Effective overall rate constant: \(k_{\text{eff}} = k_1 + k_2\).&lt;br/&gt;
+2. Half-life of \(\text{A}\): \(t_{1/2} = \frac{\ln 2}{k_{\text{eff}}} = \frac{\ln 2}{k_1 + k_2}\).&lt;br/&gt;
+3. Product branching ratio at any time \(t\) (and at \(t \to \infty\)): \(\frac{[\text{B}]_t}{[\text{C}]_t} = \frac{k_1}{k_2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \([\text{A}]\) drops from \(1.00\text{ M}\) to \(0.50\text{ M}\) in \(10\text{ min}\), the half-life of \(\text{A}\) is \(t_{1/2} = 10\text{ min}\).&lt;br/&gt;
+Therefore:&lt;br/&gt;
+\[k_1 + k_2 = \frac{\ln 2}{10}\text{ min}^{-1}\]&lt;br/&gt;
+From the asymptotic product concentrations as \(t \to \infty\):&lt;br/&gt;
+\[\frac{k_1}{k_2} = \frac{[\text{B}]_\infty}{[\text{C}]_\infty} = \frac{0.75}{0.25} = 3 \implies k_1 = 3k_2\]&lt;br/&gt;
+Substituting \(k_1 = 3k_2\) into the sum:&lt;br/&gt;
+\[3k_2 + k_2 = 4k_2 = \frac{\ln 2}{10} \implies k_2 = \frac{\ln 2}{40}\text{ min}^{-1}\]&lt;br/&gt;
+Then:&lt;br/&gt;
+\[k_1 = 3k_2 = \frac{3\ln 2}{40}\text{ min}^{-1}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the sum: \(k_1 + k_2 = \frac{3\ln 2}{40} + \frac{\ln 2}{40} = \frac{4\ln 2}{40} = \frac{\ln 2}{10}\text{ min}^{-1}\), which matches \(t_{1/2} = 10\text{ min}\), and \(\frac{k_1}{k_2} = 3\), which matches \(\frac{0.75}{0.25}\). Thus, \(k_1 = \frac{3\ln 2}{40}\text{ min}^{-1}\) and \(k_2 = \frac{\ln 2}{40}\text{ min}^{-1}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;सांद्रता-समय ग्राफ से, \(t = 0\) पर अभिकारक \(\text{A}\) की प्रारंभिक सांद्रता \([\text{A}]_0 = 1.00\text{ M}\) है, जबकि \([\text{B}]_0 = 0\text{ M}\) और \([\text{C}]_0 = 0\text{ M}\) हैं। \(t = 10\text{ min}\) पर \(\text{A}\) का वक्र \([\text{A}] = 0.50\text{ M}\) से होकर गुजरता है। \(t \to \infty\) पर उत्पाद वक्र क्रमशः \([\text{B}]_\infty = 0.75\text{ M}\) और \([\text{C}]_\infty = 0.25\text{ M}\) की ओर अग्रसर होते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दोनों समानांतर पथ प्रथम-कोटि बलगतिकी का पालन करते हैं जिनके वेग स्थिरांक \(k_1 &gt; 0\) और \(k_2 &gt; 0\) हैं। कोई उत्क्रम या पार्श्व अभिक्रिया नहीं होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;समानांतर प्रथम-कोटि अभिक्रियाओं \(\text{A} \xrightarrow{k_1} \text{B}\) तथा \(\text{A} \xrightarrow{k_2} \text{C}\) के लिए:&lt;br/&gt;
+1. प्रभावी कुल वेग स्थिरांक: \(k_{\text{eff}} = k_1 + k_2\)।&lt;br/&gt;
+2. \(\text{A}\) का अर्ध-आयु काल: \(t_{1/2} = \frac{\ln 2}{k_{\text{eff}}} = \frac{\ln 2}{k_1 + k_2}\)।&lt;br/&gt;
+3. किसी भी समय \(t\) पर (तथा \(t \to \infty\) पर) उत्पादों का अनुपात: \(\frac{[\text{B}]_t}{[\text{C}]_t} = \frac{k_1}{k_2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;चूँकि \(10\text{ min}\) में \([\text{A}]\) घटकर \(1.00\text{ M}\) से \(0.50\text{ M}\) हो जाता है, इसलिए \(\text{A}\) का अर्ध-आयु काल \(t_{1/2} = 10\text{ min}\) है।&lt;br/&gt;
+अतः:&lt;br/&gt;
+\[k_1 + k_2 = \frac{\ln 2}{10}\text{ min}^{-1}\]&lt;br/&gt;
+\(t \to \infty\) पर उत्पादों की सांद्रताओं से:&lt;br/&gt;
+\[\frac{k_1}{k_2} = \frac{[\text{B}]_\infty}{[\text{C}]_\infty} = \frac{0.75}{0.25} = 3 \implies k_1 = 3k_2\]&lt;br/&gt;
+\(k_1 = 3k_2\) को योग में रखने पर:&lt;br/&gt;
+\[3k_2 + k_2 = 4k_2 = \frac{\ln 2}{10} \implies k_2 = \frac{\ln 2}{40}\text{ min}^{-1}\]&lt;br/&gt;
+तब:&lt;br/&gt;
+\[k_1 = 3k_2 = \frac{3\ln 2}{40}\text{ min}^{-1}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;योग की जाँच करने पर: \(k_1 + k_2 = \frac{3\ln 2}{40} + \frac{\ln 2}{40} = \frac{\ln 2}{10}\text{ min}^{-1}\), जो \(t_{1/2} = 10\text{ min}\) से मेल खाता है, और \(\frac{k_1}{k_2} = 3\) भी \(\frac{0.75}{0.25}\) के अनुरूप है। अतः \(k_1 = \frac{3\ln 2}{40}\text{ min}^{-1}\) तथा \(k_2 = \frac{\ln 2}{40}\text{ min}^{-1}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(k_1 = \frac{\ln 2}{20}\text{ min}^{-1},\ k_2 = \frac{\ln 2}{20}\text{ min}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(k_1 = \frac{3\ln 2}{40}\text{ min}^{-1},\ k_2 = \frac{\ln 2}{40}\text{ min}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(k_1 = \frac{3\ln 2}{20}\text{ min}^{-1},\ k_2 = \frac{\ln 2}{20}\text{ min}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(k_1 = \frac{\ln 2}{40}\text{ min}^{-1},\ k_2 = \frac{3\ln 2}{40}\text{ min}^{-1}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch008-chemical-kinetics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-p-block-elements] JEE_ADVANCED_CHEMISTRY_Q02 - Reactions of diborane and structure of orthoboric acid</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following two statements regarding Group 13 compounds:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; When diborane (\(\text{B}_2\text{H}_6\)) reacts with excess ammonia at low temperature, it forms an ionic adduct \([\text{BH}_2(\text{NH}_3)_2]^+[\text{BH}_4]^-\), which upon heating to \(473\text{ K}\) yields borazine (\(\text{B}_3\text{N}_3\text{H}_6\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In the solid state, orthoboric acid (\(\text{H}_3\text{BO}_3\)) has a layered structure in which planar \(\text{BO}_3\) units are joined by hydrogen bonds, and in aqueous solution it acts as a strong tribasic Brønsted acid.&lt;/p&gt;
+&lt;p&gt;In the light of the above statements, choose the correct conclusion.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;वर्ग 13 के यौगिकों के संबंध में निम्नलिखित दो कथनों पर विचार कीजिए:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन I:&lt;/strong&gt; जब डाइबोरेन (\(\text{B}_2\text{H}_6\)) कम ताप पर आधिक्य अमोनिया से अभिक्रिया करता है, तो यह एक आयनिक योगात्मक यौगिक \([\text{BH}_2(\text{NH}_3)_2]^+[\text{BH}_4]^-\) बनाता है, जिसे \(473\text{ K}\) तक गर्म करने पर बोराज़ीन (\(\text{B}_3\text{N}_3\text{H}_6\)) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन II:&lt;/strong&gt; ठोस अवस्था में, ऑर्थोबोरिक अम्ल (\(\text{H}_3\text{BO}_3\)) की एक परतदार संरचना होती है जिसमें समतलीय \(\text{BO}_3\) इकाइयाँ हाइड्रोजन आबंधों द्वारा जुड़ी होती हैं, और जलीय विलयन में यह एक प्रबल त्रिक्षारीय ब्रॉन्स्टेड अम्ल के रूप में कार्य करता है।&lt;/p&gt;
+&lt;p&gt;उपर्युक्त कथनों के आलोक में सही निष्कर्ष चुनिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Diborane undergoes unsymmetrical cleavage with small Lewis bases such as \(\text{NH}_3\) to yield an ionic borohydride salt, which dehydrogenates upon heating. Orthoboric acid is an electron-deficient boron compound whose acidity in water arises from Lewis acid behavior rather than direct proton donation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Claim&lt;/strong&gt;&lt;br/&gt;At low temperature, \(\text{B}_2\text{H}_6\) reacts with excess \(\text{NH}_3\) via unsymmetrical cleavage to form \([\text{BH}_2(\text{NH}_3)_2]^+[\text{BH}_4]^-\). Heating this ionic adduct to \(473\text{ K}\) eliminates \(\text{H}_2\) gas and produces borazine (\(\text{B}_3\text{N}_3\text{H}_6\)), an inorganic analogue of benzene:&lt;br/&gt;
+\[3\text{B}_2\text{H}_6 + 6\text{NH}_3 \longrightarrow 3[\text{BH}_2(\text{NH}_3)_2]^+[\text{BH}_4]^- \xrightarrow{473\text{ K}} 2\text{B}_3\text{N}_3\text{H}_6 + 12\text{H}_2\]&lt;br/&gt;
+Thus, the claim regarding diborane and borazine is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Claim&lt;/strong&gt;&lt;br/&gt;In the solid state, \(\text{H}_3\text{BO}_3\) indeed forms a two-dimensional layered structure where trigonal planar \(\text{BO}_3\) units are linked through intermolecular hydrogen bonds. However, in aqueous solution, \(\text{H}_3\text{BO}_3\) is a &lt;em&gt;weak monobasic Lewis acid&lt;/em&gt;, not a strong tribasic Brønsted acid; it accepts a hydroxide ion from water rather than donating protons directly:&lt;br/&gt;
+\[\text{B(OH)}_3 + 2\text{H}_2\text{O} \rightleftharpoons [\text{B(OH)}_4]^- + \text{H}_3\text{O}^+\]&lt;br/&gt;
+Thus, the claim regarding orthoboric acid is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first claim regarding diborane and borazine is correct, whereas the second claim regarding the acidic nature of orthoboric acid is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;डाइबोरेन, \(\text{NH}_3\) जैसे छोटे लुइस क्षारकों के साथ असममित विदलन द्वारा एक आयनिक बोरोहाइड्राइड लवण बनाता है, जो गर्म करने पर विहाइड्रोजनीकृत हो जाता है। ऑर्थोबोरिक अम्ल एक इलेक्ट्रॉन-न्यून बोरॉन यौगिक है जिसकी जल में अम्लता सीधे प्रोटॉन दान के बजाय लुइस अम्ल व्यवहार के कारण होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रथम कथन का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;कम ताप पर, \(\text{B}_2\text{H}_6\) आधिक्य \(\text{NH}_3\) के साथ असममित विदलन द्वारा \([\text{BH}_2(\text{NH}_3)_2]^+[\text{BH}_4]^-\) बनाता है। इस आयनिक योगात्मक यौगिक को \(473\text{ K}\) तक गर्म करने पर \(\text{H}_2\) गैस निकलती है और बेंजीन का अकार्बनिक समरूप बोराज़ीन (\(\text{B}_3\text{N}_3\text{H}_6\)) प्राप्त होता है:&lt;br/&gt;
+\[3\text{B}_2\text{H}_6 + 6\text{NH}_3 \longrightarrow 3[\text{BH}_2(\text{NH}_3)_2]^+[\text{BH}_4]^- \xrightarrow{473\text{ K}} 2\text{B}_3\text{N}_3\text{H}_6 + 12\text{H}_2\]&lt;br/&gt;
+अतः डाइबोरेन और बोराज़ीन से संबंधित कथन सही है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: द्वितीय कथन का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;ठोस अवस्था में \(\text{H}_3\text{BO}_3\) की वास्तव में एक द्वि-आयामी परतदार संरचना होती है जहाँ त्रिकोणीय समतलीय \(\text{BO}_3\) इकाइयाँ अंतरा-आण्विक हाइड्रोजन आबंधों से जुड़ी होती हैं। परंतु जलीय विलयन में \(\text{H}_3\text{BO}_3\) एक &lt;em&gt;दुर्बल एकक्षारीय लुइस अम्ल&lt;/em&gt; है, न कि प्रबल त्रिक्षारीय ब्रॉन्स्टेड अम्ल; यह सीधे प्रोटॉन दान करने के बजाय जल से एक हाइड्रॉक्साइड आयन ग्रहण करता है:&lt;br/&gt;
+\[\text{B(OH)}_3 + 2\text{H}_2\text{O} \rightleftharpoons [\text{B(OH)}_4]^- + \text{H}_3\text{O}^+\]&lt;br/&gt;
+अतः ऑर्थोबोरिक अम्ल से संबंधित कथन गलत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;डाइबोरेन और बोराज़ीन से संबंधित प्रथम कथन सही है, जबकि ऑर्थोबोरिक अम्ल की अम्लीय प्रकृति से संबंधित द्वितीय कथन गलत है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct, but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Statement I is incorrect, but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch015-p-block-elements</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch034-biomolecules] JEE_ADVANCED_CHEMISTRY_Q03 - Carbohydrates, proteins, and nucleic acids</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following three statements regarding biomolecules:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; Sucrose is a non-reducing disaccharide because the glycosidic linkage is formed between \(\text{C}1\) of \(\alpha\)-D-glucopyranose and \(\text{C}2\) of \(\beta\)-D-fructofuranose, leaving no free hemiacetal or hemiketal group.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Denaturation of a globular protein disrupts its secondary and tertiary structures due to unfolding of helices and uncoiling of globules, while its primary structure remains intact.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; In DNA, the two polynucleotide strands are complementary and antiparallel, where adenine pairs with uracil through two hydrogen bonds and guanine pairs with cytosine through three hydrogen bonds.&lt;/p&gt;
+&lt;p&gt;Which of the above statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;जैव-अणुओं के संबंध में निम्नलिखित तीन कथनों पर विचार कीजिए:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन I:&lt;/strong&gt; सुक्रोज एक अनपचायक डाइसैकेराइड है क्योंकि इसमें ग्लाइकोसिडिक बंध \(\alpha\)-D-ग्लूकोपाइरानोस के \(\text{C}1\) और \(\beta\)-D-फ्रक्टोफ्यूरानोस के \(\text{C}2\) के बीच बनता है, जिससे कोई मुक्त हेमीऐसीटैल या हेमीकीटैल समूह नहीं बचता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन II:&lt;/strong&gt; एक गोलिकाकार प्रोटीन के विकृतीकरण (denaturation) से कुंडलियों के खुलने और गोलिकाओं के अकुंडलन के कारण इसकी द्वितीयक और तृतीयक संरचनाएँ नष्ट हो जाती हैं, जबकि इसकी प्राथमिक संरचना अक्षुण्ण रहती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;कथन III:&lt;/strong&gt; DNA में दोनों पॉलिन्यूक्लियोटाइड रज्जुक पूरक और प्रतिसमानांतर होते हैं, जहाँ ऐडेनीन दो हाइड्रोजन आबंधों द्वारा यूरेसिल से तथा ग्वानीन तीन हाइड्रोजन आबंधों द्वारा साइटोसीन से युग्मित होता है।&lt;/p&gt;
+&lt;p&gt;उपर्युक्त में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Reducing power in disaccharides requires a free hemiacetal or hemiketal group. Protein denaturation alters non-covalent interactions stabilizing higher-order folding without breaking covalent peptide bonds. Nucleic acids differ in their pyrimidine bases between DNA and RNA.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Claim&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Sucrose structure:&lt;/em&gt; In sucrose, the \(\alpha,\beta\)-glycosidic bond joins the anomeric \(\text{C}1\) carbon of \(\alpha\)-D-glucopyranose and the anomeric \(\text{C}2\) carbon of \(\beta\)-D-fructofuranose. Because both reducing centres are locked in the acetal/ketal linkage, sucrose cannot mutarotate or reduce Tollens' or Fehling's reagent. Hence, the claim regarding sucrose is correct.&lt;br/&gt;
+- &lt;em&gt;Protein denaturation:&lt;/em&gt; Heating or changing pH disrupts hydrogen bonds, hydrophobic interactions, and van der Waals forces that maintain the secondary (\(\alpha\)-helix, \(\beta\)-sheet) and tertiary structures of globular proteins. Covalent peptide bonds defining the primary amino acid sequence are not hydrolyzed during denaturation. Hence, the claim regarding protein denaturation is correct.&lt;br/&gt;
+- &lt;em&gt;DNA base pairing:&lt;/em&gt; DNA contains the nitrogenous bases adenine (A), guanine (G), cytosine (C), and thymine (T)—not uracil (U), which is present in RNA. In DNA, A pairs with T via two hydrogen bonds, and G pairs with C via three hydrogen bonds. Hence, the claim stating that adenine pairs with uracil in DNA is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Only the claims regarding sucrose and protein denaturation are correct, while the claim regarding uracil pairing in DNA is incorrect.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;डाइसैकेराइडों में अपचायक क्षमता के लिए एक मुक्त हेमीऐसीटैल या हेमीकीटैल समूह की आवश्यकता होती है। प्रोटीन का विकृतीकरण सहसंयोजक पेप्टाइड आबंधों को तोड़े बिना उच्च-क्रम वलन को स्थिर रखने वाली असहसंयोजक अन्योन्यक्रियाओं को नष्ट कर देता है। DNA और RNA में पिरिमिडीन क्षारक भिन्न होते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक कथन का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;सुक्रोज की संरचना:&lt;/em&gt; सुक्रोज में \(\alpha,\beta\)-ग्लाइकोसिडिक आबंध \(\alpha\)-D-ग्लूकोपाइरानोस के ऐनोमेरिक \(\text{C}1\) कार्बन और \(\beta\)-D-फ्रक्टोफ्यूरानोस के ऐनोमेरिक \(\text{C}2\) कार्बन को जोड़ता है। चूँकि दोनों अपचायक केंद्र ऐसीटैल/कीटैल आबंध में बंधे रहते हैं, इसलिए सुक्रोज परिवर्ती ध्रुवण घूर्णन नहीं दर्शाता और टॉलेन या फेहलिंग अभिकर्मक को अपचयित नहीं करता। अतः सुक्रोज संबंधी कथन सही है।&lt;br/&gt;
+- &lt;em&gt;प्रोटीन विकृतीकरण:&lt;/em&gt; ताप या pH में परिवर्तन से वे हाइड्रोजन आबंध, जलविरागी अन्योन्यक्रियाएँ और वांडरवाल्स बल टूट जाते हैं जो गोलिकाकार प्रोटीनों की द्वितीयक (\(\alpha\)-हेलिक्स, \(\beta\)-शीट) और तृतीयक संरचनाओं को बनाए रखते हैं। विकृतीकरण के दौरान प्राथमिक ऐमीनो अम्ल अनुक्रम को निर्धारित करने वाले सहसंयोजक पेप्टाइड आबंध जल-अपघटित नहीं होते हैं। अतः प्रोटीन विकृतीकरण संबंधी कथन सही है।&lt;br/&gt;
+- &lt;em&gt;DNA क्षारक युग्मन:&lt;/em&gt; DNA में नाइट्रोजनी क्षारक ऐडेनीन (A), ग्वानीन (G), साइटोसीन (C) तथा थाइमीन (T) होते हैं—यूरेसिल (U) नहीं, जो कि RNA में पाया जाता है। DNA में A, T के साथ दो हाइड्रोजन आबंधों द्वारा तथा G, C के साथ तीन हाइड्रोजन आबंधों द्वारा युग्मित होता है। अतः DNA में ऐडेनीन के यूरेसिल से युग्मन संबंधी कथन गलत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;केवल सुक्रोज और प्रोटीन विकृतीकरण से संबंधित कथन सही हैं, जबकि DNA में यूरेसिल युग्मन संबंधी कथन गलत है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Only I and II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Only II and III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Only I and III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;All I, II, and III are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch034-biomolecules</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch003-atomic-structure] JEE_ADVANCED_CHEMISTRY_Q04 - Quantum mechanical orbitals and Bohr model for He+</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following statements regarding the quantum mechanical model of orbitals and Bohr's model for \(\text{He}^+\) (\(Z = 2\)) is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(\text{He}^+\) (\(Z = 2\)) के लिए कक्षकों के क्वांटम यांत्रिक मॉडल और बोर के मॉडल के संबंध में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For an atomic orbital with principal quantum number \(n\) and azimuthal quantum number \(l\), the number of radial (spherical) nodes is \(n - l - 1\), the number of angular nodes is \(l\), and the total number of nodes is \(n - 1\). In single-electron hydrogenic species, orbital energies depend solely on \(n\). In Bohr's model, the circumference of the \(n\)-th orbit equals \(n\) de Broglie wavelengths.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Concept&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Nodes of \(3p\) orbital:&lt;/em&gt; Here \(n = 3\) and \(l = 1\). Radial nodes \(= 3 - 1 - 1 = 1\), angular nodes \(= l = 1\), and total nodes \(= 3 - 1 = 2\). Hence, this statement is correct.&lt;br/&gt;
+- &lt;em&gt;Nodal surfaces of \(4d_{z^2}\) orbital:&lt;/em&gt; Here \(n = 4\) and \(l = 2\). The number of spherical (radial) nodal surfaces is \(4 - 2 - 1 = 1\). The number of angular nodal surfaces is \(l = 2\), which for \(d_{z^2}\) corresponds to two conical surfaces satisfying \(3\cos^2\theta - 1 = 0\). Hence, this statement is correct.&lt;br/&gt;
+- &lt;em&gt;Energy of \(3s\) and \(3p_z\) orbitals in \(\text{He}^+\):&lt;/em&gt; Because \(\text{He}^+\) is a one-electron system with no interelectronic repulsion, all orbitals belonging to the same shell \(n = 3\) are degenerate (\(E_{3s} = E_{3p} = E_{3d}\)). Thus, claiming that \(3p_z\) has higher energy than \(3s\) in \(\text{He}^+\) is incorrect.&lt;br/&gt;
+- &lt;em&gt;de Broglie wavelength in the \(n = 2\) Bohr orbit of \(\text{He}^+\):&lt;/em&gt; The radius of the \(n\)-th Bohr orbit is \(r_n = a_0 \frac{n^2}{Z}\). For \(n = 2\) and \(Z = 2\), \(r_2 = a_0 \frac{2^2}{2} = 2a_0\). By the de Broglie standing-wave condition, \(2\pi r_n = n\lambda\), so \(\lambda = \frac{2\pi r_2}{2} = \frac{2\pi(2a_0)}{2} = 2\pi a_0\). Hence, this statement is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements concerning the \(1\) radial and \(1\) angular node of \(3p\), the two conical and one spherical nodal surfaces of \(4d_{z^2}\), and the de Broglie wavelength \(2\pi a_0\) in the second Bohr orbit of \(\text{He}^+\) are correct.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;मुख्य क्वांटम संख्या \(n\) और द्विगंशी क्वांटम संख्या \(l\) वाले परमाणु कक्षक के लिए, त्रिज्यीय (गोलीय) नोडों की संख्या \(n - l - 1\), कोणीय नोडों की संख्या \(l\), तथा कुल नोडों की संख्या \(n - 1\) होती है। एकल-इलेक्ट्रॉन हाइड्रोजन-सदृश स्पीशीज़ में कक्षक ऊर्जा केवल \(n\) पर निर्भर करती है। बोर मॉडल में \(n\)-वीं कक्षा की परिधि \(n\) डी-ब्रॉग्ली तरंगदैर्ध्य के बराबर होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक अवधारणा का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;\(3p\) कक्षक के नोड:&lt;/em&gt; यहाँ \(n = 3\) और \(l = 1\) है। त्रिज्यीय नोड \(= 3 - 1 - 1 = 1\), कोणीय नोड \(= l = 1\), तथा कुल नोड \(= 3 - 1 = 2\) हैं। अतः यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;\(4d_{z^2}\) कक्षक के नोडीय पृष्ठ:&lt;/em&gt; यहाँ \(n = 4\) और \(l = 2\) है। गोलीय (त्रिज्यीय) नोडीय पृष्ठों की संख्या \(4 - 2 - 1 = 1\) है। कोणीय नोडीय पृष्ठों की संख्या \(l = 2\) है, जो \(d_{z^2}\) के लिए \(3\cos^2\theta - 1 = 0\) को संतुष्ट करने वाले दो शंक्वाकार पृष्ठों के संगत है। अतः यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;\(\text{He}^+\) में \(3s\) और \(3p_z\) कक्षकों की ऊर्जा:&lt;/em&gt; चूँकि \(\text{He}^+\) एकल-इलेक्ट्रॉन तंत्र है जिसमें कोई अंतर-इलेक्ट्रॉनिक प्रतिकर्षण नहीं होता, इसलिए एक ही कोश \(n = 3\) के सभी कक्षक समभ्रंश (degenerate) होते हैं (\(E_{3s} = E_{3p} = E_{3d}\))। अतः \(\text{He}^+\) में \(3p_z\) की ऊर्जा \(3s\) से अधिक बताने वाला कथन गलत है।&lt;br/&gt;
+- &lt;em&gt;\(\text{He}^+\) की \(n = 2\) बोर कक्षा में डी-ब्रॉग्ली तरंगदैर्ध्य:&lt;/em&gt; \(n\)-वीं बोर कक्षा की त्रिज्या \(r_n = a_0 \frac{n^2}{Z}\) होती है। \(n = 2\) और \(Z = 2\) के लिए, \(r_2 = a_0 \frac{2^2}{2} = 2a_0\)। डी-ब्रॉग्ली अप्रगामी तरंग प्रतिबंध से \(2\pi r_n = n\lambda\), अतः \(\lambda = \frac{2\pi r_2}{2} = \frac{2\pi(2a_0)}{2} = 2\pi a_0\)। अतः यह कथन सही है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;\(3p\) कक्षक में \(1\) त्रिज्यीय व \(1\) कोणीय नोड, \(4d_{z^2}\) में दो शंक्वाकार व एक गोलीय नोडीय पृष्ठ, तथा \(\text{He}^+\) की दूसरी बोर कक्षा में \(2\pi a_0\) डी-ब्रॉग्ली तरंगदैर्ध्य से संबंधित कथन सही हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The \(3p\) orbital has \(1\) radial node and \(1\) angular node, giving a total of \(2\) nodes.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The \(4d_{z^2}\) orbital has two conical nodal surfaces and one spherical nodal surface.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The energy of an electron in the \(3p_z\) orbital of \(\text{He}^+\) is higher than that in the \(3s\) orbital of \(\text{He}^+\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The de Broglie wavelength of an electron in the second Bohr orbit (\(n = 2\)) of \(\text{He}^+\) is \(2\pi a_0\), where \(a_0\) is the first Bohr radius of hydrogen.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch003-atomic-structure</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-chemical-bonding-and-molecular-structure] JEE_ADVANCED_CHEMISTRY_Q05 - Hybridization, VSEPR, dipole moment, and MOT</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following statements regarding hybridization, molecular geometry, dipole moment, and molecular orbital theory is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;संकरण, आण्विक ज्यामिति, द्विध्रुव आघूर्ण और आण्विक कक्षक सिद्धांत के संबंध में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Molecular geometry is determined by VSEPR theory using steric number (bond pairs plus lone pairs). Bond order and magnetism in diatomic species follow Molecular Orbital Theory (MOT), while net dipole moment is the vector sum of bond dipoles and lone-pair orbital dipoles.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Concept&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Geometry of \(\text{ICl}_2^-\):&lt;/em&gt; Central iodine has \(7\) valence electrons, forms \(2\) single bonds with \(\text{Cl}\), and carries a \(-1\) charge, giving \(\frac{7 + 2 + 1}{2} = 5\) electron pairs (\(sp^3d\) hybridization). With \(2\) bond pairs and \(3\) lone pairs in equatorial positions of a trigonal bipyramid, the molecular geometry is linear. This statement is correct.&lt;br/&gt;
+- &lt;em&gt;MOT of \(\text{O}_2^+\) and \(\text{N}_2^+\):&lt;/em&gt; \(\text{O}_2^+\) has \(15\) electrons with configuration \((\sigma 2s)^2(\sigma^* 2s)^2(\sigma 2p_z)^2(\pi 2p_x)^2(\pi 2p_y)^2(\pi^* 2p_x)^1\), giving bond order \(\frac{10 - 5}{2} = 2.5\) and \(1\) unpaired electron (paramagnetic). \(\text{N}_2^+\) has \(13\) electrons with configuration \((\sigma 2s)^2(\sigma^* 2s)^2(\pi 2p_x)^2(\pi 2p_y)^2(\sigma 2p_z)^1\), giving bond order \(\frac{9 - 4}{2} = 2.5\) and \(1\) unpaired electron (paramagnetic). This statement is correct.&lt;br/&gt;
+- &lt;em&gt;Dipole moments of \(\text{NH}_3\) and \(\text{NF}_3\):&lt;/em&gt; In \(\text{NH}_3\), the orbital dipole of the nitrogen lone pair and the resultant of the three \(\text{N}-\text{H}\) bond dipoles point in the same direction, yielding \(\mu \approx 1.47\text{ D}\). In \(\text{NF}_3\), the \(\text{N}-\text{F}\) bond dipoles point toward fluorine, opposing the lone-pair dipole and yielding \(\mu \approx 0.23\text{ D}\). Thus, \(\text{NH}_3\) has a larger dipole moment than \(\text{NF}_3\), making the opposite claim incorrect.&lt;br/&gt;
+- &lt;em&gt;Geometry of \(\text{SF}_4\):&lt;/em&gt; Sulfur has \(6\) valence electrons and forms \(4\) bonds with \(\text{F}\), giving \(4\) bond pairs and \(1\) lone pair (steric number \(5\), \(sp^3d\) hybridization). Its geometry is see-saw, not square planar with \(sp^3d^2\) hybridization. Thus, this claim is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements regarding the linear \(sp^3d\) geometry of \(\text{ICl}_2^-\) and the bond order \(2.5\) with paramagnetic character of both \(\text{O}_2^+\) and \(\text{N}_2^+\) are correct.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;आण्विक ज्यामिति VSEPR सिद्धांत द्वारा त्रिविम संख्या (आबंध युग्म + एकाकी युग्म) के आधार पर निर्धारित होती है। द्विपरमाणुक स्पीशीज़ में आबंध कोटि और चुंबकत्व आण्विक कक्षक सिद्धांत (MOT) का पालन करते हैं, जबकि नेट द्विध्रुव आघूर्ण आबंध द्विध्रुवों और एकाकी युग्म कक्षक द्विध्रुव का सदिश योग होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक अवधारणा का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;\(\text{ICl}_2^-\) की ज्यामिति:&lt;/em&gt; केंद्रीय आयोडीन में \(7\) संयोजी इलेक्ट्रॉन होते हैं, यह \(\text{Cl}\) के साथ \(2\) एकल आबंध बनाता है और इस पर \(-1\) आवेश है, जिससे \(\frac{7 + 2 + 1}{2} = 5\) इलेक्ट्रॉन युग्म (\(sp^3d\) संकरण) प्राप्त होते हैं। त्रिकोणीय द्विपिरामिडी व्यवस्था में विषुवतीय स्थितियों पर \(3\) एकाकी युग्म तथा अक्षीय स्थितियों पर \(2\) आबंध युग्म होने से आण्विक ज्यामिति रैखिक होती है। यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;\(\text{O}_2^+\) और \(\text{N}_2^+\) का MOT:&lt;/em&gt; \(\text{O}_2^+\) में \(15\) इलेक्ट्रॉन हैं जिनका विन्यास \((\sigma 2s)^2(\sigma^* 2s)^2(\sigma 2p_z)^2(\pi 2p_x)^2(\pi 2p_y)^2(\pi^* 2p_x)^1\) है, जिससे आबंध कोटि \(\frac{10 - 5}{2} = 2.5\) और \(1\) अयुग्मित इलेक्ट्रॉन (अनुचुंबकीय) प्राप्त होता है। \(\text{N}_2^+\) में \(13\) इलेक्ट्रॉन हैं जिनका विन्यास \((\sigma 2s)^2(\sigma^* 2s)^2(\pi 2p_x)^2(\pi 2p_y)^2(\sigma 2p_z)^1\) है, जिससे आबंध कोटि \(\frac{9 - 4}{2} = 2.5\) और \(1\) अयुग्मित इलेक्ट्रॉन (अनुचुंबकीय) प्राप्त होता है। यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;\(\text{NH}_3\) और \(\text{NF}_3\) के द्विध्रुव आघूर्ण:&lt;/em&gt; \(\text{NH}_3\) में नाइट्रोजन के एकाकी युग्म का कक्षक द्विध्रुव तथा तीन \(\text{N}-\text{H}\) आबंध द्विध्रुवों का परिणामी एक ही दिशा में होते हैं (\(\mu \approx 1.47\text{ D}\))। \(\text{NF}_3\) में \(\text{N}-\text{F}\) आबंध द्विध्रुव फ्लोरीन की ओर इंगित करते हुए एकाकी युग्म द्विध्रुव का विरोध करते हैं (\(\mu \approx 0.23\text{ D}\))। अतः \(\text{NH}_3\) का द्विध्रुव आघूर्ण \(\text{NF}_3\) से अधिक होता है, जिससे विपरीत दावा गलत है।&lt;br/&gt;
+- &lt;em&gt;\(\text{SF}_4\) की ज्यामिति:&lt;/em&gt; सल्फर में \(6\) संयोजी इलेक्ट्रॉन होते हैं और यह \(\text{F}\) के साथ \(4\) आबंध बनाता है, जिससे \(4\) आबंध युग्म और \(1\) एकाकी युग्म (त्रिविम संख्या \(5\), \(sp^3d\) संकरण) प्राप्त होते हैं। इसकी ज्यामिति ढेकुली (see-saw) होती है, न कि \(sp^3d^2\) संकरण के साथ वर्ग समतलीय। अतः यह दावा गलत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;\(\text{ICl}_2^-\) की रैखिक \(sp^3d\) ज्यामिति तथा \(\text{O}_2^+\) और \(\text{N}_2^+\) दोनों की आबंध कोटि \(2.5\) व अनुचुंबकीय प्रकृति से संबंधित कथन सही हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;In \(\text{ICl}_2^-\), the central iodine atom is \(sp^3d\) hybridized with three lone pairs in equatorial positions, resulting in a linear geometry.&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;According to Molecular Orbital Theory, both \(\text{O}_2^+\) and \(\text{N}_2^+\) have a bond order of \(2.5\) and are paramagnetic.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The dipole moment of \(\text{NF}_3\) is greater than that of \(\text{NH}_3\) because fluorine is more electronegative than hydrogen.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\text{SF}_4\) has a square planar geometry with \(sp^3d^2\) hybridization of the central sulfur atom.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch004-chemical-bonding-and-molecular-structure</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch022-basic-principles-of-organic-chemistry] JEE_ADVANCED_CHEMISTRY_Q06 - Stereochemistry, aromaticity, and acidity of nitrophenols</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following statements regarding stereochemistry, aromaticity, and acidity of organic compounds is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;कार्बनिक यौगिकों के त्रिविम रसायन, ऐरोमैटिकता और अम्लता के संबंध में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A meso compound contains asymmetric centres yet is optically inactive due to an internal symmetry element (plane or center of symmetry). Aromaticity follows Hückel's \((4n+2)\ \pi\)-electron rule in planar, fully conjugated cyclic systems. Acidity of substituted phenols depends on resonance/inductive stabilization of the phenoxide ion as well as intramolecular hydrogen bonding.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Concept&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Meso tartaric acid:&lt;/em&gt; Tartaric acid (\(2,3\)-dihydroxybutanedioic acid) has two identically substituted asymmetric carbon atoms. Its optically inactive stereoisomer possesses a plane of symmetry in the eclipsed conformation (and a center of inversion in an anti-staggered conformation), causing internal compensation of optical rotation; hence it is a meso compound. This statement is correct.&lt;br/&gt;
+- &lt;em&gt;Aromaticity of \(\text{C}_5\text{H}_5^-\) and \(\text{C}_7\text{H}_7^+\):&lt;/em&gt; Both the cyclopentadienyl anion (\(\text{C}_5\text{H}_5^-\)) and the tropylium cation (\(\text{C}_7\text{H}_7^+\)) are planar, cyclic, completely conjugated systems containing \(6\ \pi\)-electrons (\(4n + 2\) with \(n = 1\)). Hence both are aromatic. This statement is correct.&lt;br/&gt;
+- &lt;em&gt;Acidity of nitrophenols:&lt;/em&gt; In aqueous solution, \(p\)-nitrophenol (\(\text{p}K_a \approx 7.15\)) is slightly stronger than \(o\)-nitrophenol (\(\text{p}K_a \approx 7.23\)), and both are much stronger than \(m\)-nitrophenol (\(\text{p}K_a \approx 8.35\)). In \(o\)-nitrophenol, intramolecular hydrogen bonding between the phenolic \(-\text{OH}\) and the adjacent \(-\text{NO}_2\) group stabilizes the undissociated acid and hinders proton loss. Therefore, claiming \(o\)-nitrophenol is the strongest acid among the three is incorrect.&lt;br/&gt;
+- &lt;em&gt;Diastereomers:&lt;/em&gt; Stereoisomers that are not non-superimposable mirror images of each other are defined as diastereomers. Because their interatomic distances differ, diastereomers generally exhibit different physical properties such as melting point, boiling point, and solubility. This statement is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements regarding meso tartaric acid, the aromaticity of \(\text{C}_5\text{H}_5^-\) and \(\text{C}_7\text{H}_7^+\), and the definition and physical properties of diastereomers are correct.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;मेसो यौगिक में असममित केंद्र होने के बावजूद आंतरिक सममिति तत्व (सममिति तल या सममिति केंद्र) की उपस्थिति के कारण यह प्रकाशिक निष्क्रिय होता है। ऐरोमैटिकता समतलीय, पूर्णतः संयुग्मित चक्रीय तंत्रों में हकेल के \((4n+2)\ \pi\)-इलेक्ट्रॉन नियम का पालन करती है। प्रतिस्थापित फीनॉलों की अम्लता फीनॉक्साइड आयन के अनुनाद/प्रेरणिक स्थायित्व तथा अंतरा-अणुक हाइड्रोजन आबंधन पर निर्भर करती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक अवधारणा का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;मेसो टार्टरिक अम्ल:&lt;/em&gt; टार्टरिक अम्ल (\(2,3\)-डाइहाइड्रॉक्सीब्यूटेनडाइओइक अम्ल) में दो समान रूप से प्रतिस्थापित असममित कार्बन परमाणु होते हैं। इसके प्रकाशिक निष्क्रिय त्रिविम समावयवी में ग्रस्त संरूपण में एक सममिति तल (तथा सांतरित संरूपण में प्रतिलोमन केंद्र) होता है, जिससे आंतरिक प्रतिकार के कारण यह एक मेसो यौगिक होता है। यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;\(\text{C}_5\text{H}_5^-\) और \(\text{C}_7\text{H}_7^+\) की ऐरोमैटिकता:&lt;/em&gt; साइक्लोपेंटाडाइईनिल ऋणायन (\(\text{C}_5\text{H}_5^-\)) और ट्रोपिलियम धनायन (\(\text{C}_7\text{H}_7^+\)) दोनों ही समतलीय, चक्रीय, पूर्णतः संयुग्मित तंत्र हैं जिनमें \(6\ \pi\)-इलेक्ट्रॉन (\(4n+2\), जहाँ \(n=1\)) उपस्थित हैं। अतः दोनों ऐरोमैटिक हैं। यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;नाइट्रोफीनॉलों की अम्लता:&lt;/em&gt; जलीय विलयन में \(p\)-नाइट्रोफीनॉल (\(\text{p}K_a \approx 7.15\)), \(o\)-नाइट्रोफीनॉल (\(\text{p}K_a \approx 7.23\)) से थोड़ा प्रबल अम्ल है, और दोनों \(m\)-नाइट्रोफीनॉल (\(\text{p}K_a \approx 8.35\)) से काफी प्रबल हैं। \(o\)-नाइट्रोफीनॉल में फीनॉलिक \(-\text{OH}\) और समीपवर्ती \(-\text{NO}_2\) समूह के बीच अंतरा-अणुक हाइड्रोजन आबंधन अवियोजित अम्ल को स्थायित्व प्रदान करता है और प्रोटॉन त्याग में बाधा डालता है। अतः \(o\)-नाइट्रोफीनॉल को सबसे प्रबल अम्ल बताने वाला कथन गलत है।&lt;br/&gt;
+- &lt;em&gt;विवरिम समावयवी (Diastereomers):&lt;/em&gt; वे त्रिविम समावयवी जो एक-दूसरे के दर्पण प्रतिबिंब नहीं होते, विवरिम समावयवी कहलाते हैं। चूँकि इनमें अंतर-परमाण्विक दूरियाँ भिन्न होती हैं, इसलिए इनके गलनांक, क्वथनांक और विलेयता जैसे भौतिक गुण सामान्यतः भिन्न होते हैं। यह कथन सही है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;मेसो टार्टरिक अम्ल, \(\text{C}_5\text{H}_5^-\) तथा \(\text{C}_7\text{H}_7^+\) की ऐरोमैटिकता, और विवरिम समावयवियों के भौतिक गुणों से संबंधित कथन सही हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The optically inactive stereoisomer of tartaric acid (\(2,3\)-dihydroxybutanedioic acid) is a meso compound because it possesses an internal plane of symmetry despite having two chiral centres.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Cyclopentadienyl anion (\(\text{C}_5\text{H}_5^-\)) and tropylium cation (\(\text{C}_7\text{H}_7^+\)) are both planar, cyclic, conjugated species with \(6\ \pi\)-electrons, and hence both are aromatic.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;Among \(o\)-nitrophenol, \(m\)-nitrophenol, and \(p\)-nitrophenol, \(o\)-nitrophenol is the strongest acid in aqueous solution.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Stereoisomers that are not mirror images of each other are called diastereomers, and they generally possess different melting points, boiling points, and solubilities.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch022-basic-principles-of-organic-chemistry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch030-aldehydes-and-ketones] JEE_ADVANCED_CHEMISTRY_Q07 - Reactions of aldehydes and ketones</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Which of the following statements regarding the reactions of aldehydes and ketones is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;ऐल्डिहाइडों और कीटोनों की अभिक्रियाओं के संबंध में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Carbonyl compounds lacking \(\alpha\)-hydrogen atoms undergo base-induced disproportionation (Cannizzaro reaction), whereas methyl ketones undergo oxidative cleavage in the haloform reaction. Nucleophilic addition rates depend on steric hindrance and electrophilicity of the carbonyl carbon.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Concept&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Crossed Cannizzaro reaction:&lt;/em&gt; When benzaldehyde (\(\text{C}_6\text{H}_5\text{CHO}\)) and formaldehyde (\(\text{HCHO}\)) are heated with concentrated \(\text{NaOH}\), \(\text{HCHO}\) is more susceptible to nucleophilic attack by \(\text{OH}^-\) due to lower steric hindrance and absence of resonance stabilization. Consequently, \(\text{HCHO}\) is preferentially oxidized to sodium formate (\(\text{HCOONa}\)), while \(\text{C}_6\text{H}_5\text{CHO}\) is reduced to benzyl alcohol (\(\text{C}_6\text{H}_5\text{CH}_2\text{OH}\)). This statement is correct.&lt;br/&gt;
+- &lt;em&gt;Iodoform reaction of pentan-2-one:&lt;/em&gt; Pentan-2-one (\(\text{CH}_3\text{COCH}_2\text{CH}_2\text{CH}_3\)) contains a \(\text{CH}_3\text{CO}-\) group and therefore gives a positive iodoform test with \(\text{I}_2/\text{NaOH}\), forming a yellow precipitate of \(\text{CHI}_3\) and sodium butanoate, which upon acidification yields butanoic acid (\(\text{CH}_3\text{CH}_2\text{CH}_2\text{COOH}\)). This statement is correct.&lt;br/&gt;
+- &lt;em&gt;Aldol reaction of propanal:&lt;/em&gt; Propanal (\(\text{CH}_3\text{CH}_2\text{CHO}\)) undergoes &lt;em&gt;intermolecular&lt;/em&gt; self-aldol reaction—not intramolecular—when treated with dilute \(\text{NaOH}\) at \(293\text{ K}\) to form \(3\)-hydroxy-\(2\)-methylpentanal; heating is required to dehydrate this aldol to \(2\)-methylpent-\(2\)-enal. Thus, claiming it undergoes intramolecular aldol condensation directly to \(2\)-methylpent-\(2\)-enal without heating is incorrect.&lt;br/&gt;
+- &lt;em&gt;Reactivity toward \(\text{HCN}\) addition:&lt;/em&gt; Aldehydes are more reactive than ketones toward nucleophilic addition because ketones have greater steric hindrance and two electron-donating alkyl groups. Between propanal and \(2\)-methylpropanal, propanal has less steric hindrance and a weaker \(+I\) effect, making it the most reactive among propanal, propanone, and \(2\)-methylpropanal. This statement is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements describing the crossed Cannizzaro reaction of \(\text{C}_6\text{H}_5\text{CHO}\) and \(\text{HCHO}\), the iodoform reaction of pentan-2-one, and the highest reactivity of propanal toward \(\text{HCN}\) addition are correct.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(\alpha\)-हाइड्रोजन परमाणु रहित कार्बोनिल यौगिक क्षार-प्रेरित असमानुपातन (कैनिजारो अभिक्रिया) दर्शाते हैं, जबकि मेथिल कीटोन हैलोफॉर्म अभिक्रिया में ऑक्सीकरण विदलन देते हैं। नाभिकस्नेही योग की दर कार्बोनिल कार्बन की त्रिविम बाधा और इलेक्ट्रॉनस्नेहिता पर निर्भर करती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक अवधारणा का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;क्रॉस कैनिजारो अभिक्रिया:&lt;/em&gt; जब बेंजैल्डिहाइड (\(\text{C}_6\text{H}_5\text{CHO}\)) और फॉर्मेल्डिहाइड (\(\text{HCHO}\)) के मिश्रण को सांद्र \(\text{NaOH}\) के साथ गर्म किया जाता है, तो कम त्रिविम बाधा और अनुनाद स्थायित्व की अनुपस्थिति के कारण \(\text{HCHO}\) पर \(\text{OH}^-\) का आक्रमण अधिक सुगमता से होता है। फलस्वरूप \(\text{HCHO}\) का ऑक्सीकरण सोडियम फॉर्मेट (\(\text{HCOONa}\)) में तथा \(\text{C}_6\text{H}_5\text{CHO}\) का अपचयन बेंजिल ऐल्कोहॉल (\(\text{C}_6\text{H}_5\text{CH}_2\text{OH}\)) में होता है। यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;पेंटेन-2-ओन की आयोडोफॉर्म अभिक्रिया:&lt;/em&gt; पेंटेन-2-ओन (\(\text{CH}_3\text{COCH}_2\text{CH}_2\text{CH}_3\)) में \(\text{CH}_3\text{CO}-\) समूह उपस्थित होने के कारण यह \(\text{I}_2/\text{NaOH}\) के साथ धनात्मक आयोडोफॉर्म परीक्षण देता है, जिससे \(\text{CHI}_3\) का पीला अवक्षेप तथा अम्लीकरण के पश्चात् ब्यूटेनोइक अम्ल (\(\text{CH}_3\text{CH}_2\text{CH}_2\text{COOH}\)) प्राप्त होता है। यह कथन सही है।&lt;br/&gt;
+- &lt;em&gt;प्रोपेनल की ऐल्डॉल अभिक्रिया:&lt;/em&gt; प्रोपेनल (\(\text{CH}_3\text{CH}_2\text{CHO}\)) \(293\text{ K}\) पर तनु \(\text{NaOH}\) के साथ &lt;em&gt;अंतरा-आण्विक&lt;/em&gt; स्व-ऐल्डॉल अभिक्रिया द्वारा \(3\)-हाइड्रॉक्सी-\(2\)-मेथिलपेंटेनल बनाता है—न कि अंतः-आण्विक; तथा \(2\)-मेथिलपेंट-\(2\)-ईनल में निर्जलीकरण के लिए गर्म करना आवश्यक होता है। अतः यह दावा गलत है।&lt;br/&gt;
+- &lt;em&gt;\(\text{HCN}\) योग के प्रति क्रियाशीलता:&lt;/em&gt; कम त्रिविम बाधा और कम \(+I\) प्रभाव के कारण ऐल्डिहाइड, कीटोनों की तुलना में नाभिकस्नेही योग के प्रति अधिक क्रियाशील होते हैं। प्रोपेनल और \(2\)-मेथिलप्रोपेनल में प्रोपेनल में त्रिविम बाधा कम होने के कारण यह प्रोपेनल, प्रोपेनोन और \(2\)-मेथिलप्रोपेनल में सर्वाधिक क्रियाशील होता है। यह कथन सही है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;\(\text{C}_6\text{H}_5\text{CHO}\) व \(\text{HCHO}\) की क्रॉस कैनिजारो अभिक्रिया, पेंटेन-2-ओन की आयोडोफॉर्म अभिक्रिया, तथा \(\text{HCN}\) योग के प्रति प्रोपेनल की सर्वाधिक क्रियाशीलता से संबंधित कथन सही हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Heating a mixture of benzaldehyde and formaldehyde with concentrated aqueous \(\text{NaOH}\) yields benzyl alcohol and sodium formate as the major products.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Treatment of pentan-2-one with \(\text{I}_2\) in aqueous \(\text{NaOH}\) followed by acidification yields a yellow precipitate of \(\text{CHI}_3\) and butanoic acid.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;Propanal undergoes intramolecular aldol condensation on treatment with dilute \(\text{NaOH}\) at \(293\text{ K}\) to give \(2\)-methylpent-\(2\)-enal directly without heating.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Among propanal, propanone, and \(2\)-methylpropanal, propanal exhibits the highest reactivity toward nucleophilic addition of \(\text{HCN}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch030-aldehydes-and-ketones</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-general-topics] JEE_ADVANCED_CHEMISTRY_Q08 - Redox titration and gravimetric conversion to Fe2O3</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(25.0\text{ mL}\) of an aqueous \(\text{FeSO}_4\) solution is acidified with dilute \(\text{H}_2\text{SO}_4\) and titrated against \(0.040\text{ M}\) \(\text{KMnO}_4\) solution, requiring \(20.0\text{ mL}\) of \(\text{KMnO}_4\) to reach the endpoint. Next, \(50.0\text{ mL}\) of the same \(\text{FeSO}_4\) solution is completely oxidized using \(\text{Cl}_2\) gas, and the resulting \(\text{Fe}^{3+}\) ions are quantitatively precipitated as \(\text{Fe(OH)}_3\) and ignited to \(\text{Fe}_2\text{O}_3\) (molar mass \(= 160\text{ g mol}^{-1}\)). Calculate the mass (in \(\text{g}\)) of \(\text{Fe}_2\text{O}_3\) obtained.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक जलीय \(\text{FeSO}_4\) विलयन के \(25.0\text{ mL}\) को तनु \(\text{H}_2\text{SO}_4\) द्वारा अम्लीकृत करके \(0.040\text{ M}\) \(\text{KMnO}_4\) विलयन के विरुद्ध अनुमापित किया जाता है, जिसमें अंतिम बिंदु प्राप्त करने के लिए \(20.0\text{ mL}\) \(\text{KMnO}_4\) की आवश्यकता होती है। इसके पश्चात्, इसी \(\text{FeSO}_4\) विलयन के \(50.0\text{ mL}\) को \(\text{Cl}_2\) गैस द्वारा पूर्णतः ऑक्सीकृत किया जाता है, तथा प्राप्त \(\text{Fe}^{3+}\) आयनों को मात्रात्मक रूप से \(\text{Fe(OH)}_3\) के रूप में अवक्षेपित करके प्रज्वलित करने पर \(\text{Fe}_2\text{O}_3\) (मोलर द्रव्यमान \(= 160\text{ g mol}^{-1}\)) प्राप्त होता है। प्राप्त \(\text{Fe}_2\text{O}_3\) का द्रव्यमान (\(\text{g}\) में) ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+- Volume of \(\text{FeSO}_4\) solution titrated: \(V_{\text{Fe},1} = 25.0\text{ mL}\).&lt;br/&gt;
+- Molarity of \(\text{KMnO}_4\) solution: \(M_{\text{KMnO}_4} = 0.040\text{ M}\).&lt;br/&gt;
+- Volume of \(\text{KMnO}_4\) used: \(V_{\text{KMnO}_4} = 20.0\text{ mL}\).&lt;br/&gt;
+- Volume of \(\text{FeSO}_4\) solution taken for oxidation and ignition: \(V_{\text{Fe},2} = 50.0\text{ mL}\).&lt;br/&gt;
+- Molar mass of \(\text{Fe}_2\text{O}_3\): \(M_{\text{Fe}_2\text{O}_3} = 160\text{ g mol}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+All reactions proceed quantitatively to completion. The \(\text{Fe}^{2+}\) concentration is uniform across both aliquots.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Balanced redox equation in acidic medium:&lt;br/&gt;
+\[\text{MnO}_4^- + 5\text{Fe}^{2+} + 8\text{H}^+ \longrightarrow \text{Mn}^{2+} + 5\text{Fe}^{3+} + 4\text{H}_2\text{O}\]&lt;br/&gt;
+2. Principle of Atom Conservation (POAC) for \(\text{Fe}\) during precipitation and ignition:&lt;br/&gt;
+\[2\text{Fe}^{3+} \longrightarrow 2\text{Fe(OH)}_3 \longrightarrow \text{Fe}_2\text{O}_3\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Millimoles of \(\text{MnO}_4^-\) consumed in titrating \(25.0\text{ mL}\) of \(\text{FeSO}_4\):&lt;br/&gt;
+\[n_{\text{MnO}_4^-} = 0.040\text{ M} \times 20.0\text{ mL} = 0.80\text{ mmol}\]&lt;br/&gt;
+From the stoichiometry (\(1\text{ mol MnO}_4^- \equiv 5\text{ mol Fe}^{2+}\)), millimoles of \(\text{Fe}^{2+}\) in \(25.0\text{ mL}\):&lt;br/&gt;
+\[n_{\text{Fe}^{2+}}(25.0\text{ mL}) = 5 \times 0.80\text{ mmol} = 4.00\text{ mmol}\]&lt;br/&gt;
+In \(50.0\text{ mL}\) of the same solution, moles of \(\text{Fe}^{2+}\):&lt;br/&gt;
+\[n_{\text{Fe}^{2+}}(50.0\text{ mL}) = 2 \times 4.00\text{ mmol} = 8.00\text{ mmol} = 0.0080\text{ mol}\]&lt;br/&gt;
+Moles of \(\text{Fe}_2\text{O}_3\) formed by igniting \(0.0080\text{ mol}\) of \(\text{Fe}^{3+}\):&lt;br/&gt;
+\[n_{\text{Fe}_2\text{O}_3} = \frac{0.0080}{2} = 0.0040\text{ mol}\]&lt;br/&gt;
+Mass of \(\text{Fe}_2\text{O}_3\) obtained:&lt;br/&gt;
+\[m_{\text{Fe}_2\text{O}_3} = 0.0040\text{ mol} \times 160\text{ g mol}^{-1} = 0.64\text{ g}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+The molarity of \(\text{FeSO}_4\) is \(\frac{4.00\text{ mmol}}{25.0\text{ mL}} = 0.16\text{ M}\), so \(50.0\text{ mL}\) contains \(8.00\text{ mmol}\) of \(\text{Fe}\), yielding \(4.00\text{ mmol}\) of \(\text{Fe}_2\text{O}_3\), which weighs \(0.64\text{ g}\).&lt;br/&gt;
+Final Answer: \(0.64\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+- अनुमापित \(\text{FeSO}_4\) विलयन का आयतन: \(V_{\text{Fe},1} = 25.0\text{ mL}\)।&lt;br/&gt;
+- \(\text{KMnO}_4\) विलयन की मोलरता: \(M_{\text{KMnO}_4} = 0.040\text{ M}\)।&lt;br/&gt;
+- प्रयुक्त \(\text{KMnO}_4\) का आयतन: \(V_{\text{KMnO}_4} = 20.0\text{ mL}\)।&lt;br/&gt;
+- ऑक्सीकरण एवं प्रज्वलन के लिए लिए गए \(\text{FeSO}_4\) विलयन का आयतन: \(V_{\text{Fe},2} = 50.0\text{ mL}\)।&lt;br/&gt;
+- \(\text{Fe}_2\text{O}_3\) का मोलर द्रव्यमान: \(M_{\text{Fe}_2\text{O}_3} = 160\text{ g mol}^{-1}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+सभी अभिक्रियाएँ मात्रात्मक रूप से पूर्ण होती हैं। दोनों भागों में \(\text{Fe}^{2+}\) की सांद्रता एकसमान है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. अम्लीय माध्यम में संतुलित रेडॉक्स समीकरण:&lt;br/&gt;
+\[\text{MnO}_4^- + 5\text{Fe}^{2+} + 8\text{H}^+ \longrightarrow \text{Mn}^{2+} + 5\text{Fe}^{3+} + 4\text{H}_2\text{O}\]&lt;br/&gt;
+2. अवक्षेपण और प्रज्वलन के दौरान \(\text{Fe}\) के लिए परमाणु संरक्षण का सिद्धांत (POAC):&lt;br/&gt;
+\[2\text{Fe}^{3+} \longrightarrow 2\text{Fe(OH)}_3 \longrightarrow \text{Fe}_2\text{O}_3\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+\(25.0\text{ mL}\) \(\text{FeSO}_4\) के अनुमापन में प्रयुक्त \(\text{MnO}_4^-\) के मिलीमोल:&lt;br/&gt;
+\[n_{\text{MnO}_4^-} = 0.040\text{ M} \times 20.0\text{ mL} = 0.80\text{ mmol}\]&lt;br/&gt;
+रससमीकरणमिति (\(1\text{ mol MnO}_4^- \equiv 5\text{ mol Fe}^{2+}\)) से, \(25.0\text{ mL}\) में \(\text{Fe}^{2+}\) के मिलीमोल:&lt;br/&gt;
+\[n_{\text{Fe}^{2+}}(25.0\text{ mL}) = 5 \times 0.80\text{ mmol} = 4.00\text{ mmol}\]&lt;br/&gt;
+इसी विलयन के \(50.0\text{ mL}\) में \(\text{Fe}^{2+}\) के मोल:&lt;br/&gt;
+\[n_{\text{Fe}^{2+}}(50.0\text{ mL}) = 2 \times 4.00\text{ mmol} = 8.00\text{ mmol} = 0.0080\text{ mol}\]&lt;br/&gt;
+\(0.0080\text{ mol}\) \(\text{Fe}^{3+}\) के प्रज्वलन से निर्मित \(\text{Fe}_2\text{O}_3\) के मोल:&lt;br/&gt;
+\[n_{\text{Fe}_2\text{O}_3} = \frac{0.0080}{2} = 0.0040\text{ mol}\]&lt;br/&gt;
+प्राप्त \(\text{Fe}_2\text{O}_3\) का द्रव्यमान:&lt;br/&gt;
+\[m_{\text{Fe}_2\text{O}_3} = 0.0040\text{ mol} \times 160\text{ g mol}^{-1} = 0.64\text{ g}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(\text{FeSO}_4\) की मोलरता \(\frac{4.00\text{ mmol}}{25.0\text{ mL}} = 0.16\text{ M}\) है, अतः \(50.0\text{ mL}\) में \(8.00\text{ mmol}\) \(\text{Fe}\) उपस्थित है, जिससे \(4.00\text{ mmol}\) \(\text{Fe}_2\text{O}_3\) प्राप्त होता है जिसका द्रव्यमान \(0.64\text{ g}\) है।&lt;br/&gt;
+अंतिम उत्तर: \(0.64\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.64</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch001-general-topics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch005-chemical-thermodynamics] JEE_ADVANCED_CHEMISTRY_Q09 - Two-step isothermal and adiabatic work calculation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;\(2.0\text{ mol}\) of an ideal monoatomic gas (\(C_{V,m} = \frac{3}{2}R\)) initially at \(300\text{ K}\) and \(1.0\text{ bar}\) undergoes the following two-step reversible process:&lt;br/&gt;
+1. Reversible isothermal compression to a pressure of \(4.0\text{ bar}\).&lt;br/&gt;
+2. Reversible adiabatic expansion back to the initial pressure of \(1.0\text{ bar}\).&lt;br/&gt;
+Calculate the magnitude of the net work done (in \(\text{kJ}\)) during the entire two-step process (truncate your answer to two decimal places).&lt;br/&gt;
+(Given: \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\), \(\ln 2 = 0.693\), \(4^{-2/5} = 0.574\))&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(300\text{ K}\) और \(1.0\text{ bar}\) पर स्थित एक आदर्श एकपरमाणुक गैस (\(C_{V,m} = \frac{3}{2}R\)) के \(2.0\text{ mol}\) निम्नलिखित द्वि-चरणीय उत्क्रमणीय प्रक्रम से गुजरते हैं:&lt;br/&gt;
+1. \(4.0\text{ bar}\) दाब तक उत्क्रमणीय समतापी संपीडन।&lt;br/&gt;
+2. प्रारंभिक दाब \(1.0\text{ bar}\) तक वापस उत्क्रमणीय रुद्धोष्म प्रसार।&lt;br/&gt;
+संपूर्ण द्वि-चरणीय प्रक्रम के दौरान किए गए कुल कार्य का परिमाण (\(\text{kJ}\) में) ज्ञात कीजिए (अपने उत्तर को दशमलव के दो स्थानों तक संक्षिप्त कीजिए)।&lt;br/&gt;
+(दिया गया है: \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\), \(\ln 2 = 0.693\), \(4^{-2/5} = 0.574\))&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+- Number of moles: \(n = 2.0\text{ mol}\).&lt;br/&gt;
+- Monoatomic ideal gas: \(C_{V,m} = \frac{3}{2}R\), \(C_{P,m} = \frac{5}{2}R\), \(\gamma = \frac{5}{3}\).&lt;br/&gt;
+- Initial state: \(T_1 = 300\text{ K}\), \(P_1 = 1.0\text{ bar}\).&lt;br/&gt;
+- Intermediate state after isothermal compression: \(T_2 = 300\text{ K}\), \(P_2 = 4.0\text{ bar}\).&lt;br/&gt;
+- Final state after adiabatic expansion: \(P_3 = 1.0\text{ bar}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Using the IUPAC sign convention, work done on the gas is positive (\(w &gt; 0\)) and work done by the gas is negative (\(w &lt; 0\)). Both steps are quasi-static and reversible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Reversible isothermal work: \(w_1 = -nRT_1 \ln\left(\frac{V_2}{V_1}\right) = nRT_1 \ln\left(\frac{P_2}{P_1}\right)\).&lt;br/&gt;
+2. Reversible adiabatic relation: \(T_3 = T_2 \left(\frac{P_3}{P_2}\right)^{(\gamma - 1)/\gamma}\).&lt;br/&gt;
+3. Reversible adiabatic work: \(w_2 = \Delta U_2 = n C_{V,m} (T_3 - T_2)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+For Step 1 (isothermal compression):&lt;br/&gt;
+\[w_1 = 2.0 \times 8.314 \times 300 \times \ln\left(\frac{4.0}{1.0}\right) = 4988.4 \times 2\ln 2 = 4988.4 \times 1.386 = +6913.92\text{ J} = +6.9139\text{ kJ}\]&lt;br/&gt;
+For Step 2 (adiabatic expansion), \(\frac{\gamma - 1}{\gamma} = \frac{5/3 - 1}{5/3} = \frac{2}{5}\):&lt;br/&gt;
+\[T_3 = 300 \times \left(\frac{1.0}{4.0}\right)^{2/5} = 300 \times 0.574 = 172.2\text{ K}\]&lt;br/&gt;
+Work in Step 2:&lt;br/&gt;
+\[w_2 = 2.0 \times \frac{3}{2} \times 8.314 \times (172.2 - 300) = 24.942 \times (-127.8) = -3187.59\text{ J} = -3.1876\text{ kJ}\]&lt;br/&gt;
+Net work done:&lt;br/&gt;
+\[w_{\text{net}} = w_1 + w_2 = 6.9139 - 3.1876 = +3.7263\text{ kJ}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Since isothermal compression occurs at higher temperature (\(300\text{ K}\)) than the cooling adiabatic expansion (\(300\text{ K} \to 172.2\text{ K}\)), \(|w_1| &gt; |w_2|\) and net work is positive. Truncating \(3.7263\text{ kJ}\) to two decimal places gives \(3.72\).&lt;br/&gt;
+Final Answer: \(3.72\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+- मोलों की संख्या: \(n = 2.0\text{ mol}\)।&lt;br/&gt;
+- एकपरमाणुक आदर्श गैस: \(C_{V,m} = \frac{3}{2}R\), \(C_{P,m} = \frac{5}{2}R\), \(\gamma = \frac{5}{3}\)।&lt;br/&gt;
+- प्रारंभिक अवस्था: \(T_1 = 300\text{ K}\), \(P_1 = 1.0\text{ bar}\)।&lt;br/&gt;
+- समतापी संपीडन के बाद मध्यवर्ती अवस्था: \(T_2 = 300\text{ K}\), \(P_2 = 4.0\text{ bar}\)।&lt;br/&gt;
+- रुद्धोष्म प्रसार के बाद अंतिम अवस्था: \(P_3 = 1.0\text{ bar}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+IUPAC चिह्न परिपाटी के अनुसार, गैस पर किया गया कार्य धनात्मक (\(w &gt; 0\)) और गैस द्वारा किया गया कार्य ऋणात्मक (\(w &lt; 0\)) लिया जाता है। दोनों चरण स्थैतिक-कल्प और उत्क्रमणीय हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. उत्क्रमणीय समतापी कार्य: \(w_1 = -nRT_1 \ln\left(\frac{V_2}{V_1}\right) = nRT_1 \ln\left(\frac{P_2}{P_1}\right)\)।&lt;br/&gt;
+2. उत्क्रमणीय रुद्धोष्म संबंध: \(T_3 = T_2 \left(\frac{P_3}{P_2}\right)^{(\gamma - 1)/\gamma}\)।&lt;br/&gt;
+3. उत्क्रमणीय रुद्धोष्म कार्य: \(w_2 = \Delta U_2 = n C_{V,m} (T_3 - T_2)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+चरण 1 (समतापी संपीडन) के लिए:&lt;br/&gt;
+\[w_1 = 2.0 \times 8.314 \times 300 \times \ln\left(\frac{4.0}{1.0}\right) = 4988.4 \times 2\ln 2 = 4988.4 \times 1.386 = +6913.92\text{ J} = +6.9139\text{ kJ}\]&lt;br/&gt;
+चरण 2 (रुद्धोष्म प्रसार) के लिए, \(\frac{\gamma - 1}{\gamma} = \frac{5/3 - 1}{5/3} = \frac{2}{5}\):&lt;br/&gt;
+\[T_3 = 300 \times \left(\frac{1.0}{4.0}\right)^{2/5} = 300 \times 0.574 = 172.2\text{ K}\]&lt;br/&gt;
+चरण 2 में कार्य:&lt;br/&gt;
+\[w_2 = 2.0 \times \frac{3}{2} \times 8.314 \times (172.2 - 300) = 24.942 \times (-127.8) = -3187.59\text{ J} = -3.1876\text{ kJ}\]&lt;br/&gt;
+कुल किया गया कार्य:&lt;br/&gt;
+\[w_{\text{net}} = w_1 + w_2 = 6.9139 - 3.1876 = +3.7263\text{ kJ}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+चूँकि समतापी संपीडन उच्च ताप (\(300\text{ K}\)) पर होता है जबकि रुद्धोष्म प्रसार में ताप घटता है (\(300\text{ K} \to 172.2\text{ K}\)), अतः \(|w_1| &gt; |w_2|\) और कुल कार्य धनात्मक है। \(3.7263\text{ kJ}\) को दशमलव के दो स्थानों तक संक्षिप्त करने पर \(3.72\) प्राप्त होता है।&lt;br/&gt;
+अंतिम उत्तर: \(3.72\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.72</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch005-chemical-thermodynamics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-chemical-and-ionic-equilibrium] JEE_ADVANCED_CHEMISTRY_Q10 - Buffer solution and precipitation threshold of Mg(OH)2</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A \(1.0\text{ L}\) aqueous buffer solution at \(298\text{ K}\) contains \(0.10\text{ mol}\) of \(\text{NH}_4\text{Cl}\) and \(0.20\text{ mol}\) of \(\text{NH}_4\text{OH}\) (\(K_b = 1.8 \times 10^{-5}\)). Into this solution, \(0.05\text{ mol}\) of \(\text{HCl}\) gas is passed (assuming no change in volume), and then \(\text{Mg}^{2+}\) ions are added such that \([\text{Mg}^{2+}] = 0.010\text{ M}\). Calculate the ratio of \([\text{OH}^-]\) in the resulting solution to the minimum \([\text{OH}^-]\) required to just initiate precipitation of \(\text{Mg(OH)}_2\) (\(K_{sp} = 1.8 \times 10^{-11}\)) (truncate your answer to two decimal places; given \(\sqrt{2} = 1.414\)).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(298\text{ K}\) पर एक \(1.0\text{ L}\) जलीय बफर विलयन में \(0.10\text{ mol}\) \(\text{NH}_4\text{Cl}\) और \(0.20\text{ mol}\) \(\text{NH}_4\text{OH}\) (\(K_b = 1.8 \times 10^{-5}\)) उपस्थित हैं। इस विलयन में \(0.05\text{ mol}\) \(\text{HCl}\) गैस प्रवाहित की जाती है (आयतन में कोई परिवर्तन न मानते हुए), और फिर \(\text{Mg}^{2+}\) आयन इस प्रकार मिलाए जाते हैं कि \([\text{Mg}^{2+}] = 0.010\text{ M}\) हो जाए। परिणामी विलयन में \([\text{OH}^-]\) तथा \(\text{Mg(OH)}_2\) (\(K_{sp} = 1.8 \times 10^{-11}\)) का अवक्षेपण ठीक प्रारंभ करने के लिए आवश्यक न्यूनतम \([\text{OH}^-]\) का अनुपात ज्ञात कीजिए (अपने उत्तर को दशमलव के दो स्थानों तक संक्षिप्त कीजिए; दिया गया है \(\sqrt{2} = 1.414\))।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+- Solution volume: \(V = 1.0\text{ L}\) (constant).&lt;br/&gt;
+- Initial moles: \(n_{\text{NH}_4\text{Cl}} = 0.10\text{ mol}\), \(n_{\text{NH}_4\text{OH}} = 0.20\text{ mol}\).&lt;br/&gt;
+- Base dissociation constant: \(K_b(\text{NH}_4\text{OH}) = 1.8 \times 10^{-5}\).&lt;br/&gt;
+- Moles of \(\text{HCl}\) added: \(0.05\text{ mol}\).&lt;br/&gt;
+- Concentration of \(\text{Mg}^{2+}\): \([\text{Mg}^{2+}] = 0.010\text{ M}\).&lt;br/&gt;
+- Solubility product: \(K_{sp}[\text{Mg(OH)}_2] = 1.8 \times 10^{-11}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+\(\text{HCl}\) reacts completely with the weak base \(\text{NH}_4\text{OH}\). The Henderson-Hasselbalch approximation applies to the resulting basic buffer.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Neutralization reaction: \(\text{NH}_4\text{OH} + \text{H}^+ \longrightarrow \text{NH}_4^+ + \text{H}_2\text{O}\).&lt;br/&gt;
+2. Basic buffer equation: \([\text{OH}^-] = K_b \frac{[\text{NH}_4\text{OH}]}{[\text{NH}_4^+]}\).&lt;br/&gt;
+3. Solubility equilibrium: \(K_{sp} = [\text{Mg}^{2+}][\text{OH}^-]_{\min}^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+After adding \(0.05\text{ mol}\) of \(\text{HCl}\) to \(1.0\text{ L}\) of solution:&lt;br/&gt;
+\[[\text{NH}_4\text{OH}]_{\text{final}} = \frac{0.20 - 0.05}{1.0} = 0.15\text{ M}\]&lt;br/&gt;
+\[[\text{NH}_4^+]_{\text{final}} = \frac{0.10 + 0.05}{1.0} = 0.15\text{ M}\]&lt;br/&gt;
+Therefore, the hydroxide ion concentration in the buffer solution is:&lt;br/&gt;
+\[[\text{OH}^-]_{\text{sol}} = K_b \times \frac{0.15}{0.15} = 1.8 \times 10^{-5}\text{ M}\]&lt;br/&gt;
+Minimum \([\text{OH}^-]\) required to initiate precipitation of \(\text{Mg(OH)}_2\):&lt;br/&gt;
+\[[\text{OH}^-]_{\min} = \sqrt{\frac{K_{sp}}{[\text{Mg}^{2+}]}} = \sqrt{\frac{1.8 \times 10^{-11}}{0.010}} = \sqrt{1.8 \times 10^{-9}} = \sqrt{18 \times 10^{-10}} = 3\sqrt{2} \times 10^{-5}\text{ M}\]&lt;br/&gt;
+Using \(\sqrt{2} = 1.414\):&lt;br/&gt;
+\[[\text{OH}^-]_{\min} = 3 \times 1.414 \times 10^{-5} = 4.242 \times 10^{-5}\text{ M}\]&lt;br/&gt;
+The required ratio is:&lt;br/&gt;
+\[\frac{[\text{OH}^-]_{\text{sol}}}{[\text{OH}^-]_{\min}} = \frac{1.8 \times 10^{-5}}{4.242 \times 10^{-5}} = 0.4243\ldots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Since the ratio is less than \(1\), \(Q_{sp} &lt; K_{sp}\) and no precipitation occurs. Truncating \(0.4243\) to two decimal places gives \(0.42\).&lt;br/&gt;
+Final Answer: \(0.42\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+- विलयन का आयतन: \(V = 1.0\text{ L}\) (नियत)।&lt;br/&gt;
+- प्रारंभिक मोल: \(n_{\text{NH}_4\text{Cl}} = 0.10\text{ mol}\), \(n_{\text{NH}_4\text{OH}} = 0.20\text{ mol}\)।&lt;br/&gt;
+- क्षार वियोजन स्थिरांक: \(K_b(\text{NH}_4\text{OH}) = 1.8 \times 10^{-5}\)।&lt;br/&gt;
+- मिलाए गए \(\text{HCl}\) के मोल: \(0.05\text{ mol}\)।&lt;br/&gt;
+- \(\text{Mg}^{2+}\) की सांद्रता: \([\text{Mg}^{2+}] = 0.010\text{ M}\)।&lt;br/&gt;
+- विलेयता गुणनफल: \(K_{sp}[\text{Mg(OH)}_2] = 1.8 \times 10^{-11}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+\(\text{HCl}\) दुर्बल क्षार \(\text{NH}_4\text{OH}\) के साथ पूर्णतः अभिक्रिया करता है। परिणामी क्षारीय बफर पर हेंडरसन-हैसेलबैच समीकरण लागू होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. उदासीनीकरण अभिक्रिया: \(\text{NH}_4\text{OH} + \text{H}^+ \longrightarrow \text{NH}_4^+ + \text{H}_2\text{O}\)।&lt;br/&gt;
+2. क्षारीय बफर समीकरण: \([\text{OH}^-] = K_b \frac{[\text{NH}_4\text{OH}]}{[\text{NH}_4^+]}\)।&lt;br/&gt;
+3. विलेयता साम्य: \(K_{sp} = [\text{Mg}^{2+}][\text{OH}^-]_{\min}^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+\(1.0\text{ L}\) विलयन में \(0.05\text{ mol}\) \(\text{HCl}\) मिलाने के बाद:&lt;br/&gt;
+\[[\text{NH}_4\text{OH}]_{\text{final}} = \frac{0.20 - 0.05}{1.0} = 0.15\text{ M}\]&lt;br/&gt;
+\[[\text{NH}_4^+]_{\text{final}} = \frac{0.10 + 0.05}{1.0} = 0.15\text{ M}\]&lt;br/&gt;
+अतः बफर विलयन में हाइड्रॉक्साइड आयन सांद्रता:&lt;br/&gt;
+\[[\text{OH}^-]_{\text{sol}} = K_b \times \frac{0.15}{0.15} = 1.8 \times 10^{-5}\text{ M}\]&lt;br/&gt;
+\(\text{Mg(OH)}_2\) का अवक्षेपण प्रारंभ करने के लिए आवश्यक न्यूनतम \([\text{OH}^-]\):&lt;br/&gt;
+\[[\text{OH}^-]_{\min} = \sqrt{\frac{K_{sp}}{[\text{Mg}^{2+}]}} = \sqrt{\frac{1.8 \times 10^{-11}}{0.010}} = \sqrt{1.8 \times 10^{-9}} = \sqrt{18 \times 10^{-10}} = 3\sqrt{2} \times 10^{-5}\text{ M}\]&lt;br/&gt;
+\(\sqrt{2} = 1.414\) रखने पर:&lt;br/&gt;
+\[[\text{OH}^-]_{\min} = 3 \times 1.414 \times 10^{-5} = 4.242 \times 10^{-5}\text{ M}\]&lt;br/&gt;
+अभीष्ट अनुपात:&lt;br/&gt;
+\[\frac{[\text{OH}^-]_{\text{sol}}}{[\text{OH}^-]_{\min}} = \frac{1.8 \times 10^{-5}}{4.242 \times 10^{-5}} = 0.4243\ldots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+चूँकि अनुपात \(1\) से कम है, अतः \(Q_{sp} &lt; K_{sp}\) और कोई अवक्षेपण नहीं होगा। \(0.4243\) को दशमलव के दो स्थानों तक संक्षिप्त करने पर \(0.42\) प्राप्त होता है।&lt;br/&gt;
+अंतिम उत्तर: \(0.42\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.42</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch006-chemical-and-ionic-equilibrium</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-electrochemistry] JEE_ADVANCED_CHEMISTRY_Q11 - EMF of a galvanic cell with a weak acid half-cell</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following galvanic cell at \(298\text{ K}\):&lt;br/&gt;
+\[\text{Pt}(s) \mid \text{H}_2(g,\ 1.0\text{ bar}) \mid \text{HA}(aq,\ 0.10\text{ M}) \parallel \text{Cu}^{2+}(aq,\ 0.010\text{ M}) \mid \text{Cu}(s)\]&lt;br/&gt;
+The weak monoprotic acid \(\text{HA}\) has dissociation constant \(K_a = 1.0 \times 10^{-5}\) at \(298\text{ K}\). Given \(E^\circ_{\text{Cu}^{2+}/\text{Cu}} = +0.34\text{ V}\), \(E^\circ_{\text{H}^+/\text{H}_2} = 0.00\text{ V}\), and \(\frac{2.303 RT}{F} = 0.060\text{ V}\) at \(298\text{ K}\), calculate the EMF of the cell (in \(\text{V}\)) at \(298\text{ K}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(298\text{ K}\) पर निम्नलिखित गैल्वैनी सेल पर विचार कीजिए:&lt;br/&gt;
+\[\text{Pt}(s) \mid \text{H}_2(g,\ 1.0\text{ bar}) \mid \text{HA}(aq,\ 0.10\text{ M}) \parallel \text{Cu}^{2+}(aq,\ 0.010\text{ M}) \mid \text{Cu}(s)\]&lt;br/&gt;
+दुर्बल एकक्षारकी अम्ल \(\text{HA}\) का \(298\text{ K}\) पर वियोजन स्थिरांक \(K_a = 1.0 \times 10^{-5}\) है। \(298\text{ K}\) पर \(E^\circ_{\text{Cu}^{2+}/\text{Cu}} = +0.34\text{ V}\), \(E^\circ_{\text{H}^+/\text{H}_2} = 0.00\text{ V}\), तथा \(\frac{2.303 RT}{F} = 0.060\text{ V}\) दिया गया है। \(298\text{ K}\) पर सेल का विद्युत वाहक बल (EMF, \(\text{V}\) में) ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+- Temperature: \(T = 298\text{ K}\).&lt;br/&gt;
+- Anode pressure: \(P_{\text{H}_2} = 1.0\text{ bar}\).&lt;br/&gt;
+- Weak acid concentration and constant: \(C = 0.10\text{ M}\), \(K_a = 1.0 \times 10^{-5}\).&lt;br/&gt;
+- Cathode ion concentration: \([\text{Cu}^{2+}] = 0.010\text{ M}\).&lt;br/&gt;
+- Standard reduction potentials: \(E^\circ_{\text{Cu}^{2+}/\text{Cu}} = +0.34\text{ V}\), \(E^\circ_{\text{H}^+/\text{H}_2} = 0.00\text{ V}\).&lt;br/&gt;
+- Nernst factor: \(\frac{2.303 RT}{F} = 0.060\text{ V}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+Activity coefficients are taken as unity. Since \(\alpha = \sqrt{\frac{K_a}{C}} = 0.01 \ll 1\), the weak acid approximation \([\text{H}^+] = \sqrt{K_a C}\) is valid.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Cell reaction:&lt;br/&gt;
+\[\text{H}_2(g) + \text{Cu}^{2+}(aq) \longrightarrow 2\text{H}^+(aq) + \text{Cu}(s) \qquad (n = 2)\]&lt;br/&gt;
+2. Nernst equation:&lt;br/&gt;
+\[E_{\text{cell}} = E^\circ_{\text{cell}} - \frac{2.303 RT}{nF} \log_{10} \left(\frac{[\text{H}^+]^2}{[\text{Cu}^{2+}]\,P_{\text{H}_2}}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Standard cell potential:&lt;br/&gt;
+\[E^\circ_{\text{cell}} = E^\circ_{\text{Cu}^{2+}/\text{Cu}} - E^\circ_{\text{H}^+/\text{H}_2} = 0.34 - 0.00 = 0.34\text{ V}\]&lt;br/&gt;
+Hydrogen ion concentration in the anode compartment:&lt;br/&gt;
+\[[\text{H}^+] = \sqrt{K_a C} = \sqrt{1.0 \times 10^{-5} \times 0.10} = \sqrt{1.0 \times 10^{-6}} = 1.0 \times 10^{-3}\text{ M}\]&lt;br/&gt;
+Substituting into the Nernst equation with \(n = 2\):&lt;br/&gt;
+\[E_{\text{cell}} = 0.34 - \frac{0.060}{2} \log_{10} \left(\frac{(1.0 \times 10^{-3})^2}{0.010 \times 1.0}\right)\]&lt;br/&gt;
+\[E_{\text{cell}} = 0.34 - 0.030 \log_{10} \left(\frac{10^{-6}}{10^{-2}}\right) = 0.34 - 0.030 \log_{10}(10^{-4})\]&lt;br/&gt;
+\[E_{\text{cell}} = 0.34 - 0.030(-4) = 0.34 + 0.12 = 0.46\text{ V}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Because \([\text{H}^+] = 10^{-3}\text{ M} \ll 1\text{ M}\), oxidation of \(\text{H}_2\) is more favorable than under standard conditions, increasing \(E_{\text{cell}}\) above \(0.34\text{ V}\).&lt;br/&gt;
+Final Answer: \(0.46\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+- ताप: \(T = 298\text{ K}\)।&lt;br/&gt;
+- ऐनोड दाब: \(P_{\text{H}_2} = 1.0\text{ bar}\)।&lt;br/&gt;
+- दुर्बल अम्ल की सांद्रता और स्थिरांक: \(C = 0.10\text{ M}\), \(K_a = 1.0 \times 10^{-5}\)।&lt;br/&gt;
+- कैथोड आयन सांद्रता: \([\text{Cu}^{2+}] = 0.010\text{ M}\)।&lt;br/&gt;
+- मानक अपचयन विभव: \(E^\circ_{\text{Cu}^{2+}/\text{Cu}} = +0.34\text{ V}\), \(E^\circ_{\text{H}^+/\text{H}_2} = 0.00\text{ V}\)।&lt;br/&gt;
+- नेर्नस्ट गुणक: \(\frac{2.303 RT}{F} = 0.060\text{ V}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+सक्रियता गुणांक इकाई माने गए हैं। चूँकि \(\alpha = \sqrt{\frac{K_a}{C}} = 0.01 \ll 1\), इसलिए दुर्बल अम्ल सन्निकटन \([\text{H}^+] = \sqrt{K_a C}\) वैध है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. सेल अभिक्रिया:&lt;br/&gt;
+\[\text{H}_2(g) + \text{Cu}^{2+}(aq) \longrightarrow 2\text{H}^+(aq) + \text{Cu}(s) \qquad (n = 2)\]&lt;br/&gt;
+2. नेर्नस्ट समीकरण:&lt;br/&gt;
+\[E_{\text{cell}} = E^\circ_{\text{cell}} - \frac{2.303 RT}{nF} \log_{10} \left(\frac{[\text{H}^+]^2}{[\text{Cu}^{2+}]\,P_{\text{H}_2}}\right)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+मानक सेल विभव:&lt;br/&gt;
+\[E^\circ_{\text{cell}} = E^\circ_{\text{Cu}^{2+}/\text{Cu}} - E^\circ_{\text{H}^+/\text{H}_2} = 0.34 - 0.00 = 0.34\text{ V}\]&lt;br/&gt;
+ऐनोड कक्ष में हाइड्रोजन आयन सांद्रता:&lt;br/&gt;
+\[[\text{H}^+] = \sqrt{K_a C} = \sqrt{1.0 \times 10^{-5} \times 0.10} = \sqrt{1.0 \times 10^{-6}} = 1.0 \times 10^{-3}\text{ M}\]&lt;br/&gt;
+\(n = 2\) के साथ नेर्नस्ट समीकरण में मान रखने पर:&lt;br/&gt;
+\[E_{\text{cell}} = 0.34 - \frac{0.060}{2} \log_{10} \left(\frac{(1.0 \times 10^{-3})^2}{0.010 \times 1.0}\right)\]&lt;br/&gt;
+\[E_{\text{cell}} = 0.34 - 0.030 \log_{10} \left(\frac{10^{-6}}{10^{-2}}\right) = 0.34 - 0.030 \log_{10}(10^{-4})\]&lt;br/&gt;
+\[E_{\text{cell}} = 0.34 - 0.030(-4) = 0.34 + 0.12 = 0.46\text{ V}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+चूँकि \([\text{H}^+] = 10^{-3}\text{ M} \ll 1\text{ M}\) है, इसलिए \(\text{H}_2\) का ऑक्सीकरण मानक परिस्थितियों की तुलना में अधिक अनुकूल है, जिससे \(E_{\text{cell}}\) का मान \(0.34\text{ V}\) से बढ़ जाता है।&lt;br/&gt;
+अंतिम उत्तर: \(0.46\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.46</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch007-electrochemistry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-states-of-matter-gases-and-liquids] JEE_ADVANCED_CHEMISTRY_Q12 - Matching gaseous properties and van der Waals expressions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the gaseous properties/conditions in &lt;strong&gt;List-I&lt;/strong&gt; with their corresponding expressions in &lt;strong&gt;List-II&lt;/strong&gt; (for \(1\text{ mol}\) of a van der Waals or ideal gas):&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) Compressibility factor \(Z\) of a van der Waals gas at very low pressure (where \(b\) is negligible compared to \(V_m\))&lt;/td&gt;&lt;td&gt;(1) \(\sqrt{\frac{3}{2}}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) Ratio of root-mean-square speed (\(u_{\text{rms}}\)) to most probable speed (\(u_{\text{mp}}\)) of an ideal gas&lt;/td&gt;&lt;td&gt;(2) \(\frac{a}{Rb}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) Compressibility factor \(Z\) of \(\text{H}_2\) gas at \(273\text{ K}\) and high pressure (where \(\frac{a}{V_m^2}\) is negligible)&lt;/td&gt;&lt;td&gt;(3) \(1 - \frac{a}{V_m RT}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) Boyle temperature (\(T_B\)) of a van der Waals gas&lt;/td&gt;&lt;td&gt;(4) \(\frac{8a}{27Rb}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(1 + \frac{Pb}{RT}\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;सूची-I&lt;/strong&gt; में दिए गए गैसीय गुणों/शर्तों का &lt;strong&gt;सूची-II&lt;/strong&gt; में दिए गए उनके संगत व्यंजकों से मिलान कीजिए (वांडरवाल्स या आदर्श गैस के \(1\text{ mol}\) के लिए):&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;सूची-I&lt;/th&gt;&lt;th&gt;सूची-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) अत्यंत निम्न दाब पर वांडरवाल्स गैस का संपीड्यता गुणांक \(Z\) (जहाँ \(V_m\) की तुलना में \(b\) नगण्य है)&lt;/td&gt;&lt;td&gt;(1) \(\sqrt{\frac{3}{2}}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) एक आदर्श गैस के वर्ग-माध्य-मूल वेग (\(u_{\text{rms}}\)) और अधिकतम संभाव्य वेग (\(u_{\text{mp}}\)) का अनुपात&lt;/td&gt;&lt;td&gt;(2) \(\frac{a}{Rb}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) \(273\text{ K}\) और उच्च दाब पर \(\text{H}_2\) गैस का संपीड्यता गुणांक \(Z\) (जहाँ \(\frac{a}{V_m^2}\) नगण्य है)&lt;/td&gt;&lt;td&gt;(3) \(1 - \frac{a}{V_m RT}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) वांडरवाल्स गैस का बॉयल ताप (\(T_B\))&lt;/td&gt;&lt;td&gt;(4) \(\frac{8a}{27Rb}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(1 + \frac{Pb}{RT}\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The van der Waals equation for \(1\text{ mol}\) of gas is \(\left(P + \frac{a}{V_m^2}\right)(V_m - b) = RT\), and the compressibility factor is \(Z = \frac{PV_m}{RT}\). Molecular speed distributions of an ideal gas follow the Maxwell-Boltzmann distribution.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Correspondence&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Compressibility factor at very low pressure:&lt;/em&gt; When \(V_m \gg b\), \(V_m - b \approx V_m\), so \(\left(P + \frac{a}{V_m^2}\right)V_m = RT \implies \frac{PV_m}{RT} = 1 - \frac{a}{V_m RT}\). Thus, \(Z = 1 - \frac{a}{V_m RT}\).&lt;br/&gt;
+- &lt;em&gt;Ratio of \(u_{\text{rms}}\) to \(u_{\text{mp}}\):&lt;/em&gt; Since \(u_{\text{rms}} = \sqrt{\frac{3RT}{M}}\) and \(u_{\text{mp}} = \sqrt{\frac{2RT}{M}}\), their ratio is \(\frac{u_{\text{rms}}}{u_{\text{mp}}} = \sqrt{\frac{3}{2}}\).&lt;br/&gt;
+- &lt;em&gt;Compressibility factor of \(\text{H}_2\) at high pressure:&lt;/em&gt; Neglecting \(\frac{a}{V_m^2}\) in the van der Waals equation gives \(P(V_m - b) = RT \implies PV_m = RT + Pb \implies Z = 1 + \frac{Pb}{RT}\).&lt;br/&gt;
+- &lt;em&gt;Boyle temperature \(T_B\):&lt;/em&gt; At the Boyle temperature, the second virial coefficient \(B(T) = b - \frac{a}{RT_B}\) vanishes, yielding \(T_B = \frac{a}{Rb}\) (whereas \(\frac{8a}{27Rb}\) is the critical temperature \(T_c\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The complete matching pairs are: low-pressure \(Z \to 1 - \frac{a}{V_m RT}\); speed ratio \(\to \sqrt{\frac{3}{2}}\); high-pressure \(Z\) for \(\text{H}_2 \to 1 + \frac{Pb}{RT}\); and Boyle temperature \(\to \frac{a}{Rb}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(1\text{ mol}\) गैस के लिए वांडरवाल्स समीकरण \(\left(P + \frac{a}{V_m^2}\right)(V_m - b) = RT\) है, तथा संपीड्यता गुणांक \(Z = \frac{PV_m}{RT}\) होता है। आदर्श गैस के आण्विक वेग मैक्सवेल-बोल्ट्ज़मान वितरण का पालन करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक संबंध का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;अत्यंत निम्न दाब पर संपीड्यता गुणांक:&lt;/em&gt; जब \(V_m \gg b\) हो, तो \(V_m - b \approx V_m\), अतः \(\left(P + \frac{a}{V_m^2}\right)V_m = RT \implies \frac{PV_m}{RT} = 1 - \frac{a}{V_m RT}\)। इस प्रकार \(Z = 1 - \frac{a}{V_m RT}\)।&lt;br/&gt;
+- &lt;em&gt;\(u_{\text{rms}}\) और \(u_{\text{mp}}\) का अनुपात:&lt;/em&gt; चूँकि \(u_{\text{rms}} = \sqrt{\frac{3RT}{M}}\) और \(u_{\text{mp}} = \sqrt{\frac{2RT}{M}}\), इसलिए इनका अनुपात \(\frac{u_{\text{rms}}}{u_{\text{mp}}} = \sqrt{\frac{3}{2}}\) होता है।&lt;br/&gt;
+- &lt;em&gt;उच्च दाब पर \(\text{H}_2\) का संपीड्यता गुणांक:&lt;/em&gt; वांडरवाल्स समीकरण में \(\frac{a}{V_m^2}\) को नगण्य मानने पर \(P(V_m - b) = RT \implies PV_m = RT + Pb \implies Z = 1 + \frac{Pb}{RT}\) प्राप्त होता है।&lt;br/&gt;
+- &lt;em&gt;बॉयल ताप \(T_B\):&lt;/em&gt; बॉयल ताप पर द्वितीय विरियल गुणांक \(B(T) = b - \frac{a}{RT_B}\) शून्य होता है, जिससे \(T_B = \frac{a}{Rb}\) प्राप्त होता है (जबकि \(\frac{8a}{27Rb}\) क्रांतिक ताप \(T_c\) है)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;सही मिलान युग्म हैं: निम्न-दाब \(Z \to 1 - \frac{a}{V_m RT}\); वेग अनुपात \(\to \sqrt{\frac{3}{2}}\); उच्च-दाब \(\text{H}_2\) के लिए \(Z \to 1 + \frac{Pb}{RT}\); तथा बॉयल ताप \(\to \frac{a}{Rb}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-1, R-5, S-4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-5, Q-1, R-3, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-2, R-5, S-4&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-3, Q-1, R-5, S-2&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch002-states-of-matter-gases-and-liquids</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch010-solutions] JEE_ADVANCED_CHEMISTRY_Q13 - Matching van 't Hoff factors and Raoult's law deviations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the solutions/liquid mixtures in &lt;strong&gt;List-I&lt;/strong&gt; with their characteristic properties in &lt;strong&gt;List-II&lt;/strong&gt;:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) \(0.1\text{ M}\) aqueous \(\text{K}_4[\text{Fe(CN)}_6]\) (assuming \(100\%\) dissociation)&lt;/td&gt;&lt;td&gt;(1) Positive deviation from Raoult's law; minimum-boiling azeotrope&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) \(0.1\text{ M}\) benzoic acid in benzene (assuming \(100\%\) dimerization)&lt;/td&gt;&lt;td&gt;(2) van 't Hoff factor \(i = 5\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) Mixture of ethanol and water&lt;/td&gt;&lt;td&gt;(3) van 't Hoff factor \(i = 4\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) Mixture of chloroform and acetone&lt;/td&gt;&lt;td&gt;(4) van 't Hoff factor \(i = 0.5\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) Negative deviation from Raoult's law; maximum-boiling azeotrope&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;सूची-I&lt;/strong&gt; में दिए गए विलयनों/द्रव मिश्रणों का &lt;strong&gt;सूची-II&lt;/strong&gt; में दिए गए उनके अभिलाक्षणिक गुणों से मिलान कीजिए:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;सूची-I&lt;/th&gt;&lt;th&gt;सूची-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) \(0.1\text{ M}\) जलीय \(\text{K}_4[\text{Fe(CN)}_6]\) (\(100\%\) वियोजन मानते हुए)&lt;/td&gt;&lt;td&gt;(1) राउल्ट के नियम से धनात्मक विचलन; निम्नतम-क्वथन स्थिरक्वाथी&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) बेंजीन में \(0.1\text{ M}\) बेंजोइक अम्ल (\(100\%\) द्विलकीकरण मानते हुए)&lt;/td&gt;&lt;td&gt;(2) वांट हॉफ गुणांक \(i = 5\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) एथेनॉल और जल का मिश्रण&lt;/td&gt;&lt;td&gt;(3) वांट हॉफ गुणांक \(i = 4\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) क्लोरोफॉर्म और ऐसीटोन का मिश्रण&lt;/td&gt;&lt;td&gt;(4) वांट हॉफ गुणांक \(i = 0.5\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) राउल्ट के नियम से ऋणात्मक विचलन; उच्चतम-क्वथन स्थिरक्वाथी&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The van 't Hoff factor \(i\) equals the ratio of observed to theoretical colligative property, reflecting dissociation or association. Non-ideal binary liquid mixtures exhibit positive or negative deviations from Raoult's law depending on relative intermolecular interactions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Correspondence&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Aqueous \(\text{K}_4[\text{Fe(CN)}_6]\):&lt;/em&gt; Complete dissociation gives \(4\text{K}^+ + [\text{Fe(CN)}_6]^{4-}\), i.e., \(5\) ions per formula unit, so \(i = 5\).&lt;br/&gt;
+- &lt;em&gt;Benzoic acid in benzene:&lt;/em&gt; Complete dimerization (\(2\text{C}_6\text{H}_5\text{COOH} \to (\text{C}_6\text{H}_5\text{COOH})_2\)) halves the number of solute particles, so \(i = \frac{1}{2} = 0.5\).&lt;br/&gt;
+- &lt;em&gt;Ethanol and water mixture:&lt;/em&gt; Mixing disrupts stronger hydrogen bonding in pure components, weakening \(\text{A}-\text{B}\) interactions relative to \(\text{A}-\text{A}\) and \(\text{B}-\text{B}\), which produces a positive deviation from Raoult's law and a minimum-boiling azeotrope.&lt;br/&gt;
+- &lt;em&gt;Chloroform and acetone mixture:&lt;/em&gt; Chloroform forms a new hydrogen bond with the carbonyl oxygen of acetone (\(\text{Cl}_3\text{C}-\text{H}\cdots\text{O=C(CH}_3)_2\)), strengthening \(\text{A}-\text{B}\) interactions and causing a negative deviation from Raoult's law with a maximum-boiling azeotrope.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The matching pairs are: \(\text{K}_4[\text{Fe(CN)}_6] \to i = 5\); benzoic acid in benzene \(\to i = 0.5\); ethanol-water \(\to\) positive deviation and minimum-boiling azeotrope; chloroform-acetone \(\to\) negative deviation and maximum-boiling azeotrope.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;वांट हॉफ गुणांक \(i\) प्रेक्षित और सैद्धांतिक अणुसंख्य गुणधर्म का अनुपात है, जो वियोजन या संगुणन को दर्शाता है। अनादर्श द्विअंगी द्रव मिश्रण सापेक्ष अंतरा-आण्विक अन्योन्यक्रियाओं के आधार पर राउल्ट के नियम से धनात्मक या ऋणात्मक विचलन दर्शाते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक संबंध का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;जलीय \(\text{K}_4[\text{Fe(CN)}_6]\):&lt;/em&gt; पूर्ण वियोजन से \(4\text{K}^+ + [\text{Fe(CN)}_6]^{4-}\), अर्थात् प्रति सूत्र इकाई \(5\) आयन बनते हैं, अतः \(i = 5\)।&lt;br/&gt;
+- &lt;em&gt;बेंजीन में बेंजोइक अम्ल:&lt;/em&gt; पूर्ण द्विलकीकरण (\(2\text{C}_6\text{H}_5\text{COOH} \to (\text{C}_6\text{H}_5\text{COOH})_2\)) से विलेय कणों की संख्या आधी हो जाती है, अतः \(i = \frac{1}{2} = 0.5\)।&lt;br/&gt;
+- &lt;em&gt;एथेनॉल और जल का मिश्रण:&lt;/em&gt; मिश्रण से शुद्ध घटकों के प्रबल हाइड्रोजन आबंध टूटते हैं, जिससे \(\text{A}-\text{B}\) अन्योन्यक्रियाएँ कमजोर हो जाती हैं; फलस्वरूप राउल्ट के नियम से धनात्मक विचलन और निम्नतम-क्वथन स्थिरक्वाथी बनता है।&lt;br/&gt;
+- &lt;em&gt;क्लोरोफॉर्म और ऐसीटोन का मिश्रण:&lt;/em&gt; क्लोरोफॉर्म, ऐसीटोन के कार्बोनिल ऑक्सीजन के साथ नया हाइड्रोजन आबंध (\(\text{Cl}_3\text{C}-\text{H}\cdots\text{O=C(CH}_3)_2\)) बनाता है, जिससे \(\text{A}-\text{B}\) अन्योन्यक्रियाएँ प्रबल होती हैं और राउल्ट के नियम से ऋणात्मक विचलन व उच्चतम-क्वथन स्थिरक्वाथी प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;सही मिलान युग्म हैं: \(\text{K}_4[\text{Fe(CN)}_6] \to i = 5\); बेंजीन में बेंजोइक अम्ल \(\to i = 0.5\); एथेनॉल-जल \(\to\) धनात्मक विचलन व निम्नतम-क्वथन स्थिरक्वाथी; क्लोरोफॉर्म-ऐसीटोन \(\to\) ऋणात्मक विचलन व उच्चतम-क्वथन स्थिरक्वाथी।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-4, R-1, S-5&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-2, Q-4, R-1, S-5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-4, R-5, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-1, R-4, S-5&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch010-solutions</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-coordination-compounds] JEE_ADVANCED_CHEMISTRY_Q14 - Matching coordination complexes with hybridization, magnetism, and isomerism</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the coordination complexes in &lt;strong&gt;List-I&lt;/strong&gt; with their corresponding hybridization, geometry, magnetic moment, or isomerism in &lt;strong&gt;List-II&lt;/strong&gt;:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) \([\text{Ni(CN)}_4]^{2-}\)&lt;/td&gt;&lt;td&gt;(1) \(sp^3d^2\) hybridization, octahedral, \(\mu = \sqrt{35}\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) \([\text{FeF}_6]^{3-}\)&lt;/td&gt;&lt;td&gt;(2) \(sp^3\) hybridization, tetrahedral, \(\mu = 0\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) \([\text{Co(NH}_3)_4\text{Cl}_2]^+\)&lt;/td&gt;&lt;td&gt;(3) \(d^2sp^3\) hybridization, octahedral, \(\mu = \sqrt{24}\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) \([\text{Ni(CO)}_4]\)&lt;/td&gt;&lt;td&gt;(4) \(dsp^2\) hybridization, square planar, \(\mu = 0\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) Exhibits geometrical (cis-trans) isomerism, diamagnetic&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;सूची-I&lt;/strong&gt; में दिए गए उपसहसंयोजन संकुलों का &lt;strong&gt;सूची-II&lt;/strong&gt; में दिए गए उनके संकरण, ज्यामिति, चुंबकीय आघूर्ण या समावयवता से मिलान कीजिए:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;सूची-I&lt;/th&gt;&lt;th&gt;सूची-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) \([\text{Ni(CN)}_4]^{2-}\)&lt;/td&gt;&lt;td&gt;(1) \(sp^3d^2\) संकरण, अष्टफलकीय, \(\mu = \sqrt{35}\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) \([\text{FeF}_6]^{3-}\)&lt;/td&gt;&lt;td&gt;(2) \(sp^3\) संकरण, चतुष्फलकीय, \(\mu = 0\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) \([\text{Co(NH}_3)_4\text{Cl}_2]^+\)&lt;/td&gt;&lt;td&gt;(3) \(d^2sp^3\) संकरण, अष्टफलकीय, \(\mu = \sqrt{24}\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) \([\text{Ni(CO)}_4]\)&lt;/td&gt;&lt;td&gt;(4) \(dsp^2\) संकरण, वर्ग समतलीय, \(\mu = 0\text{ BM}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) ज्यामितीय (सिस-ट्रांस) समावयवता दर्शाता है, प्रतिचुंबकीय&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Valence Bond Theory and Crystal Field Theory determine the orbital occupancy, hybridization, spin-only magnetic moment \(\mu = \sqrt{n(n+2)}\text{ BM}\), and geometry of \(3d\) coordination complexes, while ligand arrangement governs geometrical isomerism.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Complex&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;\([\text{Ni(CN)}_4]^{2-}\):&lt;/em&gt; Nickel is in the \(+2\) oxidation state (\(3d^8\)). Strong-field \(\text{CN}^-\) pairs all eight \(d\) electrons in four \(3d\) orbitals, leaving one \(3d\) orbital vacant for \(dsp^2\) hybridization, giving a square planar, diamagnetic (\(\mu = 0\text{ BM}\)) complex.&lt;br/&gt;
+- &lt;em&gt;\([\text{FeF}_6]^{3-}\):&lt;/em&gt; Iron is in the \(+3\) oxidation state (\(3d^5\)). Weak-field \(\text{F}^-\) forms a high-spin outer-orbital octahedral complex (\(sp^3d^2\)) with \(5\) unpaired electrons, giving \(\mu = \sqrt{5(5+2)} = \sqrt{35}\text{ BM}\).&lt;br/&gt;
+- &lt;em&gt;\([\text{Co(NH}_3)_4\text{Cl}_2]^+\):&lt;/em&gt; Cobalt is in the \(+3\) oxidation state (\(3d^6\)), forming a low-spin (\(t_{2g}^6 e_g^0\)) diamagnetic octahedral complex. Being of the \([\text{MA}_4\text{B}_2]\) type, it exhibits cis-trans geometrical isomerism.&lt;br/&gt;
+- &lt;em&gt;\([\text{Ni(CO)}_4]\):&lt;/em&gt; Nickel is in the \(0\) oxidation state (\(3d^8 4s^2\)). Strong-field \(\text{CO}\) forces the \(4s\) electrons into the \(3d\) subshell to give \(3d^{10}\), resulting in \(sp^3\) hybridization, tetrahedral geometry, and \(\mu = 0\text{ BM}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The matching pairs are: \([\text{Ni(CN)}_4]^{2-} \to dsp^2\), square planar, \(\mu = 0\text{ BM}\); \([\text{FeF}_6]^{3-} \to sp^3d^2\), octahedral, \(\mu = \sqrt{35}\text{ BM}\); \([\text{Co(NH}_3)_4\text{Cl}_2]^+ \to\) cis-trans isomerism, diamagnetic; and \([\text{Ni(CO)}_4] \to sp^3\), tetrahedral, \(\mu = 0\text{ BM}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;संयोजकता आबंध सिद्धांत और क्रिस्टल क्षेत्र सिद्धांत \(3d\) उपसहसंयोजन संकुलों के कक्षक विन्यास, संकरण, चक्रण-मात्र चुंबकीय आघूर्ण \(\mu = \sqrt{n(n+2)}\text{ BM}\) तथा ज्यामिति को निर्धारित करते हैं, जबकि लिगैंडों की व्यवस्था ज्यामितीय समावयवता को नियंत्रित करती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक संकुल का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;\([\text{Ni(CN)}_4]^{2-}\):&lt;/em&gt; निकेल \(+2\) ऑक्सीकरण अवस्था (\(3d^8\)) में है। प्रबल क्षेत्र लिगैंड \(\text{CN}^-\) सभी आठ \(d\) इलेक्ट्रॉनों को चार \(3d\) कक्षकों में युग्मित कर देता है, जिससे \(dsp^2\) संकरण, वर्ग समतलीय ज्यामिति और प्रतिचुंबकीय (\(\mu = 0\text{ BM}\)) प्रकृति प्राप्त होती है।&lt;br/&gt;
+- &lt;em&gt;\([\text{FeF}_6]^{3-}\):&lt;/em&gt; आयरन \(+3\) ऑक्सीकरण अवस्था (\(3d^5\)) में है। दुर्बल क्षेत्र लिगैंड \(\text{F}^-\) के कारण यह \(5\) अयुग्मित इलेक्ट्रॉनों के साथ उच्च-चक्रण बाह्य-कक्षक अष्टफलकीय संकुल (\(sp^3d^2\)) बनाता है, जिससे \(\mu = \sqrt{5(5+2)} = \sqrt{35}\text{ BM}\) प्राप्त होता है।&lt;br/&gt;
+- &lt;em&gt;\([\text{Co(NH}_3)_4\text{Cl}_2]^+\):&lt;/em&gt; कोबाल्ट \(+3\) ऑक्सीकरण अवस्था (\(3d^6\)) में है और निम्न-चक्रण (\(t_{2g}^6 e_g^0\)) प्रतिचुंबकीय अष्टफलकीय संकुल बनाता है। \([\text{MA}_4\text{B}_2]\) प्रकार का होने के कारण यह सिस-ट्रांस ज्यामितीय समावयवता दर्शाता है।&lt;br/&gt;
+- &lt;em&gt;\([\text{Ni(CO)}_4]\):&lt;/em&gt; निकेल \(0\) ऑक्सीकरण अवस्था (\(3d^8 4s^2\)) में है। प्रबल क्षेत्र लिगैंड \(\text{CO}\) के प्रभाव से \(4s\) इलेक्ट्रॉन \(3d\) उपकोश में युग्मित होकर \(3d^{10}\) विन्यास बनाते हैं, जिससे \(sp^3\) संकरण, चतुष्फलकीय ज्यामिति और \(\mu = 0\text{ BM}\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;सही मिलान युग्म हैं: \([\text{Ni(CN)}_4]^{2-} \to dsp^2\), वर्ग समतलीय, \(\mu = 0\text{ BM}\); \([\text{FeF}_6]^{3-} \to sp^3d^2\), अष्टफलकीय, \(\mu = \sqrt{35}\text{ BM}\); \([\text{Co(NH}_3)_4\text{Cl}_2]^+ \to\) सिस-ट्रांस समावयवता, प्रतिचुंबकीय; तथा \([\text{Ni(CO)}_4] \to sp^3\), चतुष्फलकीय, \(\mu = 0\text{ BM}\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-5, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-1, R-5, S-4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-3, R-5, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-3, S-2&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch018-coordination-compounds</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch032-amines] JEE_ADVANCED_CHEMISTRY_Q15 - Matching reactions and chemical tests of amines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match the amine reactions/tests in &lt;strong&gt;List-I&lt;/strong&gt; with their characteristic reagents or products in &lt;strong&gt;List-II&lt;/strong&gt;:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I&lt;/th&gt;&lt;th&gt;List-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) Hoffmann bromamide degradation of propanamide&lt;/td&gt;&lt;td&gt;(1) Pure primary aliphatic amine&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) Gabriel phthalimide synthesis&lt;/td&gt;&lt;td&gt;(2) \(N\)-methyl-\(N\)-phenylbenzenesulfonamide (insoluble in aqueous \(\text{KOH}\))&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) Carbylamine test for aniline&lt;/td&gt;&lt;td&gt;(3) Ethanamine using \(\text{Br}_2 + \text{KOH}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) Hinsberg test with \(N\)-methylaniline&lt;/td&gt;&lt;td&gt;(4) Azo coupling yielding an orange dye&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) Phenyl isocyanide (foul-smelling) using \(\text{CHCl}_3 + \text{KOH}\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;सूची-I&lt;/strong&gt; में दी गई ऐमीन अभिक्रियाओं/परीक्षणों का &lt;strong&gt;सूची-II&lt;/strong&gt; में दिए गए उनके अभिलाक्षणिक अभिकर्मकों या उत्पादों से मिलान कीजिए:&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;सूची-I&lt;/th&gt;&lt;th&gt;सूची-II&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) प्रोपेनेमाइड का हॉफमान ब्रोमेमाइड निम्नीकरण&lt;/td&gt;&lt;td&gt;(1) शुद्ध प्राथमिक ऐलिफैटिक ऐमीन&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) गैब्रिएल थैलिमाइड संश्लेषण&lt;/td&gt;&lt;td&gt;(2) \(N\)-मेथिल-\(N\)-फेनिलबेंजीनसल्फोनैमाइड (जलीय \(\text{KOH}\) में अविलेय)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) ऐनिलीन का कार्बिलऐमीन परीक्षण&lt;/td&gt;&lt;td&gt;(3) \(\text{Br}_2 + \text{KOH}\) के उपयोग से एथेनेमीन&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) \(N\)-मेथिलऐनिलीन के साथ हिंसबर्ग परीक्षण&lt;/td&gt;&lt;td&gt;(4) ऐज़ो युग्मन द्वारा नारंगी रंजक का निर्माण&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(\text{CHCl}_3 + \text{KOH}\) के उपयोग से फेनिल आइसोसायनाइड (दुर्गंधयुक्त)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Characteristic synthetic and analytical reactions of amines distinguish primary, secondary, and tertiary amines and convert amides or phthalimide salts into primary amines.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Reaction&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;Hoffmann bromamide degradation of propanamide:&lt;/em&gt; Treating propanamide (\(\text{CH}_3\text{CH}_2\text{CONH}_2\)) with \(\text{Br}_2\) and aqueous/ethanolic \(\text{KOH}\) yields ethanamine (\(\text{CH}_3\text{CH}_2\text{NH}_2\)) with one fewer carbon atom.&lt;br/&gt;
+- &lt;em&gt;Gabriel phthalimide synthesis:&lt;/em&gt; Alkylation of potassium phthalimide with an alkyl halide followed by alkaline hydrolysis selectively produces a pure primary aliphatic amine free of secondary/tertiary amine contamination (aromatic primary amines cannot be prepared this way).&lt;br/&gt;
+- &lt;em&gt;Carbylamine test for aniline:&lt;/em&gt; Heating a primary amine such as aniline with \(\text{CHCl}_3\) and alcoholic \(\text{KOH}\) forms foul-smelling phenyl isocyanide (\(\text{C}_6\text{H}_5\text{NC}\)).&lt;br/&gt;
+- &lt;em&gt;Hinsberg test with \(N\)-methylaniline:&lt;/em&gt; \(N\)-methylaniline is a secondary amine (\(\text{C}_6\text{H}_5\text{NHCH}_3\)). With benzenesulfonyl chloride (\(\text{C}_6\text{H}_5\text{SO}_2\text{Cl}\)), it forms \(N\)-methyl-\(N\)-phenylbenzenesulfonamide, which lacks an acidic \(\text{N}-\text{H}\) proton and is therefore insoluble in aqueous \(\text{KOH}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The matching pairs are: Hoffmann bromamide degradation of propanamide \(\to\) ethanamine using \(\text{Br}_2 + \text{KOH}\); Gabriel phthalimide synthesis \(\to\) pure primary aliphatic amine; carbylamine test for aniline \(\to\) phenyl isocyanide using \(\text{CHCl}_3 + \text{KOH}\); and Hinsberg test with \(N\)-methylaniline \(\to\) \(N\)-methyl-\(N\)-phenylbenzenesulfonamide insoluble in aqueous \(\text{KOH}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: वैचारिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;ऐमीनों की अभिलाक्षणिक संश्लेषणात्मक और विश्लेषणात्मक अभिक्रियाएँ प्राथमिक, द्वितीयक और तृतीयक ऐमीनों में विभेद करती हैं तथा ऐमाइडों या थैलिमाइड लवणों को प्राथमिक ऐमीनों में परिवर्तित करती हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: प्रत्येक अभिक्रिया का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+- &lt;em&gt;प्रोपेनेमाइड का हॉफमान ब्रोमेमाइड निम्नीकरण:&lt;/em&gt; प्रोपेनेमाइड (\(\text{CH}_3\text{CH}_2\text{CONH}_2\)) की \(\text{Br}_2\) तथा जलीय/एथेनॉलिक \(\text{KOH}\) से अभिक्रिया कराने पर एक कम कार्बन परमाणु वाला एथेनेमीन (\(\text{CH}_3\text{CH}_2\text{NH}_2\)) प्राप्त होता है।&lt;br/&gt;
+- &lt;em&gt;गैब्रिएल थैलिमाइड संश्लेषण:&lt;/em&gt; पोटैशियम थैलिमाइड का ऐल्किल हैलाइड से ऐल्किलीकरण तथा उसके बाद क्षारीय जल-अपघटन करने पर द्वितीयक/तृतीयक ऐमीन की अशुद्धि से मुक्त शुद्ध प्राथमिक ऐलिफैटिक ऐमीन प्राप्त होता है।&lt;br/&gt;
+- &lt;em&gt;ऐनिलीन का कार्बिलऐमीन परीक्षण:&lt;/em&gt; ऐनिलीन जैसे प्राथमिक ऐमीन को \(\text{CHCl}_3\) और ऐल्कोहॉलिक \(\text{KOH}\) के साथ गर्म करने पर दुर्गंधयुक्त फेनिल आइसोसायनाइड (\(\text{C}_6\text{H}_5\text{NC}\)) बनता है।&lt;br/&gt;
+- &lt;em&gt;\(N\)-मेथिलऐनिलीन के साथ हिंसबर्ग परीक्षण:&lt;/em&gt; \(N\)-मेथिलऐनिलीन एक द्वितीयक ऐमीन (\(\text{C}_6\text{H}_5\text{NHCH}_3\)) है। बेंजीनसल्फोनिल क्लोराइड (\(\text{C}_6\text{H}_5\text{SO}_2\text{Cl}\)) के साथ यह \(N\)-मेथिल-\(N\)-फेनिलबेंजीनसल्फोनैमाइड बनाता है, जिसमें अम्लीय \(\text{N}-\text{H}\) प्रोटॉन न होने के कारण यह जलीय \(\text{KOH}\) में अविलेय होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;सही मिलान युग्म हैं: प्रोपेनेमाइड का हॉफमान ब्रोमेमाइड निम्नीकरण \(\to\) \(\text{Br}_2 + \text{KOH}\) से एथेनेमीन; गैब्रिएल थैलिमाइड संश्लेषण \(\to\) शुद्ध प्राथमिक ऐलिफैटिक ऐमीन; ऐनिलीन का कार्बिलऐमीन परीक्षण \(\to\) \(\text{CHCl}_3 + \text{KOH}\) से फेनिल आइसोसायनाइड; तथा \(N\)-मेथिलऐनिलीन के साथ हिंसबर्ग परीक्षण \(\to\) जलीय \(\text{KOH}\) में अविलेय \(N\)-मेथिल-\(N\)-फेनिलबेंजीनसल्फोनैमाइड।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-1, R-4, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-1, Q-3, R-5, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-3, Q-1, R-5, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-5, R-1, S-2&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>chapter:ch032-amines</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

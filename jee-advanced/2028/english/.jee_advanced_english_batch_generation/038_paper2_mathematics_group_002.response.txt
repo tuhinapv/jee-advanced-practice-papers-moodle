@@ -1,0 +1,172 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Differential equation and definite integral evaluation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+&lt;p&gt;\[x \frac{dy}{dx} + 2y = x^2 \ln x, \quad x &amp;gt; 0,\]&lt;/p&gt;
+&lt;p&gt;with the initial condition \(y(1) = -\dfrac{1}{16}\). Find the value of the definite integral \(\displaystyle \int_{1}^{e} \frac{y(x)}{x}\,dx\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x \dfrac{dy}{dx} + 2y = x^2 \ln x\) for \(x &amp;gt; 0\), together with the initial condition \(y(1) = -\dfrac{1}{16}\). We need to evaluate \(\displaystyle \int_{1}^{e} \frac{y(x)}{x}\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x \in (0, \infty)\), both \(\ln x\) and \(\dfrac{1}{x}\) are well-defined and continuous. On the interval \([1, e]\), \(x &amp;gt; 0\) and \(\ln x \ge 0\). Standard principal natural logarithm conventions apply.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear first-order differential equation \(\dfrac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), giving the general solution \(y \cdot \text{IF} = \int Q(x)\cdot \text{IF}\,dx + C\). Integration by parts states that \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the differential equation by \(x &amp;gt; 0\) gives:&lt;/p&gt;
+&lt;p&gt;\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]&lt;/p&gt;
+&lt;p&gt;The integrating factor is \(\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\). Multiplying the equation by \(x^2\) yields:&lt;/p&gt;
+&lt;p&gt;\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]&lt;/p&gt;
+&lt;p&gt;Integrating both sides with respect to \(x\) using integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\) (so \(du = \dfrac{1}{x}\,dx\) and \(v = \dfrac{x^4}{4}\)):&lt;/p&gt;
+&lt;p&gt;\[x^2 y(x) = \frac{x^4 \ln x}{4} - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + C.\]&lt;/p&gt;
+&lt;p&gt;Applying the initial condition \(y(1) = -\dfrac{1}{16}\):&lt;/p&gt;
+&lt;p&gt;\[1^2 \left(-\frac{1}{16}\right) = 0 - \frac{1}{16} + C \implies C = 0.\]&lt;/p&gt;
+&lt;p&gt;Hence, \(y(x) = \dfrac{x^2}{16}\left(4\ln x - 1\right)\), so \(\dfrac{y(x)}{x} = \dfrac{x}{16}\left(4\ln x - 1\right)\). Now we evaluate the definite integral:&lt;/p&gt;
+&lt;p&gt;\[\int_{1}^{e} \frac{y(x)}{x}\,dx = \frac{1}{4}\int_{1}^{e} x\ln x\,dx - \frac{1}{16}\int_{1}^{e} x\,dx.\]&lt;/p&gt;
+&lt;p&gt;Using integration by parts for the first integral with \(u = \ln x\) and \(dv = x\,dx\):&lt;/p&gt;
+&lt;p&gt;\[\int_{1}^{e} x\ln x\,dx = \left[\frac{x^2}{2}\ln x - \frac{x^2}{4}\right]_{1}^{e} = \left(\frac{e^2}{2} - \frac{e^2}{4}\right) - \left(0 - \frac{1}{4}\right) = \frac{e^2 + 1}{4}.\]&lt;/p&gt;
+&lt;p&gt;For the second integral:&lt;/p&gt;
+&lt;p&gt;\[\int_{1}^{e} x\,dx = \left[\frac{x^2}{2}\right]_{1}^{e} = \frac{e^2 - 1}{2}.\]&lt;/p&gt;
+&lt;p&gt;Combining both results:&lt;/p&gt;
+&lt;p&gt;\[\int_{1}^{e} \frac{y(x)}{x}\,dx = \frac{1}{4}\left(\frac{e^2 + 1}{4}\right) - \frac{1}{16}\left(\frac{e^2 - 1}{2}\right) = \frac{e^2 + 1}{16} - \frac{e^2 - 1}{32} = \frac{2e^2 + 2 - e^2 + 1}{32} = \frac{e^2 + 3}{32}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \dfrac{x^2 \ln x}{4} - \dfrac{x^2}{16}\) gives \(y'(x) = \dfrac{x\ln x}{2} + \dfrac{x}{4} - \dfrac{x}{8} = \dfrac{x\ln x}{2} + \dfrac{x}{8}\), so \(xy'(x) + 2y(x) = \dfrac{x^2\ln x}{2} + \dfrac{x^2}{8} + \dfrac{x^2\ln x}{2} - \dfrac{x^2}{8} = x^2\ln x\), confirming the solution. Also, \(\dfrac{e^2 + 3}{32} \approx 0.3247\), which is positive and consistent with \(4\ln x - 1 &amp;gt; 0\) over most of \([1, e]\). Thus, the required value of the integral is \(\dfrac{e^2 + 3}{32}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{e^2 - 3}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{e^2 + 1}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{e^2 + 3}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^2 + 1}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Triple products and vector equations</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}, \vec{v}, \vec{w}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{u}| = 1\), \(|\vec{v}| = 2\), \(|\vec{w}| = 3\), and&lt;/p&gt;
+&lt;p&gt;\[\vec{u} \cdot \vec{v} = 1, \quad \vec{v} \cdot \vec{w} = 3, \quad \vec{w} \cdot \vec{u} = \frac{3}{2}.\]&lt;/p&gt;
+&lt;p&gt;Suppose \(\vec{r}\) is a vector in \(\mathbb{R}^3\) satisfying \(\vec{r} \times \vec{u} = \vec{v} \times \vec{u}\) and \(\vec{r} \cdot \vec{w} = 0\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3\) with magnitudes \(|\vec{u}| = 1\), \(|\vec{v}| = 2\), \(|\vec{w}| = 3\), and pairwise dot products \(\vec{u} \cdot \vec{v} = 1\), \(\vec{v} \cdot \vec{w} = 3\), \(\vec{w} \cdot \vec{u} = \dfrac{3}{2}\). Additionally, \(\vec{r}\) satisfies \(\vec{r} \times \vec{u} = \vec{v} \times \vec{u}\) and \(\vec{r} \cdot \vec{w} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed Cartesian vector algebra in \(\mathbb{R}^3\) is used. The angle between any two non-zero vectors is taken in \([0, \pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The square of the scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}]\) equals the determinant of the Gram matrix:
+\[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} \vec{u}\cdot\vec{u} &amp;amp; \vec{u}\cdot\vec{v} &amp;amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp;amp; \vec{v}\cdot\vec{v} &amp;amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp;amp; \vec{w}\cdot\vec{v} &amp;amp; \vec{w}\cdot\vec{w} \end{vmatrix}.\]
+2. The volume of a tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(V = \dfrac{1}{6}\left|[\vec{u}\ \vec{v}\ \vec{w}]\right|\).
+3. Two vectors have a zero cross product if and only if they are parallel (collinear): \(\vec{a} \times \vec{b} = \vec{0} \iff \vec{a} = \lambda \vec{b}\) for some \(\lambda \in \mathbb{R}\) when \(\vec{b} \neq \vec{0}\).
+4. Vector triple product identity: \((\vec{u} \times \vec{v}) \times (\vec{v} \times \vec{w}) = [\vec{u}\ \vec{v}\ \vec{w}]\vec{v}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{u}\ \vec{v}\ \vec{w}]^2\) using the Gram determinant:&lt;/p&gt;
+&lt;p&gt;\[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; \frac{3}{2} \\ 1 &amp;amp; 4 &amp;amp; 3 \\ \frac{3}{2} &amp;amp; 3 &amp;amp; 9 \end{vmatrix} = 1(36 - 9) - 1\left(9 - \frac{9}{2}\right) + \frac{3}{2}(3 - 6) = 27 - \frac{9}{2} - \frac{9}{2} = 18.\]&lt;/p&gt;
+&lt;p&gt;Thus \(\left|[\vec{u}\ \vec{v}\ \vec{w}]\right| = 3\sqrt{2}\). The volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is:&lt;/p&gt;
+&lt;p&gt;\[V = \frac{1}{6}\left|[\vec{u}\ \vec{v}\ \vec{w}]\right| = \frac{3\sqrt{2}}{6} = \frac{1}{\sqrt{2}}.\]&lt;/p&gt;
+&lt;p&gt;Next, using the vector triple product identity, we evaluate \(|(\vec{u} \times \vec{v}) \times (\vec{v} \times \vec{w})|\):&lt;/p&gt;
+&lt;p&gt;\[|(\vec{u} \times \vec{v}) \times (\vec{v} \times \vec{w})| = \left|[\vec{u}\ \vec{v}\ \vec{w}]\vec{v}\right| = \left|[\vec{u}\ \vec{v}\ \vec{w}]\right|\,|\vec{v}| = 3\sqrt{2} \times 2 = 6\sqrt{2}.\]&lt;/p&gt;
+&lt;p&gt;Now, from \(\vec{r} \times \vec{u} = \vec{v} \times \vec{u}\), we have \((\vec{r} - \vec{v}) \times \vec{u} = \vec{0}\). Since \(\vec{u} \neq \vec{0}\), there exists \(\lambda \in \mathbb{R}\) such that \(\vec{r} = \vec{v} + \lambda \vec{u}\). Taking the dot product with \(\vec{w}\) and using \(\vec{r} \cdot \vec{w} = 0\):&lt;/p&gt;
+&lt;p&gt;\[0 = \vec{v} \cdot \vec{w} + \lambda(\vec{u} \cdot \vec{w}) = 3 + \frac{3}{2}\lambda \implies \lambda = -2.\]&lt;/p&gt;
+&lt;p&gt;Hence \(\vec{r} = \vec{v} - 2\vec{u}\). Its magnitude squared is:&lt;/p&gt;
+&lt;p&gt;\[|\vec{r}|^2 = |\vec{v} - 2\vec{u}|^2 = |\vec{v}|^2 + 4|\vec{u}|^2 - 4(\vec{u} \cdot \vec{v}) = 4 + 4(1) - 4(1) = 4 \implies |\vec{r}| = 2.\]&lt;/p&gt;
+&lt;p&gt;Since \(\vec{r} \cdot \vec{w} = 0\), \(\vec{r}\) is perpendicular to \(\vec{w}\), so:&lt;/p&gt;
+&lt;p&gt;\[|\vec{r} \times \vec{w}| = |\vec{r}|\,|\vec{w}| = 2 \times 3 = 6.\]&lt;/p&gt;
+&lt;p&gt;Finally, the dot product \(\vec{r} \cdot \vec{u} = (\vec{v} - 2\vec{u}) \cdot \vec{u} = 1 - 2(1) = -1\). If \(\phi\) is the angle between \(\vec{r}\) and \(\vec{u}\), then \(\cos\phi = \dfrac{\vec{r} \cdot \vec{u}}{|\vec{r}|\,|\vec{u}|} = -\dfrac{1}{2}\), so \(\phi = \dfrac{2\pi}{3}\), not \(\dfrac{\pi}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram determinant is strictly positive (\(18 &amp;gt; 0\)), confirming that \(\vec{u}, \vec{v}, \vec{w}\) are linearly independent. Verifying \(\vec{r} = \vec{v} - 2\vec{u}\): \(\vec{r} \times \vec{u} = \vec{v} \times \vec{u}\) and \(\vec{r} \cdot \vec{w} = 3 - 2(3/2) = 0\). Therefore, the correct statements are that the volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(\dfrac{1}{\sqrt{2}}\), and that \(|\vec{r}| = 2\) and \(|\vec{r} \times \vec{w}| = 6\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(\dfrac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = 2\) and \(|\vec{r} \times \vec{w}| = 6\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|(\vec{u} \times \vec{v}) \times (\vec{v} \times \vec{w})| = 3\sqrt{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{r}\) and \(\vec{u}\) is \(\dfrac{\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by parabola and lines</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area of the bounded region in the Cartesian plane defined by&lt;/p&gt;
+&lt;p&gt;\[R = \left\{ (x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(2x + 3,\, 6 - x) \right\}.\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) is bounded below by the parabola \(y = x^2\) and above by the piecewise linear function \(y = \min(2x + 3,\, 6 - x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Euclidean area in the \(xy\)-plane is calculated as \(\int_{a}^{b} \left(y_{\text{upper}}(x) - y_{\text{lower}}(x)\right)\,dx\) where \(y_{\text{upper}}(x) \ge y_{\text{lower}}(x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area between two continuous curves \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([a, b]\) is \(\int_{a}^{b} (f(x) - g(x))\,dx\). The power rule for integration is \(\int x^n\,dx = \dfrac{x^{n+1}}{n+1} + C\) for \(n \neq -1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find where the two upper bounding lines intersect:&lt;/p&gt;
+&lt;p&gt;\[2x + 3 = 6 - x \implies 3x = 3 \implies x = 1.\]&lt;/p&gt;
+&lt;p&gt;For \(x \le 1\), \(2x + 3 \le 6 - x\), so \(\min(2x + 3,\, 6 - x) = 2x + 3\). For \(x \ge 1\), \(6 - x \le 2x + 3\), so \(\min(2x + 3,\, 6 - x) = 6 - x\).&lt;/p&gt;
+&lt;p&gt;Next, find the intersection of \(y = x^2\) with \(y = 2x + 3\) for \(x \le 1\):&lt;/p&gt;
+&lt;p&gt;\[x^2 = 2x + 3 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0.\]&lt;/p&gt;
+&lt;p&gt;Since \(x \le 1\), the valid intersection is \(x = -1\).&lt;/p&gt;
+&lt;p&gt;Similarly, find the intersection of \(y = x^2\) with \(y = 6 - x\) for \(x \ge 1\):&lt;/p&gt;
+&lt;p&gt;\[x^2 = 6 - x \implies x^2 + x - 6 = 0 \implies (x + 3)(x - 2) = 0.\]&lt;/p&gt;
+&lt;p&gt;Since \(x \ge 1\), the valid intersection is \(x = 2\).&lt;/p&gt;
+&lt;p&gt;Therefore, the region \(R\) spans \(x \in [-1, 2]\), and its area \(A\) is the sum of two integrals:&lt;/p&gt;
+&lt;p&gt;\[A = \int_{-1}^{1} \left(2x + 3 - x^2\right) dx + \int_{1}^{2} \left(6 - x - x^2\right) dx.\]&lt;/p&gt;
+&lt;p&gt;Evaluating the first integral:&lt;/p&gt;
+&lt;p&gt;\[\int_{-1}^{1} \left(2x + 3 - x^2\right) dx = 2\int_{0}^{1} \left(3 - x^2\right) dx = 2\left[3x - \frac{x^3}{3}\right]_{0}^{1} = 2\left(3 - \frac{1}{3}\right) = \frac{16}{3}.\]&lt;/p&gt;
+&lt;p&gt;Evaluating the second integral:&lt;/p&gt;
+&lt;p&gt;\[\int_{1}^{2} \left(6 - x - x^2\right) dx = \left[6x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{13}{6}.\]&lt;/p&gt;
+&lt;p&gt;Adding the two parts gives:&lt;/p&gt;
+&lt;p&gt;\[A = \frac{16}{3} + \frac{13}{6} = \frac{32 + 13}{6} = \frac{45}{6} = \frac{15}{2} = 7.5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 1\), \(y_{\text{upper}}(1) = 5 &amp;gt; 1 = y_{\text{lower}}(1)\), confirming that the region is non-empty over \([-1, 2]\). Also, the triangle formed by \((-1, 1)\), \((1, 5)\), and \((2, 4)\) lies inside the region with area \(\frac{1}{2}|(-1)(5-4) + 1(4-1) + 2(1-5)| = \frac{1}{2}|-1 + 3 - 8| = 3\), and adding the parabolic segments gives \(7.5\), which is geometrically consistent. The final answer is \(7.5\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

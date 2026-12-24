@@ -1,0 +1,44 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Magnitude of vector satisfying cross and dot equations</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 4\), and the angle between \(\vec{a}\) and \(\vec{b}\) is \(\dfrac{\pi}{3}\). Suppose \(\vec{c}\) is a vector satisfying \[\vec{c} \times \vec{a} + \lambda \vec{a} = \vec{b} \quad \text{and} \quad \vec{c} \cdot (\vec{a} + \vec{b}) = 8\] for some scalar \(\lambda \in \mathbb{R}\). Then the value of \(|\vec{c}|\) is equal to&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a}, \vec{b} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\) and \(|\vec{b}| = 4\), and the angle between them is \(\theta = \dfrac{\pi}{3}\). A vector \(\vec{c} \in \mathbb{R}^3\) and a scalar \(\lambda \in \mathbb{R}\) satisfy \(\vec{c} \times \vec{a} + \lambda \vec{a} = \vec{b}\) and \(\vec{c} \cdot (\vec{a} + \vec{b}) = 8\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the right-handed cross product convention. Because \(\vec{a}\) is a non-zero vector, the vector \(\vec{c}\) can be uniquely decomposed into components along \(\vec{a}\) and orthogonal to \(\vec{a}\) using the dot and cross products with \(\vec{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;2. Magnitude of cross product: \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\).&lt;br/&gt;3. Orthogonality of cross product: \(\vec{a} \cdot (\vec{c} \times \vec{a}) = 0\) and \((\vec{a} \times \vec{b}) \cdot \vec{a} = (\vec{a} \times \vec{b}) \cdot \vec{b} = 0\).&lt;br/&gt;4. Vector triple product identity: \((\vec{c} \times \vec{a}) \times \vec{a} = (\vec{c} \cdot \vec{a})\vec{a} - (\vec{a} \cdot \vec{a})\vec{c}\).&lt;br/&gt;5. Squared magnitude of the sum of orthogonal vectors: if \(\vec{u} \cdot \vec{v} = 0\), then \(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{a} \cdot \vec{b}\) and \(|\vec{a} \times \vec{b}|\): \[\vec{a} \cdot \vec{b} = 2 \times 4 \times \cos\left(\frac{\pi}{3}\right) = 8 \times \frac{1}{2} = 4,\] \[|\vec{a} \times \vec{b}| = 2 \times 4 \times \sin\left(\frac{\pi}{3}\right) = 8 \times \frac{\sqrt{3}}{2} = 4\sqrt{3}.\] Next, take the dot product of \(\vec{c} \times \vec{a} + \lambda \vec{a} = \vec{b}\) with \(\vec{a}\): \[\vec{a} \cdot (\vec{c} \times \vec{a}) + \lambda (\vec{a} \cdot \vec{a}) = \vec{a} \cdot \vec{b} \implies 0 + \lambda |\vec{a}|^2 = 4 \implies 4\lambda = 4 \implies \lambda = 1.\] Substituting \(\lambda = 1\) gives \(\vec{c} \times \vec{a} = \vec{b} - \vec{a}\). Taking the cross product on the right with \(\vec{a}\): \[(\vec{c} \times \vec{a}) \times \vec{a} = (\vec{b} - \vec{a}) \times \vec{a} = \vec{b} \times \vec{a} - \vec{a} \times \vec{a} = -(\vec{a} \times \vec{b}).\] Applying the vector triple product identity on the left-hand side: \[(\vec{c} \cdot \vec{a})\vec{a} - |\vec{a}|^2 \vec{c} = -(\vec{a} \times \vec{b}).\] Let \(\mu = \vec{c} \cdot \vec{a}\). Since \(|\vec{a}|^2 = 4\), we obtain: \[4\vec{c} = \mu \vec{a} + \vec{a} \times \vec{b} \implies \vec{c} = \frac{\mu}{4}\vec{a} + \frac{1}{4}(\vec{a} \times \vec{b}).\] Now take the dot product of \(\vec{c}\) with \(\vec{a} + \vec{b}\). Since \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\), \((\vec{a} \times \vec{b}) \cdot (\vec{a} + \vec{b}) = 0\). Therefore: \[\vec{c} \cdot (\vec{a} + \vec{b}) = \frac{\mu}{4}(\vec{a} \cdot \vec{a} + \vec{a} \cdot \vec{b}) = \frac{\mu}{4}(4 + 4) = 2\mu.\] Using the given condition \(\vec{c} \cdot (\vec{a} + \vec{b}) = 8\), we find \(2\mu = 8 \implies \mu = 4\). Substituting \(\mu = 4\) back into the expression for \(\vec{c}\): \[\vec{c} = \vec{a} + \frac{1}{4}(\vec{a} \times \vec{b}).\] Because \(\vec{a}\) and \(\vec{a} \times \vec{b}\) are mutually orthogonal: \[|\vec{c}|^2 = |\vec{a}|^2 + \frac{1}{16}|\vec{a} \times \vec{b}|^2 = 2^2 + \frac{(4\sqrt{3})^2}{16} = 4 + \frac{48}{16} = 4 + 3 = 7.\] Hence, \(|\vec{c}| = \sqrt{7}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a consistency check, choosing \(\vec{a} = (2, 0, 0)\) and \(\vec{b} = (2, 2\sqrt{3}, 0)\) gives \(\vec{a} \times \vec{b} = (0, 0, 4\sqrt{3})\) and \(\vec{c} = (2, 0, \sqrt{3})\). Then \(\vec{c} \times \vec{a} + 1\cdot\vec{a} = (0, 2\sqrt{3}, 0) + (2, 0, 0) = \vec{b}\), \(\vec{c} \cdot (\vec{a} + \vec{b}) = (2, 0, \sqrt{3}) \cdot (4, 2\sqrt{3}, 0) = 8\), and \(|\vec{c}| = \sqrt{2^2 + (\sqrt{3})^2} = \sqrt{7}\). Thus, the value of \(|\vec{c}|\) is \(\sqrt{7}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{7}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{19}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

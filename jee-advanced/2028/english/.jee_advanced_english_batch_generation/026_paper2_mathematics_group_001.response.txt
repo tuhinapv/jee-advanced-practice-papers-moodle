@@ -1,0 +1,369 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEEADV_MATHEMATICS_Q01 - Equivalence relation on power set</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S = \{1, 2, 3, \dots, n\}\) where \(n \ge 3\) is a positive integer, and let \(\mathcal{P}(S)\) be the power set of \(S\). Define a relation \(R\) on \(\mathcal{P}(S)\) by \((A, B) \in R\) if and only if the symmetric difference \(A \triangle B = (A \setminus B) \cup (B \setminus A)\) has an even number of elements. Which of the following statements is always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a set \(\mathcal{P}(S)\) is an equivalence relation if it is reflexive, symmetric, and transitive. For any two finite sets \(A, B \subseteq S\), the cardinality of their symmetric difference satisfies \(|A \triangle B| = |A| + |B| - 2|A \cap B| \equiv |A| + |B| \pmod{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;1. Reflexivity: For any \(A \in \mathcal{P}(S)\), \(A \triangle A = \emptyset\), and \(|\emptyset| = 0\), which is even. Thus \((A, A) \in R\).&lt;br/&gt;2. Symmetry: Since \(A \triangle B = B \triangle A\), if \(|A \triangle B|\) is even, then \(|B \triangle A|\) is also even. Thus \((A, B) \in R \implies (B, A) \in R\).&lt;br/&gt;3. Transitivity: For any three subsets \(A, B, C \in \mathcal{P}(S)\), if \((A, B) \in R\) and \((B, C) \in R\), then \(|A| + |B|\) is even and \(|B| + |C|\) is even. Adding these two integers gives \(|A| + 2|B| + |C|\), which is even, so \(|A| + |C|\) is even. Consequently, \(|A \triangle C| = |A| + |C| - 2|A \cap C|\) is even, meaning \((A, C) \in R\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Because \(|A \triangle B|\) is even if and only if \(|A|\) and \(|B|\) have the same parity, \(\mathcal{P}(S)\) is partitioned into exactly two equivalence classes: the collection of all subsets of \(S\) with an even number of elements, and the collection of all subsets of \(S\) with an odd number of elements. Since \(n \ge 1\), the number of subsets of even cardinality equals \(\sum_{k \text{ even}} \binom{n}{k} = 2^{n-1}\), and the number of subsets of odd cardinality equals \(\sum_{k \text{ odd}} \binom{n}{k} = 2^{n-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(R\) is an equivalence relation on \(\mathcal{P}(S)\) with exactly two equivalence classes, each having \(2^{n-1}\) elements.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is reflexive and symmetric, but not transitive.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(\mathcal{P}(S)\) with exactly two equivalence classes, each of size \(2^{n-1}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(\mathcal{P}(S)\) with \(n\) equivalence classes.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(\mathcal{P}(S)\) with two equivalence classes only when \(n\) is even.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEEADV_MATHEMATICS_Q02 - Modulus extremum of complex number</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z\) be a complex number satisfying \(|z - 4 + 3i| \le 2\). Find the difference between the maximum and minimum possible values of \(|z|^2 - 4\,\text{Re}(z) + 4\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a complex number \(z \in \mathbb{C}\) satisfying the inequality \(|z - (4 - 3i)| \le 2\), and we need the difference between the maximum and minimum values of the expression \(E(z) = |z|^2 - 4\,\text{Re}(z) + 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(z = x + iy\) with \(x, y \in \mathbb{R}\). Geometrically, the region \(|z - (4 - 3i)| \le 2\) represents a closed disk in the Argand plane centered at \(C(4, -3)\) with radius \(r = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Notice that \(|z - 2|^2 = (z - 2)(\overline{z} - 2) = |z|^2 - 2(z + \overline{z}) + 4 = |z|^2 - 4\,\text{Re}(z) + 4\). By the triangle inequality, for any point \(z\) on or inside the disk centered at \(z_0\) with radius \(r\), the distance \(|z - z_1|\) satisfies \(\big||z_0 - z_1| - r\big| \le |z - z_1| \le |z_0 - z_1| + r\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(z_0 = 4 - 3i\), \(r = 2\), and \(z_1 = 2 + 0i\).&lt;br/&gt;The distance between the center \(C(4, -3)\) and \(P(2, 0)\) is:&lt;br/&gt;\[d = |z_0 - z_1| = |(4 - 3i) - 2| = |2 - 3i| = \sqrt{2^2 + (-3)^2} = \sqrt{13}.\]&lt;br/&gt;Since \(d = \sqrt{13} &gt; 2 = r\), the point \(P(2, 0)\) lies outside the disk. Therefore:&lt;br/&gt;\[|z - 2|_{\max} = \sqrt{13} + 2, \qquad |z - 2|_{\min} = \sqrt{13} - 2.\]&lt;br/&gt;Thus, the maximum and minimum values of \(E(z) = |z - 2|^2\) are \((\sqrt{13} + 2)^2\) and \((\sqrt{13} - 2)^2\), respectively.&lt;br/&gt;Taking the difference:&lt;br/&gt;\[E_{\max} - E_{\min} = (\sqrt{13} + 2)^2 - (\sqrt{13} - 2)^2 = 4 \cdot (\sqrt{13}) \cdot (2) = 8\sqrt{13}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Expanding directly, \((\sqrt{13}+2)^2 = 17 + 4\sqrt{13}\) and \((\sqrt{13}-2)^2 = 17 - 4\sqrt{13}\), whose difference is indeed \(8\sqrt{13}\). Thus, the required difference is \(8\sqrt{13}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(4\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(16\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(8\sqrt{13}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEEADV_MATHEMATICS_Q03 - Telescoping sum of inverse tangents</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the value of \(\tan\left(\displaystyle\sum_{k=1}^{10} \tan^{-1}\!\left(\dfrac{2k}{k^4 + k^2 + 2}\right)\right)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(\tan(S)\), where \(S = \sum_{k=1}^{10} \tan^{-1}\left(\frac{2k}{k^4 + k^2 + 2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For every integer \(k \ge 1\), the argument \(\frac{2k}{k^4+k^2+2} &gt; 0\), so each inverse tangent lies in \(\left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For positive real numbers \(x &gt; y &gt; 0\), we have \(\tan^{-1}(x) - \tan^{-1}(y) = \tan^{-1}\left(\frac{x - y}{1 + xy}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the denominator inside the \(k\)-th term as:&lt;br/&gt;\[k^4 + k^2 + 2 = 1 + (k^4 + k^2 + 1) = 1 + (k^2 + k + 1)(k^2 - k + 1).\]&lt;br/&gt;Also, the numerator is:&lt;br/&gt;\[2k = (k^2 + k + 1) - (k^2 - k + 1).\]&lt;br/&gt;Since \(k^2 + k + 1 &gt; k^2 - k + 1 &gt; 0\) for all \(k \ge 1\), we obtain:&lt;br/&gt;\[\tan^{-1}\!\left(\dfrac{2k}{k^4 + k^2 + 2}\right) = \tan^{-1}(k^2 + k + 1) - \tan^{-1}(k^2 - k + 1).\]&lt;br/&gt;Let \(a_k = k^2 - k + 1\). Then \(a_{k+1} = (k+1)^2 - (k+1) + 1 = k^2 + k + 1\).&lt;br/&gt;Summing from \(k = 1\) to \(10\) telescopes:&lt;br/&gt;\[S = \sum_{k=1}^{10} \left[\tan^{-1}(a_{k+1}) - \tan^{-1}(a_k)\right] = \tan^{-1}(a_{11}) - \tan^{-1}(a_1).\]&lt;br/&gt;Here \(a_1 = 1^2 - 1 + 1 = 1\) and \(a_{11} = 11^2 - 11 + 1 = 111\).&lt;br/&gt;Thus:&lt;br/&gt;\[S = \tan^{-1}(111) - \tan^{-1}(1) = \tan^{-1}\!\left(\dfrac{111 - 1}{1 + 111 \cdot 1}\right) = \tan^{-1}\!\left(\dfrac{110}{112}\right) = \tan^{-1}\!\left(\dfrac{55}{56}\right).\]&lt;br/&gt;Taking the tangent of both sides gives \(\tan(S) = \dfrac{55}{56}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 &lt; S &lt; \frac{\pi}{2}\) and \(\tan\left(\tan^{-1}\left(\frac{55}{56}\right)\right) = \frac{55}{56}\), the value is \(\dfrac{55}{56}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{55}{56}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{56}{55}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{110}{111}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{45}{46}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch002-algebra] JEEADV_MATHEMATICS_Q04 - Coefficients of trinomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f(x) = (1 + x + x^2)^{10} = \displaystyle\sum_{r=0}^{20} a_r x^r\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the polynomial expansion \(f(x) = (1 + x + x^2)^{10} = \sum_{r=0}^{20} a_r x^r\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(f(x)\) is a polynomial of degree \(20\) with real (positive integer) coefficients \(a_0, a_1, \dots, a_{20}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Coefficient symmetry follows from \(x^{20} f(1/x) = f(x)\). Sums of coefficients are obtained by substituting \(x = 1\) and \(x = -1\), and weighted sums by differentiating \(f(x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Symmetry: \(x^{20} f\left(\frac{1}{x}\right) = x^{20}\left(1 + \frac{1}{x} + \frac{1}{x^2}\right)^{10} = (x^2 + x + 1)^{10} = f(x)\). Comparing coefficients of \(x^r\) on both sides gives \(a_{20-r} = a_r\) for all \(0 \le r \le 20\).&lt;br/&gt;2. Total sum of coefficients: Substituting \(x = 1\) gives \(\sum_{r=0}^{20} a_r = (1 + 1 + 1)^{10} = 3^{10}\).&lt;br/&gt;3. Sum of even-indexed coefficients: Substituting \(x = -1\) gives \(\sum_{r=0}^{20} (-1)^r a_r = (1 - 1 + 1)^{10} = 1\). Adding this to \(f(1) = 3^{10}\) and dividing by \(2\) yields \(\sum_{k=0}^{10} a_{2k} = \dfrac{3^{10} + 1}{2}\).&lt;br/&gt;4. Alternating weighted sum: Differentiating \(f(x)\) with respect to \(x\) gives \(f'(x) = 10(1 + x + x^2)^9(1 + 2x) = \sum_{r=1}^{20} r a_r x^{r-1}\). Multiplying by \(x\) gives \(x f'(x) = \sum_{r=0}^{20} r a_r x^r\). Substituting \(x = -1\) yields \(\sum_{r=0}^{20} (-1)^r r a_r = (-1) \cdot 10(1 - 1 + 1)^9(1 - 2) = (-1)(10)(1)(-1) = 10\), not \(-10\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, the relations \(a_r = a_{20-r}\) for \(0 \le r \le 20\), \(\sum_{r=0}^{20} a_r = 3^{10}\), and \(\sum_{k=0}^{10} a_{2k} = \frac{3^{10}+1}{2}\) are correct, whereas \(\sum_{r=0}^{20} (-1)^r r a_r = -10\) is false.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(a_r = a_{20-r}\) for all integers \(r\) with \(0 \le r \le 20\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\displaystyle\sum_{r=0}^{20} a_r = 3^{10}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\displaystyle\sum_{k=0}^{10} a_{2k} = \dfrac{3^{10} + 1}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\displaystyle\sum_{r=0}^{20} (-1)^r r a_r = -10\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEEADV_MATHEMATICS_Q05 - Polynomial identity satisfied by matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) non-singular matrix with real entries satisfying \(A^2 = 3A - 2I\), where \(I\) is the \(3 \times 3\) identity matrix. Which of the following statements is/are necessarily true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is an invertible \(3 \times 3\) real matrix such that \(A^2 = 3A - 2I\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(A\) is non-singular, \(A^{-1}\) exists and \(\det(A) \ne 0\). Standard associative and distributive laws of matrix algebra apply.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the identity \(A A^{-1} = I\), \(\text{adj}(A) = \det(A) A^{-1}\), and mathematical induction for powers \(A^n\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Inverse of \(A\): Rearranging \(A^2 = 3A - 2I\) gives \(A(3I - A) = 2I\). Multiplying by \(\frac{1}{2}A^{-1}\) yields \(A^{-1} = \frac{1}{2}(3I - A) = \frac{3}{2}I - \frac{1}{2}A\).&lt;br/&gt;2. Adjoint of \(A\): Since \(\text{adj}(A) = \det(A) A^{-1}\), we get \(\text{adj}(A) = \frac{1}{2}\det(A)(3I - A)\), not \(\det(A)(3I - A)\).&lt;br/&gt;3. Idempotence of \(A - I\): Compute \((A - I)^2 = A^2 - 2A + I = (3A - 2I) - 2A + I = A - I\). Thus \((A - I)^2 = A - I\) holds.&lt;br/&gt;4. Formula for \(A^n\): For \(n = 1\), \((2^1 - 1)A - (2^1 - 2)I = A\). Assuming \(A^k = (2^k - 1)A - (2^k - 2)I\) for some \(k \ge 1\), we have:&lt;br/&gt;\[A^{k+1} = (2^k - 1)A^2 - (2^k - 2)A = (2^k - 1)(3A - 2I) - (2^k - 2)A = (2^{k+1} - 1)A - (2^{k+1} - 2)I.\]&lt;br/&gt;By induction, \(A^n = (2^n - 1)A - (2^n - 2)I\) holds for all integers \(n \ge 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(n = 2\) gives \(3A - 2I\), which matches the given equation. Hence \(A^{-1} = \frac{3}{2}I - \frac{1}{2}A\), \((A - I)^2 = A - I\), and \(A^n = (2^n - 1)A - (2^n - 2)I\) are true, while \(\text{adj}(A) = \det(A)(3I - A)\) is false.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(A^{-1} = \dfrac{3}{2}I - \dfrac{1}{2}A\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\((A - I)^2 = A - I\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(A^n = (2^n - 1)A - (2^n - 2)I\) for all integers \(n \ge 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\operatorname{adj}(A) = \det(A)(3I - A)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEEADV_MATHEMATICS_Q06 - Equilateral triangle on a parabola</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a point on the parabola \(y^2 = 8x\) in the first quadrant, \(S\) be the focus of the parabola, and \(Q\) be the foot of the perpendicular from \(P\) onto the directrix of the parabola. If \(\triangle PQS\) is an equilateral triangle, which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The parabola is \(y^2 = 8x\), so \(4a = 8 \implies a = 2\). Focus is \(S(2, 0)\) and the directrix is \(x = -2\). \(P\) lies in the first quadrant and \(\triangle PQS\) is equilateral.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Parametrize \(P\) as \((2t^2, 4t)\) with \(t &gt; 0\) (since \(P\) is in the first quadrant). Then the foot of the perpendicular from \(P\) to \(x = -2\) is \(Q(-2, 4t)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(y^2 = 4ax\), the tangent at \((at^2, 2at)\) is \(ty = x + at^2\) and the normal is \(y + tx = 2at + at^3\). The area of an equilateral triangle of side length \(s\) is \(\frac{\sqrt{3}}{4}s^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Coordinates of \(P\): By the focus-directrix property, \(PS = PQ = 2t^2 + 2\). For \(\triangle PQS\) to be equilateral, we require \(QS = PQ\), so \(QS^2 = PQ^2\):&lt;br/&gt;\[(2 - (-2))^2 + (0 - 4t)^2 = (2t^2 + 2)^2 \implies 16 + 16t^2 = 4(t^2 + 1)^2 \implies 16(t^2 + 1) = 4(t^2 + 1)^2.\]&lt;br/&gt;Since \(t^2 + 1 &gt; 0\), dividing by \(4(t^2 + 1)\) gives \(t^2 + 1 = 4 \implies t^2 = 3 \implies t = \sqrt{3}\) (as \(t &gt; 0\)).&lt;br/&gt;Hence \(P = (2(3), 4\sqrt{3}) = (6, 4\sqrt{3})\).&lt;br/&gt;2. Area of \(\triangle PQS\): The side length is \(PQ = 2(3) + 2 = 8\). Thus the area is \(\frac{\sqrt{3}}{4}(8^2) = 16\sqrt{3}\).&lt;br/&gt;3. Tangent at \(P\): The tangent is \(\sqrt{3}\,y = x + 6\). Setting \(y = 0\) gives \(x = -6\), so the tangent passes through \((-6, 0)\).&lt;br/&gt;4. Normal at \(P\): The normal is \(y + \sqrt{3}\,x = 4\sqrt{3} + 2(3\sqrt{3}) = 10\sqrt{3}\). Setting \(y = 0\) gives \(x = 10\), so it intersects the \(x\)-axis at \((10, 0)\), not \((8, 0)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking side lengths: \(PQ = 8\), \(PS = \sqrt{(6-2)^2 + (4\sqrt{3})^2} = \sqrt{16 + 48} = 8\), and \(QS = \sqrt{4^2 + (4\sqrt{3})^2} = 8\). Thus \(P = (6, 4\sqrt{3})\), area is \(16\sqrt{3}\), and the tangent passes through \((-6, 0)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The coordinates of \(P\) are \((6, 4\sqrt{3})\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The area of \(\triangle PQS\) is \(16\sqrt{3}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The tangent to the parabola at \(P\) passes through \((-6, 0)\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The normal to the parabola at \(P\) intersects the \(x\)-axis at \((8, 0)\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEEADV_MATHEMATICS_Q07 - Extrema and inflection of function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = (x^2 - 1)e^{-x^2}\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(f(x) = (x^2 - 1)e^{-x^2}\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(f\) is infinitely differentiable on \(\mathbb{R}\) and even, since \(f(-x) = f(x)\). Also \(\lim_{x \to \pm\infty} f(x) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;First derivative test for monotonicity and local extrema, Intermediate Value Property for root counting, and second derivative sign changes for points of inflection.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. First derivative: Using the product rule,&lt;br/&gt;\[f'(x) = 2x e^{-x^2} + (x^2 - 1)(-2x e^{-x^2}) = 2x(2 - x^2)e^{-x^2}.\]&lt;br/&gt;The critical points are \(x = -\sqrt{2}, 0, \sqrt{2}\).&lt;br/&gt;Checking the sign of \(f'(x)\):&lt;br/&gt;- For \(x &lt; -\sqrt{2}\), \(f'(x) &gt; 0\) (\(f\) increases from \(0\) to \(e^{-2}\)).&lt;br/&gt;- For \(-\sqrt{2} &lt; x &lt; 0\), \(f'(x) &lt; 0\) (\(f\) decreases from \(e^{-2}\) to \(-1\)).&lt;br/&gt;- For \(0 &lt; x &lt; \sqrt{2}\), \(f'(x) &gt; 0\) (\(f\) increases from \(-1\) to \(e^{-2}\)).&lt;br/&gt;- For \(x &gt; \sqrt{2}\), \(f'(x) &lt; 0\) (\(f\) decreases from \(e^{-2}\) to \(0\)).&lt;br/&gt;2. Global extrema and range: \(f(\pm\sqrt{2}) = (2 - 1)e^{-2} = e^{-2}\) is the global maximum, and \(f(0) = -1\) is the global minimum. Since \(f\) is continuous on \(\mathbb{R}\), its range is \([-1, e^{-2}]\).&lt;br/&gt;3. Solutions of \(f(x) = \frac{1}{2e^2}\): Because \(0 &lt; \frac{1}{2e^2} &lt; e^{-2}\), by monotonicity and the Intermediate Value Property, \(f(x)\) takes the value \(\frac{1}{2e^2}\) exactly once on each of the four intervals \((-\infty, -\sqrt{2})\), \((-\sqrt{2}, 0)\), \((0, \sqrt{2})\), and \((\sqrt{2}, \infty)\). Hence there are exactly \(4\) distinct real solutions.&lt;br/&gt;4. Points of inflection: Differentiating \(f'(x) = (4x - 2x^3)e^{-x^2}\) gives:&lt;br/&gt;\[f''(x) = (4 - 6x^2)e^{-x^2} - 2x(4x - 2x^3)e^{-x^2} = 2(2x^4 - 7x^2 + 2)e^{-x^2}.\]&lt;br/&gt;Setting \(2x^4 - 7x^2 + 2 = 0\) gives \(x^2 = \frac{7 \pm \sqrt{49 - 16}}{4} = \frac{7 \pm \sqrt{33}}{4}\). Both values are strictly positive, yielding four distinct real roots across which \(f''(x)\) changes sign. Thus \(f\) has \(4\) points of inflection, not \(2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, \(f\) attains its global maximum at \(x = \pm\sqrt{2}\), has range \([-1, e^{-2}]\), and \(f(x) = \frac{1}{2e^2}\) has exactly four distinct real solutions.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) attains its global maximum at \(x = \sqrt{2}\) and \(x = -\sqrt{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The range of \(f\) is \([-1, e^{-2}]\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The equation \(f(x) = \dfrac{1}{2e^2}\) has exactly four distinct real solutions.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) has exactly two points of inflection.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-sets-relations-and-functions] JEEADV_MATHEMATICS_Q08 - Restricted surjective functions count</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\) and \(B = \{1, 2, 3\}\). Find the number of surjective (onto) functions \(f: A \to B\) such that \(f(1) \ne 1\) and \(f(2) \ne 2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to count all functions \(f: \{1, 2, 3, 4, 5\} \to \{1, 2, 3\}\) such that \(f\) is onto (every element of \(\{1, 2, 3\}\) has at least one preimage), \(f(1) \ne 1\), and \(f(2) \ne 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(U\) be the set of all surjective functions from \(A\) to \(B\). Define \(E_1 = \{f \in U : f(1) = 1\}\) and \(E_2 = \{f \in U : f(2) = 2\}\). We seek \(|U \setminus (E_1 \cup E_2)| = |U| - |E_1| - |E_2| + |E_1 \cap E_2|\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Principle of Inclusion-Exclusion, the number of surjective functions from an \(m\)-element set onto an \(n\)-element set is \(\sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Total onto functions \(|U|\) from \(5\) elements to \(3\) elements:&lt;br/&gt;\[|U| = 3^5 - \binom{3}{1} 2^5 + \binom{3}{2} 1^5 = 243 - 3(32) + 3(1) = 243 - 96 + 3 = 150.\]&lt;br/&gt;2. Count \(|E_1|\) (onto functions with \(f(1) = 1\)):&lt;br/&gt;The remaining \(4\) elements \(\{2, 3, 4, 5\}\) can map to \(\{1, 2, 3\}\) in \(3^4 = 81\) ways. For \(f\) to be onto \(\{1, 2, 3\}\), both \(2\) and \(3\) must be hit by \(\{2, 3, 4, 5\}\).&lt;br/&gt;- Ways missing \(2\): \(2^4 = 16\).&lt;br/&gt;- Ways missing \(3\): \(2^4 = 16\).&lt;br/&gt;- Ways missing both \(2\) and \(3\): \(1^4 = 1\).&lt;br/&gt;By Inclusion-Exclusion, \(|E_1| = 81 - 16 - 16 + 1 = 50\).&lt;br/&gt;By symmetry, \(|E_2| = 50\).&lt;br/&gt;3. Count \(|E_1 \cap E_2|\) (onto functions with \(f(1) = 1\) and \(f(2) = 2\)):&lt;br/&gt;Here \(1\) and \(2\) are already in the image. The remaining \(3\) elements \(\{3, 4, 5\}\) must cover at least \(3\), so we subtract those mappings from \(\{3, 4, 5\}\) to \(\{1, 2\}\) only:&lt;br/&gt;\[|E_1 \cap E_2| = 3^3 - 2^3 = 27 - 8 = 19.\]&lt;br/&gt;4. Combining via Inclusion-Exclusion:&lt;br/&gt;\[|U \setminus (E_1 \cup E_2)| = 150 - 50 - 50 + 19 = 69.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(|E_1| + |E_2| + (\text{onto with } f(1)=3 \text{?})\)—by symmetry of \(1, 2, 3\) for \(f(1)\), each of \(f(1)=1, 2, 3\) occurs \(150/3 = 50\) times, confirming \(|E_1| = |E_2| = 50\). Thus, the number of required functions is \(69\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>69</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEEADV_MATHEMATICS_Q09 - Inverse power of upper triangular matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = I + N\), where \(I\) is the \(3 \times 3\) identity matrix and \(N = \begin{pmatrix} 0 &amp; a &amp; b \\ 0 &amp; 0 &amp; c \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\) with \(a, b, c \in \mathbb{R}\). If \(A^4 = \begin{pmatrix} 1 &amp; 8 &amp; 28 \\ 0 &amp; 1 &amp; 12 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\), find the sum of all entries of the matrix \(A^{-3}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(A = I + N\) with \(N = \begin{pmatrix} 0 &amp; a &amp; b \\ 0 &amp; 0 &amp; c \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\) and \(A^4 = \begin{pmatrix} 1 &amp; 8 &amp; 28 \\ 0 &amp; 1 &amp; 12 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(I\) and \(N\) commute (\(IN = NI\)), the binomial theorem applies to \((I + N)^k\) for all integers \(k\), provided \(N\) is nilpotent.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Direct multiplication gives \(N^2 = \begin{pmatrix} 0 &amp; 0 &amp; ac \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\) and \(N^3 = O\) (zero matrix). Therefore, \((I + N)^n = I + nN + \frac{n(n-1)}{2}N^2\) for any integer \(n\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Using \(n = 4\):&lt;br/&gt;\[A^4 = I + 4N + 6N^2 = \begin{pmatrix} 1 &amp; 4a &amp; 4b + 6ac \\ 0 &amp; 1 &amp; 4c \\ 0 &amp; 0 &amp; 1 \end{pmatrix}.\]&lt;br/&gt;Equating entries with the given \(A^4\):&lt;br/&gt;- \(4a = 8 \implies a = 2\)&lt;br/&gt;- \(4c = 12 \implies c = 3\)&lt;br/&gt;- \(4b + 6ac = 28 \implies 4b + 6(2)(3) = 28 \implies 4b + 36 = 28 \implies b = -2\).&lt;br/&gt;2. Computing \(A^{-3}\):&lt;br/&gt;Note that \(A^{-1} = (I + N)^{-1} = I - N + N^2\), since \((I + N)(I - N + N^2) = I + N^3 = I\).&lt;br/&gt;Using the binomial expansion for \(n = -3\) (or cubing \(I - N + N^2\)):&lt;br/&gt;\[A^{-3} = I - 3N + \dfrac{(-3)(-4)}{2}N^2 = I - 3N + 6N^2 = \begin{pmatrix} 1 &amp; -3a &amp; -3b + 6ac \\ 0 &amp; 1 &amp; -3c \\ 0 &amp; 0 &amp; 1 \end{pmatrix}.\]&lt;br/&gt;Substituting \(a = 2, b = -2, c = 3\):&lt;br/&gt;- \(-3a = -6\)&lt;br/&gt;- \(-3c = -9\)&lt;br/&gt;- \(-3b + 6ac = -3(-2) + 6(2)(3) = 6 + 36 = 42\).&lt;br/&gt;Thus:&lt;br/&gt;\[A^{-3} = \begin{pmatrix} 1 &amp; -6 &amp; 42 \\ 0 &amp; 1 &amp; -9 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}.\]&lt;br/&gt;Sum of all entries \(= 1 + (-6) + 42 + 0 + 1 + (-9) + 0 + 0 + 1 = 30\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Multiplying \(A = \begin{pmatrix} 1 &amp; 2 &amp; -2 \\ 0 &amp; 1 &amp; 3 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) by itself confirms \(A^2 = \begin{pmatrix} 1 &amp; 4 &amp; 2 \\ 0 &amp; 1 &amp; 6 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) and \((A^2)^2 = \begin{pmatrix} 1 &amp; 8 &amp; 28 \\ 0 &amp; 1 &amp; 12 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\). The sum of all entries of \(A^{-3}\) is \(30\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADV_MATHEMATICS_Q10 - Expected tosses for consecutive heads</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A biased coin with probability of heads \(p = \dfrac{2}{3}\) is tossed independently until either two consecutive heads appear or a total of \(4\) tosses are completed, whichever happens first. Let \(X\) be the total number of tosses performed. Find the expected value \(E(X)\), truncated to two decimal places.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Probability of heads \(p = \frac{2}{3}\), probability of tails \(q = 1 - p = \frac{1}{3}\). The experiment stops as soon as two consecutive heads (HH) occur or after \(4\) tosses. \(X\) is the number of tosses.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Tosses are mutually independent. The possible values of \(X\) are \(2, 3,\) and \(4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The expected value of a discrete random variable \(X\) is \(E(X) = \sum x \cdot P(X = x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. \(X = 2\): This occurs if and only if the first two tosses are HH.&lt;br/&gt;\[P(X = 2) = \left(\dfrac{2}{3}\right)^2 = \dfrac{4}{9}.\]&lt;br/&gt;2. \(X = 3\): This occurs if and only if the sequence is THH (first toss is T, followed by HH).&lt;br/&gt;\[P(X = 3) = \left(\dfrac{1}{3}\right)\left(\dfrac{2}{3}\right)\left(\dfrac{2}{3}\right) = \dfrac{4}{27}.\]&lt;br/&gt;3. \(X = 4\): All remaining outcomes require a \(4\)-th toss. Thus:&lt;br/&gt;\[P(X = 4) = 1 - P(X = 2) - P(X = 3) = 1 - \dfrac{4}{9} - \dfrac{4}{27} = \dfrac{27 - 12 - 4}{27} = \dfrac{11}{27}.\]&lt;br/&gt;4. Expected value:&lt;br/&gt;\[E(X) = 2\left(\dfrac{4}{9}\right) + 3\left(\dfrac{4}{27}\right) + 4\left(\dfrac{11}{27}\right) = \dfrac{24 + 12 + 44}{27} = \dfrac{80}{27}.\]&lt;br/&gt;Converting to decimal: \(\frac{80}{27} = 2.96296\ldots\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(2 \le X \le 4\), \(E(X) \approx 2.96\) is within bounds. Truncating \(2.96296\ldots\) to two decimal places gives \(2.96\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.96</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADV_MATHEMATICS_Q11 - Plane equidistant from skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the two skew lines in \(\mathbb{R}^3\):&lt;br/&gt;\[L_1: \dfrac{x - 1}{1} = \dfrac{y}{2} = \dfrac{z + 1}{-2}, \qquad L_2: \dfrac{x - 4}{2} = \dfrac{y - 3}{1} = \dfrac{z - 2}{2}.\]&lt;br/&gt;Let \(\Pi\) be the plane that is parallel to both \(L_1\) and \(L_2\) and is equidistant from \(L_1\) and \(L_2\). Find the perpendicular distance from the origin \((0, 0, 0)\) to the plane \(\Pi\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(L_1\) passes through \(A(1, 0, -1)\) with direction vector \(\vec{d}_1 = (1, 2, -2)\).&lt;br/&gt;\(L_2\) passes through \(B(4, 3, 2)\) with direction vector \(\vec{d}_2 = (2, 1, 2)\).&lt;br/&gt;The plane \(\Pi\) is parallel to both \(L_1\) and \(L_2\) and equidistant from them.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A plane parallel to both \(L_1\) and \(L_2\) has normal vector \(\vec{n} = \vec{d}_1 \times \vec{d}_2\). Being equidistant from \(L_1\) and \(L_2\) means \(\Pi\) passes through the midpoint \(M\) of any segment joining a point on \(L_1\) to a point on \(L_2\) (in particular, the midpoint of \(AB\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The perpendicular distance from the origin to a plane \(\vec{r} \cdot \vec{n} = D\) is \(\dfrac{|D|}{|\vec{n}|}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Normal vector \(\vec{n}\):&lt;br/&gt;\[\vec{n} = \vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 2 &amp; -2 \\ 2 &amp; 1 &amp; 2 \end{vmatrix} = (4 - (-2))\hat{i} - (2 - (-4))\hat{j} + (1 - 4)\hat{k} = (6, -6, -3).\]&lt;br/&gt;We may scale the normal vector by \(\frac{1}{3}\) to get \(\vec{n}_0 = (2, -2, -1)\), with \(|\vec{n}_0| = \sqrt{2^2 + (-2)^2 + (-1)^2} = 3\).&lt;br/&gt;2. Equidistant condition: Let the equation of \(\Pi\) be \(2x - 2y - z = c\).&lt;br/&gt;The signed distances from \(A(1, 0, -1)\) and \(B(4, 3, 2)\) to \(\Pi\) must be equal in magnitude and opposite in sign (since \(L_1\) and \(L_2\) lie on opposite sides of \(\Pi\)), so \(\Pi\) passes through the midpoint \(M\) of \(AB\):&lt;br/&gt;\[M = \left(\dfrac{1 + 4}{2}, \dfrac{0 + 3}{2}, \dfrac{-1 + 2}{2}\right) = \left(\dfrac{5}{2}, \dfrac{3}{2}, \dfrac{1}{2}\right).\]&lt;br/&gt;Substituting \(M\) into \(2x - 2y - z = c\):&lt;br/&gt;\[c = 2\left(\dfrac{5}{2}\right) - 2\left(\dfrac{3}{2}\right) - \dfrac{1}{2} = 5 - 3 - \dfrac{1}{2} = \dfrac{3}{2}.\]&lt;br/&gt;3. Distance from the origin \((0, 0, 0)\) to \(\Pi\):&lt;br/&gt;\[d = \dfrac{|c|}{|\vec{n}_0|} = \dfrac{3/2}{3} = \dfrac{1}{2} = 0.5.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the distances from \(A\) and \(B\) to \(2x - 2y - z = \frac{3}{2}\): at \(A\), \(|2(1) - 0 - (-1) - 1.5|/3 = 1.5/3 = 0.5\); at \(B\), \(|2(4) - 2(3) - 2 - 1.5|/3 = |-1.5|/3 = 0.5\). Both are equal. Thus, the distance from the origin to \(\Pi\) is \(0.5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADV_MATHEMATICS_Q12 - Four-digit integers divisible by four</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked pair of questions on digit-sum constrained integers):&lt;/strong&gt;&lt;br/&gt;Let \(S\) be the set of all \(4\)-digit positive integers formed using the digits \(\{1, 2, 3, 4, 5\}\) (repetition of digits is allowed) such that the sum of the four digits is even.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt;&lt;br/&gt;Find the number of integers in \(S\) that are divisible by \(4\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Each integer in \(S\) has \(4\) digits from \(\{1, 2, 3, 4, 5\}\) (with repetition allowed), the sum of its digits is even, and it must be divisible by \(4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the \(4\)-digit integer be \(\overline{d_1 d_2 d_3 d_4}\) with \(d_i \in \{1, 2, 3, 4, 5\}\). Odd digits are \(\{1, 3, 5\}\) (\(3\) choices) and even digits are \(\{2, 4\}\) (\(2\) choices).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;An integer is divisible by \(4\) if and only if the \(2\)-digit number \(\overline{d_3 d_4}\) formed by its last two digits is divisible by \(4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;List all \(2\)-digit endings \(\overline{d_3 d_4}\) from \(\{1, 2, 3, 4, 5\}\) divisible by \(4\):&lt;br/&gt;- Ending in \(2\): \(12, 32, 52\) (\(3\) choices). For each, \(d_3 + d_4\) is odd.&lt;br/&gt;- Ending in \(4\): \(24, 44\) (\(2\) choices). For each, \(d_3 + d_4\) is even.&lt;br/&gt;&lt;br/&gt;Case 1: \(\overline{d_3 d_4} \in \{12, 32, 52\}\) (\(3\) choices).&lt;br/&gt;To make \(d_1 + d_2 + d_3 + d_4\) even, \(d_1 + d_2\) must be odd, so one of \(d_1, d_2\) is odd and the other is even. Number of ways for \((d_1, d_2)\) is \(2 \times 3 \times 2 = 12\).&lt;br/&gt;Thus Case 1 yields \(12 \times 3 = 36\) integers.&lt;br/&gt;&lt;br/&gt;Case 2: \(\overline{d_3 d_4} \in \{24, 44\}\) (\(2\) choices).&lt;br/&gt;To make \(d_1 + d_2 + d_3 + d_4\) even, \(d_1 + d_2\) must be even, so either both \(d_1, d_2\) are odd (\(3^2 = 9\) ways) or both are even (\(2^2 = 4\) ways), giving \(9 + 4 = 13\) ways.&lt;br/&gt;Thus Case 2 yields \(13 \times 2 = 26\) integers.&lt;br/&gt;&lt;br/&gt;Total count \(= 36 + 26 = 62\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(12 + 13 = 25 = 5^2\) accounts for all prefixes \((d_1, d_2)\). Thus, the number of elements in \(S\) divisible by \(4\) is \(62\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>62</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADV_MATHEMATICS_Q13 - Conditional probability of divisibility by five</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked pair of questions on digit-sum constrained integers):&lt;/strong&gt;&lt;br/&gt;Let \(S\) be the set of all \(4\)-digit positive integers formed using the digits \(\{1, 2, 3, 4, 5\}\) (repetition of digits is allowed) such that the sum of the four digits is even.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt;&lt;br/&gt;An integer \(N\) is chosen uniformly at random from \(S\). Find the conditional probability that \(N\) is divisible by \(5\), given that all four digits of \(N\) are distinct. (Enter the value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(N\) is chosen uniformly at random from \(S\). We want \(P(A \mid B)\), where \(A\) is the event that \(N\) is divisible by \(5\), and \(B\) is the event that all four digits of \(N\) are distinct.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since all elements of \(S\) are equally likely, \(P(A \mid B) = \dfrac{|A \cap B|}{|B|}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;An integer formed from \(\{1, 2, 3, 4, 5\}\) is divisible by \(5\) if and only if its units digit is \(5\). The sum of all five digits \(1 + 2 + 3 + 4 + 5 = 15\) is odd.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Count \(|B|\) (elements in \(S\) with \(4\) distinct digits):&lt;br/&gt;Choosing \(4\) distinct digits from \(\{1, 2, 3, 4, 5\}\) is equivalent to omitting \(1\) digit. Since the sum of all \(5\) digits is \(15\) (odd), the sum of the \(4\) chosen digits is even if and only if the omitted digit is odd (i.e., \(1, 3,\) or \(5\)).&lt;br/&gt;Thus there are \(3\) valid \(4\)-element subsets: \(\{2,3,4,5\}\), \(\{1,2,4,5\}\), and \(\{1,2,3,4\}\).&lt;br/&gt;Each subset can be arranged in \(4! = 24\) ways, giving \(|B| = 3 \times 24 = 72\).&lt;br/&gt;2. Count \(|A \cap B|\) (elements in \(B\) ending in \(5\)):&lt;br/&gt;For \(5\) to be present in the \(4\)-digit subset, the omitted digit must be \(1\) or \(3\) (\(2\) choices of subsets: \(\{2,3,4,5\}\) and \(\{1,2,4,5\}\)).&lt;br/&gt;Placing \(5\) in the units place, the remaining \(3\) digits can be arranged in \(3! = 6\) ways.&lt;br/&gt;Thus \(|A \cap B| = 2 \times 6 = 12\).&lt;br/&gt;3. Conditional probability:&lt;br/&gt;\[P(A \mid B) = \dfrac{12}{72} = \dfrac{1}{6} = 0.1666\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Truncating \(0.1666\ldots\) to two decimal places gives \(0.16\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.16</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADV_MATHEMATICS_Q14 - Area of triangle formed by tangent</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked pair of questions on a tangent to an ellipse):&lt;/strong&gt;&lt;br/&gt;Consider the ellipse \(E: \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\). Let \(P(4\cos\theta, 3\sin\theta)\) be a point on \(E\) in the first quadrant \(\left(0 &lt; \theta &lt; \dfrac{\pi}{2}\right)\). The tangent to the ellipse \(E\) at \(P\) intersects the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\), and \(O\) is the origin.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt;&lt;br/&gt;If the tangent at \(P\) is parallel to the line \(3x + 4y = 12\), find the area of \(\triangle OAB\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\), point \(P(4\cos\theta, 3\sin\theta)\) with \(0 &lt; \theta &lt; \frac{\pi}{2}\), and the tangent at \(P\) is parallel to \(3x + 4y = 12\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(0 &lt; \theta &lt; \frac{\pi}{2}\), both \(\cos\theta &gt; 0\) and \(\sin\theta &gt; 0\), so the intercepts \(OA\) and \(OB\) are positive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The equation of the tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\). The area of right-angled \(\triangle OAB\) is \(\frac{1}{2}(OA)(OB)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Tangent equation at \(P\):&lt;br/&gt;\[\dfrac{x\cos\theta}{4} + \dfrac{y\sin\theta}{3} = 1.\]&lt;br/&gt;Its intercepts on the coordinate axes are \(A\left(\frac{4}{\cos\theta}, 0\right)\) and \(B\left(0, \frac{3}{\sin\theta}\right)\).&lt;br/&gt;2. Slope condition: The slope of the tangent is \(-\frac{3\cos\theta}{4\sin\theta} = -\frac{3}{4}\cot\theta\).&lt;br/&gt;The slope of \(3x + 4y = 12\) is \(-\frac{3}{4}\).&lt;br/&gt;Equating slopes gives \(-\frac{3}{4}\cot\theta = -\frac{3}{4} \implies \cot\theta = 1 \implies \theta = \frac{\pi}{4}\).&lt;br/&gt;3. Area of \(\triangle OAB\):&lt;br/&gt;At \(\theta = \frac{\pi}{4}\), \(\cos\theta = \sin\theta = \frac{1}{\sqrt{2}}\), so \(OA = 4\sqrt{2}\) and \(OB = 3\sqrt{2}\).&lt;br/&gt;\[\text{Area}(\triangle OAB) = \dfrac{1}{2}(4\sqrt{2})(3\sqrt{2}) = \dfrac{24}{2} = 12.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Generally, \(\text{Area}(\triangle OAB) = \frac{12}{\sin(2\theta)}\), which equals \(12\) when \(\theta = \frac{\pi}{4}\). The area of \(\triangle OAB\) is \(12\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEEADV_MATHEMATICS_Q15 - Minimum length of tangent intercept</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem (for the linked pair of questions on a tangent to an ellipse):&lt;/strong&gt;&lt;br/&gt;Consider the ellipse \(E: \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\). Let \(P(4\cos\theta, 3\sin\theta)\) be a point on \(E\) in the first quadrant \(\left(0 &lt; \theta &lt; \dfrac{\pi}{2}\right)\). The tangent to the ellipse \(E\) at \(P\) intersects the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\), and \(O\) is the origin.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt;&lt;br/&gt;As \(\theta\) varies over \(\left(0, \dfrac{\pi}{2}\right)\), find the minimum possible length of the line segment \(AB\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The tangent at \(P(4\cos\theta, 3\sin\theta)\) with \(0 &lt; \theta &lt; \frac{\pi}{2}\) meets the axes at \(A\left(\frac{4}{\cos\theta}, 0\right)\) and \(B\left(0, \frac{3}{\sin\theta}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Minimizing \(AB &gt; 0\) is equivalent to minimizing \(f(\theta) = AB^2\) on \(\left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the Pythagorean theorem, \(AB^2 = OA^2 + OB^2\). We apply the first and second derivative tests to find the minimum of \(f(\theta)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Express \(f(\theta) = AB^2\):&lt;br/&gt;\[f(\theta) = \dfrac{16}{\cos^2\theta} + \dfrac{9}{\sin^2\theta} = 16\sec^2\theta + 9\csc^2\theta = 25 + 16\tan^2\theta + 9\cot^2\theta.\]&lt;br/&gt;2. Differentiate with respect to \(\theta\):&lt;br/&gt;\[f'(\theta) = 32\tan\theta\sec^2\theta - 18\cot\theta\csc^2\theta = \dfrac{32\sin\theta}{\cos^3\theta} - \dfrac{18\cos\theta}{\sin^3\theta} = \dfrac{2(16\sin^4\theta - 9\cos^4\theta)}{\sin^3\theta\cos^3\theta}.\]&lt;br/&gt;Setting \(f'(\theta) = 0\) on \(\left(0, \frac{\pi}{2}\right)\) gives:&lt;br/&gt;\[16\sin^4\theta = 9\cos^4\theta \implies \tan^4\theta = \dfrac{9}{16} \implies \tan^2\theta = \dfrac{3}{4} \implies \tan\theta = \dfrac{\sqrt{3}}{2}.\]&lt;br/&gt;3. Verify minimum: Since \(16\sin^4\theta - 9\cos^4\theta\) changes sign from negative to positive as \(\theta\) increases through \(\theta_0 = \tan^{-1}\left(\frac{\sqrt{3}}{2}\right)\), \(f(\theta)\) attains its global minimum on \(\left(0, \frac{\pi}{2}\right)\) at \(\tan^2\theta = \frac{3}{4}\).&lt;br/&gt;4. Evaluate minimum length:&lt;br/&gt;\[f_{\min} = 25 + 16\left(\dfrac{3}{4}\right) + 9\left(\dfrac{4}{3}\right) = 25 + 12 + 12 = 49.\]&lt;br/&gt;Therefore, \(AB_{\min} = \sqrt{49} = 7\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that as \(\theta \to 0^+\) or \(\theta \to \frac{\pi}{2}^-\), \(AB \to \infty\), confirming \(7\) is the global minimum. Thus, the minimum possible length of \(AB\) is \(7\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Volume of tetrahedron from coplanar orthogonal vector</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = 2\hat{i} + \hat{j} - \hat{k}\), \(\vec{b} = \hat{i} + 2\hat{j} + \hat{k}\), and \(\vec{c} = \hat{i} - \hat{j} + 2\hat{k}\) be three vectors in \(\mathbb{R}^3\). Suppose a vector \(\vec{v}\) is coplanar with \(\vec{a}\) and \(\vec{b}\), is perpendicular to \(\vec{c}\), and the magnitude of the projection of \(\vec{v}\) on \(\vec{a}\) is \(\sqrt{6}\). What is the volume (in cubic units) of the tetrahedron whose coterminous edges are represented by \(\vec{a}\), \(\vec{c}\), and \(\vec{v}\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors in \(\mathbb{R}^3\): \(\vec{a} = 2\hat{i} + \hat{j} - \hat{k}\), \(\vec{b} = \hat{i} + 2\hat{j} + \hat{k}\), and \(\vec{c} = \hat{i} - \hat{j} + 2\hat{k}\). The vector \(\vec{v}\) satisfies three conditions: (i) \(\vec{v}\) is coplanar with \(\vec{a}\) and \(\vec{b}\), (ii) \(\vec{v} \perp \vec{c}\), and (iii) the magnitude of the projection of \(\vec{v}\) on \(\vec{a}\) is \(\sqrt{6}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{a}\) and \(\vec{b}\) are not collinear (the ratios of their corresponding components are unequal), any vector \(\vec{v}\) coplanar with \(\vec{a}\) and \(\vec{b}\) can be expressed as a linear combination \(\vec{v} = \lambda \vec{a} + \mu \vec{b}\) for some real scalars \(\lambda, \mu \in \mathbb{R}\). Volume is a non-negative scalar quantity, so the absolute value of the scalar triple product is taken.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Orthogonality condition: \(\vec{v} \cdot \vec{c} = 0\).&lt;br/&gt;2. Magnitude of the scalar projection of \(\vec{v}\) on \(\vec{a}\): \(\dfrac{|\vec{v} \cdot \vec{a}|}{|\vec{a}|}\).&lt;br/&gt;3. Volume \(V\) of a tetrahedron with coterminous edges \(\vec{a}, \vec{c}, \vec{v}\): \[V = \frac{1}{6}\left|[\vec{a}\ \vec{c}\ \vec{v}]\right| = \frac{1}{6}\left|\vec{a} \cdot (\vec{c} \times \vec{v})\right|.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, substitute \(\vec{v} = \lambda \vec{a} + \mu \vec{b}\) into the orthogonality condition \(\vec{v} \cdot \vec{c} = 0\): \[\lambda(\vec{a} \cdot \vec{c}) + \mu(\vec{b} \cdot \vec{c}) = 0.\] Compute the dot products: \[\vec{a} \cdot \vec{c} = (2)(1) + (1)(-1) + (-1)(2) = 2 - 1 - 2 = -1,\] \[\vec{b} \cdot \vec{c} = (1)(1) + (2)(-1) + (1)(2) = 1 - 2 + 2 = 1.\] Thus, \(-\lambda + \mu = 0\), which gives \(\mu = \lambda\). Therefore, \[\vec{v} = \lambda(\vec{a} + \vec{b}) = \lambda\big((2+1)\hat{i} + (1+2)\hat{j} + (-1+1)\hat{k}\big) = 3\lambda(\hat{i} + \hat{j}).\] Let \(k = 3\lambda\), so that \(\vec{v} = k(\hat{i} + \hat{j})\). Next, compute \(|\vec{a}|\) and \(\vec{v} \cdot \vec{a}\): \[|\vec{a}| = \sqrt{2^2 + 1^2 + (-1)^2} = \sqrt{6},\] \[\vec{v} \cdot \vec{a} = k(1 \cdot 2 + 1 \cdot 1 + 0 \cdot (-1)) = 3k.\] Using the projection condition: \[\frac{|\vec{v} \cdot \vec{a}|}{|\vec{a}|} = \frac{|3k|}{\sqrt{6}} = \sqrt{6} \implies 3|k| = 6 \implies |k| = 2.\] Hence, \(k = \pm 2\), which gives \(\vec{v} = \pm(2\hat{i} + 2\hat{j})\). Now compute the scalar triple product \([\vec{a}\ \vec{c}\ \vec{v}]\): \[[\vec{a}\ \vec{c}\ \vec{v}] = \begin{vmatrix} 2 &amp; 1 &amp; -1 \\ 1 &amp; -1 &amp; 2 \\ \pm 2 &amp; \pm 2 &amp; 0 \end{vmatrix} = \pm 2\big((1)(2) - (-1)(-1)\big) \mp 2\big((2)(2) - (-1)(1)\big) = \pm 2(1) \mp 2(5) = \mp 8.\] Therefore, \(\left|[\vec{a}\ \vec{c}\ \vec{v}]\right| = 8\), and the volume of the tetrahedron is \[V = \frac{1}{6}(8) = \frac{4}{3}\text{ cubic units}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verification: For \(\vec{v} = \pm(2\hat{i} + 2\hat{j})\), we check \(\vec{v} \cdot \vec{c} = \pm(2 - 2 + 0) = 0\), \(\vec{v} = \pm\frac{2}{3}(\vec{a} + \vec{b})\) confirms coplanarity with \(\vec{a}\) and \(\vec{b}\), and \(\frac{|\vec{v}\cdot\vec{a}|}{|\vec{a}|} = \frac{6}{\sqrt{6}} = \sqrt{6}\). All conditions hold, and the volume is positive and independent of the sign of \(k\). Thus, the volume of the tetrahedron is \(\frac{4}{3}\) cubic units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{8}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{2}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{4}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

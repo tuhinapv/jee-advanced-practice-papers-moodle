@@ -1,0 +1,291 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q01 - Definite integral of differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \(\mathbb{R}\) satisfying the differential equation
+\[(1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\]
+with the initial condition \(y(0) = 1\). Find the value of \(\displaystyle \int_{0}^{1} y(x)\,dx\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(y(x)\), \(\mathbb{R}\) पर एक अवकलनीय फलन है जो अवकल समीकरण
+\[(1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\]
+तथा प्रारंभिक प्रतिबंध \(y(0) = 1\) को संतुष्ट करता है। \(\displaystyle \int_{0}^{1} y(x)\,dx\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) for \(x \in \mathbb{R}\), along with the initial condition \(y(0) = 1\). We need to evaluate the definite integral \(\int_{0}^{1} y(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^2 &gt; 0\) for all \(x \in \mathbb{R}\), we can divide by \(1 + x^2\) or directly recognize the left-hand side as an exact derivative without any domain restrictions. We use the standard principal branch of \(\tan^{-1} x\) on \([0, 1]\), where \(\tan^{-1}(0) = 0\) and \(\tan^{-1}(1) = \frac{\pi}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Product rule for differentiation: \(\frac{d}{dx}\big[(1 + x^2)y\big] = (1 + x^2)\frac{dy}{dx} + 2xy\).&lt;br/&gt;
+2. Standard integral: \(\int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\).&lt;br/&gt;
+3. Substitution for definite integrals: \(\int u\,du = \frac{u^2}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+Rewriting the left-hand side of the given differential equation using the product rule gives:
+\[\frac{d}{dx}\big[(1 + x^2)y(x)\big] = \frac{1}{1 + x^2}.\]
+Integrating both sides with respect to \(x\):
+\[(1 + x^2)y(x) = \int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C.\]
+Applying the initial condition \(y(0) = 1\):
+\[(1 + 0^2)(1) = \tan^{-1}(0) + C \implies 1 = 0 + C \implies C = 1.\]
+Thus, the particular solution is:
+\[y(x) = \frac{\tan^{-1} x + 1}{1 + x^2}.\]
+Now, we evaluate the definite integral:
+\[I = \int_{0}^{1} \frac{\tan^{-1} x + 1}{1 + x^2}\,dx.\]
+Let \(u = \tan^{-1} x\). Then \(du = \frac{1}{1 + x^2}\,dx\). As \(x\) varies from \(0\) to \(1\), \(u\) varies from \(\tan^{-1}(0) = 0\) to \(\tan^{-1}(1) = \frac{\pi}{4}\). Substituting these into the integral:
+\[I = \int_{0}^{\pi/4} (u + 1)\,du = \left[\frac{u^2}{2} + u\right]_{0}^{\pi/4} = \frac{1}{2}\left(\frac{\pi}{4}\right)^2 + \frac{\pi}{4} - 0 = \frac{\pi^2}{32} + \frac{\pi}{4}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Differentiating \(y(x) = \frac{\tan^{-1} x + 1}{1 + x^2}\) confirms \((1 + x^2)y'(x) + 2xy(x) = \frac{1}{1+x^2}\) and \(y(0) = 1\). Also, on \([0, 1]\), \(y(x) &gt; 0\), so the integral must be positive. Hence, the exact value of the definite integral is \(\frac{\pi^2}{32} + \frac{\pi}{4}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in \mathbb{R}\) के लिए प्रथम कोटि का अवकल समीकरण \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) और प्रारंभिक प्रतिबंध \(y(0) = 1\) दिया गया है। हमें निश्चित समाकल \(\int_{0}^{1} y(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि सभी \(x \in \mathbb{R}\) के लिए \(1 + x^2 &gt; 0\) है, इसलिए बिना किसी प्रांत प्रतिबंध के बाएँ पक्ष को सीधे एक यथार्थ अवकलज के रूप में पहचाना जा सकता है। हम \([0, 1]\) पर \(\tan^{-1} x\) की मानक मुख्य शाखा का उपयोग करते हैं, जहाँ \(\tan^{-1}(0) = 0\) और \(\tan^{-1}(1) = \frac{\pi}{4}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. अवकलन का गुणनफल नियम: \(\frac{d}{dx}\big[(1 + x^2)y\big] = (1 + x^2)\frac{dy}{dx} + 2xy\)।&lt;br/&gt;
+2. मानक समाकल: \(\int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\)।&lt;br/&gt;
+3. निश्चित समाकल के लिए प्रतिस्थापन: \(\int u\,du = \frac{u^2}{2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+गुणनफल नियम का उपयोग करके दिए गए अवकल समीकरण के बाएँ पक्ष को पुनः लिखने पर:
+\[\frac{d}{dx}\big[(1 + x^2)y(x)\big] = \frac{1}{1 + x^2}.\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[(1 + x^2)y(x) = \int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C.\]
+प्रारंभिक प्रतिबंध \(y(0) = 1\) लागू करने पर:
+\[(1 + 0^2)(1) = \tan^{-1}(0) + C \implies 1 = 0 + C \implies C = 1.\]
+अतः विशिष्ट हल है:
+\[y(x) = \frac{\tan^{-1} x + 1}{1 + x^2}.\]
+अब हम निश्चित समाकल का मान ज्ञात करते हैं:
+\[I = \int_{0}^{1} \frac{\tan^{-1} x + 1}{1 + x^2}\,dx.\]
+मान लीजिए \(u = \tan^{-1} x\), तब \(du = \frac{1}{1 + x^2}\,dx\)। जब \(x\), \(0\) से \(1\) तक बदलता है, तब \(u\), \(\tan^{-1}(0) = 0\) से \(\tan^{-1}(1) = \frac{\pi}{4}\) तक बदलता है। समाकल में प्रतिस्थापित करने पर:
+\[I = \int_{0}^{\pi/4} (u + 1)\,du = \left[\frac{u^2}{2} + u\right]_{0}^{\pi/4} = \frac{1}{2}\left(\frac{\pi}{4}\right)^2 + \frac{\pi}{4} - 0 = \frac{\pi^2}{32} + \frac{\pi}{4}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(y(x) = \frac{\tan^{-1} x + 1}{1 + x^2}\) का अवकलन करने पर \((1 + x^2)y'(x) + 2xy(x) = \frac{1}{1+x^2}\) तथा \(y(0) = 1\) की पुष्टि होती है। इसके अतिरिक्त, \([0, 1]\) पर \(y(x) &gt; 0\) है, अतः समाकल धनात्मक होना चाहिए। इसलिए निश्चित समाकल का सटीक मान \(\frac{\pi^2}{32} + \frac{\pi}{4}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{16} + \dfrac{\pi}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{32} - \dfrac{\pi}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{32} + \dfrac{\pi}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2}{16} + \dfrac{\pi}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_Q02 - Scalar and vector triple products of vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors inclined at an angle \(\dfrac{\pi}{3}\) to each other. Let \(\vec{c}\) be a vector such that \(|\vec{c}| = 2\) and \(\vec{c} \cdot \vec{a} = \vec{c} \cdot \vec{b} = 1\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(\vec{a}\) और \(\vec{b}\) दो मात्रक सदिश हैं जो एक-दूसरे से \(\dfrac{\pi}{3}\) के कोण पर झुके हैं। मान लीजिए कि \(\vec{c}\) एक ऐसा सदिश है कि \(|\vec{c}| = 2\) तथा \(\vec{c} \cdot \vec{a} = \vec{c} \cdot \vec{b} = 1\) है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}\) and \(\vec{b}\) with \(|\vec{a}| = |\vec{b}| = 1\), and the angle between them is \(\theta = \frac{\pi}{3}\). Also, \(\vec{c}\) is a vector satisfying \(|\vec{c}| = 2\) and \(\vec{c} \cdot \vec{a} = \vec{c} \cdot \vec{b} = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{a}\) and \(\vec{b}\) are non-collinear, the vectors \(\vec{a}\), \(\vec{b}\), and \(\vec{a} \times \vec{b}\) form a linearly independent basis in \(\mathbb{R}^3\), where \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Dot product and cross product magnitudes: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\) and \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\).&lt;br/&gt;
+2. Vector triple product (BAC-CAB identity): \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;
+3. Scalar triple product identity: \([\vec{a} + \vec{b}\;\; \vec{b} + \vec{c}\;\; \vec{c} + \vec{a}] = 2[\vec{a}\;\; \vec{b}\;\; \vec{c}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, compute \(\vec{a} \cdot \vec{b} = (1)(1)\cos\frac{\pi}{3} = \frac{1}{2}\) and \(|\vec{a} \times \vec{b}| = (1)(1)\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\).&lt;br/&gt;
+Express \(\vec{c}\) in the basis \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\):
+\[\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b}).\]
+Taking the dot product with \(\vec{a}\) and \(\vec{b}\):
+\[\vec{c} \cdot \vec{a} = \alpha + \frac{1}{2}\beta = 1, \quad \vec{c} \cdot \vec{b} = \frac{1}{2}\alpha + \beta = 1.\]
+Solving these two linear equations gives \(\alpha = \beta = \frac{2}{3}\).&lt;br/&gt;
+Using \(|\vec{c}|^2 = 4\) and the orthogonality of \(\vec{a} \times \vec{b}\) to \(\vec{a}\) and \(\vec{b}\):
+\[|\vec{c}|^2 = \left|\frac{2}{3}(\vec{a} + \vec{b})\right|^2 + \gamma^2 |\vec{a} \times \vec{b}|^2.\]
+Note that \(|\vec{a} + \vec{b}|^2 = 1 + 1 + 2\left(\frac{1}{2}\right) = 3\), so:
+\[4 = \frac{4}{9}(3) + \gamma^2\left(\frac{3}{4}\right) \implies \frac{3}{4}\gamma^2 = 4 - \frac{4}{3} = \frac{8}{3} \implies \gamma^2 = \frac{32}{9} \implies |\gamma| = \frac{4\sqrt{2}}{3}.\]
+Now evaluate each quantity:&lt;br/&gt;
+1. Scalar triple product magnitude:
+\[|[\vec{a}\;\; \vec{b}\;\; \vec{c}]| = |(\vec{a} \times \vec{b}) \cdot \vec{c}| = |\gamma| |\vec{a} \times \vec{b}|^2 = \frac{4\sqrt{2}}{3} \cdot \frac{3}{4} = \sqrt{2}.\]
+2. Vector triple product magnitude:
+\[(\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \vec{b} - \vec{a},\]
+so \(|(\vec{a} \times \vec{b}) \times \vec{c}| = |\vec{b} - \vec{a}| = \sqrt{1 + 1 - 2\left(\frac{1}{2}\right)} = 1\) (not \(\sqrt{3}\)).&lt;br/&gt;
+3. Cross product \(\vec{c} \times (\vec{a} + \vec{b})\):
+\[\vec{c} \times (\vec{a} + \vec{b}) = \left[\frac{2}{3}(\vec{a} + \vec{b}) + \gamma(\vec{a} \times \vec{b})\right] \times (\vec{a} + \vec{b}) = \gamma (\vec{a} \times \vec{b}) \times (\vec{a} + \vec{b}).\]
+Since \(\vec{a} \times \vec{b}\) is perpendicular to \(\vec{a} + \vec{b}\),
+\[|\vec{c} \times (\vec{a} + \vec{b})| = |\gamma| |\vec{a} \times \vec{b}| |\vec{a} + \vec{b}| = \frac{4\sqrt{2}}{3} \cdot \frac{\sqrt{3}}{2} \cdot \sqrt{3} = 2\sqrt{2}.\]
+4. Volume of the parallelepiped with edges \(\vec{a} + \vec{b}\), \(\vec{b} + \vec{c}\), \(\vec{c} + \vec{a}\):
+\[V = |[\vec{a} + \vec{b}\;\; \vec{b} + \vec{c}\;\; \vec{c} + \vec{a}]| = 2|[\vec{a}\;\; \vec{b}\;\; \vec{c}]| = 2\sqrt{2}\]
+(not \(4\sqrt{2}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+All dot products and magnitudes are consistent with \(|\vec{c}| = 2\) and \(\vec{c} \cdot \vec{a} = \vec{c} \cdot \vec{b} = 1\). Therefore, the correct statements are \(|[\vec{a}\;\; \vec{b}\;\; \vec{c}]| = \sqrt{2}\) and \(|\vec{c} \times (\vec{a} + \vec{b})| = 2\sqrt{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दो मात्रक सदिश \(\vec{a}\) और \(\vec{b}\) दिए गए हैं जिनके लिए \(|\vec{a}| = |\vec{b}| = 1\) है तथा उनके बीच का कोण \(\theta = \frac{\pi}{3}\) है। साथ ही, \(\vec{c}\) एक सदिश है जो \(|\vec{c}| = 2\) और \(\vec{c} \cdot \vec{a} = \vec{c} \cdot \vec{b} = 1\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(\vec{a}\) और \(\vec{b}\) असंरेख हैं, इसलिए सदिश \(\vec{a}\), \(\vec{b}\), और \(\vec{a} \times \vec{b}\) त्रिविमीय समष्टि \(\mathbb{R}^3\) में एक रैखिकतः स्वतंत्र आधार बनाते हैं, जहाँ \(\vec{a} \times \vec{b}\) दोनों सदिशों \(\vec{a}\) और \(\vec{b}\) के लंबवत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. अदिश गुणनफल और सदिश गुणनफल के परिमाण: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\) तथा \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\)।&lt;br/&gt;
+2. सदिश त्रिक गुणनफल (BAC-CAB सर्वसमिका): \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\)।&lt;br/&gt;
+3. अदिश त्रिक गुणनफल सर्वसमिका: \([\vec{a} + \vec{b}\;\; \vec{b} + \vec{c}\;\; \vec{c} + \vec{a}] = 2[\vec{a}\;\; \vec{b}\;\; \vec{c}]\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+सर्वप्रथम, \(\vec{a} \cdot \vec{b} = (1)(1)\cos\frac{\pi}{3} = \frac{1}{2}\) और \(|\vec{a} \times \vec{b}| = (1)(1)\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\) है।&lt;br/&gt;
+\(\vec{c}\) को आधार \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\) में व्यक्त करने पर:
+\[\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b}).\]
+\(\vec{a}\) और \(\vec{b}\) के साथ अदिश गुणनफल लेने पर:
+\[\vec{c} \cdot \vec{a} = \alpha + \frac{1}{2}\beta = 1, \quad \vec{c} \cdot \vec{b} = \frac{1}{2}\alpha + \beta = 1.\]
+इन दोनों रैखिक समीकरणों को हल करने पर \(\alpha = \beta = \frac{2}{3}\) प्राप्त होता है।&lt;br/&gt;
+\(|\vec{c}|^2 = 4\) तथा \(\vec{a} \times \vec{b}\) की \(\vec{a}\) और \(\vec{b}\) से लंबवतता का उपयोग करने पर:
+\[|\vec{c}|^2 = \left|\frac{2}{3}(\vec{a} + \vec{b})\right|^2 + \gamma^2 |\vec{a} \times \vec{b}|^2.\]
+चूँकि \(|\vec{a} + \vec{b}|^2 = 1 + 1 + 2\left(\frac{1}{2}\right) = 3\) है, इसलिए:
+\[4 = \frac{4}{9}(3) + \gamma^2\left(\frac{3}{4}\right) \implies \frac{3}{4}\gamma^2 = 4 - \frac{4}{3} = \frac{8}{3} \implies \gamma^2 = \frac{32}{9} \implies |\gamma| = \frac{4\sqrt{2}}{3}.\]
+अब प्रत्येक राशि का मान ज्ञात करते हैं:&lt;br/&gt;
+1. अदिश त्रिक गुणनफल का परिमाण:
+\[|[\vec{a}\;\; \vec{b}\;\; \vec{c}]| = |(\vec{a} \times \vec{b}) \cdot \vec{c}| = |\gamma| |\vec{a} \times \vec{b}|^2 = \frac{4\sqrt{2}}{3} \cdot \frac{3}{4} = \sqrt{2}.\]
+2. सदिश त्रिक गुणनफल का परिमाण:
+\[(\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \vec{b} - \vec{a},\]
+अतः \(|(\vec{a} \times \vec{b}) \times \vec{c}| = |\vec{b} - \vec{a}| = \sqrt{1 + 1 - 2\left(\frac{1}{2}\right)} = 1\) (जो \(\sqrt{3}\) नहीं है)।&lt;br/&gt;
+3. सदिश गुणनफल \(\vec{c} \times (\vec{a} + \vec{b})\):
+\[\vec{c} \times (\vec{a} + \vec{b}) = \left[\frac{2}{3}(\vec{a} + \vec{b}) + \gamma(\vec{a} \times \vec{b})\right] \times (\vec{a} + \vec{b}) = \gamma (\vec{a} \times \vec{b}) \times (\vec{a} + \vec{b}).\]
+चूँकि \(\vec{a} \times \vec{b}\), \(\vec{a} + \vec{b}\) के लंबवत है, इसलिए
+\[|\vec{c} \times (\vec{a} + \vec{b})| = |\gamma| |\vec{a} \times \vec{b}| |\vec{a} + \vec{b}| = \frac{4\sqrt{2}}{3} \cdot \frac{\sqrt{3}}{2} \cdot \sqrt{3} = 2\sqrt{2}.\]
+4. भुजाओं \(\vec{a} + \vec{b}\), \(\vec{b} + \vec{c}\), \(\vec{c} + \vec{a}\) वाले समानांतर षट्फलक का आयतन:
+\[V = |[\vec{a} + \vec{b}\;\; \vec{b} + \vec{c}\;\; \vec{c} + \vec{a}]| = 2|[\vec{a}\;\; \vec{b}\;\; \vec{c}]| = 2\sqrt{2}\]
+(जो \(4\sqrt{2}\) नहीं है)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+सभी अदिश गुणनफल और परिमाण \(|\vec{c}| = 2\) तथा \(\vec{c} \cdot \vec{a} = \vec{c} \cdot \vec{b} = 1\) के अनुरूप हैं। अतः सही कथन \(|[\vec{a}\;\; \vec{b}\;\; \vec{c}]| = \sqrt{2}\) और \(|\vec{c} \times (\vec{a} + \vec{b})| = 2\sqrt{2}\) हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\left|[\vec{a}\;\; \vec{b}\;\; \vec{c}]\right| = \sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\left|(\vec{a} \times \vec{b}) \times \vec{c}\right| = \sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\left|\vec{c} \times (\vec{a} + \vec{b})\right| = 2\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{a} + \vec{b}\), \(\vec{b} + \vec{c}\), and \(\vec{c} + \vec{a}\) is \(4\sqrt{2}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q03 - Area enclosed between absolute value and quadratic curves</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;If \(A\) (in square units) is the area of the bounded region enclosed between the curves \(y = |x^2 - 2x|\) and \(y = 3x - x^2\), find the value of \(24A\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;यदि वक्रों \(y = |x^2 - 2x|\) और \(y = 3x - x^2\) के बीच घिरे परिबद्ध क्षेत्र का क्षेत्रफल \(A\) (वर्ग इकाई में) है, तो \(24A\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two curves in the \(xy\)-plane: \(y_1(x) = |x^2 - 2x|\) and \(y_2(x) = 3x - x^2\). The area of the bounded region enclosed between them is denoted by \(A\), and we need to find \(24A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is always non-negative, given by \(\int_{x_1}^{x_2} \big(y_{\text{upper}}(x) - y_{\text{lower}}(x)\big)\,dx\). We split the domain according to the sign of \(x^2 - 2x = x(x - 2)\): it is negative on \((0, 2)\) and non-negative on \((-\infty, 0] \cup [2, \infty)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Definition of absolute value:
+\[|x^2 - 2x| = \begin{cases} 2x - x^2, &amp; \text{if } 0 \le x \le 2, \\ x^2 - 2x, &amp; \text{if } x &lt; 0 \text{ or } x &gt; 2. \end{cases}\]
+2. Area between two curves \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([a, b]\) is \(A = \int_{a}^{b} [f(x) - g(x)]\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, find all points of intersection of the two curves:&lt;br/&gt;
+- For \(x &lt; 0\): \(y_1 = x^2 - 2x &gt; 0\), whereas \(y_2 = 3x - x^2 &lt; 0\). Hence, there are no intersections for \(x &lt; 0\).&lt;br/&gt;
+- For \(0 \le x \le 2\): \(y_1 = 2x - x^2\) and \(y_2 = 3x - x^2\). Setting \(y_1 = y_2\) gives \(2x - x^2 = 3x - x^2 \implies x = 0\). On \((0, 2]\), \(3x - x^2 &gt; 2x - x^2\), so \(y_2 &gt; y_1\).&lt;br/&gt;
+- For \(x &gt; 2\): \(y_1 = x^2 - 2x\) and \(y_2 = 3x - x^2\). Setting \(y_1 = y_2\) gives:
+\[x^2 - 2x = 3x - x^2 \implies 2x^2 - 5x = 0 \implies x = \frac{5}{2}\]
+(since \(x &gt; 2\)). On \(\left(2, \frac{5}{2}\right)\), \(y_2 - y_1 = 5x - 2x^2 = x(5 - 2x) &gt; 0\), so \(y_2 &gt; y_1\) here as well.&lt;br/&gt;
+For \(x &gt; \frac{5}{2}\), \(y_1 &gt; y_2\) and the curves diverge.&lt;br/&gt;
+Therefore, the enclosed region lies over \(x \in \left[0, \frac{5}{2}\right]\) with \(y_2 \ge y_1\):
+\[A = \int_{0}^{2} \big[(3x - x^2) - (2x - x^2)\big]\,dx + \int_{2}^{5/2} \big[(3x - x^2) - (x^2 - 2x)\big]\,dx.\]
+Evaluating the first integral:
+\[A_1 = \int_{0}^{2} x\,dx = \left[\frac{x^2}{2}\right]_{0}^{2} = 2.\]
+Evaluating the second integral:
+\[A_2 = \int_{2}^{5/2} (5x - 2x^2)\,dx = \left[\frac{5x^2}{2} - \frac{2x^3}{3}\right]_{2}^{5/2}.\]
+At \(x = \frac{5}{2}\):
+\[\frac{5}{2}\left(\frac{25}{4}\right) - \frac{2}{3}\left(\frac{125}{8}\right) = \frac{125}{8} - \frac{125}{12} = \frac{375 - 250}{24} = \frac{125}{24}.\]
+At \(x = 2\):
+\[\frac{5}{2}(4) - \frac{2}{3}(8) = 10 - \frac{16}{3} = \frac{14}{3} = \frac{112}{24}.\]
+Thus,
+\[A_2 = \frac{125}{24} - \frac{112}{24} = \frac{13}{24}.\]
+Adding the two parts gives the total area:
+\[A = A_1 + A_2 = 2 + \frac{13}{24} = \frac{61}{24}.\]
+Hence, \(24A = 61\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+Both \(A_1 &gt; 0\) and \(A_2 &gt; 0\) since the upper curve \(y = 3x - x^2\) lies strictly above \(y = |x^2 - 2x|\) on \(\left(0, \frac{5}{2}\right)\). Multiplying \(A = \frac{61}{24}\) by \(24\) yields an exact integer. Thus, the final answer is \(61\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(xy\)-तल में दो वक्र \(y_1(x) = |x^2 - 2x|\) और \(y_2(x) = 3x - x^2\) दिए गए हैं। इनके बीच घिरे परिबद्ध क्षेत्र का क्षेत्रफल \(A\) है, और हमें \(24A\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;क्षेत्रफल सदैव ऋणेतर होता है, जिसे \(\int_{x_1}^{x_2} \big(y_{\text{ऊपरी}}(x) - y_{\text{निचला}}(x)\big)\,dx\) द्वारा दिया जाता है। हम \(x^2 - 2x = x(x - 2)\) के चिह्न के अनुसार प्रांत को विभाजित करते हैं: यह \((0, 2)\) पर ऋणात्मक है तथा \((-\infty, 0] \cup [2, \infty)\) पर ऋणेतर है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+1. निरपेक्ष मान की परिभाषा:
+\[|x^2 - 2x| = \begin{cases} 2x - x^2, &amp; \text{यदि } 0 \le x \le 2, \\ x^2 - 2x, &amp; \text{यदि } x &lt; 0 \text{ या } x &gt; 2. \end{cases}\]
+2. \([a, b]\) पर \(f(x) \ge g(x)\) के साथ दो वक्रों \(y = f(x)\) और \(y = g(x)\) के बीच का क्षेत्रफल \(A = \int_{a}^{b} [f(x) - g(x)]\,dx\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+सर्वप्रथम, दोनों वक्रों के सभी प्रतिच्छेदन बिंदु ज्ञात करते हैं:&lt;br/&gt;
+- \(x &lt; 0\) के लिए: \(y_1 = x^2 - 2x &gt; 0\), जबकि \(y_2 = 3x - x^2 &lt; 0\) है। अतः \(x &lt; 0\) के लिए कोई प्रतिच्छेदन बिंदु नहीं है।&lt;br/&gt;
+- \(0 \le x \le 2\) के लिए: \(y_1 = 2x - x^2\) और \(y_2 = 3x - x^2\) है। \(y_1 = y_2\) रखने पर \(2x - x^2 = 3x - x^2 \implies x = 0\) प्राप्त होता है। \((0, 2]\) पर \(3x - x^2 &gt; 2x - x^2\) है, अतः \(y_2 &gt; y_1\) है।&lt;br/&gt;
+- \(x &gt; 2\) के लिए: \(y_1 = x^2 - 2x\) और \(y_2 = 3x - x^2\) है। \(y_1 = y_2\) रखने पर:
+\[x^2 - 2x = 3x - x^2 \implies 2x^2 - 5x = 0 \implies x = \frac{5}{2}\]
+(चूँकि \(x &gt; 2\))। \(\left(2, \frac{5}{2}\right)\) पर \(y_2 - y_1 = 5x - 2x^2 = x(5 - 2x) &gt; 0\) है, अतः यहाँ भी \(y_2 &gt; y_1\) है।&lt;br/&gt;
+\(x &gt; \frac{5}{2}\) के लिए, \(y_1 &gt; y_2\) है और वक्र अपसरित हो जाते हैं।&lt;br/&gt;
+अतः परिबद्ध क्षेत्र \(x \in \left[0, \frac{5}{2}\right]\) पर स्थित है जहाँ \(y_2 \ge y_1\) है:
+\[A = \int_{0}^{2} \big[(3x - x^2) - (2x - x^2)\big]\,dx + \int_{2}^{5/2} \big[(3x - x^2) - (x^2 - 2x)\big]\,dx.\]
+प्रथम समाकल का मान ज्ञात करने पर:
+\[A_1 = \int_{0}^{2} x\,dx = \left[\frac{x^2}{2}\right]_{0}^{2} = 2.\]
+द्वितीय समाकल का मान ज्ञात करने पर:
+\[A_2 = \int_{2}^{5/2} (5x - 2x^2)\,dx = \left[\frac{5x^2}{2} - \frac{2x^3}{3}\right]_{2}^{5/2}.\]
+\(x = \frac{5}{2}\) पर:
+\[\frac{5}{2}\left(\frac{25}{4}\right) - \frac{2}{3}\left(\frac{125}{8}\right) = \frac{125}{8} - \frac{125}{12} = \frac{375 - 250}{24} = \frac{125}{24}.\]
+\(x = 2\) पर:
+\[\frac{5}{2}(4) - \frac{2}{3}(8) = 10 - \frac{16}{3} = \frac{14}{3} = \frac{112}{24}.\]
+अतः,
+\[A_2 = \frac{125}{24} - \frac{112}{24} = \frac{13}{24}.\]
+दोनों भागों को जोड़ने पर कुल क्षेत्रफल प्राप्त होता है:
+\[A = A_1 + A_2 = 2 + \frac{13}{24} = \frac{61}{24}.\]
+इसलिए, \(24A = 61\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+\(A_1 &gt; 0\) और \(A_2 &gt; 0\) दोनों धनात्मक हैं क्योंकि \(\left(0, \frac{5}{2}\right)\) पर ऊपरी वक्र \(y = 3x - x^2\) पूर्णतः \(y = |x^2 - 2x|\) के ऊपर स्थित है। \(A = \frac{61}{24}\) को \(24\) से गुणा करने पर एक सटीक पूर्णांक प्राप्त होता है। अतः अंतिम उत्तर \(61\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>61</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

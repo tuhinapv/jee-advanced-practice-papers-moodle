@@ -1,0 +1,41 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Magnitude of cross product with vector sum</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that the angle between any two of them is \(\dfrac{\pi}{3}\). If a vector \(\vec{r}\) satisfies the conditions&lt;/p&gt;&lt;p&gt;\[\vec{r} \cdot \vec{a} = 1, \quad \vec{r} \cdot \vec{b} = 2, \quad \vec{r} \cdot \vec{c} = 3,\]&lt;/p&gt;&lt;p&gt;then the value of \(\left|\vec{r} \times (\vec{a} + \vec{b} + \vec{c})\right|\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\), so \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\). The angle between any two of these vectors is \(\theta = \dfrac{\pi}{3}\). A vector \(\vec{r} \in \mathbb{R}^3\) satisfies \(\vec{r} \cdot \vec{a} = 1\), \(\vec{r} \cdot \vec{b} = 2\), and \(\vec{r} \cdot \vec{c} = 3\). We need to calculate \(\left|\vec{r} \times (\vec{a} + \vec{b} + \vec{c})\right|\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The pairwise dot products are \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = (1)(1)\cos\left(\dfrac{\pi}{3}\right) = \dfrac{1}{2}\). To check whether \(\vec{a}, \vec{b}, \vec{c}\) form a basis of \(\mathbb{R}^3\), we evaluate the square of their scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the Gram determinant:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix} = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2} \neq 0.\]&lt;br/&gt;Since \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\), the three vectors are non-coplanar and linearly independent, so \(\vec{r}\) can be uniquely expressed as a linear combination \(\vec{r} = x\vec{a} + y\vec{b} + z\vec{c}\) for scalars \(x, y, z \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Linearity of the dot product: \(\vec{r} \cdot (\vec{a} + \vec{b} + \vec{c}) = \vec{r}\cdot\vec{a} + \vec{r}\cdot\vec{b} + \vec{r}\cdot\vec{c}\).&lt;br/&gt;2. Norm squared of a vector sum: \(|\vec{a} + \vec{b} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a})\).&lt;br/&gt;3. Lagrange's identity for two vectors \(\vec{u}\) and \(\vec{v}\) in \(\mathbb{R}^3\): \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2 |\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the dot product of \(\vec{r} = x\vec{a} + y\vec{b} + z\vec{c}\) with \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) respectively yields the system of linear equations:&lt;br/&gt;\[x + \frac{1}{2}y + \frac{1}{2}z = 1\]&lt;br/&gt;\[\frac{1}{2}x + y + \frac{1}{2}z = 2\]&lt;br/&gt;\[\frac{1}{2}x + \frac{1}{2}y + z = 3\]&lt;br/&gt;Adding all three equations gives:&lt;br/&gt;\[2(x + y + z) = 1 + 2 + 3 = 6 \implies x + y + z = 3.\]&lt;br/&gt;Rewriting each equation in the form \(\frac{1}{2}x + \frac{1}{2}(x + y + z) = 1\), \(\frac{1}{2}y + \frac{1}{2}(x + y + z) = 2\), and \(\frac{1}{2}z + \frac{1}{2}(x + y + z) = 3\), and substituting \(x + y + z = 3\):&lt;br/&gt;\[\frac{1}{2}x + \frac{3}{2} = 1 \implies x = -1\]&lt;br/&gt;\[\frac{1}{2}y + \frac{3}{2} = 2 \implies y = 1\]&lt;br/&gt;\[\frac{1}{2}z + \frac{3}{2} = 3 \implies z = 3\]&lt;br/&gt;Thus, \(\vec{r} = -\vec{a} + \vec{b} + 3\vec{c}\). Now we compute \(|\vec{r}|^2\):&lt;br/&gt;\[|\vec{r}|^2 = \vec{r} \cdot (-\vec{a} + \vec{b} + 3\vec{c}) = -(\vec{r}\cdot\vec{a}) + (\vec{r}\cdot\vec{b}) + 3(\vec{r}\cdot\vec{c}) = -1 + 2 + 3(3) = 10.\]&lt;br/&gt;Let \(\vec{s} = \vec{a} + \vec{b} + \vec{c}\). Then:&lt;br/&gt;\[|\vec{s}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 3 + 3 = 6.\]&lt;br/&gt;Also,&lt;br/&gt;\[\vec{r} \cdot \vec{s} = \vec{r} \cdot \vec{a} + \vec{r} \cdot \vec{b} + \vec{r} \cdot \vec{c} = 1 + 2 + 3 = 6.\]&lt;br/&gt;Applying Lagrange's identity to \(\vec{r}\) and \(\vec{s}\):&lt;br/&gt;\[|\vec{r} \times \vec{s}|^2 = |\vec{r}|^2 |\vec{s}|^2 - (\vec{r} \cdot \vec{s})^2 = (10)(6) - 6^2 = 60 - 36 = 24.\]&lt;br/&gt;Taking the positive square root gives \(|\vec{r} \times (\vec{a} + \vec{b} + \vec{c})| = \sqrt{24} = 2\sqrt{6}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the Cauchy-Schwarz inequality, \((\vec{r} \cdot \vec{s})^2 = 36 \le |\vec{r}|^2 |\vec{s}|^2 = 60\), so \(\vec{r}\) and \(\vec{s}\) are not collinear and the cross-product magnitude is strictly positive. Also, substituting \(\vec{r} = -\vec{a} + \vec{b} + 3\vec{c}\) back into the dot-product conditions gives \(\vec{r}\cdot\vec{a} = -1 + \frac{1}{2} + \frac{3}{2} = 1\), \(\vec{r}\cdot\vec{b} = -\frac{1}{2} + 1 + \frac{3}{2} = 2\), and \(\vec{r}\cdot\vec{c} = -\frac{1}{2} + \frac{1}{2} + 3 = 3\), confirming all conditions. Therefore, the value of \(\left|\vec{r} \times (\vec{a} + \vec{b} + \vec{c})\right|\) is \(2\sqrt{6}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(4\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(2\sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(4\sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

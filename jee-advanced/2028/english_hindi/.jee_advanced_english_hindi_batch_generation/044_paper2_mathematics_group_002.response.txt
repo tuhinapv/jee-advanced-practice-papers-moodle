@@ -1,0 +1,137 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral of differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function defined for \(x &gt; 0\) satisfying the differential equation \[x \frac{dy}{dx} + y = x^2 \ln x\] with the initial condition \(f(1) = \frac{8}{9}\). Then the value of \(\int_{1}^{e} f(x)\,dx\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(y = f(x)\), \(x &gt; 0\) के लिए परिभाषित एक अवकलनीय फलन है जो प्रारंभिक प्रतिबंध \(f(1) = \frac{8}{9}\) के साथ अवकल समीकरण \[x \frac{dy}{dx} + y = x^2 \ln x\] को संतुष्ट करता है। तब \(\int_{1}^{e} f(x)\,dx\) का मान है:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(y = f(x)\) for \(x &gt; 0\) satisfying \(x \frac{dy}{dx} + y = x^2 \ln x\) with \(f(1) = \frac{8}{9}\). We need to evaluate the definite integral \(\int_{1}^{e} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\), \(\ln x\) is real-valued and continuous on \([1, e]\), and we can divide or rewrite the differential equation using the product rule without division by zero.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product rule of differentiation: \(\frac{d}{dx}(xy) = x \frac{dy}{dx} + y\).&lt;br/&gt;2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewriting the left-hand side of the differential equation using the product rule, we get: \[\frac{d}{dx}(xy) = x^2 \ln x.\] Integrating both sides with respect to \(x\): \[xy = \int x^2 \ln x\,dx.\] Applying integration by parts with \(u = \ln x\) and \(dv = x^2\,dx\) (so \(du = \frac{1}{x}\,dx\) and \(v = \frac{x^3}{3}\)): \[xy = \frac{x^3}{3}\ln x - \int \frac{x^3}{3} \cdot \frac{1}{x}\,dx = \frac{x^3}{3}\ln x - \frac{x^3}{9} + C.\] Substituting \(x = 1\) and \(y = f(1) = \frac{8}{9}\): \[1 \cdot \frac{8}{9} = 0 - \frac{1}{9} + C \implies C = 1.\] Thus, for \(x &gt; 0\): \[f(x) = \frac{x^2}{3}\ln x - \frac{x^2}{9} + \frac{1}{x}.\] Now we compute the definite integral from \(1\) to \(e\): \[\int_{1}^{e} f(x)\,dx = \frac{1}{3}\int_{1}^{e} x^2 \ln x\,dx - \frac{1}{9}\int_{1}^{e} x^2\,dx + \int_{1}^{e} \frac{1}{x}\,dx.\] Evaluating each term separately: \[\frac{1}{3}\int_{1}^{e} x^2 \ln x\,dx = \frac{1}{3}\left[\frac{x^3}{3}\ln x - \frac{x^3}{9}\right]_{1}^{e} = \frac{1}{3}\left(\frac{e^3}{3} - \frac{e^3}{9} + \frac{1}{9}\right) = \frac{2e^3 + 1}{27},\] \[-\frac{1}{9}\int_{1}^{e} x^2\,dx = -\frac{1}{9}\left[\frac{x^3}{3}\right]_{1}^{e} = -\frac{e^3 - 1}{27},\] \[\int_{1}^{e} \frac{1}{x}\,dx = \left[\ln x\right]_{1}^{e} = 1.\] Adding all three contributions: \[\int_{1}^{e} f(x)\,dx = \frac{2e^3 + 1 - e^3 + 1}{27} + 1 = \frac{e^3 + 2}{27} + 1 = \frac{e^3 + 29}{27}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(xy = \frac{x^3}{3}\ln x - \frac{x^3}{9} + 1\) gives \(x y' + y = x^2\ln x + \frac{x^2}{3} - \frac{x^2}{3} = x^2\ln x\), and \(f(1) = -\frac{1}{9} + 1 = \frac{8}{9}\), confirming the solution. Therefore, the value of the definite integral is \(\frac{e^3 + 29}{27}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x &gt; 0\) के लिए एक अवकलनीय फलन \(y = f(x)\) दिया गया है जो प्रारंभिक प्रतिबंध \(f(1) = \frac{8}{9}\) के साथ अवकल समीकरण \(x \frac{dy}{dx} + y = x^2 \ln x\) को संतुष्ट करता है। हमें निश्चित समाकल \(\int_{1}^{e} f(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &gt; 0\) है, इसलिए \([1, e]\) पर \(\ln x\) वास्तविक और संतत है, और हम शून्य से भाग दिए बिना गुणन नियम का उपयोग करके अवकल समीकरण को पुनः लिख सकते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अवकलन का गुणन नियम: \(\frac{d}{dx}(xy) = x \frac{dy}{dx} + y\)।&lt;br/&gt;2. खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;गुणन नियम का उपयोग करके अवकल समीकरण के बाएँ पक्ष को पुनः लिखने पर हमें प्राप्त होता है: \[\frac{d}{dx}(xy) = x^2 \ln x.\] दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर: \[xy = \int x^2 \ln x\,dx.\] \(u = \ln x\) और \(dv = x^2\,dx\) लेकर खंडशः समाकलन लागू करने पर (जिससे \(du = \frac{1}{x}\,dx\) और \(v = \frac{x^3}{3}\)): \[xy = \frac{x^3}{3}\ln x - \int \frac{x^3}{3} \cdot \frac{1}{x}\,dx = \frac{x^3}{3}\ln x - \frac{x^3}{9} + C.\] \(x = 1\) और \(y = f(1) = \frac{8}{9}\) रखने पर: \[1 \cdot \frac{8}{9} = 0 - \frac{1}{9} + C \implies C = 1.\] अतः \(x &gt; 0\) के लिए: \[f(x) = \frac{x^2}{3}\ln x - \frac{x^2}{9} + \frac{1}{x}.\] अब हम \(1\) से \(e\) तक निश्चित समाकल की गणना करते हैं: \[\int_{1}^{e} f(x)\,dx = \frac{1}{3}\int_{1}^{e} x^2 \ln x\,dx - \frac{1}{9}\int_{1}^{e} x^2\,dx + \int_{1}^{e} \frac{1}{x}\,dx.\] प्रत्येक पद का अलग-अलग मान निकालने पर: \[\frac{1}{3}\int_{1}^{e} x^2 \ln x\,dx = \frac{1}{3}\left[\frac{x^3}{3}\ln x - \frac{x^3}{9}\right]_{1}^{e} = \frac{1}{3}\left(\frac{e^3}{3} - \frac{e^3}{9} + \frac{1}{9}\right) = \frac{2e^3 + 1}{27},\] \[-\frac{1}{9}\int_{1}^{e} x^2\,dx = -\frac{1}{9}\left[\frac{x^3}{3}\right]_{1}^{e} = -\frac{e^3 - 1}{27},\] \[\int_{1}^{e} \frac{1}{x}\,dx = \left[\ln x\right]_{1}^{e} = 1.\] तीनों पदों को जोड़ने पर: \[\int_{1}^{e} f(x)\,dx = \frac{2e^3 + 1 - e^3 + 1}{27} + 1 = \frac{e^3 + 2}{27} + 1 = \frac{e^3 + 29}{27}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(xy = \frac{x^3}{3}\ln x - \frac{x^3}{9} + 1\) का अवकलन करने पर \(x y' + y = x^2\ln x + \frac{x^2}{3} - \frac{x^2}{3} = x^2\ln x\) प्राप्त होता है, और \(f(1) = -\frac{1}{9} + 1 = \frac{8}{9}\) है, जो हल की पुष्टि करता है। अतः निश्चित समाकल का मान \(\frac{e^3 + 29}{27}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{e^3 + 2}{27}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{e^3 + 26}{27}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{e^3 + 29}{27}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{2e^3 + 29}{27}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_MULTIPLECORRECT_Q02 - Properties of linear differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: [0, \infty) \to \mathbb{R}\) be a differentiable function satisfying the differential equation \[(1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\] with \(f(0) = 0\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f: [0, \infty) \to \mathbb{R}\) एक अवकलनीय फलन है जो \(f(0) = 0\) के साथ अवकल समीकरण \[(1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\] को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(y = f(x)\) on \([0, \infty)\) satisfies \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) with \(f(0) = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For all \(x \in [0, \infty)\), \(1 + x^2 \ge 1 &gt; 0\), and \(\tan^{-1} x \in \left[0, \frac{\pi}{2}\right)\) is continuous and differentiable.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product rule: \(\frac{d}{dx}\left[(1 + x^2)y\right] = (1 + x^2)\frac{dy}{dx} + 2xy\).&lt;br/&gt;2. Standard integral: \(\int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\).&lt;br/&gt;3. First derivative test for extrema.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Recognizing the left-hand side as an exact derivative: \[\frac{d}{dx}\left[(1 + x^2)y\right] = \frac{1}{1 + x^2}.\] Integrating both sides with respect to \(x\): \[(1 + x^2)y = \tan^{-1} x + C.\] Using \(f(0) = 0\), we obtain \(1 \cdot 0 = 0 + C \implies C = 0\). Hence, \[f(x) = \frac{\tan^{-1} x}{1 + x^2}.\] Now we evaluate each statement:&lt;br/&gt;First, consider \(\int_{0}^{1} f(x)\,dx\): \[\int_{0}^{1} \frac{\tan^{-1} x}{1 + x^2}\,dx = \left[\frac{(\tan^{-1} x)^2}{2}\right]_{0}^{1} = \frac{(\pi/4)^2}{2} = \frac{\pi^2}{32}.\] Thus, \(\int_{0}^{1} f(x)\,dx = \frac{\pi^2}{32}\) is true.&lt;br/&gt;Second, consider \(\int_{0}^{1} (1 + x^2)f(x)\,dx\): \[\int_{0}^{1} \tan^{-1} x\,dx = \left[x\tan^{-1} x - \frac{1}{2}\ln(1 + x^2)\right]_{0}^{1} = \frac{\pi}{4} - \frac{1}{2}\ln 2.\] Thus, the statement claiming \(\int_{0}^{1} (1 + x^2)f(x)\,dx = \frac{\pi}{4} - \ln 2\) is false.&lt;br/&gt;Third, consider the extrema of \(f(x)\) on \([0, \infty)\). Differentiating \(f(x)\): \[f'(x) = \frac{(1 + x^2)\cdot \frac{1}{1 + x^2} - (\tan^{-1} x)(2x)}{(1 + x^2)^2} = \frac{1 - 2x\tan^{-1} x}{(1 + x^2)^2}.\] Let \(g(x) = 1 - 2x\tan^{-1} x\). Since both \(2x\) and \(\tan^{-1} x\) are strictly increasing and non-negative on \([0, \infty)\), \(g(x)\) is strictly decreasing on \([0, \infty)\). At \(x = \frac{1}{\sqrt{3}}\), \[g\left(\frac{1}{\sqrt{3}}\right) = 1 - \frac{2}{\sqrt{3}} \cdot \frac{\pi}{6} = 1 - \frac{\pi}{3\sqrt{3}} &gt; 0\] (since \(\pi &lt; 3\sqrt{3}\)). At \(x = 1\), \[g(1) = 1 - 2(1)\left(\frac{\pi}{4}\right) = 1 - \frac{\pi}{2} &lt; 0.\] By the Intermediate Value Theorem, there exists a unique \(x_0 \in \left(\frac{1}{\sqrt{3}}, 1\right)\) such that \(g(x_0) = 0\), with \(f'(x) &gt; 0\) on \([0, x_0)\) and \(f'(x) &lt; 0\) on \((x_0, \infty)\). Therefore, \(f(x)\) attains its maximum value on \([0, \infty)\) at some \(x_0 \in \left(\frac{1}{\sqrt{3}}, 1\right)\), which is true.&lt;br/&gt;Fourth, consider \(\int_{0}^{\infty} f(x)\,dx\): \[\int_{0}^{\infty} \frac{\tan^{-1} x}{1 + x^2}\,dx = \lim_{b \to \infty} \left[\frac{(\tan^{-1} x)^2}{2}\right]_{0}^{b} = \frac{(\pi/2)^2}{2} = \frac{\pi^2}{8}.\] Thus, the statement claiming \(\int_{0}^{\infty} f(x)\,dx = \frac{\pi^2}{4}\) is false.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(\int_{0}^{1} f(x)\,dx = \frac{\pi^2}{32}\) and the statement that \(f(x)\) attains its maximum value on \([0, \infty)\) at some \(x_0 \in \left(\frac{1}{\sqrt{3}}, 1\right)\) are verified to be true, while the other two statements are false.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;\([0, \infty)\) पर फलन \(y = f(x)\), \(f(0) = 0\) के साथ \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{1}{1 + x^2}\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी \(x \in [0, \infty)\) के लिए, \(1 + x^2 \ge 1 &gt; 0\) है, और \(\tan^{-1} x \in \left[0, \frac{\pi}{2}\right)\) संतत तथा अवकलनीय है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. गुणन नियम: \(\frac{d}{dx}\left[(1 + x^2)y\right] = (1 + x^2)\frac{dy}{dx} + 2xy\)।&lt;br/&gt;2. मानक समाकल: \(\int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\)।&lt;br/&gt;3. चरम मानों के लिए प्रथम अवकलज परीक्षण।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;बाएँ पक्ष को एक यथार्थ अवकलज के रूप में पहचानने पर: \[\frac{d}{dx}\left[(1 + x^2)y\right] = \frac{1}{1 + x^2}.\] दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर: \[(1 + x^2)y = \tan^{-1} x + C.\] \(f(0) = 0\) का उपयोग करने पर \(1 \cdot 0 = 0 + C \implies C = 0\) प्राप्त होता है। अतः, \[f(x) = \frac{\tan^{-1} x}{1 + x^2}.\] अब हम प्रत्येक कथन का मूल्यांकन करते हैं:&lt;br/&gt;प्रथम, \(\int_{0}^{1} f(x)\,dx\) पर विचार करें: \[\int_{0}^{1} \frac{\tan^{-1} x}{1 + x^2}\,dx = \left[\frac{(\tan^{-1} x)^2}{2}\right]_{0}^{1} = \frac{(\pi/4)^2}{2} = \frac{\pi^2}{32}.\] अतः \(\int_{0}^{1} f(x)\,dx = \frac{\pi^2}{32}\) सत्य है।&lt;br/&gt;द्वितीय, \(\int_{0}^{1} (1 + x^2)f(x)\,dx\) पर विचार करें: \[\int_{0}^{1} \tan^{-1} x\,dx = \left[x\tan^{-1} x - \frac{1}{2}\ln(1 + x^2)\right]_{0}^{1} = \frac{\pi}{4} - \frac{1}{2}\ln 2.\] अतः \(\int_{0}^{1} (1 + x^2)f(x)\,dx = \frac{\pi}{4} - \ln 2\) वाला कथन असत्य है।&lt;br/&gt;तृतीय, \([0, \infty)\) पर \(f(x)\) के चरम मान पर विचार करें। \(f(x)\) का अवकलन करने पर: \[f'(x) = \frac{(1 + x^2)\cdot \frac{1}{1 + x^2} - (\tan^{-1} x)(2x)}{(1 + x^2)^2} = \frac{1 - 2x\tan^{-1} x}{(1 + x^2)^2}.\] मान लीजिए \(g(x) = 1 - 2x\tan^{-1} x\) है। चूँकि \([0, \infty)\) पर \(2x\) और \(\tan^{-1} x\) दोनों निरंतर वर्धमान तथा अऋणात्मक हैं, इसलिए \(g(x)\), \([0, \infty)\) पर निरंतर ह्रासमान है। \(x = \frac{1}{\sqrt{3}}\) पर, \[g\left(\frac{1}{\sqrt{3}}\right) = 1 - \frac{2}{\sqrt{3}} \cdot \frac{\pi}{6} = 1 - \frac{\pi}{3\sqrt{3}} &gt; 0\] (चूँकि \(\pi &lt; 3\sqrt{3}\))। \(x = 1\) पर, \[g(1) = 1 - 2(1)\left(\frac{\pi}{4}\right) = 1 - \frac{\pi}{2} &lt; 0.\] मध्यवर्ती मान प्रमेय से, एक अद्वितीय \(x_0 \in \left(\frac{1}{\sqrt{3}}, 1\right)\) का अस्तित्व है जहाँ \(g(x_0) = 0\), तथा \([0, x_0)\) पर \(f'(x) &gt; 0\) और \((x_0, \infty)\) पर \(f'(x) &lt; 0\) है। अतः \(f(x)\), \([0, \infty)\) पर अपना अधिकतम मान किसी \(x_0 \in \left(\frac{1}{\sqrt{3}}, 1\right)\) पर प्राप्त करता है, जो सत्य है।&lt;br/&gt;चतुर्थ, \(\int_{0}^{\infty} f(x)\,dx\) पर विचार करें: \[\int_{0}^{\infty} \frac{\tan^{-1} x}{1 + x^2}\,dx = \lim_{b \to \infty} \left[\frac{(\tan^{-1} x)^2}{2}\right]_{0}^{b} = \frac{(\pi/2)^2}{2} = \frac{\pi^2}{8}.\] अतः \(\int_{0}^{\infty} f(x)\,dx = \frac{\pi^2}{4}\) वाला कथन असत्य है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\int_{0}^{1} f(x)\,dx = \frac{\pi^2}{32}\) और यह कथन कि \(f(x)\), \([0, \infty)\) पर अपना अधिकतम मान किसी \(x_0 \in \left(\frac{1}{\sqrt{3}}, 1\right)\) पर प्राप्त करता है, दोनों सत्य सत्यापित होते हैं, जबकि अन्य दो कथन असत्य हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\int_{0}^{1} f(x)\,dx = \frac{\pi^2}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\int_{0}^{1} (1 + x^2)f(x)\,dx = \frac{\pi}{4} - \ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The function \(f(x)\) attains its maximum value on \([0, \infty)\) at some \(x_0 \in \left(\frac{1}{\sqrt{3}}, 1\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\int_{0}^{\infty} f(x)\,dx = \frac{\pi^2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_NUMERICALANSWER_Q03 - Volume of tetrahedron from coterminous vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors representing the coterminous edges of a tetrahedron such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\). If the angle between every pair of these vectors is \(\frac{\pi}{3}\), find the square of the volume of the tetrahedron.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) एक चतुष्फलक की सह-अंतिम (coterminous) कोरों को निरूपित करने वाले तीन सदिश हैं, इस प्रकार कि \(|\vec{a}| = 2\), \(|\vec{b}| = 3\) और \(|\vec{c}| = 4\) है। यदि इन सदिशों के प्रत्येक युग्म के बीच का कोण \(\frac{\pi}{3}\) है, तो चतुष्फलक के आयतन का वर्ग ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Three coterminous edge vectors of a tetrahedron have magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\), and the angle between any two of them is \(\theta = \frac{\pi}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The volume \(V\) of the tetrahedron is non-negative, and its square \(V^2\) depends only on the scalar triple product squared, \([\vec{a}\ \vec{b}\ \vec{c}]^2\), which is independent of orientation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{c}]\right|\).&lt;br/&gt;2. Gram determinant identity for the scalar triple product: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the dot products using \(\vec{u}\cdot\vec{v} = |\vec{u}||\vec{v}|\cos\frac{\pi}{3} = \frac{1}{2}|\vec{u}||\vec{v}|\): \[\vec{a}\cdot\vec{a} = 4, \quad \vec{b}\cdot\vec{b} = 9, \quad \vec{c}\cdot\vec{c} = 16,\] \[\vec{a}\cdot\vec{b} = \frac{1}{2}(2)(3) = 3, \quad \vec{b}\cdot\vec{c} = \frac{1}{2}(3)(4) = 6, \quad \vec{c}\cdot\vec{a} = \frac{1}{2}(4)(2) = 4.\] Substituting these into the Gram determinant: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp; 3 &amp; 4 \\ 3 &amp; 9 &amp; 6 \\ 4 &amp; 6 &amp; 16 \end{vmatrix}.\] Expanding along the first row: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = 4(9 \cdot 16 - 6 \cdot 6) - 3(3 \cdot 16 - 6 \cdot 4) + 4(3 \cdot 6 - 9 \cdot 4)\] \[= 4(144 - 36) - 3(48 - 24) + 4(18 - 36)\] \[= 4(108) - 3(24) + 4(-18) = 432 - 72 - 72 = 288.\] Therefore, the square of the volume of the tetrahedron is: \[V^2 = \frac{1}{36}[\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{288}{36} = 8.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the Gram matrix is positive definite (as \(\theta = \frac{\pi}{3} \in (0, \frac{\pi}{2})\) and the three vectors are linearly independent), \(V^2 &gt; 0\) is physically and geometrically consistent. Thus, the square of the volume of the tetrahedron is \(8\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;एक चतुष्फलक की तीन सह-अंतिम कोर सदिशों के परिमाण \(|\vec{a}| = 2\), \(|\vec{b}| = 3\) और \(|\vec{c}| = 4\) हैं, तथा इनमें से किन्हीं दो के बीच का कोण \(\theta = \frac{\pi}{3}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चतुष्फलक का आयतन \(V\) अऋणात्मक है, और इसका वर्ग \(V^2\) केवल अदिश त्रिक गुणनफल के वर्ग \([\vec{a}\ \vec{b}\ \vec{c}]^2\) पर निर्भर करता है, जो अभिविन्यास से स्वतंत्र है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सह-अंतिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन: \(V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{c}]\right|\)।&lt;br/&gt;2. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक (Gram determinant) सर्वसमिका: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, \(\vec{u}\cdot\vec{v} = |\vec{u}||\vec{v}|\cos\frac{\pi}{3} = \frac{1}{2}|\vec{u}||\vec{v}|\) का उपयोग करके अदिश गुणनफलों की गणना करते हैं: \[\vec{a}\cdot\vec{a} = 4, \quad \vec{b}\cdot\vec{b} = 9, \quad \vec{c}\cdot\vec{c} = 16,\] \[\vec{a}\cdot\vec{b} = \frac{1}{2}(2)(3) = 3, \quad \vec{b}\cdot\vec{c} = \frac{1}{2}(3)(4) = 6, \quad \vec{c}\cdot\vec{a} = \frac{1}{2}(4)(2) = 4.\] इन्हें ग्राम सारणिक में रखने पर: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp; 3 &amp; 4 \\ 3 &amp; 9 &amp; 6 \\ 4 &amp; 6 &amp; 16 \end{vmatrix}.\] प्रथम पंक्ति के अनुदिश प्रसार करने पर: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = 4(9 \cdot 16 - 6 \cdot 6) - 3(3 \cdot 16 - 6 \cdot 4) + 4(3 \cdot 6 - 9 \cdot 4)\] \[= 4(144 - 36) - 3(48 - 24) + 4(18 - 36)\] \[= 4(108) - 3(24) + 4(-18) = 432 - 72 - 72 = 288.\] अतः चतुष्फलक के आयतन का वर्ग है: \[V^2 = \frac{1}{36}[\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{288}{36} = 8.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि ग्राम आव्यूह धनात्मक निश्चित है (क्योंकि \(\theta = \frac{\pi}{3} \in (0, \frac{\pi}{2})\) और तीनों सदिश रैखिकतः स्वतंत्र हैं), इसलिए \(V^2 &gt; 0\) भौतिक और ज्यामितीय रूप से संगत है। अतः चतुष्फलक के आयतन का वर्ग \(8\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

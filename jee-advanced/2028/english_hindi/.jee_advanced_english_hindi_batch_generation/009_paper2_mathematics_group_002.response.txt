@@ -1,0 +1,246 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q01 - Linear differential equation and definite integral</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+with \(y(1) = -\dfrac{1}{16}\). Then the value of the definite integral \(\displaystyle \int_{1}^{e} y(x)\,dx\) is:&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y = y(x)\), अंतराल \((0, \infty)\) पर एक अवकलनीय फलन है जो अवकल समीकरण
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+को \(y(1) = -\dfrac{1}{16}\) के साथ संतुष्ट करता है। तब निश्चित समाकल \(\displaystyle \int_{1}^{e} y(x)\,dx\) का मान है:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \(x \frac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), with the initial condition \(y(1) = -\frac{1}{16}\). We need to evaluate \(\int_{1}^{e} y(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) on the domain \((0, \infty)\) and specifically on the interval \([1, e]\), we can divide by \(x\) without division-by-zero issues, and \(\ln x\) is well-defined and real-valued.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard form of a linear first-order differential equation: \(\frac{dy}{dx} + P(x)y = Q(x)\), with integrating factor \(\text{IF} = e^{\int P(x)\,dx}\) and general solution \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\).&lt;br/&gt;2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given differential equation by \(x\), we obtain:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+Here, \(P(x) = \frac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is:
+\[\text{IF} = \exp\left(\int \frac{2}{x}\,dx\right) = e^{2\ln x} = x^2\]
+Multiplying by \(x^2\) and integrating gives:
+\[x^2 y = \int x^3 \ln x \, dx + C\]
+Applying integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\):
+\[\int x^3 \ln x \, dx = (\ln x)\frac{x^4}{4} - \int \frac{1}{x} \cdot \frac{x^4}{4}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16}\]
+Thus:
+\[x^2 y = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+Applying the initial condition \(y(1) = -\frac{1}{16}\):
+\[1^2 \left(-\frac{1}{16}\right) = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies -\frac{1}{16} = -\frac{1}{16} + C \implies C = 0\]
+Hence, for \(x &gt; 0\):
+\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]
+Now, we evaluate the definite integral:
+\[\int_{1}^{e} y(x)\,dx = \frac{1}{4}\int_{1}^{e} x^2 \ln x \, dx - \frac{1}{16}\int_{1}^{e} x^2 \, dx\]
+Using integration by parts for the first integral with \(u = \ln x\) and \(dv = x^2\,dx\):
+\[\int_{1}^{e} x^2 \ln x \, dx = \left[\frac{x^3}{3}\ln x - \frac{x^3}{9}\right]_{1}^{e} = \left(\frac{e^3}{3} - \frac{e^3}{9}\right) - \left(0 - \frac{1}{9}\right) = \frac{2e^3 + 1}{9}\]
+For the second integral:
+\[\int_{1}^{e} x^2 \, dx = \left[\frac{x^3}{3}\right]_{1}^{e} = \frac{e^3 - 1}{3}\]
+Substituting both results back:
+\[\int_{1}^{e} y(x)\,dx = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48} = \frac{4(2e^3 + 1) - 3(e^3 - 1)}{144} = \frac{8e^3 + 4 - 3e^3 + 3}{144} = \frac{5e^3 + 7}{144}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) gives \(y'(x) = \frac{x}{2}\ln x + \frac{x}{4} - \frac{x}{8} = \frac{x}{2}\ln x + \frac{x}{8}\), so \(xy'(x) + 2y(x) = \left(\frac{x^2}{2}\ln x + \frac{x^2}{8}\right) + \left(\frac{x^2}{2}\ln x - \frac{x^2}{8}\right) = x^2\ln x\), confirming the solution. Therefore, the value of the definite integral is \(\dfrac{5e^3 + 7}{144}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in (0, \infty)\) के लिए प्रथम कोटि का अवकल समीकरण \(x \frac{dy}{dx} + 2y = x^2 \ln x\) तथा प्रारंभिक शर्त \(y(1) = -\frac{1}{16}\) दी गई है। हमें \(\int_{1}^{e} y(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि प्रांत \((0, \infty)\) और विशेष रूप से अंतराल \([1, e]\) पर \(x &gt; 0\) है, इसलिए हम बिना किसी शून्य-भाजन समस्या के \(x\) से भाग दे सकते हैं, तथा \(\ln x\) सुपरिभाषित और वास्तविक मान वाला है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. रैखिक प्रथम कोटि अवकल समीकरण का मानक रूप: \(\frac{dy}{dx} + P(x)y = Q(x)\), जिसका समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) और व्यापक हल \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\) होता है।&lt;br/&gt;2. खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरणबद्ध हल&lt;/strong&gt;&lt;br/&gt;दिए गए अवकल समीकरण को \(x\) से विभाजित करने पर:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+यहाँ \(P(x) = \frac{2}{x}\) और \(Q(x) = x \ln x\) है। समाकलन गुणक है:
+\[\text{IF} = \exp\left(\int \frac{2}{x}\,dx\right) = e^{2\ln x} = x^2\]
+\(x^2\) से गुणा करके समाकलन करने पर:
+\[x^2 y = \int x^3 \ln x \, dx + C\]
+\(u = \ln x\) और \(dv = x^3\,dx\) लेकर खंडशः समाकलन करने पर:
+\[\int x^3 \ln x \, dx = (\ln x)\frac{x^4}{4} - \int \frac{1}{x} \cdot \frac{x^4}{4}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16}\]
+अतः:
+\[x^2 y = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+प्रारंभिक शर्त \(y(1) = -\frac{1}{16}\) रखने पर:
+\[1^2 \left(-\frac{1}{16}\right) = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies -\frac{1}{16} = -\frac{1}{16} + C \implies C = 0\]
+इसलिए, \(x &gt; 0\) के लिए:
+\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]
+अब निश्चित समाकल का मान ज्ञात करते हैं:
+\[\int_{1}^{e} y(x)\,dx = \frac{1}{4}\int_{1}^{e} x^2 \ln x \, dx - \frac{1}{16}\int_{1}^{e} x^2 \, dx\]
+पहले समाकल के लिए \(u = \ln x\) और \(dv = x^2\,dx\) लेकर खंडशः समाकलन करने पर:
+\[\int_{1}^{e} x^2 \ln x \, dx = \left[\frac{x^3}{3}\ln x - \frac{x^3}{9}\right]_{1}^{e} = \left(\frac{e^3}{3} - \frac{e^3}{9}\right) - \left(0 - \frac{1}{9}\right) = \frac{2e^3 + 1}{9}\]
+दूसरे समाकल के लिए:
+\[\int_{1}^{e} x^2 \, dx = \left[\frac{x^3}{3}\right]_{1}^{e} = \frac{e^3 - 1}{3}\]
+दोनों मानों को रखने पर:
+\[\int_{1}^{e} y(x)\,dx = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48} = \frac{4(2e^3 + 1) - 3(e^3 - 1)}{144} = \frac{8e^3 + 4 - 3e^3 + 3}{144} = \frac{5e^3 + 7}{144}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) का अवकलन करने पर \(y'(x) = \frac{x}{2}\ln x + \frac{x}{8}\) प्राप्त होता है, जिससे \(xy'(x) + 2y(x) = x^2\ln x\) की पुष्टि होती है। अतः निश्चित समाकल का मान \(\dfrac{5e^3 + 7}{144}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{5e^3 - 7}{144}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{5e^3 + 7}{144}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{11e^3 + 1}{144}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{7e^3 + 5}{144}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_Q02 - Vector triple product and tetrahedron volume</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors in \(\mathbb{R}^3\) with magnitudes \(|\vec{a}| = 3\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 2\) such that \(\vec{a}\) and \(\vec{b}\) are non-collinear and \(\vec{a} \cdot \vec{b} = 3\). If
+\[(\vec{a} \times \vec{b}) \times \vec{c} = \frac{1}{3}|\vec{b}||\vec{c}|\vec{a},\]
+then which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\mathbb{R}^3\) में \(\vec{a}, \vec{b}, \vec{c}\) तीन सदिश हैं जिनके परिमाण \(|\vec{a}| = 3\), \(|\vec{b}| = 3\), तथा \(|\vec{c}| = 2\) हैं, इस प्रकार कि \(\vec{a}\) और \(\vec{b}\) असंरेख (non-collinear) हैं तथा \(\vec{a} \cdot \vec{b} = 3\) है। यदि
+\[(\vec{a} \times \vec{b}) \times \vec{c} = \frac{1}{3}|\vec{b}||\vec{c}|\vec{a}\]
+है, तो निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = 3\), \(|\vec{b}| = 3\), \(|\vec{c}| = 2\), \(\vec{a} \cdot \vec{b} = 3\), \(\vec{a}\) and \(\vec{b}\) non-collinear, and the vector triple product relation \((\vec{a} \times \vec{b}) \times \vec{c} = \frac{1}{3}|\vec{b}||\vec{c}|\vec{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The angle \(\theta\) between two non-zero vectors lies in \([0, \pi]\), so \(\sin\theta \ge 0\). Volume and area are non-negative geometric quantities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;2. Area of a triangle with adjacent sides \(\vec{b}\) and \(\vec{c}\): \(A = \frac{1}{2}|\vec{b} \times \vec{c}| = \frac{1}{2}|\vec{b}||\vec{c}|\sin\theta\).&lt;br/&gt;3. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\), where \([\vec{a}\ \vec{b}\ \vec{c}]^2\) equals the determinant of the Gram matrix of dot products.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding the left-hand side of the given vector triple product identity:
+\[(\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{3}|\vec{b}||\vec{c}|\vec{a}\]
+Rearranging terms gives:
+\[(\vec{a} \cdot \vec{c})\vec{b} - \left(\vec{b} \cdot \vec{c} + \frac{1}{3}|\vec{b}||\vec{c}|\right)\vec{a} = \vec{0}\]
+Since \(\vec{a}\) and \(\vec{b}\) are non-collinear (linearly independent), both scalar coefficients must vanish:
+\[\vec{a} \cdot \vec{c} = 0 \quad \text{and} \quad \vec{b} \cdot \vec{c} = -\frac{1}{3}|\vec{b}||\vec{c}|\]
+From \(\vec{a} \cdot \vec{c} = 0\), the vectors \(\vec{a}\) and \(\vec{c}\) are perpendicular, so the angle between \(\vec{a}\) and \(\vec{c}\) is \(\frac{\pi}{2}\).
+If \(\theta\) is the angle between \(\vec{b}\) and \(\vec{c}\), then:
+\[\cos\theta = \frac{\vec{b} \cdot \vec{c}}{|\vec{b}||\vec{c}|} = -\frac{1}{3}\]
+Therefore, \(\vec{b} \cdot \vec{c} = -\frac{1}{3}(3)(2) = -2\), and \(\sin\theta = \sqrt{1 - \left(-\frac{1}{3}\right)^2} = \frac{2\sqrt{2}}{3}\).
+The area of the triangle formed by \(\vec{b}\) and \(\vec{c}\) as adjacent sides is:
+\[A = \frac{1}{2}|\vec{b} \times \vec{c}| = \frac{1}{2}(3)(2)\left(\frac{2\sqrt{2}}{3}\right) = 2\sqrt{2}\text{ square units}\]
+Next, we compute the square of the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}]\):
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix} = \begin{vmatrix} 9 &amp; 3 &amp; 0 \\ 3 &amp; 9 &amp; -2 \\ 0 &amp; -2 &amp; 4 \end{vmatrix}\]
+Evaluating the determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = 9(36 - 4) - 3(12 - 0) + 0 = 288 - 36 = 252\]
+Thus, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{252} = 6\sqrt{7}\). The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is:
+\[V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{6\sqrt{7}}{6} = \sqrt{7}\text{ cubic units}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the Gram determinant is \(252 &gt; 0\), the three vectors form a valid non-degenerate set in \(\mathbb{R}^3\). Hence, the correct conclusions are that the angle between \(\vec{a}\) and \(\vec{c}\) is \(\frac{\pi}{2}\), and the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{7}\) cubic units.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}^3\) में तीन सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जिनके परिमाण \(|\vec{a}| = 3\), \(|\vec{b}| = 3\), \(|\vec{c}| = 2\) हैं, \(\vec{a} \cdot \vec{b} = 3\) है, \(\vec{a}\) और \(\vec{b}\) असंरेख हैं, तथा सदिश त्रिक गुणनफल संबंध \((\vec{a} \times \vec{b}) \times \vec{c} = \frac{1}{3}|\vec{b}||\vec{c}|\vec{a}\) दिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दो शून्येतर सदिशों के बीच का कोण \(\theta\), अंतराल \([0, \pi]\) में होता है, अतः \(\sin\theta \ge 0\) है। क्षेत्रफल और आयतन ऋणेतर ज्यामितीय राशियाँ हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणनफल: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\)।&lt;br/&gt;2. आसन्न भुजाओं \(\vec{b}\) और \(\vec{c}\) वाले त्रिभुज का क्षेत्रफल: \(A = \frac{1}{2}|\vec{b} \times \vec{c}| = \frac{1}{2}|\vec{b}||\vec{c}|\sin\theta\)।&lt;br/&gt;3. सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन: \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\), जहाँ \([\vec{a}\ \vec{b}\ \vec{c}]^2\) अदिश गुणनफलों के ग्राम आव्यूह (Gram matrix) के सारणिक के बराबर होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरणबद्ध हल&lt;/strong&gt;&lt;br/&gt;दिए गए सदिश त्रिक गुणनफल सर्वसमिका के बाएँ पक्ष का विस्तार करने पर:
+\[(\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{3}|\vec{b}||\vec{c}|\vec{a}\]
+पदों को व्यवस्थित करने पर:
+\[(\vec{a} \cdot \vec{c})\vec{b} - \left(\vec{b} \cdot \vec{c} + \frac{1}{3}|\vec{b}||\vec{c}|\right)\vec{a} = \vec{0}\]
+चूँकि \(\vec{a}\) और \(\vec{b}\) असंरेख (रैखिकतः स्वतंत्र) हैं, इसलिए दोनों अदिश गुणांक शून्य होने चाहिए:
+\[\vec{a} \cdot \vec{c} = 0 \quad \text{तथा} \quad \vec{b} \cdot \vec{c} = -\frac{1}{3}|\vec{b}||\vec{c}|\]
+\(\vec{a} \cdot \vec{c} = 0\) से स्पष्ट है कि \(\vec{a}\) और \(\vec{c}\) परस्पर लंबवत हैं, इसलिए \(\vec{a}\) और \(\vec{c}\) के बीच का कोण \(\frac{\pi}{2}\) है।
+यदि \(\vec{b}\) और \(\vec{c}\) के बीच का कोण \(\theta\) है, तो:
+\[\cos\theta = \frac{\vec{b} \cdot \vec{c}}{|\vec{b}||\vec{c}|} = -\frac{1}{3}\]
+अतः \(\vec{b} \cdot \vec{c} = -\frac{1}{3}(3)(2) = -2\), तथा \(\sin\theta = \sqrt{1 - \left(-\frac{1}{3}\right)^2} = \frac{2\sqrt{2}}{3}\) है।
+आसन्न भुजाओं \(\vec{b}\) और \(\vec{c}\) से बने त्रिभुज का क्षेत्रफल है:
+\[A = \frac{1}{2}|\vec{b} \times \vec{c}| = \frac{1}{2}(3)(2)\left(\frac{2\sqrt{2}}{3}\right) = 2\sqrt{2}\text{ वर्ग इकाई}\]
+अब हम अदिश त्रिक गुणनफल के वर्ग \([\vec{a}\ \vec{b}\ \vec{c}]^2\) की गणना करते हैं:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix} = \begin{vmatrix} 9 &amp; 3 &amp; 0 \\ 3 &amp; 9 &amp; -2 \\ 0 &amp; -2 &amp; 4 \end{vmatrix}\]
+सारणिक का मान निकालने पर:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = 9(36 - 4) - 3(12 - 0) + 0 = 288 - 36 = 252\]
+इस प्रकार, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{252} = 6\sqrt{7}\) है। सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन है:
+\[V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{6\sqrt{7}}{6} = \sqrt{7}\text{ घन इकाई}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि ग्राम सारणिक \(252 &gt; 0\) है, इसलिए तीनों सदिश \(\mathbb{R}^3\) में एक वैध अनपभ्रष्ट समुच्चय बनाते हैं। अतः सही निष्कर्ष यह हैं कि \(\vec{a}\) और \(\vec{c}\) के बीच का कोण \(\frac{\pi}{2}\) है, तथा सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन \(\sqrt{7}\) घन इकाई है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The angle between \(\vec{a}\) and \(\vec{c}\) is \(\dfrac{\pi}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;If \(\theta\) is the angle between \(\vec{b}\) and \(\vec{c}\), then \(\cos\theta = \dfrac{1}{3}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{7}\) cubic units.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The area of the triangle formed by \(\vec{b}\) and \(\vec{c}\) as adjacent sides is \(4\sqrt{2}\) square units.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q03 - Differential equation and bounded area</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be the solution of the differential equation
+\[(1 + e^x)\frac{dy}{dx} + y e^x = 1 + e^x\]
+passing through the point \((0, 1)\). Find the area (in square units) of the region bounded by the curve \(y = f(x)\), the line \(y = 1\), and the vertical lines \(x = -1\) and \(x = 1\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y = f(x)\), बिंदु \((0, 1)\) से होकर जाने वाले अवकल समीकरण
+\[(1 + e^x)\frac{dy}{dx} + y e^x = 1 + e^x\]
+का हल है। वक्र \(y = f(x)\), रेखा \(y = 1\) तथा ऊर्ध्वाधर रेखाओं \(x = -1\) और \(x = 1\) से घिरे क्षेत्र का क्षेत्रफल (वर्ग इकाई में) ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the differential equation \((1 + e^x)\frac{dy}{dx} + y e^x = 1 + e^x\) with the condition \(f(0) = 1\). We need to find the area bounded by \(y = f(x)\), \(y = 1\), \(x = -1\), and \(x = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + e^x &gt; 0\) for all \(x \in \mathbb{R}\), the function \(f(x)\) is defined and continuous on \([-1, 1]\). The area between two curves \(y = f(x)\) and \(y = 1\) on \([-1, 1]\) is given by \(\int_{-1}^{1} |f(x) - 1|\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product rule for differentiation: \(\frac{d}{dx}[y(1 + e^x)] = (1 + e^x)\frac{dy}{dx} + y e^x\).&lt;br/&gt;2. Area between curves: \(A = \int_{a}^{b} |f(x) - g(x)|\,dx\).&lt;br/&gt;3. Substitution in definite integrals: \(\int_{-a}^{0} h(x)\,dx = \int_{0}^{a} h(-u)\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Notice that the left-hand side of the differential equation is the exact derivative of \(y(1 + e^x)\):
+\[\frac{d}{dx}\left[y(1 + e^x)\right] = 1 + e^x\]
+Integrating both sides with respect to \(x\):
+\[y(1 + e^x) = x + e^x + C\]
+Using the initial condition \(f(0) = 1\):
+\[1(1 + e^0) = 0 + e^0 + C \implies 2 = 1 + C \implies C = 1\]
+Thus, the solution is:
+\[f(x) = \frac{x + e^x + 1}{1 + e^x} = 1 + \frac{x}{1 + e^x}\]
+Now, we find the area \(A\) bounded by \(y = f(x)\), \(y = 1\), \(x = -1\), and \(x = 1\):
+\[A = \int_{-1}^{1} |f(x) - 1|\,dx = \int_{-1}^{1} \left|\frac{x}{1 + e^x}\right|\,dx\]
+Since \(1 + e^x &gt; 0\) everywhere, the sign of \(\frac{x}{1 + e^x}\) depends only on \(x\): it is negative for \(x \in [-1, 0)\) and non-negative for \(x \in [0, 1]\). Splitting the integral at \(x = 0\):
+\[A = \int_{-1}^{0} \frac{-x}{1 + e^x}\,dx + \int_{0}^{1} \frac{x}{1 + e^x}\,dx\]
+In the first integral, substitute \(x = -u\) so that \(dx = -du\). When \(x = -1\), \(u = 1\), and when \(x = 0\), \(u = 0\):
+\[\int_{-1}^{0} \frac{-x}{1 + e^x}\,dx = \int_{1}^{0} \frac{u}{1 + e^{-u}}(-du) = \int_{0}^{1} \frac{u e^u}{e^u + 1}\,du\]
+Replacing the dummy variable \(u\) with \(x\) and combining both integrals over \([0, 1]\):
+\[A = \int_{0}^{1} \frac{x e^x}{1 + e^x}\,dx + \int_{0}^{1} \frac{x}{1 + e^x}\,dx = \int_{0}^{1} \frac{x(e^x + 1)}{1 + e^x}\,dx = \int_{0}^{1} x\,dx\]
+Evaluating the resulting integral:
+\[A = \left[\frac{x^2}{2}\right]_{0}^{1} = \frac{1}{2} = 0.5\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y = 1 + \frac{x}{1 + e^x}\) yields \(y(1 + e^x) = 1 + e^x + x\), whose derivative is \((1 + e^x)\frac{dy}{dx} + ye^x = 1 + e^x\), and at \(x = 0\), \(y = 1\). Also, \(A &gt; 0\) and lies within the bounding rectangle \([-1, 1] \times [1 - 1/(1+e^{-1}), 1 + 1/(1+e)]\) of area less than \(2\). Therefore, the required area is \(0.5\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें अवकल समीकरण \((1 + e^x)\frac{dy}{dx} + y e^x = 1 + e^x\) तथा शर्त \(f(0) = 1\) दी गई है। हमें \(y = f(x)\), \(y = 1\), \(x = -1\), और \(x = 1\) से घिरे क्षेत्र का क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि सभी \(x \in \mathbb{R}\) के लिए \(1 + e^x &gt; 0\) है, अतः फलन \(f(x)\) अंतराल \([-1, 1]\) पर परिभाषित और संतत है। अंतराल \([-1, 1]\) पर दो वक्रों \(y = f(x)\) और \(y = 1\) के बीच का क्षेत्रफल \(\int_{-1}^{1} |f(x) - 1|\,dx\) द्वारा दिया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अवकलन का गुणन नियम: \(\frac{d}{dx}[y(1 + e^x)] = (1 + e^x)\frac{dy}{dx} + y e^x\)।&lt;br/&gt;2. वक्रों के बीच का क्षेत्रफल: \(A = \int_{a}^{b} |f(x) - g(x)|\,dx\)।&lt;br/&gt;3. निश्चित समाकल में प्रतिस्थापन: \(\int_{-a}^{0} h(x)\,dx = \int_{0}^{a} h(-u)\,du\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरणबद्ध हल&lt;/strong&gt;&lt;br/&gt;ध्यान दें कि अवकल समीकरण का बायाँ पक्ष \(y(1 + e^x)\) का यथार्थ अवकलज है:
+\[\frac{d}{dx}\left[y(1 + e^x)\right] = 1 + e^x\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[y(1 + e^x) = x + e^x + C\]
+प्रारंभिक शर्त \(f(0) = 1\) का उपयोग करने पर:
+\[1(1 + e^0) = 0 + e^0 + C \implies 2 = 1 + C \implies C = 1\]
+अतः हल है:
+\[f(x) = \frac{x + e^x + 1}{1 + e^x} = 1 + \frac{x}{1 + e^x}\]
+अब हम \(y = f(x)\), \(y = 1\), \(x = -1\), और \(x = 1\) से घिरा क्षेत्रफल \(A\) ज्ञात करते हैं:
+\[A = \int_{-1}^{1} |f(x) - 1|\,dx = \int_{-1}^{1} \left|\frac{x}{1 + e^x}\right|\,dx\]
+चूँकि सर्वत्र \(1 + e^x &gt; 0\) है, इसलिए \(\frac{x}{1 + e^x}\) का चिह्न केवल \(x\) पर निर्भर करता है: यह \(x \in [-1, 0)\) के लिए ऋणात्मक और \(x \in [0, 1]\) के लिए ऋणेतर है। समाकल को \(x = 0\) पर विभाजित करने पर:
+\[A = \int_{-1}^{0} \frac{-x}{1 + e^x}\,dx + \int_{0}^{1} \frac{x}{1 + e^x}\,dx\]
+पहले समाकल में \(x = -u\) प्रतिस्थापित करने पर \(dx = -du\) प्राप्त होता है। जब \(x = -1\), तब \(u = 1\), और जब \(x = 0\), तब \(u = 0\):
+\[\int_{-1}^{0} \frac{-x}{1 + e^x}\,dx = \int_{1}^{0} \frac{u}{1 + e^{-u}}(-du) = \int_{0}^{1} \frac{u e^u}{e^u + 1}\,du\]
+डमी चर \(u\) को \(x\) से बदलने और \([0, 1]\) पर दोनों समाकलों को जोड़ने पर:
+\[A = \int_{0}^{1} \frac{x e^x}{1 + e^x}\,dx + \int_{0}^{1} \frac{x}{1 + e^x}\,dx = \int_{0}^{1} \frac{x(e^x + 1)}{1 + e^x}\,dx = \int_{0}^{1} x\,dx\]
+परिणामी समाकल का मान ज्ञात करने पर:
+\[A = \left[\frac{x^2}{2}\right]_{0}^{1} = \frac{1}{2} = 0.5\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y = 1 + \frac{x}{1 + e^x}\) से \(y(1 + e^x) = 1 + e^x + x\) प्राप्त होता है, जिसका अवकलन करने पर \((1 + e^x)\frac{dy}{dx} + ye^x = 1 + e^x\) मिलता है, तथा \(x = 0\) पर \(y = 1\) है। साथ ही, \(A &gt; 0\) है। अतः अभीष्ट क्षेत्रफल \(0.5\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

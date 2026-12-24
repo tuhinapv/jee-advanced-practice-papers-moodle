@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Solution of first order linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on the open interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) satisfying the differential equation&lt;/p&gt;
+\[ \frac{dy}{dx} + y \tan x = x \sec x \]
+&lt;p&gt;subject to the initial condition \(y(0) = 1\). What is the value of \(y\left(\frac{\pi}{4}\right)\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order linear differential equation \(\frac{dy}{dx} + y \tan x = x \sec x\) on the domain \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), together with the initial condition \(y(0) = 1\). We need to evaluate \(y\left(\frac{\pi}{4}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\cos x &amp;gt; 0\), so \(\sec x = \frac{1}{\cos x} &amp;gt; 0\) and \(\ln|\cos x| = \ln(\cos x)\). The principal branch of the natural logarithm is used.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\). Integration by parts is given by \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(P(x) = \tan x\) and \(Q(x) = x \sec x\). The integrating factor is&lt;/p&gt;
+\[ \text{IF} = e^{\int \tan x \, dx} = e^{-\ln(\cos x)} = \sec x. \]
+&lt;p&gt;Multiplying both sides of the differential equation by \(\sec x\), we obtain&lt;/p&gt;
+\[ \sec x \frac{dy}{dx} + y \sec x \tan x = x \sec^2 x \implies \frac{d}{dx}(y \sec x) = x \sec^2 x. \]
+&lt;p&gt;Integrating both sides with respect to \(x\) using integration by parts with \(u = x\) and \(dv = \sec^2 x \, dx\) (so \(du = dx\) and \(v = \tan x\)):&lt;/p&gt;
+\[ y \sec x = \int x \sec^2 x \, dx = x \tan x - \int \tan x \, dx = x \tan x + \ln(\cos x) + C. \]
+&lt;p&gt;Applying the initial condition \(y(0) = 1\):&lt;/p&gt;
+\[ 1 \cdot \sec 0 = 0 \cdot \tan 0 + \ln(\cos 0) + C \implies 1 = 0 + 0 + C \implies C = 1. \]
+&lt;p&gt;Thus, the particular solution is&lt;/p&gt;
+\[ y(x) = \cos x \left(x \tan x + \ln(\cos x) + 1\right) = x \sin x + \cos x \ln(\cos x) + \cos x. \]
+&lt;p&gt;Evaluating at \(x = \frac{\pi}{4}\), where \(\sin\frac{\pi}{4} = \cos\frac{\pi}{4} = \frac{1}{\sqrt{2}}\) and \(\ln\left(\frac{1}{\sqrt{2}}\right) = -\frac{1}{2}\ln 2\):&lt;/p&gt;
+\[ y\left(\frac{\pi}{4}\right) = \frac{\pi}{4\sqrt{2}} + \frac{1}{\sqrt{2}}\left(-\frac{1}{2}\ln 2\right) + \frac{1}{\sqrt{2}} = \frac{\pi + 4 - 2\ln 2}{4\sqrt{2}}. \]
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = x\sin x + \cos x\ln(\cos x) + \cos x\) gives \(y'(x) = \sin x + x\cos x - \sin x\ln(\cos x) - \sin x - \sin x = x\cos x - \sin x\ln(\cos x) - \sin x\). Then \(y'(x) + y(x)\tan x = x\cos x - \sin x\ln(\cos x) - \sin x + x\frac{\sin^2 x}{\cos x} + \sin x\ln(\cos x) + \sin x = x\left(\cos x + \frac{\sin^2 x}{\cos x}\right) = x\sec x\), confirming the solution. Therefore, the required value is \(\frac{\pi + 4 - 2\ln 2}{4\sqrt{2}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi + 4 + 2\ln 2}{4\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi - 2\ln 2}{4\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi + 4 - 2\ln 2}{4\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi + 4 - 4\ln 2}{4\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q02 - Geometric properties and triple products of vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\), satisfying&lt;/p&gt;
+\[ \vec{a} \cdot \vec{b} = 1, \qquad \vec{b} \cdot \vec{c} = 3, \qquad \vec{c} \cdot \vec{a} = \frac{3}{2}. \]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and pairwise dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), and \(\vec{c} \cdot \vec{a} = \frac{3}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All three vectors are taken to originate at the origin \(O\) when interpreting geometric distances and volumes. The standard right-handed orientation in \(\mathbb{R}^3 is used for cross products.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The square of the scalar triple product is given by the Gram determinant:
+\[ [\vec{a}\ \vec{b}\ \vec{c}]^2 = \det \begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}. \]
+2. The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\).
+3. The perpendicular distance from the terminal point of \(\vec{c}\) to the plane spanned by \(\vec{a}\) and \(\vec{b}\) is \(h = \frac{|[\vec{a}\ \vec{b}\ \vec{c}]|}{|\vec{a} \times \vec{b}|}\), where \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\).
+4. The vector triple product identity is \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the Gram determinant:&lt;/p&gt;
+\[ [\vec{a}\ \vec{b}\ \vec{c}]^2 = \det \begin{pmatrix} 1 &amp;amp; 1 &amp;amp; 3/2 \\ 1 &amp;amp; 4 &amp;amp; 3 \\ 3/2 &amp;amp; 3 &amp;amp; 9 \end{pmatrix}. \]
+&lt;p&gt;Factoring \(1, 2, 3\) from the three rows and \(1, 2, 3\) from the three columns gives&lt;/p&gt;
+\[ [\vec{a}\ \vec{b}\ \vec{c}]^2 = (1 \cdot 2 \cdot 3)^2 \det \begin{pmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{pmatrix} = 36 \left[ 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) \right] = 36 \left(\frac{3}{4} - \frac{1}{8} - \frac{1}{8}\right) = 18. \]
+&lt;p&gt;Hence, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{18} = 3\sqrt{2}\). Therefore, the volume of the tetrahedron is&lt;/p&gt;
+\[ V = \frac{1}{6} \cdot 3\sqrt{2} = \frac{1}{\sqrt{2}}. \]
+&lt;p&gt;Next, compute the area of the base parallelogram spanned by \(\vec{a}\) and \(\vec{b}\):&lt;/p&gt;
+\[ |\vec{a} \times \vec{b}| = \sqrt{|\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2} = \sqrt{1 \cdot 4 - 1^2} = \sqrt{3}. \]
+&lt;p&gt;Thus, the perpendicular distance from the terminal point of \(\vec{c}\) to the plane containing \(\vec{a}\) and \(\vec{b}\) is&lt;/p&gt;
+\[ h = \frac{|[\vec{a}\ \vec{b}\ \vec{c}]|}{|\vec{a} \times \vec{b}|} = \frac{3\sqrt{2}}{\sqrt{3}} = \sqrt{6} \neq \sqrt{3}. \]
+&lt;p&gt;Now let \(\vec{d} = (\vec{a} \times \vec{b}) \times \vec{c}\). Using the vector triple product expansion:&lt;/p&gt;
+\[ \vec{d} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a} = \frac{3}{2}\vec{b} - 3\vec{a}. \]
+&lt;p&gt;Computing \(|\vec{d}|^2\):&lt;/p&gt;
+\[ |\vec{d}|^2 = \left(\frac{3}{2}\right)^2 |\vec{b}|^2 + 3^2 |\vec{a}|^2 - 2\left(\frac{3}{2}\right)(3)(\vec{a}\cdot\vec{b}) = \frac{9}{4}(4) + 9(1) - 9(1) = 9 \implies |\vec{d}| = 3. \]
+&lt;p&gt;Finally, computing \(\vec{d} \cdot (\vec{a} + \vec{b})\):&lt;/p&gt;
+\[ \vec{d} \cdot (\vec{a} + \vec{b}) = \left(\frac{3}{2}\vec{b} - 3\vec{a}\right) \cdot (\vec{a} + \vec{b}) = \frac{3}{2}(\vec{b}\cdot\vec{a}) + \frac{3}{2}|\vec{b}|^2 - 3|\vec{a}|^2 - 3(\vec{a}\cdot\vec{b}) = \frac{3}{2}(1) + \frac{3}{2}(4) - 3(1) - 3(1) = \frac{3}{2}. \]
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(\vec{d} \cdot \vec{c} = \frac{3}{2}(\vec{b}\cdot\vec{c}) - 3(\vec{a}\cdot\vec{c}) = \frac{9}{2} - \frac{9}{2} = 0\), which confirms \(\vec{d} \perp \vec{c}\) as required by the cross product. Also, \(h = \sqrt{6} &amp;lt; 3 = |\vec{c}|\), which is geometrically consistent. Thus, the statements stating that the volume of the tetrahedron is \(\frac{1}{\sqrt{2}}\) and that \(|\vec{d}| = 3\) with \(\vec{d} \cdot (\vec{a} + \vec{b}) = \frac{3}{2}\) are correct, whereas the claims that the perpendicular distance is \(\sqrt{3}\) and that \(|\vec{d}| = \frac{3\sqrt{3}}{2}\) are incorrect.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron whose coterminous edges are \(\vec{a}, \vec{b}, \vec{c}\) is \(\dfrac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The perpendicular distance from the terminal point of \(\vec{c}\) to the plane containing \(\vec{a}\) and \(\vec{b}\) (when all three vectors originate at the origin) is \(\sqrt{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of the vector \((\vec{a} \times \vec{b}) \times \vec{c}\) is \(\dfrac{3\sqrt{3}}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;If \(\vec{d} = (\vec{a} \times \vec{b}) \times \vec{c}\), then \(|\vec{d}| = 3\) and \(\vec{d} \cdot (\vec{a} + \vec{b}) = \dfrac{3}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Area bounded by absolute value quadratic curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(A\) be the area of the closed region in the \(xy\)-plane bounded by the curve \(y = |x^2 - 4|\) and the horizontal line \(y = 5\). Find the exact value of \(3A\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the curve \(y = |x^2 - 4|\) and the line \(y = 5\), which enclose a bounded region of area \(A\) in the \(xy\)-plane. We need to find \(3A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is a non-negative quantity computed by integrating the upper bounding curve minus the lower bounding curve over the interval of intersection. Both \(y = |x^2 - 4|\) and \(y = 5\) are even functions of \(x\), so the bounded region is symmetric about the \(y\)-axis.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For two continuous curves \(y = f(x)\) and \(y = g(x)\) with \(g(x) \ge f(x)\) on \([-a, a]\), where both \(f\) and \(g\) are even functions, the enclosed area is
+\[ A = \int_{-a}^{a} (g(x) - f(x))\,dx = 2\int_{0}^{a} (g(x) - f(x))\,dx. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the points of intersection of \(y = |x^2 - 4|\) and \(y = 5\):&lt;/p&gt;
+\[ |x^2 - 4| = 5 \implies x^2 - 4 = 5 \quad \text{or} \quad x^2 - 4 = -5. \]
+&lt;p&gt;Since \(x^2 - 4 = -5 \implies x^2 = -1\) has no real solutions, the only real intersections come from \(x^2 = 9\), giving \(x = -3\) and \(x = 3\). On the interval \([-3, 3]\), \(|x^2 - 4| \le 5\), so \(y = 5\) is the upper boundary and \(y = |x^2 - 4|\) is the lower boundary.&lt;/p&gt;
+&lt;p&gt;By symmetry about the \(y\)-axis:&lt;/p&gt;
+\[ A = 2 \int_{0}^{3} \left(5 - |x^2 - 4|\right) dx. \]
+&lt;p&gt;Since \(x^2 - 4 \le 0\) on \([0, 2]\) and \(x^2 - 4 \ge 0\) on \([2, 3]\), we split the integral at \(x = 2\):&lt;/p&gt;
+\[ A = 2 \left[ \int_{0}^{2} \left(5 - (4 - x^2)\right) dx + \int_{2}^{3} \left(5 - (x^2 - 4)\right) dx \right] = 2 \left[ \int_{0}^{2} (1 + x^2)\,dx + \int_{2}^{3} (9 - x^2)\,dx \right]. \]
+&lt;p&gt;Evaluating each integral:&lt;/p&gt;
+\[ \int_{0}^{2} (1 + x^2)\,dx = \left[x + \frac{x^3}{3}\right]_{0}^{2} = 2 + \frac{8}{3} = \frac{14}{3}, \]
+\[ \int_{2}^{3} (9 - x^2)\,dx = \left[9x - \frac{x^3}{3}\right]_{2}^{3} = (27 - 9) - \left(18 - \frac{8}{3}\right) = 18 - \frac{46}{3} = \frac{8}{3}. \]
+&lt;p&gt;Adding these results and multiplying by \(2\):&lt;/p&gt;
+\[ A = 2 \left(\frac{14}{3} + \frac{8}{3}\right) = 2 \cdot \frac{22}{3} = \frac{44}{3}. \]
+&lt;p&gt;Therefore, \(3A = 3 \cdot \frac{44}{3} = 44\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a bounding check, the region lies inside the rectangle \([-3, 3] \times [0, 5]\) of area \(6 \times 5 = 30\), and \(A = \frac{44}{3} \approx 14.67 &amp;lt; 30\), which is geometrically reasonable. Hence, the exact value of \(3A\) is \(44\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>44</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

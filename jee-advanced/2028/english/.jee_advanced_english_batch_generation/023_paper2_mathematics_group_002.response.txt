@@ -1,0 +1,180 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Solution of first-order linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x, \quad x &gt; 0,\]
+&lt;p&gt;with the initial condition \(f(1) = -\dfrac{1}{16}\). What is the value of \(f(e)\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The given first-order differential equation is \(x\frac{dy}{dx} + 2y = x^2 \ln x\) for \(x &gt; 0\), where \(y = f(x)\) is differentiable on \((0, \infty)\). The initial condition is \(f(1) = -\frac{1}{16}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the domain is restricted to \(x &gt; 0\), dividing by \(x\) is valid everywhere on the domain, and \(\ln x\) is well-defined and real-valued with \(|x| = x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation in standard form \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\). Integration by parts uses \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing both sides of the differential equation by \(x\) gives
+\[\frac{dy}{dx} + \frac{2}{x}y = x\ln x.\]
+Here, \(P(x) = \frac{2}{x}\) and \(Q(x) = x\ln x\). The integrating factor is
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+Multiplying the standard-form equation by \(x^2\) yields
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]
+Integrating both sides with respect to \(x\):
+\[x^2 y = \int x^3 \ln x\,dx.\]
+Applying integration by parts with \(u = \ln x\) (so \(du = \frac{1}{x}\,dx\)) and \(dv = x^3\,dx\) (so \(v = \frac{x^4}{4}\)):
+\[\int x^3 \ln x\,dx = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+Thus,
+\[x^2 y = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+Substituting \(x = 1\) and \(y = -\frac{1}{16}\):
+\[1^2 \left(-\frac{1}{16}\right) = \frac{1}{4}\ln 1 - \frac{1}{16} + C \implies -\frac{1}{16} = -\frac{1}{16} + C \implies C = 0.\]
+Therefore, the particular solution is
+\[f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} = \frac{x^2}{16}(4\ln x - 1).\]
+Evaluating at \(x = e\):
+\[f(e) = \frac{e^2}{16}(4\ln e - 1) = \frac{e^2}{16}(4 - 1) = \frac{3e^2}{16}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) gives \(f'(x) = \frac{x}{2}\ln x + \frac{x}{4} - \frac{x}{8} = \frac{x}{2}\ln x + \frac{x}{8}\), so \(x f'(x) + 2f(x) = \frac{x^2}{2}\ln x + \frac{x^2}{8} + \frac{x^2}{2}\ln x - \frac{x^2}{8} = x^2\ln x\), confirming the solution. Hence, the value of \(f(e)\) is \(\dfrac{3e^2}{16}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^2}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{e^2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^2}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^2 - 2}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Triple products and angles between unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that&lt;/p&gt;
+\[\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}.\]
+&lt;p&gt;Define two vectors \(\vec{p}\) and \(\vec{q}\) by&lt;/p&gt;
+\[\vec{p} = \vec{a} \times (\vec{b} \times \vec{c}) \quad \text{and} \quad \vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}.\]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\), so \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), with pairwise dot products \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\). Further, \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed vector cross product conventions in \(\mathbb{R}^3\) apply, and angles between non-zero vectors are taken in \([0, \pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The vector triple product identities are \(\vec{u}\times(\vec{v}\times\vec{w}) = (\vec{u}\cdot\vec{w})\vec{v} - (\vec{u}\cdot\vec{v})\vec{w}\) and \((\vec{u}\times\vec{v})\times\vec{w} = (\vec{u}\cdot\vec{w})\vec{v} - (\vec{v}\cdot\vec{w})\vec{u}\). The squared scalar triple product satisfies
+\[\left[\vec{a}\;\vec{b}\;\vec{c}\right]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{pmatrix}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding \(\vec{p}\) and \(\vec{q}\):
+\[\vec{p} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c}),\]
+\[\vec{q} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a} = \frac{1}{2}(\vec{b} - \vec{a}).\]
+Computing their magnitudes:
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2\vec{b}\cdot\vec{c} = 1 + 1 - 1 = 1 \implies |\vec{b} - \vec{c}| = 1,\]
+so \(|\vec{p}| = \frac{1}{2}\), and similarly \(|\vec{q}| = \frac{1}{2}|\vec{b} - \vec{a}| = \frac{1}{2}\).
+Next, evaluate the dot product \(\vec{p}\cdot\vec{q}\):
+\[\vec{p}\cdot\vec{q} = \frac{1}{4}(\vec{b} - \vec{c})\cdot(\vec{b} - \vec{a}) = \frac{1}{4}\left(|\vec{b}|^2 - \vec{b}\cdot\vec{a} - \vec{c}\cdot\vec{b} + \vec{c}\cdot\vec{a}\right) = \frac{1}{4}\left(1 - \frac{1}{2} - \frac{1}{2} + \frac{1}{2}\right) = \frac{1}{8}.\]
+Let \(\theta\) be the angle between \(\vec{p}\) and \(\vec{q}\). Then
+\[\cos\theta = \frac{\vec{p}\cdot\vec{q}}{|\vec{p}||\vec{q}|} = \frac{1/8}{(1/2)(1/2)} = \frac{1}{2} \implies \theta = \frac{\pi}{3}.\]
+Thus, the angle between \(\vec{p}\) and \(\vec{q}\) is indeed \(\frac{\pi}{3}\).
+Using this angle, the magnitude of \(\vec{p}\times\vec{q}\) is
+\[|\vec{p}\times\vec{q}| = |\vec{p}||\vec{q}|\sin\frac{\pi}{3} = \frac{1}{2}\cdot\frac{1}{2}\cdot\frac{\sqrt{3}}{2} = \frac{\sqrt{3}}{8},\]
+so the value \(\frac{\sqrt{3}}{4}\) is incorrect.
+For the scalar triple product,
+\[\left[\vec{a}\;\vec{b}\;\vec{c}\right]^2 = \det\begin{pmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{pmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]
+Hence, \(\left|\left[\vec{a}\;\vec{b}\;\vec{c}\right]\right| = \frac{1}{\sqrt{2}}\).
+Finally, consider \(\vec{p} + \vec{q} = \vec{b} - \frac{1}{2}(\vec{a} + \vec{c})\). Since \(\left[\vec{a}\;\vec{b}\;\vec{c}\right] \neq 0\), the vectors \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent, so \(\vec{b} - \frac{1}{2}(\vec{a} + \vec{c})\) cannot be a scalar multiple of \(\vec{b}\); hence \(\vec{p} + \vec{q}\) is not parallel to \(\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a concrete verification, the unit vectors \(\vec{a} = \frac{1}{\sqrt{2}}(1,1,0)\), \(\vec{b} = \frac{1}{\sqrt{2}}(0,1,1)\), and \(\vec{c} = \frac{1}{\sqrt{2}}(1,0,1)\) satisfy all pairwise dot products equal to \(\frac{1}{2}\) and yield \(\theta = \frac{\pi}{3}\), \(|\vec{p}\times\vec{q}| = \frac{\sqrt{3}}{8}\), and \(\left|\left[\vec{a}\;\vec{b}\;\vec{c}\right]\right| = \frac{1}{\sqrt{2}}\). Therefore, the correct statements are that the angle between \(\vec{p}\) and \(\vec{q}\) is \(\dfrac{\pi}{3}\) and \(\left|\left[\vec{a}\;\vec{b}\;\vec{c}\right]\right| = \dfrac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{p}\) and \(\vec{q}\) is \(\dfrac{\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{p} \times \vec{q}| = \dfrac{\sqrt{3}}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\left|\left[\vec{a}\;\vec{b}\;\vec{c}\right]\right| = \dfrac{1}{\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The vector \(\vec{p} + \vec{q}\) is parallel to \(\vec{b}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>topic:scalar-and-vector-triple-products</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Definite integral involving trigonometric rational function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let&lt;/p&gt;
+\[I = \int_{0}^{\pi} \frac{x \sin^3 x}{1 + \cos^2 x}\,dx.\]
+&lt;p&gt;If \(I = \alpha\pi^2 + \beta\pi\), where \(\alpha\) and \(\beta\) are rational numbers, find the value of \(4\alpha - 2\beta\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{0}^{\pi} \frac{x\sin^3 x}{1 + \cos^2 x}\,dx\) and the representation \(I = \alpha\pi^2 + \beta\pi\) with \(\alpha, \beta \in \mathbb{Q}\). We need to determine \(4\alpha - 2\beta\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand \(\frac{x\sin^3 x}{1 + \cos^2 x}\) is continuous and non-negative on \([0, \pi]\), so \(I &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the definite integral symmetry property \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\), the Pythagorean identity \(\sin^2 x = 1 - \cos^2 x\), and the standard integral \(\int \frac{dt}{1 + t^2} = \tan^{-1} t + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the property \(x \mapsto \pi - x\) to \(I\):
+\[I = \int_{0}^{\pi} \frac{(\pi - x)\sin^3(\pi - x)}{1 + \cos^2(\pi - x)}\,dx = \int_{0}^{\pi} \frac{(\pi - x)\sin^3 x}{1 + \cos^2 x}\,dx.\]
+Adding this expression to the original integral gives
+\[2I = \pi \int_{0}^{\pi} \frac{\sin^3 x}{1 + \cos^2 x}\,dx = \pi \int_{0}^{\pi} \frac{(1 - \cos^2 x)\sin x}{1 + \cos^2 x}\,dx.\]
+Substitute \(t = \cos x\), so \(dt = -\sin x\,dx\). When \(x = 0\), \(t = 1\); when \(x = \pi\), \(t = -1\). Thus,
+\[2I = \pi \int_{1}^{-1} \frac{1 - t^2}{1 + t^2}(-dt) = \pi \int_{-1}^{1} \frac{1 - t^2}{1 + t^2}\,dt.\]
+Since \(\frac{1 - t^2}{1 + t^2}\) is an even function of \(t\),
+\[2I = 2\pi \int_{0}^{1} \frac{1 - t^2}{1 + t^2}\,dt \implies I = \pi \int_{0}^{1} \left(\frac{2}{1 + t^2} - 1\right)dt.\]
+Evaluating the integral:
+\[I = \pi \left[2\tan^{-1} t - t\right]_{0}^{1} = \pi \left(2\cdot\frac{\pi}{4} - 1 - 0\right) = \pi\left(\frac{\pi}{2} - 1\right) = \frac{1}{2}\pi^2 - \pi.\]
+Comparing with \(I = \alpha\pi^2 + \beta\pi\) (since \(\pi\) is transcendental, the rational coefficients \(\alpha\) and \(\beta\) are uniquely determined), we obtain \(\alpha = \frac{1}{2}\) and \(\beta = -1\).
+Therefore,
+\[4\alpha - 2\beta = 4\left(\frac{1}{2}\right) - 2(-1) = 2 + 2 = 4.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking positivity, \(\frac{1}{2}\pi^2 - \pi = \pi\left(\frac{\pi}{2} - 1\right) &gt; 0\) since \(\pi &gt; 2\), which matches the non-negativity of the integrand on \([0, \pi]\). The value of \(4\alpha - 2\beta\) is \(4\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>topic:definite-integrals</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

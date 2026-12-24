@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Limit of a product via definite integration</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the limit:&lt;/p&gt;
+&lt;p&gt;\[P = \lim_{n \to \infty} \prod_{r=1}^{n} \left(1 + \frac{r}{n}\right)^{\frac{r}{n^2}}\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the limit of a finite product as \(n \to \infty\): \(P = \lim_{n \to \infty} \prod_{r=1}^{n} \left(1 + \frac{r}{n}\right)^{\frac{r}{n^2}}\), where \(n\) is a positive integer and \(r\) runs from \(1\) to \(n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + \frac{r}{n} &gt; 1 &gt; 0\) for all \(1 \le r \le n\), every factor in the product is strictly positive, so the natural logarithm \(\ln P\) is well-defined and real-valued, and we may interchange \(\ln\) with the limit by continuity of the logarithmic and exponential functions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Conversion of a product to a sum via logarithms: \(\ln\left(\prod_{r=1}^{n} a_r\right) = \sum_{r=1}^{n} \ln(a_r)\).&lt;br/&gt;2. Definite integral as the limit of a Riemann sum: \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} f\left(\frac{r}{n}\right) = \int_{0}^{1} f(x)\,dx\) for any continuous function \(f\) on \([0, 1]\).&lt;br/&gt;3. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the natural logarithm of \(P\):
+\[\ln P = \lim_{n \to \infty} \sum_{r=1}^{n} \frac{r}{n^2} \ln\left(1 + \frac{r}{n}\right) = \lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^{n} \left(\frac{r}{n}\right) \ln\left(1 + \frac{r}{n}\right).\]
+Identifying \(x = \frac{r}{n}\), this Riemann sum converges to the definite integral:
+\[\ln P = \int_{0}^{1} x \ln(1 + x)\,dx.\]
+Applying integration by parts with \(u = \ln(1 + x)\) and \(dv = x\,dx\) (so \(du = \frac{1}{1+x}\,dx\) and \(v = \frac{x^2}{2}\)):
+\[\ln P = \left[\frac{x^2}{2} \ln(1 + x)\right]_{0}^{1} - \frac{1}{2} \int_{0}^{1} \frac{x^2}{1 + x}\,dx.\]
+Evaluating the boundary term gives \(\frac{1}{2}\ln 2 - 0 = \frac{1}{2}\ln 2\). For the remaining integral, use polynomial division \(\frac{x^2}{1 + x} = x - 1 + \frac{1}{1 + x}\):
+\[\int_{0}^{1} \frac{x^2}{1 + x}\,dx = \int_{0}^{1} \left(x - 1 + \frac{1}{1 + x}\right)dx = \left[\frac{x^2}{2} - x + \ln(1 + x)\right]_{0}^{1} = \left(\frac{1}{2} - 1 + \ln 2\right) - 0 = \ln 2 - \frac{1}{2}.\]
+Substituting this back:
+\[\ln P = \frac{1}{2}\ln 2 - \frac{1}{2}\left(\ln 2 - \frac{1}{2}\right) = \frac{1}{4}.\]
+Exponentiating both sides yields \(P = e^{1/4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x \in [0, 1]\), \(x \ln(1 + x)\) satisfies \(0 \le x \ln(1+x) \le x^2\), so \(0 &lt; \ln P &lt; \int_0^1 x^2\,dx = \frac{1}{3}\), and \(\frac{1}{4} \in \left(0, \frac{1}{3}\right)\) is consistent. Therefore, the value of the limit is \(e^{1/4}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(e^{1/2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(e^{\ln 2 - 1/2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(e^{1/4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(e^{3/4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_MULTIPLE_CORRECT_Q02 - Vector triple products and tetrahedron geometry</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \frac{1}{2}\), \(\vec{a} \cdot \vec{c} = \frac{1}{2}\), \(\vec{b} \cdot \vec{c} = 0\), and \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\). Let \(\vec{r}\) be a vector in \(\mathbb{R}^3\) satisfying \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), dot products \(\vec{a} \cdot \vec{b} = \frac{1}{2}\), \(\vec{a} \cdot \vec{c} = \frac{1}{2}\), \(\vec{b} \cdot \vec{c} = 0\), and scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\). Furthermore, \(\vec{r}\) satisfies \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed vector cross product and scalar triple product conventions apply. Since \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\), the vectors \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar and form a positively oriented triad.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \(\vec{u} \times (\vec{v} \times \vec{w}) = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{u} \cdot \vec{v})\vec{w}\) and \((\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u}\).&lt;br/&gt;2. Gram determinant for scalar triple product: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;3. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = \frac{1}{6}[\vec{a}\ \vec{b}\ \vec{c}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]\) using the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 0 \\ 1/2 &amp; 0 &amp; 1 \end{pmatrix} = 1(1 - 0) - \frac{1}{2}\left(\frac{1}{2} - 0\right) + \frac{1}{2}\left(0 - \frac{1}{2}\right) = 1 - \frac{1}{4} - \frac{1}{4} = \frac{1}{2}.\]
+Since \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\), we have \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}}\). Thus, the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = \frac{1}{6[\text{unit}]} \cdot \frac{1}{\sqrt{2}} = \frac{1}{6\sqrt{2}}\), not \(\frac{1}{3\sqrt{2}}\).
+
+Next, let \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\). Expanding both:
+\[\vec{p} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{1}{2}\vec{b} - \frac{1}{2}\vec{c},\]
+\[\vec{q} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{2}\vec{b} - 0 = \frac{1}{2}\vec{b}.\]
+Using \(\vec{b} \cdot \vec{c} = 0\) and \(|\vec{b}| = |\vec{c}| = 1\):
+\[|\vec{p}| = \frac{1}{2}\sqrt{|\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b}\cdot\vec{c})} = \frac{\sqrt{2}}{2} = \frac{1}{\sqrt{2}}, \quad |\vec{q}| = \frac{1}{2}, \quad \vec{p} \cdot \vec{q} = \frac{1}{4}|\vec{b}|^2 - \frac{1}{4}(\vec{b} \cdot \vec{c}) = \frac{1}{4}.\]
+Hence, the angle \(\phi\) between \(\vec{p}\) and \(\vec{q}\) satisfies
+\[\cos\phi = \frac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} = \frac{1/4}{(1/\sqrt{2})(1/2)} = \frac{1}{\sqrt{2}} \implies \phi = \frac{\pi}{4}.\]
+Also, \(\vec{p} + \vec{q} = \vec{b} - \frac{1}{2}\vec{c}\), so \(|\vec{p} + \vec{q}| = \sqrt{|\vec{b}|^2 + \frac{1}{4}|\vec{c}|^2 - (\vec{b}\cdot\vec{c})} = \sqrt{1 + \frac{1}{4}} = \frac{\sqrt{5}}{2} \ne \frac{\sqrt{3}}{2}\).
+
+Finally, from \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\), we get \((\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\), so \(\vec{r} = \vec{c} + \lambda \vec{b}\) for some \(\lambda \in \mathbb{R}\). Taking the dot product with \(\vec{a}\) and using \(\vec{r} \cdot \vec{a} = 0\):
+\[\vec{c} \cdot \vec{a} + \lambda (\vec{b} \cdot \vec{a}) = 0 \implies \frac{1}{2} + \frac{1}{2}\lambda = 0 \implies \lambda = -1.\]
+Thus \(\vec{r} = \vec{c} - \vec{b}\). Its magnitude is \(|\vec{r}| = \sqrt{|\vec{c}|^2 + |\vec{b}|^2 - 2(\vec{b}\cdot\vec{c})} = \sqrt{1 + 1 - 0} = \sqrt{2}\), and
+\[\vec{r} \cdot (\vec{a} \times \vec{b}) = (\vec{c} - \vec{b}) \cdot (\vec{a} \times \vec{b}) = [\vec{c}\ \vec{a}\ \vec{b}] - [\vec{b}\ \vec{a}\ \vec{b}] = [\vec{a}\ \vec{b}\ \vec{c}] - 0 = \frac{1}{\sqrt{2}}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both geometric and algebraic properties are consistent: \(\vec{r} \times \vec{b} = (\vec{c} - \vec{b}) \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = \frac{1}{2} - \frac{1}{2} = 0\). Therefore, the correct statements are that the angle between \(\vec{a} \times (\vec{b} \times \vec{c})\) and \((\vec{a} \times \vec{b}) \times \vec{c}\) is \(\frac{\pi}{4}\), and that \(\vec{r}\) satisfies \(|\vec{r}| = \sqrt{2}\) and \(\vec{r} \cdot (\vec{a} \times \vec{b}) = \frac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{1}{3\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{a} \times (\vec{b} \times \vec{c})\) and \((\vec{a} \times \vec{b}) \times \vec{c}\) is \(\frac{\pi}{4}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of the vector \(\vec{a} \times (\vec{b} \times \vec{c}) + (\vec{a} \times \vec{b}) \times \vec{c}\) is \(\frac{\sqrt{3}}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The vector \(\vec{r}\) satisfies \(|\vec{r}| = \sqrt{2}\) and \(\vec{r} \cdot (\vec{a} \times \vec{b}) = \frac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Area bounded by rational and modulus curves</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the bounded region enclosed by the curves \(y = \frac{4}{1 + x^2}\) and \(y = 2|x|\). (Truncate your answer to two decimal places, taking \(\pi = 3.14159\)).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to find the area of the bounded region in the \(xy\)-plane enclosed between the curve \(y = \frac{4}{1 + x^2}\) and \(y = 2|x|\), truncated to two decimal places with \(\pi = 3.14159\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both functions \(f(x) = \frac{4}{1 + x^2}\) and \(g(x) = 2|x|\) are even functions of \(x\), so the enclosed region is symmetric about the \(y\)-axis. Thus, the total area is twice the area of the region in the first quadrant (\(x \ge 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Area between two curves \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([a, b]\): \(A = \int_{a}^{b} \left(f(x) - g(x)\right) dx\).&lt;br/&gt;2. Standard integral: \(\int \frac{1}{1 + x^2}\,dx = \tan^{-1} x + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(x \ge 0\), \(|x| = x\), so we find the intersection points by solving:
+\[\frac{4}{1 + x^2} = 2x \implies x(1 + x^2) = 2 \implies x^3 + x - 2 = 0.\]
+Factoring out \((x - 1)\):
+\[(x - 1)(x^2 + x + 2) = 0.\]
+Since the discriminant of \(x^2 + x + 2\) is \(1^2 - 4(1)(2) = -7 &lt; 0\), \(x = 1\) is the unique real intersection point for \(x \ge 0\).
+At \(x = 0\), \(\frac{4}{1 + 0^2} = 4 &gt; 0 = 2(0)\), so \(\frac{4}{1 + x^2} \ge 2x\) on \([0, 1]\).
+Using symmetry about the \(y\)-axis, the total enclosed area \(A\) is:
+\[A = 2 \int_{0}^{1} \left(\frac{4}{1 + x^2} - 2x\right) dx = 2 \left[4\tan^{-1} x - x^2\right]_{0}^{1}.\]
+Evaluating at the limits \(x = 1\) and \(x = 0\):
+\[A = 2\left(4\cdot \frac{\pi}{4} - 1^2 - (0 - 0)\right) = 2(\pi - 1) = 2\pi - 2.\]
+Using \(\pi = 3.14159\):
+\[A = 2(3.14159) - 2 = 6.28318 - 2 = 4.28318.\]
+Truncating to two decimal places gives \(4.28\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The region is bounded inside \([-1, 1] \times [0, 4]\) and is larger than the triangle with vertices \((-1, 2), (1, 2), (0, 0)\) of area \(2\) and smaller than the rectangle \([-1, 1] \times [0, 4]\) of area \(8\), so \(4.28\) is geometrically plausible. The final answer is \(4.28\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4.28</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

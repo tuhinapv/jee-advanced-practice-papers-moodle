@@ -1,0 +1,107 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q01 - Definite integral of linear differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \(\left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)\) satisfying the integral equation&lt;/p&gt;&lt;p&gt;\[y(x) = 1 + \int_{0}^{x} \left( y(t)\tan t + \sec t \right) dt.\]&lt;/p&gt;&lt;p&gt;What is the value of the definite integral \(\displaystyle \int_{-\pi/4}^{\pi/4} y(x)\cos^2 x \, dx\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(y(x)\) on \(\left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)\) satisfying \[y(x) = 1 + \int_{0}^{x} \left( y(t)\tan t + \sec t \right) dt.\] We need to evaluate \(I = \displaystyle \int_{-\pi/4}^{\pi/4} y(x)\cos^2 x \, dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(\left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)\), \(\cos x &gt; 0\), so \(\tan x\) and \(\sec x\) are continuous, and \(|\cos x| = \cos x\). The integrand of the given integral equation is continuous, allowing the use of the Fundamental Theorem of Calculus.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Fundamental Theorem of Calculus (Leibniz rule): \(\dfrac{d}{dx}\displaystyle\int_{0}^{x} g(t)\,dt = g(x)\).&lt;br/&gt;2. Integrating factor for a linear first-order differential equation \(\dfrac{dy}{dx} + P(x)y = Q(x)\) is \(\mu(x) = e^{\int P(x)\,dx}\).&lt;br/&gt;3. Symmetry property of definite integrals: for a continuous function \(f\) on \([-a, a]\), \(\displaystyle\int_{-a}^{a} f(x)\,dx = 0\) if \(f\) is odd, and \(2\displaystyle\int_{0}^{a} f(x)\,dx\) if \(f\) is even.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Evaluating the given integral equation at \(x = 0\) gives the initial condition: \[y(0) = 1 + \int_{0}^{0} \left( y(t)\tan t + \sec t \right) dt = 1.\] Differentiating both sides with respect to \(x\) using the Fundamental Theorem of Calculus yields: \[\frac{dy}{dx} = y(x)\tan x + \sec x \implies \frac{dy}{dx} - (\tan x)y(x) = \sec x.\] This is a linear first-order differential equation with \(P(x) = -\tan x\) and \(Q(x) = \sec x\). The integrating factor is: \[\mu(x) = \exp\left(-\int \tan x \, dx\right) = \exp\left(\ln(\cos x)\right) = \cos x.\] Multiplying the differential equation by \(\cos x\): \[\frac{d}{dx}\left(y(x)\cos x\right) = \sec x \cdot \cos x = 1.\] Integrating both sides with respect to \(x\): \[y(x)\cos x = x + C,\] where \(C\) is an arbitrary constant. Applying the initial condition \(y(0) = 1\): \[1 \cdot \cos 0 = 0 + C \implies C = 1.\] Thus, \(y(x)\cos x = x + 1\), or \(y(x) = (x + 1)\sec x\).&lt;br/&gt;Now substitute \(y(x)\cos x = x + 1\) into the required integral: \[I = \int_{-\pi/4}^{\pi/4} y(x)\cos^2 x \, dx = \int_{-\pi/4}^{\pi/4} (x + 1)\cos x \, dx = \int_{-\pi/4}^{\pi/4} x\cos x \, dx + \int_{-\pi/4}^{\pi/4} \cos x \, dx.\] Since \(x\cos x\) is an odd function on the symmetric interval \(\left[-\dfrac{\pi}{4}, \dfrac{\pi}{4}\right]\), the first integral is \(0\). Since \(\cos x\) is an even function: \[I = 0 + 2\int_{0}^{\pi/4} \cos x \, dx = 2\Big[\sin x\Big]_{0}^{\pi/4} = 2\left(\frac{1}{\sqrt{2}} - 0\right) = \sqrt{2}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the solution \(y(x) = (x+1)\sec x\): at \(x=0\), \(y(0) = 1\), and \(y'(x) = \sec x + (x+1)\sec x \tan x = \sec x + y(x)\tan x\), which matches the differential equation. Therefore, the value of the definite integral is \(\sqrt{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{1}{\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi}{2\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_Q02 - Triple products and geometry of unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b},\) and \(\vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \dfrac{1}{3}\). Define the vectors \(\vec{u} = (\vec{a} \times \vec{b}) \times \vec{c}\) and \(\vec{v} = \vec{a} \times (\vec{b} \times \vec{c})\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\), so \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\). Their pairwise dot products are \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \dfrac{1}{3}\). We also have \(\vec{u} = (\vec{a} \times \vec{b}) \times \vec{c}\) and \(\vec{v} = \vec{a} \times (\vec{b} \times \vec{c})\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Euclidean inner product and right-handed cross product in \(\mathbb{R}^3\) are used. Volume is taken as a non-negative scalar quantity.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Scalar triple product determinant identity: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;br/&gt;2. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = \dfrac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\).&lt;br/&gt;3. Vector triple product identities: \((\vec{p} \times \vec{q}) \times \vec{r} = (\vec{p}\cdot\vec{r})\vec{q} - (\vec{q}\cdot\vec{r})\vec{p}\) and \(\vec{p} \times (\vec{q} \times \vec{r}) = (\vec{p}\cdot\vec{r})\vec{q} - (\vec{p}\cdot\vec{q})\vec{r}\).&lt;br/&gt;4. Cross product of two cross products: \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the squared scalar triple product: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/3 &amp; 1/3 \\ 1/3 &amp; 1 &amp; 1/3 \\ 1/3 &amp; 1/3 &amp; 1 \end{vmatrix}.\] Adding the second and third rows to the first row gives a common factor of \(\dfrac{5}{3}\) in the first row: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{5}{3}\begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1/3 &amp; 1 &amp; 1/3 \\ 1/3 &amp; 1/3 &amp; 1 \end{vmatrix}.\] Subtracting \(\dfrac{1}{3}\) times the first row from the second and third rows yields an upper triangular matrix: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{5}{3}\begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 2/3 &amp; 0 \\ 0 &amp; 0 &amp; 2/3 \end{vmatrix} = \frac{5}{3}\cdot \frac{4}{9} = \frac{20}{27}.\] Therefore, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \dfrac{2\sqrt{5}}{3\sqrt{3}} = \dfrac{2\sqrt{15}}{9}\). The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is: \[V = \frac{1}{6} \cdot \frac{2\sqrt{15}}{9} = \frac{\sqrt{15}}{27}.\]&lt;br/&gt;Next, expand \(\vec{u}\) and \(\vec{v}\): \[\vec{u} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{3}(\vec{b} - \vec{a}),\] \[\vec{v} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{1}{3}(\vec{b} - \vec{c}).\] Compute their squared magnitudes and dot product: \[|\vec{u}|^2 = \frac{1}{9}\left(|\vec{b}|^2 + |\vec{a}|^2 - 2\vec{a}\cdot\vec{b}\right) = \frac{1}{9}\left(1 + 1 - \frac{2}{3}\right) = \frac{4}{27},\] and by symmetry \(|\vec{v}|^2 = \dfrac{4}{27}\), so \(|\vec{u}| = |\vec{v}| = \dfrac{2}{3\sqrt{3}}\). Now, \[\vec{u} \cdot \vec{v} = \frac{1}{9}(\vec{b} - \vec{a})\cdot(\vec{b} - \vec{c}) = \frac{1}{9}\left(|\vec{b}|^2 - \vec{b}\cdot\vec{c} - \vec{a}\cdot\vec{b} + \vec{a}\cdot\vec{c}\right) = \frac{1}{9}\left(1 - \frac{1}{3} - \frac{1}{3} + \frac{1}{3}\right) = \frac{2}{27}.\] If \(\phi\) is the angle between \(\vec{u}\) and \(\vec{v}\), then: \[\cos\phi = \frac{\vec{u}\cdot\vec{v}}{|\vec{u}||\vec{v}|} = \frac{2/27}{4/27} = \frac{1}{2} \implies \phi = \frac{\pi}{3}.\]&lt;br/&gt;Next, check the dot product of \(\vec{u} + \vec{v}\) with \(\vec{a} + \vec{c}\): \[\vec{u} + \vec{v} = \frac{1}{3}(2\vec{b} - \vec{a} - \vec{c}),\] \[(\vec{u} + \vec{v})\cdot(\vec{a} + \vec{c}) = \frac{1}{3}\left(2\vec{b}\cdot\vec{a} + 2\vec{b}\cdot\vec{c} - |\vec{a}|^2 - 2\vec{a}\cdot\vec{c} - |\vec{c}|^2\right) = \frac{1}{3}\left(\frac{2}{3} + \frac{2}{3} - 1 - \frac{2}{3} - 1\right) = -\frac{4}{9} \neq 0.\] Thus, \(\vec{u} + \vec{v}\) is not perpendicular to \(\vec{a} + \vec{c}\).&lt;br/&gt;Finally, evaluate \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\): \[(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = \left((\vec{a} \times \vec{b})\cdot\vec{c}\right)\vec{b} - \\left((\vec{a} \times \vec{b})\cdot\vec{b}\right)\vec{c} = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}.\] Since \(|\vec{b}| = 1\), its magnitude is \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \dfrac{2\sqrt{15}}{9} = \dfrac{6\sqrt{15}}{27}\), which is not \(\dfrac{4\sqrt{15}}{27}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All magnitudes and dot products are consistent with the positive definiteness of the Gram matrix. The correct statements are that the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\dfrac{\sqrt{15}}{27}\), and the angle between \(\vec{u}\) and \(\vec{v}\) is \(\dfrac{\pi}{3}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b},\) and \(\vec{c}\) is \(\dfrac{\sqrt{15}}{27}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The vector \(\vec{u} + \vec{v}\) is perpendicular to \(\vec{a} + \vec{c}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{u}\) and \(\vec{v}\) is \(\dfrac{\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of the vector \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\) is \(\dfrac{4\sqrt{15}}{27}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q03 - Area bounded by parabolas and line</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area of the region&lt;/p&gt;&lt;p&gt;\[R = \left\{ (x, y) \in \mathbb{R}^2 : x^2 \le y \le \min\left(x + 2,\; 4 - x^2\right) \right\}.\]&lt;/p&gt;&lt;p&gt;(Enter your answer truncated to two decimal places.)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) in the \(xy\)-plane is defined by the inequalities \(x^2 \le y \le \min(x + 2, 4 - x^2)\). We need to compute the area of \(R\) and express it truncated to two decimal places.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The area of a region bounded between a lower curve \(y = f(x)\) and an upper curve \(y = g(x)\) over an interval \([a, b]\) where \(f(x) \le g(x)\) is given by \(\displaystyle\int_a^b (g(x) - f(x))\,dx \ge 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Determination of intersection points of the bounding curves \(y = x^2\), \(y = x + 2\), and \(y = 4 - x^2\).&lt;br/&gt;2. Fundamental Theorem of Calculus for polynomial integration: \(\displaystyle\int x^n \, dx = \frac{x^{n+1}}{n+1} + C\) for \(n \neq -1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the pairwise intersection points of the curves:&lt;br/&gt;1. Intersection of \(y = x^2\) and \(y = x + 2\): \[x^2 = x + 2 \implies x^2 - x - 2 = 0 \implies (x - 2)(x + 1) = 0 \implies x = -1, 2.\] Thus \(x^2 \le x + 2\) holds for \(x \in [-1, 2]\).&lt;br/&gt;2. Intersection of \(y = x^2\) and \(y = 4 - x^2\): \[x^2 = 4 - x^2 \implies 2x^2 = 4 \implies x = \pm\sqrt{2}.\] Thus \(x^2 \le 4 - x^2\) holds for \(x \in [-\sqrt{2}, \sqrt{2}]\).&lt;br/&gt;Since both \(x^2 \le x + 2\) and \(x^2 \le 4 - x^2\) must hold simultaneously, \(x\) must lie in \([-1, 2] \cap [-\sqrt{2}, \sqrt{2}] = [-1, \sqrt{2}]\).&lt;br/&gt;3. Intersection of \(y = x + 2\) and \(y = 4 - x^2\): \[x + 2 = 4 - x^2 \implies x^2 + x - 2 = 0 \implies (x + 2)(x - 1) = 0 \implies x = -2, 1.\] Testing \(x = 0\) gives \(0 + 2 = 2 &lt; 4 - 0 = 4\), so on \([-1, 1]\), \(\min(x + 2, 4 - x^2) = x + 2\). On \([1, \sqrt{2}]\), \(x + 2 &gt; 4 - x^2\), so \(\min(x + 2, 4 - x^2) = 4 - x^2\).&lt;br/&gt;Therefore, the total area \(A\) of the region \(R\) is: \[A = \int_{-1}^{1} \left((x + 2) - x^2\right) dx + \int_{1}^{\sqrt{2}} \left((4 - x^2) - x^2\right) dx.\] Evaluate the first integral: \[I_1 = \int_{-1}^{1} (x + 2 - x^2)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^{1} = \left(\frac{1}{2} + 2 - \frac{1}{3}\right) - \left(\frac{1}{2} - 2 + \frac{1}{3}\right) = 4 - \frac{2}{3} = \frac{10}{3}.\] Evaluate the second integral: \[I_2 = \int_{1}^{\sqrt{2}} (4 - 2x^2)\,dx = \left[4x - \frac{2}{3}x^3\right]_{1}^{\sqrt{2}} = \left(4\sqrt{2} - \frac{4\sqrt{2}}{3}\right) - \left(4 - \frac{2}{3}\right) = \frac{8\sqrt{2}}{3} - \frac{10}{3}.\] Adding the two parts gives: \[A = I_1 + I_2 = \frac{10}{3} + \frac{8\sqrt{2}}{3} - \frac{10}{3} = \frac{8\sqrt{2}}{3}.\] Using \(\sqrt{2} \approx 1.41421356\): \[A \approx \frac{8 \times 1.41421356}{3} \approx \frac{11.3137085}{3} \approx 3.771236.\] Truncated to two decimal places, this is \(3.77\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At every \(x \in [-1, \sqrt{2}]\), the upper boundary \(\min(x + 2, 4 - x^2)\) is strictly above \(x^2\) on the interior, and the region is bounded on the left by \((-1, 1)\) and on the right by \((\sqrt{2}, 2)\), confirming the limits of integration. The area of the region \(R\) truncated to two decimal places is \(3.77\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.77</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

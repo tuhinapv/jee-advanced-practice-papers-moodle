@@ -1,0 +1,539 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q01 - Bijectivity and parity of composite odd function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a differentiable odd function such that \(f'(x) &amp;gt; 0\) for all \(x \in \mathbb{R}\) and \(\lim_{x \to \infty} f(x) = \infty\). Define a function \(h: \mathbb{R} \to \mathbb{R}\) by \(h(x) = f(f(x)) + f(x^3)\). Which of the following statements is necessarily true about \(h\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h: \mathbb{R} \to \mathbb{R}\) is odd if \(h(-x) = -h(x)\) for all \(x \in \mathbb{R}\). A differentiable function is strictly increasing on \(\mathbb{R}\) if its derivative is strictly positive everywhere on \(\mathbb{R}\), which guarantees injectivity (one-to-one). By the Intermediate Value Property for continuous functions, a strictly increasing function whose limits as \(x \to -\infty\) and \(x \to \infty\) are \(-\infty\) and \(\infty\) respectively is surjective (onto \(\mathbb{R}\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Since \(f\) is odd, \(f(-x) = -f(x)\) for all \(x \in \mathbb{R}\). Evaluating \(h(-x)\):
+\[h(-x) = f(f(-x)) + f((-x)^3) = f(-f(x)) + f(-x^3) = -f(f(x)) - f(x^3) = -h(x).\]
+Thus, \(h\) is an odd function.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Differentiating \(h(x)\) using the chain rule gives:
+\[h'(x) = f'(f(x)) \cdot f'(x) + 3x^2 f'(x^3).\]
+Because \(f'(t) &amp;gt; 0\) for all \(t \in \mathbb{R}\), we have \(f'(f(x)) \cdot f'(x) &amp;gt; 0\) and \(3x^2 f'(x^3) \ge 0\) for all \(x \in \mathbb{R}\). Therefore, \(h'(x) &amp;gt; 0\) for every \(x \in \mathbb{R}\), which implies \(h\) is strictly increasing and hence one-to-one. Furthermore, as \(x \to \infty\), both \(f(x) \to \infty\) and \(x^3 \to \infty\), so \(f(f(x)) \to \infty\) and \(f(x^3) \to \infty\), yielding \(\lim_{x \to \infty} h(x) = \infty\). Since \(h\) is odd, \(\lim_{x \to -\infty} h(x) = -\infty\). Because \(h\) is continuous on \(\mathbb{R}\), its range is \((-\infty, \infty) = \mathbb{R}\), making \(h\) onto.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The function \(h\) is an odd function and is both one-to-one and onto (a bijection) from \(\mathbb{R}\) to \(\mathbb{R}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(h\) is an odd function that is one-to-one, but not onto \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(h\) is an odd function that is both one-to-one and onto \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(h\) is an odd function that is onto \(\mathbb{R}\), but not one-to-one.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(h\) is an even function that attains a global minimum at \(x = 0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q02 - Modulus of sum of three complex numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1, z_2, z_3\) be three complex numbers such that \(|z_1| = 2\), \(|z_2| = 3\), and \(|z_3| = 4\). If \(|16z_1 z_2 + 4z_2 z_3 + 9z_3 z_1| = 60\), then the value of \(|z_1 + z_2 + z_3|\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three complex numbers \(z_1, z_2, z_3\) with moduli \(|z_1| = 2\), \(|z_2| = 3\), and \(|z_3| = 4\), along with the relation \(|16z_1 z_2 + 4z_2 z_3 + 9z_3 z_1| = 60\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since all given moduli are strictly positive, \(z_1, z_2, z_3\) are non-zero complex numbers, so their reciprocals exist.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any non-zero complex number \(z\), we have \(z\bar{z} = |z|^2\), which gives \(\frac{|z|^2}{z} = \bar{z}\). Also, \(|\bar{w}| = |w|\) and \(|w_1 w_2| = |w_1||w_2|\) for any complex numbers \(w, w_1, w_2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given moduli:
+\[|z_1|^2 = 4 \implies \frac{4}{z_1} = \bar{z}_1, \quad |z_2|^2 = 9 \implies \frac{9}{z_2} = \bar{z}_2, \quad |z_3|^2 = 16 \implies \frac{16}{z_3} = \bar{z}_3.\]
+Factoring \(z_1 z_2 z_3\) out of the given expression inside the modulus:
+\[16z_1 z_2 + 4z_2 z_3 + 9z_3 z_1 = z_1 z_2 z_3 \left(\frac{16}{z_3} + \frac{4}{z_1} + \frac{9}{z_2}\right) = z_1 z_2 z_3 (\bar{z}_3 + \bar{z}_1 + \bar{z}_2) = z_1 z_2 z_3 \overline{(z_1 + z_2 + z_3)}.\]
+Taking the modulus on both sides:
+\[|16z_1 z_2 + 4z_2 z_3 + 9z_3 z_1| = |z_1| |z_2| |z_3| |\overline{z_1 + z_2 + z_3}| = 2 \cdot 3 \cdot 4 \cdot |z_1 + z_2 + z_3| = 24 |z_1 + z_2 + z_3|.\]
+Equating this to \(60\):
+\[24 |z_1 + z_2 + z_3| = 60 \implies |z_1 + z_2 + z_3| = \frac{60}{24} = \frac{5}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The modulus is non-negative and satisfies \(|z_1 + z_2 + z_3| \le |z_1| + |z_2| + |z_3| = 9\). Thus, the value of \(|z_1 + z_2 + z_3|\) is \(\frac{5}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{3}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{5}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{5}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{15}{4}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEE_ADVANCED_MATHEMATICS_Q03 - Tangent of telescoping inverse tangent series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the exact value of \(\tan\left(\displaystyle\sum_{k=1}^{10} \tan^{-1}\left(\frac{1}{2k^2}\right)\right)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(\tan(S)\), where \(S = \sum_{k=1}^{10} \tan^{-1}\left(\frac{1}{2k^2}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The inverse tangent function \(\tan^{-1}(x)\) takes its principal value in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). For \(k \ge 1\), \(2k - 1 &amp;gt; 0\) and \(2k + 1 &amp;gt; 0\), so their product is positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For positive real numbers \(a &amp;gt; b &amp;gt; 0\), we use the identity:
+\[\tan^{-1}(a) - \tan^{-1}(b) = \tan^{-1}\left(\frac{a - b}{1 + ab}\right).\]
+Also, \(\tan(\alpha - \beta) = \frac{\tan\alpha - \tan\beta}{1 + \tan\alpha \tan\beta}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the general term \(\frac{1}{2k^2}\) by multiplying numerator and denominator by \(2\):
+\[\frac{1}{2k^2} = \frac{2}{4k^2} = \frac{(2k + 1) - (2k - 1)}{1 + (4k^2 - 1)} = \frac{(2k + 1) - (2k - 1)}{1 + (2k + 1)(2k - 1)}.\]
+Since \((2k + 1)(2k - 1) &amp;gt; 0\) for all \(k \ge 1\), we have:
+\[\tan^{-1}\left(\frac{1}{2k^2}\right) = \tan^{-1}(2k + 1) - \tan^{-1}(2k - 1).\]
+Summing from \(k = 1\) to \(10\) gives a telescoping series:
+\[S = \sum_{k=1}^{10} \left[\tan^{-1}(2k + 1) - \tan^{-1}(2k - 1)\right] = \tan^{-1}(21) - \tan^{-1}(1).\]
+Now, taking the tangent of \(S\):
+\[\tan(S) = \tan\left(\tan^{-1}(21) - \tan^{-1}(1)\right) = \frac{21 - 1}{1 + 21 \cdot 1} = \frac{20}{22} = \frac{10}{11}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each term \(\tan^{-1}\left(\frac{1}{2k^2}\right)\) is positive and \(S = \tan^{-1}(21) - \frac{\pi}{4} \in \left(0, \frac{\pi}{4}\right)\), so \(\tan(S) \in (0, 1)\). The value \(\frac{10}{11}\) lies in \((0, 1)\). Thus, the exact value is \(\frac{10}{11}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{10}{11}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{9}{10}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{11}{12}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{20}{21}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q04 - Cayley transform of real skew symmetric matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real skew-symmetric matrix, and let \(I\) be the \(3 \times 3\) identity matrix. Define \(B = I + A\). Which of the following statements is/are always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A^T = -A\), \(I\) is the \(3 \times 3\) identity matrix, and \(B = I + A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Vectors \(v \in \mathbb{R}^3\) are treated as \(3 \times 1\) column matrices, with Euclidean inner product \(v^T v = \|v\|^2 \ge 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A square matrix \(M\) is invertible if and only if \(Mv = 0 \implies v = 0\) (equivalently, \(\det(M) \neq 0\)). For any real matrix \(M\), \(\det(M^T) = \det(M)\), and \((M_1 M_2)^T = M_2^T M_1^T\). Furthermore, \((I - A)\) and \((I + A)^{-1}\) commute whenever \((I + A)^{-1}\) exists.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Invertibility of \(B = I + A\):&lt;/em&gt; Suppose \((I + A)v = 0\) for some \(v \in \mathbb{R}^3\). Then \(Av = -v\). Multiplying on the left by \(v^T\) gives \(v^T A v = -v^T v\). Since \(A^T = -A\), taking the transpose of the scalar \(v^T A v\) yields \(v^T A v = (v^T A v)^T = v^T A^T v = -v^T A v\), so \(v^T A v = 0\). Hence \(-v^T v = 0 \implies v = 0\). Therefore, \(B = I + A\) is always invertible.&lt;br/&gt;
+2. &lt;em&gt;Orthogonality of \(C = (I - A)(I + A)^{-1}\):&lt;/em&gt; Note that \((I + A)(I - A) = I - A^2 = (I - A)(I + A)\), so multiplying by \((I + A)^{-1}\) on both sides gives \((I - A)(I + A)^{-1} = (I + A)^{-1}(I - A)\). Taking the transpose of \(C\):
+\[C^T = \left((I + A)^{-1}\right)^T (I - A)^T = (I + A^T)^{-1} (I - A^T) = (I - A)^{-1} (I + A).\]
+Therefore,
+\[C^T C = (I - A)^{-1}(I + A)(I + A)^{-1}(I - A) = (I - A)^{-1} I (I - A) = I.\]
+Thus \(C^T C = I\) always holds.&lt;br/&gt;
+3. &lt;em&gt;Determinant of \(C\):&lt;/em&gt; We have \(\det(I - A) = \det((I - A)^T) = \det(I + A) \neq 0\). Hence:
+\[\det(C) = \frac{\det(I - A)}{\det(I + A)} = 1.\]
+4. &lt;em&gt;Trace of \(C\):&lt;/em&gt; Consider the counterexample \(A = \begin{pmatrix} 0 &amp;amp; 1 &amp;amp; 0 \\ -1 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\). Direct computation gives \((I + A)^{-1} = \begin{pmatrix} 1/2 &amp;amp; -1/2 &amp;amp; 0 \\ 1/2 &amp;amp; 1/2 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\) and \(C = (I - A)(I + A)^{-1} = \begin{pmatrix} 0 &amp;amp; -1 &amp;amp; 0 \\ 1 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\), which has \(\operatorname{tr}(C) = 1 \neq 3\). Thus the trace of \(C\) is not always \(3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The statements that \(B = I + A\) is always invertible, that \(C = (I - A)(I + A)^{-1}\) satisfies \(C^T C = I\), and that \(\det(C) = 1\) are always true, whereas \(\operatorname{tr}(C)\) need not equal \(3\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(B\) is always invertible.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The matrix \(C = (I - A)B^{-1}\) satisfies \(C^T C = I\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det\left((I - A)B^{-1}\right) = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\operatorname{tr}\left((I - A)B^{-1}\right) = 3\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q05 - Conditional probability and variance without replacement</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A box contains \(4\) red balls and \(6\) black balls. Two balls are drawn one by one without replacement. Let \(E_1\) be the event that the first ball drawn is red, and \(E_2\) be the event that the second ball drawn is red. Let \(X\) be the random variable denoting the total number of red balls drawn. Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total balls \(= 4 + 6 = 10\) (\(4\) red, \(6\) black). Two balls are drawn sequentially without replacement. \(E_1\) is the event that the first ball is red, \(E_2\) is the event that the second ball is red, and \(X \in \{0, 1, 2\}\) is the number of red balls drawn.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Every ball is equally likely to be drawn at each step from the remaining balls.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Total probability: \(P(E_2) = P(E_1)P(E_2 \mid E_1) + P(E_1^c)P(E_2 \mid E_1^c)\). Conditional probability: \(P(E_1 \mid E_2) = \frac{P(E_1 \cap E_2)}{P(E_2)}\). Independence requires \(P(E_1 \cap E_2) = P(E_1)P(E_2)\). Variance: \(\operatorname{Var}(X) = E[X^2] - (E[X])^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Probabilities of \(E_1, E_2\), and \(E_1 \cap E_2\):&lt;/em&gt;
+\[P(E_1) = \frac{4}{10} = \frac{2}{5}.\]
+By the law of total probability:
+\[P(E_2) = \frac{4}{10} \cdot \frac{3}{9} + \frac{6}{10} \cdot \frac{4}{9} = \frac{12 + 24}{90} = \frac{36}{90} = \frac{2}{5}.\]
+Also, \(P(E_1 \cap E_2) = \frac{4}{10} \cdot \frac{3}{9} = \frac{2}{15}\). Since \(P(E_1)P(E_2) = \frac{4}{25} \neq \frac{2}{15}\), \(E_1\) and \(E_2\) are not independent.&lt;br/&gt;
+2. &lt;em&gt;Conditional probability \(P(E_1 \mid E_2)\):&lt;/em&gt;
+\[P(E_1 \mid E_2) = \frac{P(E_1 \cap E_2)}{P(E_2)} = \frac{2/15}{2/5} = \frac{1}{3}.\]
+3. &lt;em&gt;Variance of \(X\):&lt;/em&gt; The probability distribution of \(X\) is:
+\[P(X = 0) = \frac{6}{10} \cdot \frac{5}{9} = \frac{1}{3}, \quad P(X = 1) = 2 \cdot \frac{4}{10} \cdot \frac{6}{9} = \frac{8}{15}, \quad P(X = 2) = \frac{2}{15}.\]
+Thus:
+\[E[X] = 0 \cdot \frac{1}{3} + 1 \cdot \frac{8}{15} + 2 \cdot \frac{2}{15} = \frac{12}{15} = \frac{4}{5},\]
+\[E[X^2] = 0 \cdot \frac{1}{3} + 1 \cdot \frac{8}{15} + 4 \cdot \frac{2}{15} = \frac{16}{15}.\]
+Therefore,
+\[\operatorname{Var}(X) = \frac{16}{15} - \left(\frac{4}{5}\right)^2 = \frac{16}{15} - \frac{16}{25} = \frac{80 - 48}{75} = \frac{32}{75}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(P(X=0) + P(X=1) + P(X=2) = \frac{5 + 8 + 2}{15} = 1\) and \(\operatorname{Var}(X) = \frac{32}{75} &amp;gt; 0\). Thus, \(P(E_2) = \frac{2}{5}\) and \(P(E_1 \mid E_2) = \frac{1}{3}\) are correct, while \(E_1, E_2\) are not independent and \(\operatorname{Var}(X) \neq \frac{16}{25}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The events \(E_1\) and \(E_2\) are independent.&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(P(E_1 \mid E_2) = \frac{1}{3}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\operatorname{Var}(X) = \frac{16}{25}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(P(E_2) = \frac{2}{5}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q06 - Common tangents to hyperbola and unit circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the hyperbola \(H: \frac{x^2}{4} - \frac{y^2}{5} = 1\) and the circle \(C: x^2 + y^2 = 1\). Which of the following statements is/are true regarding common tangents to \(H\) and \(C\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Hyperbola \(H: \frac{x^2}{4} - \frac{y^2}{5} = 1\) has \(a^2 = 4\) and \(b^2 = 5\). Circle \(C: x^2 + y^2 = 1\) has center \((0, 0)\) and radius \(r = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Any non-vertical tangent to \(H\) can be written in slope-intercept form \(y = mx + c\). Vertical lines \(x = \pm 2\) are tangent to \(H\) but do not touch \(C\) since \(2 &amp;gt; 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A line \(y = mx + c\) is tangent to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) if and only if \(c^2 = a^2 m^2 - b^2\) (requiring \(a^2 m^2 - b^2 \ge 0\)). It is tangent to \(x^2 + y^2 = r^2\) if and only if \(\frac{|c|}{\sqrt{m^2 + 1}} = r\). Also, the product of perpendicular distances from the two foci of \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) to any tangent is \(b^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Finding common tangents:&lt;/em&gt; For \(y = mx + c\) to be tangent to both \(H\) and \(C\), we need \(c^2 = 4m^2 - 5\) and \(c^2 = 1^2(m^2 + 1) = m^2 + 1\). Equating the two:
+\[4m^2 - 5 = m^2 + 1 \implies 3m^2 = 6 \implies m^2 = 2 \implies m = \pm \sqrt{2}.\]
+Since \(4m^2 - 5 = 8 - 5 = 3 &amp;gt; 0\), we get \(c = \pm \sqrt{3}\). Pairing each of the \(2\) values of \(m\) with each of the \(2\) values of \(c\) yields \(4\) distinct common tangents: \(y = \pm \sqrt{2}x \pm \sqrt{3}\). Every common tangent has slope magnitude \(|m| = \sqrt{2}\).&lt;br/&gt;
+2. &lt;em&gt;Length of segment between points of contact:&lt;/em&gt; Consider \(y = \sqrt{2}x + \sqrt{3}\). Comparing with the tangent to \(H\) at \((x_1, y_1)\), \(\frac{xx_1}{4} - \frac{yy_1}{5} = 1 \iff y = \frac{5x_1}{4y_1}x - \frac{5}{y_1}\), gives:
+\[-\frac{5}{y_1} = \sqrt{3} \implies y_1 = -\frac{5}{\sqrt{3}}, \qquad \frac{5x_1}{4y_1} = \sqrt{2} \implies x_1 = -\frac{4\sqrt{2}}{\sqrt{3}}.\]
+For the circle \(x^2 + y^2 = 1\), the tangent at \((x_2, y_2)\) is \(xx_2 + yy_2 = 1 \iff y = -\frac{x_2}{y_2}x + \frac{1}{y_2}\), giving \(y_2 = \frac{1}{\sqrt{3}}\) and \(x_2 = -\frac{\sqrt{2}}{\sqrt{3}}\). The distance between \((x_1, y_1)\) and \((x_2, y_2)\) is:
+\[\sqrt{\left(-\frac{4\sqrt{2}}{\sqrt{3}} + \frac{\sqrt{2}}{\sqrt{3}}\right)^2 + \left(-\frac{5}{\sqrt{3}} - \frac{1}{\sqrt{3}}\right)^2} = \sqrt{\frac{18}{3} + \frac{36}{3}} = \sqrt{18} = 3\sqrt{2}.\]
+By symmetry of both curves with respect to both axes, this distance is \(3\sqrt{2}\) for all \(4\) common tangents.&lt;br/&gt;
+3. &lt;em&gt;Product of perpendicular distances from foci:&lt;/em&gt; The product of the perpendicular distances from the foci \((\pm 3, 0)\) to any tangent of \(H\) is \(b^2 = 5\), not \(4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;There are \(4\) common tangents, each with slope magnitude \(\sqrt{2}\) and segment length \(3\sqrt{2}\) between the points of contact, whereas the product of focal perpendicular distances to any common tangent is \(5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The product of the perpendicular distances from the two foci of \(H\) to any common tangent is \(4\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There are exactly \(4\) distinct common tangents to \(H\) and \(C\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The magnitude of the slope of every common tangent to \(H\) and \(C\) is \(\sqrt{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The length of the segment of any common tangent between its points of contact with \(H\) and \(C\) is \(3\sqrt{2}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q07 - Differentiability and extrema of piecewise product</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f: \mathbb{R} \to \mathbb{R}\) defined by \(f(x) = (x^2 - 4)|x^2 - 3x + 2|\). Which of the following statements is/are true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = (x^2 - 4)|x^2 - 3x + 2|\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Factoring the polynomials gives \(f(x) = (x - 2)(x + 2)|(x - 1)(x - 2)|\). The sign of \(x^2 - 3x + 2\) changes at \(x = 1\) and \(x = 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(f\) is differentiable at \(c\) if \(\lim_{h \to 0^-} \frac{f(c+h) - f(c)}{h} = \lim_{h \to 0^+} \frac{f(c+h) - f(c)}{h}\). A point \(c\) is a local maximum if \(f(x) \le f(c)\) in some open neighborhood of \(c\), and a local minimum if \(f(x) \ge f(c)\) in some open neighborhood of \(c\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Behavior at \(x = 2\):&lt;/em&gt; Near \(x = 2\) (say for \(x \in (1, 3)\)), \(x + 2 &amp;gt; 0\) and \(x - 1 &amp;gt; 0\), so \(f(x) = (x + 2)(x - 1)(x - 2)|x - 2|\).
+For \(x \in (2, 3)\), \(f(x) = (x + 2)(x - 1)(x - 2)^2 &amp;gt; 0\), so \(f'(2^+) = \lim_{h \to 0^+} \frac{(4+h)(1+h)h^2}{h} = 0\).
+For \(x \in (1, 2)\), \(f(x) = -(x + 2)(x - 1)(x - 2)^2 &amp;lt; 0\), so \(f'(2^-) = \lim_{h \to 0^-} \frac{-(4+h)(1+h)h^2}{h} = 0\).
+Since \(f'(2^+) = f'(2^-) = 0\), \(f\) is differentiable at \(x = 2\). However, because \(f(x) &amp;lt; 0\) for \(x \in (1, 2)\), \(f(2) = 0\), and \(f(x) &amp;gt; 0\) for \(x &amp;gt; 2\), \(f\) changes sign across \(x = 2\), so \(x = 2\) is neither a local maximum nor a local minimum.&lt;br/&gt;
+2. &lt;em&gt;Behavior at \(x = 1\):&lt;/em&gt; Near \(x = 1\) (for \(x \in (-2, 2)\)), \(x^2 - 4 &amp;lt; 0\) and \(2 - x &amp;gt; 0\).
+For \(x \in (1, 2)\), \(x^2 - 3x + 2 &amp;lt; 0\), so \(f(x) = -(x^2 - 4)(x - 1)(x - 2) &amp;lt; 0\), and \(f'(1^+) = (1^2 - 4)(-(1 - 2)) = -3\).
+For \(x \in (-2, 1)\), \(x^2 - 3x + 2 &amp;gt; 0\), so \(f(x) = (x^2 - 4)(x - 1)(x - 2) &amp;lt; 0\), and \(f'(1^-) = (1^2 - 4)(1 - 2) = 3\).
+Since \(f'(1^+) = -3 \neq 3 = f'(1^-)\), \(f\) is not differentiable at \(x = 1\). Moreover, since \(f(1) = 0\) and \(f(x) &amp;lt; 0\) for all \(x \in (-2, 1) \cup (1, 2)\), \(f\) attains a local maximum at \(x = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The function \(f\) is differentiable at \(x = 2\), not differentiable at \(x = 1\), attains a local maximum at \(x = 1\), and does not attain a local minimum at \(x = 2\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is differentiable at \(x = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is not differentiable at \(x = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) attains a local minimum at \(x = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) attains a local maximum at \(x = 1\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q08 - Equivalence relations with inclusion and exclusion constraints</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5, 6\}\). Find the number of equivalence relations \(R\) on \(A\) such that \((1, 2) \in R\), \((2, 3) \in R\), and \((4, 5) \notin R\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have a \(6\)-element set \(A = \{1, 2, 3, 4, 5, 6\}\), and we want the number of equivalence relations \(R\) on \(A\) satisfying \((1, 2) \in R\), \((2, 3) \in R\), and \((4, 5) \notin R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Every equivalence relation on a finite set corresponds bijectively to a partition of that set into non-empty disjoint equivalence classes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By transitivity, if \((1, 2) \in R\) and \((2, 3) \in R\), then \((1, 3) \in R\), so \(1, 2, 3\) must belong to the same equivalence class. The condition \((4, 5) \notin R\) means \(4\) and \(5\) must belong to different equivalence classes. The number of partitions of an \(n\)-element set is the Bell number \(B_n\), with \(B_3 = 5\) and \(B_4 = 15\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(1, 2, 3\) are always in the same equivalence class, treat \(B = \{1, 2, 3\}\) as a single merged element. Any equivalence relation containing \((1, 2)\) and \((2, 3)\) corresponds to a partition of the \(4\)-element set \(\{B, 4, 5, 6\}\).
+The total number of partitions of this \(4\)-element set is \(B_4 = 15\) (comprising \(1\) partition into \(1\) block, \(\binom{4}{2} + \binom{4}{1} = 7\) partitions into \(2\) blocks, \(\binom{4}{2} = 6\) partitions into \(3\) blocks, and \(1\) partition into \(4\) blocks).
+We must exclude those partitions in which \(4\) and \(5\) lie in the same block. Merging \(4\) and \(5\) into a single block \(C = \{4, 5\}\), the number of partitions where \(4\) and \(5\) are together equals the number of partitions of the \(3\)-element set \(\{B, C, 6\}\), which is \(B_3 = 5\).
+Subtracting the invalid partitions gives:
+\[15 - 5 = 10.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Direct enumeration confirms: if \(\{B\}\) and \(\{6\}\) are separate, \(4\) and \(5\) can be placed in \(7\) valid ways; if \(\{B, 6\}\) are together, \(4\) and \(5\) can be placed in \(3\) valid ways; total \(= 7 + 3 = 10\). The final answer is \(10\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q09 - Sum of every third trinomial expansion coefficient</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \((1 + x + x^2)^6 = \displaystyle\sum_{k=0}^{12} a_k x^k\). Find the value of \(a_0 + a_3 + a_6 + a_9 + a_{12}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the polynomial identity \(f(x) = (1 + x + x^2)^6 = \sum_{k=0}^{12} a_k x^k\) and need to evaluate \(S = a_0 + a_3 + a_6 + a_9 + a_{12}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\omega\) denote a non-real cube root of unity, so that \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any integer \(k\), the sum \(1 + \omega^k + \omega^{2k}\) equals \(3\) if \(k\) is divisible by \(3\), and \(0\) otherwise.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Evaluate \(f(x)\) at \(x = 1\), \(x = \omega\), and \(x = \omega^2\):
+\[f(1) = (1 + 1 + 1)^6 = 3^6 = 729,\]
+\[f(\omega) = (1 + \omega + \omega^2)^6 = 0^6 = 0,\]
+\[f(\omega^2) = (1 + \omega^2 + \omega^4)^6 = (1 + \omega^2 + \omega)^6 = 0^6 = 0.\]
+Adding these three equations gives:
+\[f(1) + f(\omega) + f(\omega^2) = \sum_{k=0}^{12} a_k (1 + \omega^k + \omega^{2k}) = 3(a_0 + a_3 + a_6 + a_9 + a_{12}).\]
+Substituting the evaluated values:
+\[3(a_0 + a_3 + a_6 + a_9 + a_{12}) = 729 + 0 + 0 = 729 \implies a_0 + a_3 + a_6 + a_9 + a_{12} = \frac{729}{3} = 243.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All coefficients \(a_k\) are positive integers summing to \(729\), and \(243\) is a positive integer less than \(729\). Thus, the value is \(243\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>243</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q10 - Determinant of linear combination of matrix powers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \begin{pmatrix} 2 &amp;amp; 1 \\ -1 &amp;amp; 0 \end{pmatrix}\) and \(B = A^{10} + 2A^5\). Find the value of \(\det(B)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the \(2 \times 2\) matrix \(A = \begin{pmatrix} 2 &amp;amp; 1 \\ -1 &amp;amp; 0 \end{pmatrix}\) and \(B = A^{10} + 2A^5\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(I = \begin{pmatrix} 1 &amp;amp; 0 \\ 0 &amp;amp; 1 \end{pmatrix}\) be the \(2 \times 2\) identity matrix, and define \(N = A - I\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since \(I\) and \(N\) commute (\(IN = NI = N\)), the binomial theorem for matrices gives \((I + N)^n = \sum_{k=0}^n \binom{n}{k} N^k\). If \(N^2 = 0\), then \(N^k = 0\) for all \(k \ge 2\), so \((I + N)^n = I + nN\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(N = A - I\):
+\[N = \begin{pmatrix} 2 &amp;amp; 1 \\ -1 &amp;amp; 0 \end{pmatrix} - \begin{pmatrix} 1 &amp;amp; 0 \\ 0 &amp;amp; 1 \end{pmatrix} = \begin{pmatrix} 1 &amp;amp; 1 \\ -1 &amp;amp; -1 \end{pmatrix}.\]
+Squaring \(N\):
+\[N^2 = \begin{pmatrix} 1 &amp;amp; 1 \\ -1 &amp;amp; -1 \end{pmatrix}\begin{pmatrix} 1 &amp;amp; 1 \\ -1 &amp;amp; -1 \end{pmatrix} = \begin{pmatrix} 0 &amp;amp; 0 \\ 0 &amp;amp; 0 \end{pmatrix}.\]
+Hence, for any positive integer \(n\), \(A^n = (I + N)^n = I + nN\). Applying this for \(n = 10\) and \(n = 5\):
+\[A^{10} = I + 10N, \qquad 2A^5 = 2(I + 5N) = 2I + 10N.\]
+Adding these gives:
+\[B = A^{10} + 2A^5 = 3I + 20N = \begin{pmatrix} 3 + 20 &amp;amp; 20 \\ -20 &amp;amp; 3 - 20 \end{pmatrix} = \begin{pmatrix} 23 &amp;amp; 20 \\ -20 &amp;amp; -17 \end{pmatrix}.\]
+Calculating the determinant of \(B\):
+\[\det(B) = (23)(-17) - (20)(-20) = -391 + 400 = 9.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(B = (A^5 + 2I)A^5\), and since \(\det(A) = 1\), \(\det(B) = \det(A^5 + 2I) = \det(3I + 5N) = (3+5)(3-5) - (-25) = -16 + 25 = 9\), confirming the result. The final answer is \(9\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q11 - Reflection of point across plane parallel to lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A plane \(P\) passes through the point \((1, 2, 3)\) and is parallel to both lines \(L_1: \frac{x - 1}{1} = \frac{y + 1}{-1} = \frac{z}{2}\) and \(L_2: \frac{x}{2} = \frac{y - 2}{1} = \frac{z - 1}{-1}\). If \(Q(a, b, c)\) is the reflection (mirror image) of the point \(A(2, -3, 0)\) in the plane \(P\), find the value of \(a + b + c\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Plane \(P\) passes through \((1, 2, 3)\) and is parallel to direction vectors \(\vec{d}_1 = (1, -1, 2)\) and \(\vec{d}_2 = (2, 1, -1)\). Point \(Q(a, b, c)\) is the reflection of \(A(2, -3, 0)\) in \(P\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use standard right-handed Cartesian coordinates in \(\mathbb{R}^3\). A plane parallel to two non-parallel vectors has a normal vector perpendicular to both.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A normal vector to \(P\) is \(\vec{n} = \vec{d}_1 \times \vec{d}_2\). The reflection \(Q(a, b, c)\) of \(A(x_0, y_0, z_0)\) in the plane \(\alpha x + \beta y + \gamma z + \delta = 0\) satisfies:
+\[\frac{a - x_0}{\alpha} = \frac{b - y_0}{\beta} = \frac{c - z_0}{\gamma} = \frac{-2(\alpha x_0 + \beta y_0 + \gamma z_0 + \delta)}{\alpha^2 + \beta^2 + \gamma^2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the normal vector \(\vec{n}\):
+\[\vec{n} = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; -1 &amp;amp; 2 \\ 2 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = (1 - 2)\hat{i} - (-1 - 4)\hat{j} + (1 - (-2))\hat{k} = -\hat{i} + 5\hat{j} + 3\hat{k}.\]
+Taking \((1, -5, -3)\) as the normal vector, the equation of plane \(P\) passing through \((1, 2, 3)\) is:
+\[1(x - 1) - 5(y - 2) - 3(z - 3) = 0 \implies x - 5y - 3z + 18 = 0.\]
+Applying the reflection formula for \(A(2, -3, 0)\):
+\[\frac{a - 2}{1} = \frac{b + 3}{-5} = \frac{c - 0}{-3} = \frac{-2\left(2 - 5(-3) - 3(0) + 18\right)}{1^2 + (-5)^2 + (-3)^2} = \frac{-2(2 + 15 + 18)}{1 + 25 + 9} = \frac{-2(35)}{35} = -2.\]
+Solving for \(a, b, c\):
+\[a = 2 + (-2)(1) = 0, \quad b = -3 + (-2)(-5) = 7, \quad c = 0 + (-2)(-3) = 6.\]
+Thus \(Q = (0, 7, 6)\), and:
+\[a + b + c = 0 + 7 + 6 = 13.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The midpoint of \(A(2, -3, 0)\) and \(Q(0, 7, 6)\) is \((1, 2, 3)\), which lies on \(P\), and \(\vec{AQ} = (-2, 10, 6) = -2(1, -5, -3)\) is perpendicular to \(P\). The final answer is \(13\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q12 - Greatest coefficient in binomial polynomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; Let \(n\) be a positive integer, and consider the polynomial \(P(x) = (1 + 2x)^n = \displaystyle\sum_{k=0}^{n} c_k x^k\). It is given that the sum of all coefficients of \(P(x)\) is \(6561\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Find the value of the greatest coefficient among \(c_0, c_1, \dots, c_n\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P(x) = (1 + 2x)^n = \sum_{k=0}^n c_k x^k\), and \(\sum_{k=0}^n c_k = 6561\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(n\) is a positive integer, and all coefficients \(c_k\) are positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The sum of coefficients of \(P(x)\) is \(P(1)\). By the Binomial Theorem, \(c_k = \binom{n}{k} 2^k\). The greatest coefficient occurs at \(k\) where \(\frac{c_{k+1}}{c_k} \ge 1\) stops holding.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Setting \(x = 1\):
+\[P(1) = (1 + 2)^n = 3^n = 6561 = 3^8 \implies n = 8.\]
+Thus \(c_k = \binom{8}{k} 2^k\). Examining the ratio of consecutive coefficients:
+\[\frac{c_{k+1}}{c_k} = \frac{\binom{8}{k+1} 2^{k+1}}{\binom{8}{k} 2^k} = \frac{8 - k}{k + 1} \cdot 2.\]
+We have \(\frac{c_{k+1}}{c_k} \ge 1 \iff 16 - 2k \ge k + 1 \iff 3k \le 15 \iff k \le 5\).
+For \(k = 5\), equality holds: \(\frac{c_6}{c_5} = 1\), so \(c_5 = c_6\) is the maximum value. Computing \(c_5\):
+\[c_5 = \binom{8}{5} 2^5 = \frac{8 \times 7 \times 6}{3 \times 2 \times 1} \times 32 = 56 \times 32 = 1792.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(c_6 = \binom{8}{6} 2^6 = 28 \times 64 = 1792\), and \(c_4 = \binom{8}{4} 2^4 = 70 \times 16 = 1120 &amp;lt; 1792\). The greatest coefficient is \(1792\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1792</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q13 - Variance of discrete distribution from binomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; Let \(n\) be a positive integer, and consider the polynomial \(P(x) = (1 + 2x)^n = \displaystyle\sum_{k=0}^{n} c_k x^k\). It is given that the sum of all coefficients of \(P(x)\) is \(6561\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Let \(X\) be a discrete random variable taking values \(0, 1, 2, \dots, n\) with probabilities \(P(X = k) = \frac{c_k}{6561}\) for \(0 \le k \le n\). Find the variance of \(X\) (truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the shared stem, \(P(x) = (1 + 2x)^n = \sum_{k=0}^n c_k x^k\) with \(\sum_{k=0}^n c_k = 6561\). The random variable \(X\) has \(P(X = k) = \frac{c_k}{6561}\) for \(0 \le k \le n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(c_k &amp;gt; 0\) and \(\sum_{k=0}^n \frac{c_k}{6561} = 1\), \(P(X = k)\) defines a valid probability mass function.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A binomial random variable \(X \sim B(n, p)\) has \(P(X = k) = \binom{n}{k} p^k (1 - p)^{n-k}\) and variance \(\operatorname{Var}(X) = np(1 - p)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(P(1) = 3^n = 6561 = 3^8\), we obtain \(n = 8\). Since \(c_k = \binom{8}{k} 2^k\), the probability mass function of \(X\) is:
+\[P(X = k) = \frac{\binom{8}{k} 2^k}{3^8} = \binom{8}{k} \left(\frac{2}{3}\right)^k \left(\frac{1}{3}\right)^{8-k}, \quad k = 0, 1, \dots, 8.\]
+This is a binomial distribution with parameters \(n = 8\) and \(p = \frac{2}{3}\). Therefore, the variance of \(X\) is:
+\[\operatorname{Var}(X) = np(1 - p) = 8 \cdot \frac{2}{3} \cdot \frac{1}{3} = \frac{16}{9} = 1.7777\dots\]
+Truncating to two decimal places gives \(1.77\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The variance is positive and satisfies \(\operatorname{Var}(X) \le \frac{n}{4} = 2\). Truncated to two decimal places, the answer is \(1.77\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.77</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q14 - Minimum area of triangle formed by tangent</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; Consider the ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\). Let \(P(4\cos\theta, 3\sin\theta)\) be a point on \(E\) in the first quadrant, where \(0 &amp;lt; \theta &amp;lt; \frac{\pi}{2}\). The tangent to \(E\) at \(P\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Find the minimum possible area of \(\triangle OAB\), where \(O\) is the origin.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\) has \(a = 4\) and \(b = 3\). Point \(P(4\cos\theta, 3\sin\theta)\) lies in the first quadrant with \(\theta \in \left(0, \frac{\pi}{2}\right)\). Tangent at \(P\) meets the coordinate axes at \(A\) and \(B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(\theta \in \left(0, \frac{\pi}{2}\right)\), \(\cos\theta &amp;gt; 0\) and \(\sin\theta &amp;gt; 0\), so both intercepts \(OA\) and \(OB\) are strictly positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\). The area of \(\triangle OAB\) is \(\frac{1}{2} |OA| |OB|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The equation of the tangent at \(P(4\cos\theta, 3\sin\theta)\) is:
+\[\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} = 1.\]
+Setting \(y = 0\) gives \(A = (4\sec\theta, 0)\), and setting \(x = 0\) gives \(B = (0, 3\csc\theta)\).
+The area of \(\triangle OAB\) is:
+\[\Delta(\theta) = \frac{1}{2} (4\sec\theta)(3\csc\theta) = \frac{6}{\sin\theta \cos\theta} = \frac{12}{\sin 2\theta}.\]
+Since \(0 &amp;lt; \theta &amp;lt; \frac{\pi}{2}\), we have \(0 &amp;lt; 2\theta &amp;lt; \pi\), so \(0 &amp;lt; \sin 2\theta \le 1\), with the maximum \(\sin 2\theta = 1\) attained at \(\theta = \frac{\pi}{4}\).
+Thus, the minimum area is:
+\[\Delta_{\min} = \frac{12}{1} = 12.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;In general, for an ellipse with semi-axes \(a, b\), the minimum area of \(\triangle OAB\) is \(ab = 4 \times 3 = 12\). The final answer is \(12\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q15 - Minimum length of tangent intercept between axes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; Consider the ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\). Let \(P(4\cos\theta, 3\sin\theta)\) be a point on \(E\) in the first quadrant, where \(0 &amp;lt; \theta &amp;lt; \frac{\pi}{2}\). The tangent to \(E\) at \(P\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Find the minimum possible length of the line segment \(AB\) as \(\theta\) varies over \(\left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the shared stem, \(A = (4\sec\theta, 0)\) and \(B = (0, 3\csc\theta)\) for \(\theta \in \left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(L(\theta) = AB &amp;gt; 0\), minimizing \(L(\theta)\) is equivalent to minimizing \(f(\theta) = (L(\theta))^2\) on \(\left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Distance formula gives \(f(\theta) = OA^2 + OB^2\). Critical points satisfy \(f'(\theta) = 0\), and the second derivative test or boundary limits verify a global minimum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expressing \(f(\theta) = AB^2\):
+\[f(\theta) = 16\sec^2\theta + 9\csc^2\theta = 16(1 + \tan^2\theta) + 9(1 + \cot^2\theta) = 25 + 16\tan^2\theta + 9\cot^2\theta.\]
+Differentiating with respect to \(\theta\):
+\[f'(\theta) = 32\tan\theta \sec^2\theta - 18\cot\theta \csc^2\theta = 0 \implies 32\frac{\sin\theta}{\cos^3\theta} = 18\frac{\cos\theta}{\sin^3\theta} \implies \tan^4\theta = \frac{9}{16}.\]
+Since \(\theta \in \left(0, \frac{\pi}{2}\right)\), \(\tan\theta &amp;gt; 0\), giving \(\tan^2\theta = \frac{3}{4}\) and \(\cot^2\theta = \frac{4}{3}\).
+As \(\theta \to 0^+\) or \(\theta \to \frac{\pi}{2}^-\), \(f(\theta) \to \infty\), so this unique critical point is a global minimum. Substituting \(\tan^2\theta = \frac{3}{4}\):
+\[f_{\min} = 25 + 16\left(\frac{3}{4}\right) + 9\left(\frac{4}{3}\right) = 25 + 12 + 12 = 49.\]
+Taking the positive square root:
+\[AB_{\min} = \sqrt{49} = 7.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;In general, the minimum tangent intercept between the axes for \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) is \(a + b = 4 + 3 = 7\). The final answer is \(7\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

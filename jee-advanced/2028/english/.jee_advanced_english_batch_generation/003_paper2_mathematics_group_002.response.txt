@@ -1,0 +1,158 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral of differential equation solution</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function for \(x &gt; 0\) satisfying \(y(x) &gt; 1\) and the differential equation&lt;/p&gt;
+\[\frac{dy}{dx} + \frac{y \ln y}{x} = \frac{y (\ln y)^2}{x^2}\]
+&lt;p&gt;with the initial condition \(y(1) = e\). Then the value of the definite integral \(\displaystyle \int_{1}^{3} \ln(y(x))\,dx\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(y(x) &gt; 1\) defined for \(x &gt; 0\) satisfying the first-order differential equation \(\dfrac{dy}{dx} + \dfrac{y \ln y}{x} = \dfrac{y (\ln y)^2}{x^2}\), together with the initial condition \(y(1) = e\). We need to evaluate \(\displaystyle \int_{1}^{3} \ln(y(x))\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) and \(y &gt; 1\), we have \(\ln y &gt; 0\). Thus, dividing by \(y\) and \((\ln y)^2\) is valid throughout the domain without introducing division by zero.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the substitution \(u = \ln y\), we have \(\dfrac{du}{dx} = \dfrac{1}{y}\dfrac{dy}{dx}\), which converts the equation into a Bernoulli differential equation. A further substitution \(v = u^{-1}\) reduces it to a linear first-order differential equation of the form \(\dfrac{dv}{dx} + P(x)v = Q(x)\), whose integrating factor is \(\mathrm{IF} = \exp\left(\int P(x)\,dx\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing both sides of the differential equation by \(y\) gives
+\[\frac{1}{y}\frac{dy}{dx} + \frac{\ln y}{x} = \frac{(\ln y)^2}{x^2}.\]
+Substituting \(u = \ln y\) yields
+\[\frac{du}{dx} + \frac{u}{x} = \frac{u^2}{x^2}.\]
+Since \(u &gt; 0\), dividing by \(u^2\) gives
+\[u^{-2}\frac{du}{dx} + \frac{1}{x}u^{-1} = \frac{1}{x^2}.\]
+Let \(v = u^{-1} = \dfrac{1}{\ln y}\). Then \(\dfrac{dv}{dx} = -u^{-2}\dfrac{du}{dx}\), so the equation becomes
+\[-\frac{dv}{dx} + \frac{v}{x} = \frac{1}{x^2} \implies \frac{dv}{dx} - \frac{v}{x} = -\frac{1}{x^2}.\]
+The integrating factor is
+\[\mathrm{IF} = \exp\left(-\int \frac{1}{x}\,dx\right) = e^{-\ln x} = \frac{1}{x}.\]
+Multiplying through by \(\dfrac{1}{x}\) gives
+\[\frac{d}{dx}\left(\frac{v}{x}\right) = -\frac{1}{x^3}.\]
+Integrating both sides with respect to \(x\):
+\[\frac{v}{x} = \int \left(-x^{-3}\right)dx = \frac{1}{2x^2} + C,\]
+where \(C\) is the constant of integration. Using \(y(1) = e\), we have \(u(1) = \ln e = 1\), so \(v(1) = 1\). Substituting \(x = 1\) and \(v = 1\):
+\[\frac{1}{1} = \frac{1}{2(1)^2} + C \implies C = \frac{1}{2}.\]
+Hence,
+\[\frac{v}{x} = \frac{1}{2x^2} + \frac{1}{2} = \frac{1 + x^2}{2x^2} \implies v = \frac{1 + x^2}{2x}.\]
+Therefore,
+\[\ln(y(x)) = u(x) = \frac{1}{v} = \frac{2x}{1 + x^2}.\]
+Now we evaluate the definite integral:
+\[\int_{1}^{3} \ln(y(x))\,dx = \int_{1}^{3} \frac{2x}{1 + x^2}\,dx = \Big[\ln(1 + x^2)\Big]_{1}^{3} = \ln(1 + 9) - \ln(1 + 1) = \ln 10 - \ln 2 = \ln 5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 1\), \(\ln(y(1)) = \dfrac{2(1)}{1 + 1} = 1\), so \(y(1) = e\), matching the initial condition. Also, for \(x &gt; 0\), \(\dfrac{2x}{1 + x^2} &gt; 0\), confirming \(y(x) &gt; 1\). Thus, the exact value of the definite integral is \(\ln 5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{1}{2}\ln 5\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\ln 5\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\ln\left(\dfrac{5}{2}\right)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Scalar triple product and vector system</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), \(\vec{c} \cdot \vec{a} = 1\). Let \(\vec{x}\) be a vector in \(\mathbb{R}^3\) satisfying \(\vec{x} \cdot \vec{a} = 1\), \(\vec{x} \cdot \vec{b} = 2\), and \(\vec{x} \cdot \vec{c} = 3\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and pairwise dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), \(\vec{c} \cdot \vec{a} = 1\). A vector \(\vec{x} \in \mathbb{R}^3\) satisfies \(\vec{x} \cdot \vec{a} = 1\), \(\vec{x} \cdot \vec{b} = 2\), and \(\vec{x} \cdot \vec{c} = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We denote the scalar triple product of \(\vec{a}, \vec{b}, \vec{c}\) by \([\vec{a}\ \vec{b}\ \vec{c}] = \vec{a} \cdot (\vec{b} \times \vec{c})\). If \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\), the three vectors form a basis for \(\mathbb{R}^3\), so \(\vec{x}\) can be uniquely expressed as \(\vec{x} = \alpha \vec{a} + \beta \vec{b} + \gamma \vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The square of the scalar triple product is the determinant of the Gram matrix:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. Vector triple product identity for cross products of cross products:
+\[(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\):
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 4 &amp; 2 \\ 1 &amp; 2 &amp; 9 \end{vmatrix} = 1(36 - 4) - 1(9 - 2) + 1(2 - 4) = 32 - 7 - 2 = 23.\]
+Therefore, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{23}\), which is non-zero, confirming that \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar.
+
+Next, using \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\), its magnitude is
+\[|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = |[\vec{a}\ \vec{b}\ \vec{c}]| \, |\vec{b}| = \sqrt{23} \cdot 2 = 2\sqrt{23},\]
+not \(\sqrt{23}\).
+
+Now write \(\vec{x} = \alpha \vec{a} + \beta \vec{b} + \gamma \vec{c}\). Taking dot products with \(\vec{a}, \vec{b}, \vec{c}\) respectively gives the linear system:
+\[\begin{aligned} \alpha + \beta + \gamma &amp;= 1, \\ \alpha + 4\beta + 2\gamma &amp;= 2, \\ \alpha + 2\beta + 9\gamma &amp;= 3. \end{aligned}\]
+Subtracting the first equation from the second and third equations:
+\[\begin{aligned} 3\beta + \gamma &amp;= 1 \implies \gamma = 1 - 3\beta, \\ \beta + 8\gamma &amp;= 2. \end{aligned}\]
+Substituting \(\gamma = 1 - 3\beta\) into \(\beta + 8\gamma = 2\):
+\[\beta + 8(1 - 3\beta) = 2 \implies -23\beta = -6 \implies \beta = \frac{6}{23}.\]
+Then
+\[\gamma = 1 - \frac{18}{23} = \frac{5}{23}, \qquad \alpha = 1 - \frac{6}{23} - \frac{5}{23} = \frac{12}{23}.\]
+Thus, \(\vec{x} = \dfrac{12}{23}\vec{a} + \dfrac{6}{23}\vec{b} + \dfrac{5}{23}\vec{c}\).
+Consequently,
+\[|\vec{x}|^2 = \vec{x} \cdot (\alpha \vec{a} + \beta \vec{b} + \gamma \vec{c}) = \alpha(\vec{x}\cdot\vec{a}) + \beta(\vec{x}\cdot\vec{b}) + \gamma(\vec{x}\cdot\vec{c}) = \frac{12}{23}(1) + \frac{6}{23}(2) + \frac{5}{23}(3) = \frac{12 + 12 + 15}{23} = \frac{39}{23}.\]
+Finally, for the scalar triple product \([\vec{x}\ \vec{b}\ \vec{c}]\):
+\[[\vec{x}\ \vec{b}\ \vec{c}] = \left(\frac{12}{23}\vec{a} + \frac{6}{23}\vec{b} + \frac{5}{23}\vec{c}\right) \cdot (\vec{b} \times \vec{c}) = \frac{12}{23}[\vec{a}\ \vec{b}\ \vec{c}],\]
+so \(|[\vec{x}\ \vec{b}\ \vec{c}]| = \dfrac{12}{\sqrt{23}}\), not \(\dfrac{5}{\sqrt{23}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the dot products of \(\vec{x} = \dfrac{12\vec{a} + 6\vec{b} + 5\vec{c}}{23}\) gives \(\vec{x}\cdot\vec{a} = \dfrac{12+6+5}{23} = 1\), \(\vec{x}\cdot\vec{b} = \dfrac{12+24+10}{23} = 2\), and \(\vec{x}\cdot\vec{c} = \dfrac{12+12+45}{23} = 3\). Hence, the correct statements are \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{23}\) and \(|\vec{x}|^2 = \dfrac{39}{23}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = \sqrt{23}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{23}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(|[\vec{x}\ \vec{b}\ \vec{c}]| = \dfrac{5}{\sqrt{23}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(|\vec{x}|^2 = \dfrac{39}{23}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by parabola and lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the area of the bounded region in the \(xy\)-plane defined by&lt;/p&gt;
+\[R = \left\{(x, y) \in \mathbb{R}^2 : y \ge x^2 - 4x + 3 \text{ and } y \le \min(2x - 2,\; 6 - 2x)\right\}.\]
+&lt;p&gt;Enter your answer truncated to two decimal places.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) consists of all points \((x, y)\) in \(\mathbb{R}^2\) lying on or above the parabola \(y = x^2 - 4x + 3\) and on or below the curve \(y = \min(2x - 2, 6 - 2x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the region to exist at a given \(x\), the upper boundary must lie on or above the lower boundary, i.e., \(\min(2x - 2, 6 - 2x) \ge x^2 - 4x + 3\). Area is computed as the definite integral of (upper curve \(-\) lower curve) with respect to \(x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area bounded between \(y_{\text{upper}}(x)\) and \(y_{\text{lower}}(x)\) from \(x = a\) to \(x = b\) is
+\[A = \int_{a}^{b} \big(y_{\text{upper}}(x) - y_{\text{lower}}(x)\big)\,dx.\]
+Also, if both boundary functions are symmetric about a vertical line \(x = c\), then \(\int_{c-h}^{c+h} g(x)\,dx = 2\int_{c}^{c+h} g(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine where the two linear expressions \(2x - 2\) and \(6 - 2x\) switch roles:
+\[2x - 2 = 6 - 2x \implies 4x = 8 \implies x = 2.\]
+For \(x \le 2\), \(2x - 2 \le 6 - 2x\), so \(y_{\text{upper}}(x) = 2x - 2\). For \(x \ge 2\), \(6 - 2x \le 2x - 2\), so \(y_{\text{upper}}(x) = 6 - 2x\).
+
+Next, find the intersection points of the upper boundary with the parabola \(y = x^2 - 4x + 3\):
+- For \(x \le 2\):
+\[x^2 - 4x + 3 \le 2x - 2 \implies x^2 - 6x + 5 \le 0 \implies (x - 1)(x - 5) \le 0 \implies x \in [1, 5].\]
+Intersecting with \(x \le 2\) gives \(x \in [1, 2]\).
+
+- For \(x \ge 2\):
+\[x^2 - 4x + 3 \le 6 - 2x \implies x^2 - 2x - 3 \le 0 \implies (x - 3)(x + 1) \le 0 \implies x \in [-1, 3].\]
+Intersecting with \(x \ge 2\) gives \(x \in [2, 3]\).
+
+Thus, the region extends from \(x = 1\) to \(x = 3\), and its area is
+\[A = \int_{1}^{2} \big((2x - 2) - (x^2 - 4x + 3)\big)\,dx + \int_{2}^{3} \big((6 - 2x) - (x^2 - 4x + 3)\big)\,dx.\]
+Simplifying the integrands:
+\[A = \int_{1}^{2} (-x^2 + 6x - 5)\,dx + \int_{2}^{3} (-x^2 + 2x + 3)\,dx.\]
+Evaluating the first integral:
+\[\int_{1}^{2} (-x^2 + 6x - 5)\,dx = \left[-\frac{x^3}{3} + 3x^2 - 5x\right]_{1}^{2} = \left(-\frac{8}{3} + 12 - 10\right) - \left(-\frac{1}{3} + 3 - 5\right) = -\frac{2}{3} - \left(-\frac{7}{3}\right) = \frac{5}{3}.\]
+Evaluating the second integral:
+\[\int_{2}^{3} (-x^2 + 2x + 3)\,dx = \left[-\frac{x^3}{3} + x^2 + 3x\right]_{2}^{3} = (-9 + 9 + 9) - \left(-\frac{8}{3} + 4 + 6\right) = 9 - \frac{22}{3} = \frac{5}{3}.\]
+Adding the two parts:
+\[A = \frac{5}{3} + \frac{5}{3} = \frac{10}{3} = 3.3333\dots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(y = x^2 - 4x + 3 = (x - 2)^2 - 1\) and \(\min(2x - 2, 6 - 2x) = 2 - 2|x - 2|\) are both symmetric about \(x = 2\), which confirms why both halves have equal area \(\dfrac{5}{3}\). Truncating \(\dfrac{10}{3} = 3.3333\dots\) to two decimal places gives the final answer \(3.33\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.33</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

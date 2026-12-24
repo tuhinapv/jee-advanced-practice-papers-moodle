@@ -1,0 +1,192 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Solution of a first order linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \((x \ln x)\frac{dy}{dx} + y = 2x \ln x\) for \(x &gt; 1\). If \(y(e) = 2\), then the value of \(y(e^2)\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(x &gt; 1\) के लिए अवकल समीकरण \((x \ln x)\frac{dy}{dx} + y = 2x \ln x\) का हल \(y = y(x)\) है। यदि \(y(e) = 2\) है, तो \(y(e^2)\) का मान है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((x \ln x)\frac{dy}{dx} + y = 2x \ln x\) on the domain \(x &gt; 1\), with the initial condition \(y(e) = 2\). We need to find \(y(e^2)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 1\), both \(x &gt; 0\) and \(\ln x &gt; 0\) throughout the domain, so division by \(x \ln x\) is valid and \(\ln(\ln x)\) is well-defined and real.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation in standard form \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\). Also, integration by parts gives \(\int \ln x \, dx = x \ln x - x + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given differential equation by \(x \ln x\), we obtain the standard linear form:
+\[\frac{dy}{dx} + \frac{1}{x \ln x} y = 2\]
+Here, \(P(x) = \frac{1}{x \ln x}\) and \(Q(x) = 2\).&lt;br/&gt;
+The integrating factor is:
+\[\text{IF} = e^{\int \frac{1}{x \ln x}\,dx} = e^{\ln(\ln x)} = \ln x\]
+Multiplying the standard form by \(\ln x\) and integrating both sides with respect to \(x\):
+\[y \ln x = \int 2 \ln x \, dx = 2(x \ln x - x) + C\]
+Applying the initial condition \(y(e) = 2\) (noting \(\ln e = 1\)):
+\[2 \cdot 1 = 2(e \cdot 1 - e) + C \implies 2 = 0 + C \implies C = 2\]
+Thus, the particular solution is:
+\[y(x) \ln x = 2x \ln x - 2x + 2\]
+Substituting \(x = e^2\) (noting \(\ln(e^2) = 2\)):
+\[y(e^2) \cdot 2 = 2e^2(2) - 2e^2 + 2 = 2e^2 + 2\]
+Dividing both sides by \(2\) gives:
+\[y(e^2) = e^2 + 1\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = 2x - \frac{2x - 2}{\ln x}\) gives \((x \ln x)y' + y = 2x \ln x\), and \(y(e) = 2e - (2e - 2) = 2\), which confirms the solution. Therefore, the required value is \(e^2 + 1\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;प्रांत \(x &gt; 1\) पर प्रथम कोटि का अवकल समीकरण \((x \ln x)\frac{dy}{dx} + y = 2x \ln x\) तथा प्रारंभिक प्रतिबंध \(y(e) = 2\) दिया गया है। हमें \(y(e^2)\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &gt; 1\), पूरे प्रांत में \(x &gt; 0\) और \(\ln x &gt; 0\) हैं, इसलिए \(x \ln x\) से भाग देना वैध है और \(\ln(\ln x)\) वास्तविक तथा सुपरिभाषित है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;मानक रूप \(\frac{dy}{dx} + P(x)y = Q(x)\) के प्रथम कोटि रैखिक अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका व्यापक हल \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\) होता है। खंडशः समाकलन से \(\int \ln x \, dx = x \ln x - x + C\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए अवकल समीकरण को \(x \ln x\) से विभाजित करने पर मानक रैखिक रूप प्राप्त होता है:
+\[\frac{dy}{dx} + \frac{1}{x \ln x} y = 2\]
+यहाँ \(P(x) = \frac{1}{x \ln x}\) और \(Q(x) = 2\) है।&lt;br/&gt;
+समाकलन गुणक:
+\[\text{IF} = e^{\int \frac{1}{x \ln x}\,dx} = e^{\ln(\ln x)} = \ln x\]
+मानक रूप को \(\ln x\) से गुणा कर \(x\) के सापेक्ष समाकलन करने पर:
+\[y \ln x = \int 2 \ln x \, dx = 2(x \ln x - x) + C\]
+प्रारंभिक प्रतिबंध \(y(e) = 2\) (जहाँ \(\ln e = 1\)) रखने पर:
+\[2 \cdot 1 = 2(e \cdot 1 - e) + C \implies 2 = 0 + C \implies C = 2\]
+अतः विशिष्ट हल है:
+\[y(x) \ln x = 2x \ln x - 2x + 2\]
+\(x = e^2\) (जहाँ \(\ln(e^2) = 2\)) प्रतिस्थापित करने पर:
+\[y(e^2) \cdot 2 = 2e^2(2) - 2e^2 + 2 = 2e^2 + 2\]
+दोनों पक्षों को \(2\) से विभाजित करने पर:
+\[y(e^2) = e^2 + 1\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = 2x - \frac{2x - 2}{\ln x}\) का अवकलन करने पर \((x \ln x)y' + y = 2x \ln x\) प्राप्त होता है और \(y(e) = 2\), जो हल की पुष्टि करता है। अतः अभीष्ट मान \(e^2 + 1\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(e^2 - 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(e^2 + 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2e^2 + 1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{e^2 + 1}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q02 - Integral equation and definite integral properties</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a differentiable function satisfying the integral equation
+\[f(x) = x^2 + \int_{0}^{x} e^{-t} f(x-t)\,dt\]
+for all \(x \in \mathbb{R}\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f : \mathbb{R} \to \mathbb{R}\) एक अवकलनीय फलन है जो सभी \(x \in \mathbb{R}\) के लिए समाकल समीकरण
+\[f(x) = x^2 + \int_{0}^{x} e^{-t} f(x-t)\,dt\]
+को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f(x) = x^2 + \int_{0}^{x} e^{-t} f(x-t)\,dt\) for all \(x \in \mathbb{R}\). We need to determine \(f(x)\) explicitly and evaluate its values and definite integrals.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is differentiable on \(\mathbb{R}\), it is continuous on \(\mathbb{R}\), which ensures that the integral \(\int_{0}^{x} e^{u} f(u)\,du\) is differentiable by the Fundamental Theorem of Calculus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the definite integral substitution \(u = x - t\) (or King's property \(\int_{0}^{x} g(t)\,dt = \int_{0}^{x} g(x-t)\,dt\)), we convert the convolution integral into a standard variable-limit integral, and then apply the Fundamental Theorem of Calculus: \(\frac{d}{dx}\int_{0}^{x} h(u)\,du = h(x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(u = x - t\) (so \(dt = -du\); when \(t = 0\), \(u = x\) and when \(t = x\), \(u = 0\)) into the integral:
+\[f(x) = x^2 + \int_{0}^{x} e^{-(x-u)} f(u)\,du = x^2 + e^{-x}\int_{0}^{x} e^{u} f(u)\,du\]
+Multiplying both sides by \(e^{x}\):
+\[e^{x} f(x) = x^2 e^{x} + \int_{0}^{x} e^{u} f(u)\,du\]
+Differentiating both sides with respect to \(x\):
+\[e^{x} f'(x) + e^{x} f(x) = (x^2 + 2x)e^{x} + e^{x} f(x)\]
+Canceling \(e^{x} f(x)\) from both sides and dividing by \(e^{x} &gt; 0\):
+\[f'(x) = x^2 + 2x\]
+Integrating \(f'(x)\) with respect to \(x\) yields:
+\[f(x) = \frac{x^3}{3} + x^2 + C\]
+From the given integral equation at \(x = 0\), we have \(f(0) = 0 + \int_{0}^{0} e^{-t}f(-t)\,dt = 0\). Substituting \(x = 0\) into the expression for \(f(x)\) gives \(C = 0\). Hence:
+\[f(x) = \frac{x^3}{3} + x^2\]
+Now we evaluate each quantity:&lt;br/&gt;
+1. \(f(3) = \frac{3^3}{3} + 3^2 = 9 + 9 = 18\).&lt;br/&gt;
+2. \(\int_{-3}^{0} f(x)\,dx = \int_{-3}^{0} \left(\frac{x^3}{3} + x^2\right)\,dx = \left[\frac{x^4}{12} + \frac{x^3}{3}\right]_{-3}^{0} = 0 - \left(\frac{81}{12} - \frac{27}{3}\right) = -\left(\frac{27}{4} - 9\right) = \frac{9}{4}\).&lt;br/&gt;
+3. For \(x \in [0, 3]\), \(f(x) \ge 0\), so the area bounded by \(y = f(x)\), the \(x\)-axis, and the lines \(x = 0\) and \(x = 3\) is \(\int_{0}^{3} \left(\frac{x^3}{3} + x^2\right)\,dx = \left[\frac{x^4}{12} + \frac{x^3}{3}\right]_{0}^{3} = \frac{27}{4} + 9 = \frac{63}{4}\) sq. units (not \(\frac{45}{4}\)).&lt;br/&gt;
+4. \(f(-3) = \frac{(-3)^3}{3} + (-3)^2 = -9 + 9 = 0\) (not \(9\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(f(x) = \frac{x^3}{3} + x^2\) in the original equation confirms the identity. Therefore, the correct statements are \(f(3) = 18\) and \(\int_{-3}^{0} f(x)\,dx = \frac{9}{4}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;एक अवकलनीय फलन \(f : \mathbb{R} \to \mathbb{R}\) दिया गया है जो सभी \(x \in \mathbb{R}\) के लिए \(f(x) = x^2 + \int_{0}^{x} e^{-t} f(x-t)\,dt\) को संतुष्ट करता है। हमें \(f(x)\) ज्ञात करके इसके मानों और निश्चित समाकलों की जाँच करनी है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(f\), \(\mathbb{R}\) पर अवकलनीय है, अतः यह \(\mathbb{R}\) पर संतत है, जिससे कलन के मूलभूत प्रमेय द्वारा \(\int_{0}^{x} e^{u} f(u)\,du\) का अवकलन वैध है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;निश्चित समाकल प्रतिस्थापन \(u = x - t\) का उपयोग करके समाकल को मानक चर-सीमा रूप में बदलते हैं और फिर कलन के मूलभूत प्रमेय \(\frac{d}{dx}\int_{0}^{x} h(u)\,du = h(x)\) का प्रयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;समाकल में \(u = x - t\) (अतः \(dt = -du\); जब \(t = 0\) तो \(u = x\) और जब \(t = x\) तो \(u = 0\)) प्रतिस्थापित करने पर:
+\[f(x) = x^2 + \int_{0}^{x} e^{-(x-u)} f(u)\,du = x^2 + e^{-x}\int_{0}^{x} e^{u} f(u)\,du\]
+दोनों पक्षों को \(e^{x}\) से गुणा करने पर:
+\[e^{x} f(x) = x^2 e^{x} + \int_{0}^{x} e^{u} f(u)\,du\]
+दोनों पक्षों का \(x\) के सापेक्ष अवकलन करने पर:
+\[e^{x} f'(x) + e^{x} f(x) = (x^2 + 2x)e^{x} + e^{x} f(x)\]
+दोनों पक्षों से \(e^{x} f(x)\) निरस्त करने और \(e^{x} &gt; 0\) से भाग देने पर:
+\[f'(x) = x^2 + 2x\]
+\(f'(x)\) का \(x\) के सापेक्ष समाकलन करने पर:
+\[f(x) = \frac{x^3}{3} + x^2 + C\]
+दी गई समीकरण में \(x = 0\) रखने पर \(f(0) = 0 + \int_{0}^{0} e^{-t}f(-t)\,dt = 0\) प्राप्त होता है। \(f(x)\) में \(x = 0\) रखने पर \(C = 0\) मिलता है। अतः:
+\[f(x) = \frac{x^3}{3} + x^2\]
+अब प्रत्येक कथन की जाँच करते हैं:&lt;br/&gt;
+1. \(f(3) = \frac{3^3}{3} + 3^2 = 9 + 9 = 18\)।&lt;br/&gt;
+2. \(\int_{-3}^{0} f(x)\,dx = \int_{-3}^{0} \left(\frac{x^3}{3} + x^2\right)\,dx = \left[\frac{x^4}{12} + \frac{x^3}{3}\right]_{-3}^{0} = 0 - \left(\frac{81}{12} - \frac{27}{3}\right) = -\left(\frac{27}{4} - 9\right) = \frac{9}{4}\)।&lt;br/&gt;
+3. \(x \in [0, 3]\) के लिए \(f(x) \ge 0\) है, इसलिए \(y = f(x)\), \(x\)-अक्ष तथा रेखाओं \(x = 0\) और \(x = 3\) से घिरा क्षेत्रफल \(\int_{0}^{3} \left(\frac{x^3}{3} + x^2\right)\,dx = \frac{27}{4} + 9 = \frac{63}{4}\) वर्ग इकाई है (न कि \(\frac{45}{4}\))।&lt;br/&gt;
+4. \(f(-3) = \frac{(-3)^3}{3} + (-3)^2 = -9 + 9 = 0\) (न कि \(9\))।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;मूल समीकरण में \(f(x) = \frac{x^3}{3} + x^2\) रखने पर यह संतुष्ट होता है। अतः सही कथन \(f(3) = 18\) और \(\int_{-3}^{0} f(x)\,dx = \frac{9}{4}\) हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(f(3) = 18\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(\int_{-3}^{0} f(x)\,dx = \frac{9}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The area bounded by the curve \(y = f(x)\), the \(x\)-axis, and the lines \(x = 0\) and \(x = 3\) is \(\frac{45}{4}\) sq. units.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f(-3) = 9\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q03 - Coplanar vector perpendicular to a given vector</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\), and \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\). Let \(\vec{v}\) be a vector coplanar with \(\vec{a}\) and \(\vec{b}\) such that \(\vec{v}\) is perpendicular to \(\vec{a}\) and \(\vec{v} \cdot \vec{c} = 14\). Find the value of \(|\vec{v}|^2\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\) तथा \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\) हैं। मान लीजिए \(\vec{v}\) एक ऐसा सदिश है जो \(\vec{a}\) और \(\vec{b}\) के समतलीय है, \(\vec{a}\) के लंबवत है, तथा \(\vec{v} \cdot \vec{c} = 14\) को संतुष्ट करता है। \(|\vec{v}|^2\) का मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors: \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\), and \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\). The vector \(\vec{v}\) is coplanar with \(\vec{a}\) and \(\vec{b}\), satisfies \(\vec{v} \cdot \vec{a} = 0\), and \(\vec{v} \cdot \vec{c} = 14\). We need to find \(|\vec{v}|^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{a}\) and \(\vec{b}\) are non-collinear, any vector coplanar with \(\vec{a}\) and \(\vec{b}\) and perpendicular to \(\vec{a}\) must be a scalar multiple of the vector triple product \(\vec{a} \times (\vec{a} \times \vec{b})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The vector triple product identity states that \(\vec{a} \times (\vec{a} \times \vec{b}) = (\vec{a} \cdot \vec{b})\vec{a} - (\vec{a} \cdot \vec{a})\vec{b}\). For any vector \(\vec{v} = v_x\hat{i} + v_y\hat{j} + v_z\hat{k}\), its squared magnitude is \(|\vec{v}|^2 = v_x^2 + v_y^2 + v_z^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the required dot products:
+\[\vec{a} \cdot \vec{b} = (1)(1) + (1)(-1) + (1)(2) = 1 - 1 + 2 = 2\]
+\[\vec{a} \cdot \vec{a} = 1^2 + 1^2 + 1^2 = 3\]
+Let \(\vec{w} = \vec{a} \times (\vec{a} \times \vec{b})\). Using the vector triple product identity:
+\[\vec{w} = (\vec{a} \cdot \vec{b})\vec{a} - (\vec{a} \cdot \vec{a})\vec{b} = 2(\hat{i} + \hat{j} + \hat{k}) - 3(\hat{i} - \hat{j} + 2\hat{k}) = -\hat{i} + 5\hat{j} - 4\hat{k}\]
+Since \(\vec{v} = \lambda \vec{w}\) for some scalar \(\lambda \in \mathbb{R}\), we have \(\vec{v} = \lambda(-\hat{i} + 5\hat{j} - 4\hat{k})\).&lt;br/&gt;
+Applying the condition \(\vec{v} \cdot \vec{c} = 14\):
+\[\lambda\left((-1)(2) + (5)(1) + (-4)(-1)\right) = 14\]
+\[\lambda(-2 + 5 + 4) = 14 \implies 7\lambda = 14 \implies \lambda = 2\]
+Thus, \(\vec{v} = 2(-\hat{i} + 5\hat{j} - 4\hat{k}) = -2\hat{i} + 10\hat{j} - 8\hat{k}\).&lt;br/&gt;
+Now calculate \(|\vec{v}|^2\):
+\[|\vec{v}|^2 = (-2)^2 + 10^2 + (-8)^2 = 4 + 100 + 64 = 168\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking perpendicularity: \(\vec{v} \cdot \vec{a} = -2 + 10 - 8 = 0\). Checking the dot product with \(\vec{c}\): \(\vec{v} \cdot \vec{c} = -4 + 10 + 8 = 14\). Also, \(\vec{v} = 4\vec{a} - 6\vec{b}\), confirming coplanarity. Therefore, \(|\vec{v}|^2 = 168\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;तीन सदिश \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\) और \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\) दिए गए हैं। सदिश \(\vec{v}\), \(\vec{a}\) तथा \(\vec{b}\) के समतलीय है, \(\vec{v} \cdot \vec{a} = 0\) तथा \(\vec{v} \cdot \vec{c} = 14\) को संतुष्ट करता है। हमें \(|\vec{v}|^2\) ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(\vec{a}\) और \(\vec{b}\) असंरेखीय हैं, अतः \(\vec{a}\) व \(\vec{b}\) के समतलीय तथा \(\vec{a}\) के लंबवत कोई भी सदिश, सदिश त्रिक गुणनफल \(\vec{a} \times (\vec{a} \times \vec{b})\) का अदिश गुणज होगा।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;सदिश त्रिक गुणनफल सर्वसमिका के अनुसार \(\vec{a} \times (\vec{a} \times \vec{b}) = (\vec{a} \cdot \vec{b})\vec{a} - (\vec{a} \cdot \vec{a})\vec{b}\) होता है। किसी सदिश \(\vec{v} = v_x\hat{i} + v_y\hat{j} + v_z\hat{k}\) के लिए \(|\vec{v}|^2 = v_x^2 + v_y^2 + v_z^2\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम आवश्यक अदिश गुणनफल ज्ञात करते हैं:
+\[\vec{a} \cdot \vec{b} = (1)(1) + (1)(-1) + (1)(2) = 1 - 1 + 2 = 2\]
+\[\vec{a} \cdot \vec{a} = 1^2 + 1^2 + 1^2 = 3\]
+मान लीजिए \(\vec{w} = \vec{a} \times (\vec{a} \times \vec{b})\) है। सदिश त्रिक गुणनफल सर्वसमिका से:
+\[\vec{w} = (\vec{a} \cdot \vec{b})\vec{a} - (\vec{a} \cdot \vec{a})\vec{b} = 2(\hat{i} + \hat{j} + \hat{k}) - 3(\hat{i} - \hat{j} + 2\hat{k}) = -\hat{i} + 5\hat{j} - 4\hat{k}\]
+चूँकि किसी अदिश \(\lambda \in \mathbb{R}\) के लिए \(\vec{v} = \lambda \vec{w}\), अतः \(\vec{v} = \lambda(-\hat{i} + 5\hat{j} - 4\hat{k})\) है।&lt;br/&gt;
+शर्त \(\vec{v} \cdot \vec{c} = 14\) लगाने पर:
+\[\lambda\left((-1)(2) + (5)(1) + (-4)(-1)\right) = 14\]
+\[\lambda(-2 + 5 + 4) = 14 \implies 7\lambda = 14 \implies \lambda = 2\]
+अतः \(\vec{v} = 2(-\hat{i} + 5\hat{j} - 4\hat{k}) = -2\hat{i} + 10\hat{j} - 8\hat{k}\) है।&lt;br/&gt;
+अब \(|\vec{v}|^2\) की गणना करने पर:
+\[|\vec{v}|^2 = (-2)^2 + 10^2 + (-8)^2 = 4 + 100 + 64 = 168\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;लंबवतता की जाँच: \(\vec{v} \cdot \vec{a} = -2 + 10 - 8 = 0\)। \(\vec{c}\) के साथ अदिश गुणनफल: \(\vec{v} \cdot \vec{c} = -4 + 10 + 8 = 14\)। साथ ही \(\vec{v} = 4\vec{a} - 6\vec{b}\), जो समतलीयता की पुष्टि करता है। अतः \(|\vec{v}|^2 = 168\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>168</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

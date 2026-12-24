@@ -1,0 +1,72 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Vector equation involving cross and triple products</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{p}\) and \(\vec{q}\) be two unit vectors such that the angle between them is \(\frac{\pi}{3}\). If a vector \(\vec{r}\) satisfies the equation \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\), then the value of \(|\vec{r}|^2 + [\vec{r}\ \vec{p}\ \vec{q}]\) is equal to:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{p}\) और \(\vec{q}\) दो मात्रक सदिश हैं जिनके बीच का कोण \(\frac{\pi}{3}\) है। यदि एक सदिश \(\vec{r}\) समीकरण \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) को संतुष्ट करता है, तो \(|\vec{r}|^2 + [\vec{r}\ \vec{p}\ \vec{q}]\) का मान किसके बराबर है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two unit vectors \(\vec{p}\) and \(\vec{q}\), so \(|\vec{p}| = 1\) and \(|\vec{q}| = 1\). The angle between \(\vec{p}\) and \(\vec{q}\) is \(\theta = \frac{\pi}{3}\). The vector \(\vec{r}\) satisfies the vector equation \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\). We need to calculate \(|\vec{r}|^2 + [\vec{r}\ \vec{p}\ \vec{q}]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The vectors lie in three-dimensional Euclidean space \(\mathbb{R}^3\) with the standard right-handed orientation for the cross product and scalar triple product \([\vec{r}\ \vec{p}\ \vec{q}] = \vec{r} \cdot (\vec{p} \times \vec{q})\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product definition: \(\vec{p} \cdot \vec{q} = |\vec{p}||\vec{q}|\cos\theta\).&lt;br/&gt;2. Orthogonality of cross product: \(\vec{r} \cdot (\vec{r} \times \vec{p}) = 0\) and \(\vec{p} \cdot (\vec{r} \times \vec{p}) = 0\).&lt;br/&gt;3. Vector triple product identity: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;4. Magnitude of cross product: \(|\vec{p} \times \vec{q}|^2 = |\vec{p}|^2|\vec{q}|^2 - (\vec{p} \cdot \vec{q})^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{p} \cdot \vec{q}\) and \(|\vec{p} \times \vec{q}|^2\):
+\[\vec{p} \cdot \vec{q} = (1)(1)\cos\left(\frac{\pi}{3}\right) = \frac{1}{2}\]
+\[|\vec{p} \times \vec{q}|^2 = 1^2 \cdot 1^2 - \left(\frac{1}{2}\right)^2 = 1 - \frac{1}{4} = \frac{3}{4}\]
+Next, take the dot product of the given equation \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) with \(\vec{p}\):
+\[(\vec{r} \times \vec{p}) \cdot \vec{p} + 2(\vec{r} \cdot \vec{p}) = \vec{q} \cdot \vec{p}\]
+\[0 + 2(\vec{r} \cdot \vec{p}) = \frac{1}{2} \implies \vec{r} \cdot \vec{p} = \frac{1}{4}\]
+Now, take the cross product of \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) on the right with \(\vec{p}\):
+\[(\vec{r} \times \vec{p}) \times \vec{p} + 2(\vec{r} \times \vec{p}) = \vec{q} \times \vec{p}\]
+Using the vector triple product identity:
+\[(\vec{r} \cdot \vec{p})\vec{p} - (\vec{p} \cdot \vec{p})\vec{r} + 2(\vec{r} \times \vec{p}) = -(\vec{p} \times \vec{q})\]
+Substitute \(\vec{r} \cdot \vec{p} = \frac{1}{4}\), \(|\vec{p}|^2 = 1\), and \(\vec{r} \times \vec{p} = \vec{q} - 2\vec{r}\):
+\[\frac{1}{4}\vec{p} - \vec{r} + 2(\vec{q} - 2\vec{r}) = -(\vec{p} \times \vec{q})\]
+\[5\vec{r} = \frac{1}{4}\vec{p} + 2\vec{q} + (\vec{p} \times \vec{q})\]
+Since \(\vec{p} \times \vec{q}\) is orthogonal to both \(\vec{p}\) and \(\vec{q}\), taking the squared magnitude of both sides gives:
+\[25|\vec{r}|^2 = \left|\frac{1}{4}\vec{p} + 2\vec{q}\right|^2 + |\vec{p} \times \vec{q}|^2\]
+\[25|\vec{r}|^2 = \frac{1}{16}|\vec{p}|^2 + 4|\vec{q}|^2 + 2\left(\frac{1}{4}\right)(2)(\vec{p} \cdot \vec{q}) + \frac{3}{4}\]
+\[25|\vec{r}|^2 = \frac{1}{16} + 4 + 1\left(\frac{1}{2}\right) + \frac{3}{4} = \frac{1 + 64 + 8 + 12}{16} = \frac{85}{16}\]
+\[|\vec{r}|^2 = \frac{85}{400} = \frac{17}{80}\]
+Next, take the dot product of \(5\vec{r} = \frac{1}{4}\vec{p} + 2\vec{q} + (\vec{p} \times \vec{q})\) with \(\vec{p} \times \vec{q}\):
+\[5[\vec{r}\ \vec{p}\ \vec{q}] = 0 + 0 + |\vec{p} \times \vec{q}|^2 = \frac{3}{4}\]
+\[[\vec{r}\ \vec{p}\ \vec{q}] = \frac{3}{20} = \frac{12}{80}\]
+Therefore, the required sum is:
+\[|\vec{r}|^2 + [\vec{r}\ \vec{p}\ \vec{q}] = \frac{17}{80} + \frac{12}{80} = \frac{29}{80}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can independently verify \(|\vec{r}|^2\) by taking the squared magnitude of \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) directly. Since \(\vec{r} \times \vec{p} \perp \vec{r}\), we have \(|\vec{r} \times \vec{p}|^2 + 4|\vec{r}|^2 = |\vec{q}|^2 = 1\). Using \(|\vec{r} \times \vec{p}|^2 = |\vec{r}|^2|\vec{p}|^2 - (\vec{r}\cdot\vec{p})^2 = |\vec{r}|^2 - \frac{1}{16}\), we obtain \(5|\vec{r}|^2 - \frac{1}{16} = 1 \implies |\vec{r}|^2 = \frac{17}{80}\), which matches our calculation. Both quantities are dimensionless as \(\vec{p}\) and \(\vec{q}\) are unit vectors. Thus, the final answer is \(\frac{29}{80}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दो मात्रक सदिश \(\vec{p}\) और \(\vec{q}\) दिए गए हैं, अतः \(|\vec{p}| = 1\) तथा \(|\vec{q}| = 1\) है। \(\vec{p}\) और \(\vec{q}\) के बीच का कोण \(\theta = \frac{\pi}{3}\) है। सदिश \(\vec{r}\) समीकरण \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) को संतुष्ट करता है। हमें \(|\vec{r}|^2 + [\vec{r}\ \vec{p}\ \vec{q}]\) का मान ज्ञात करना है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी सदिश त्रिविमीय यूक्लिडियन समष्टि \(\mathbb{R}^3\) में स्थित हैं, जिसमें सदिश गुणनफल और अदिश त्रिक गुणनफल \([\vec{r}\ \vec{p}\ \vec{q}] = \vec{r} \cdot (\vec{p} \times \vec{q})\) के लिए मानक दक्षिणावर्त अभिविन्यास का उपयोग किया गया है।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश गुणनफल की परिभाषा: \(\vec{p} \cdot \vec{q} = |\vec{p}||\vec{q}|\cos\theta\)।&lt;br/&gt;2. सदिश गुणनफल की लंबवतता: \(\vec{r} \cdot (\vec{r} \times \vec{p}) = 0\) तथा \(\vec{p} \cdot (\vec{r} \times \vec{p}) = 0\)।&lt;br/&gt;3. सदिश त्रिक गुणनफल सर्वसमिका: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\)।&lt;br/&gt;4. सदिश गुणनफल का परिमाण: \(|\vec{p} \times \vec{q}|^2 = |\vec{p}|^2|\vec{q}|^2 - (\vec{p} \cdot \vec{q})^2\)।&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले \(\vec{p} \cdot \vec{q}\) और \(|\vec{p} \times \vec{q}|^2\) की गणना करते हैं:
+\[\vec{p} \cdot \vec{q} = (1)(1)\cos\left(\frac{\pi}{3}\right) = \frac{1}{2}\]
+\[|\vec{p} \times \vec{q}|^2 = 1^2 \cdot 1^2 - \left(\frac{1}{2}\right)^2 = 1 - \frac{1}{4} = \frac{3}{4}\]
+अब, दिए गए समीकरण \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) का \(\vec{p}\) के साथ अदिश गुणनफल लेने पर:
+\[(\vec{r} \times \vec{p}) \cdot \vec{p} + 2(\vec{r} \cdot \vec{p}) = \vec{q} \cdot \vec{p}\]
+\[0 + 2(\vec{r} \cdot \vec{p}) = \frac{1}{2} \implies \vec{r} \cdot \vec{p} = \frac{1}{4}\]
+अब, \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) का दाईं ओर से \(\vec{p}\) के साथ सदिश गुणनफल लेने पर:
+\[(\vec{r} \times \vec{p}) \times \vec{p} + 2(\vec{r} \times \vec{p}) = \vec{q} \times \vec{p}\]
+सदिश त्रिक गुणनफल सर्वसमिका का उपयोग करने पर:
+\[(\vec{r} \cdot \vec{p})\vec{p} - (\vec{p} \cdot \vec{p})\vec{r} + 2(\vec{r} \times \vec{p}) = -(\vec{p} \times \vec{q})\]
+\(\vec{r} \cdot \vec{p} = \frac{1}{4}\), \(|\vec{p}|^2 = 1\), और \(\vec{r} \times \vec{p} = \vec{q} - 2\vec{r}\) प्रतिस्थापित करने पर:
+\[\frac{1}{4}\vec{p} - \vec{r} + 2(\vec{q} - 2\vec{r}) = -(\vec{p} \times \vec{q})\]
+\[5\vec{r} = \frac{1}{4}\vec{p} + 2\vec{q} + (\vec{p} \times \vec{q})\]
+चूँकि \(\vec{p} \times \vec{q}\) दोनों सदिशों \(\vec{p}\) और \(\vec{q}\) के लंबवत है, इसलिए दोनों पक्षों के परिमाण का वर्ग लेने पर:
+\[25|\vec{r}|^2 = \left|\frac{1}{4}\vec{p} + 2\vec{q}\right|^2 + |\vec{p} \times \vec{q}|^2\]
+\[25|\vec{r}|^2 = \frac{1}{16}|\vec{p}|^2 + 4|\vec{q}|^2 + 2\left(\frac{1}{4}\right)(2)(\vec{p} \cdot \vec{q}) + \frac{3}{4}\]
+\[25|\vec{r}|^2 = \frac{1}{16} + 4 + 1\left(\frac{1}{2}\right) + \frac{3}{4} = \frac{1 + 64 + 8 + 12}{16} = \frac{85}{16}\]
+\[|\vec{r}|^2 = \frac{85}{400} = \frac{17}{80}\]
+इसके बाद, \(5\vec{r} = \frac{1}{4}\vec{p} + 2\vec{q} + (\vec{p} \times \vec{q})\) का \(\vec{p} \times \vec{q}\) के साथ अदिश गुणनफल लेने पर:
+\[5[\vec{r}\ \vec{p}\ \vec{q}] = 0 + 0 + |\vec{p} \times \vec{q}|^2 = \frac{3}{4}\]
+\[[\vec{r}\ \vec{p}\ \vec{q}] = \frac{3}{20} = \frac{12}{80}\]
+अतः अभीष्ट योगफल है:
+\[|\vec{r}|^2 + [\vec{r}\ \vec{p}\ \vec{q}] = \frac{17}{80} + \frac{12}{80} = \frac{29}{80}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;हम सीधे \(\vec{r} \times \vec{p} + 2\vec{r} = \vec{q}\) के परिमाण का वर्ग लेकर \(|\vec{r}|^2\) की स्वतंत्र रूप से जाँच कर सकते हैं। चूँकि \(\vec{r} \times \vec{p} \perp \vec{r}\) है, इसलिए \(|\vec{r} \times \vec{p}|^2 + 4|\vec{r}|^2 = |\vec{q}|^2 = 1\) प्राप्त होता है। \(|\vec{r} \times \vec{p}|^2 = |\vec{r}|^2|\vec{p}|^2 - (\vec{r}\cdot\vec{p})^2 = |\vec{r}|^2 - \frac{1}{16}\) का उपयोग करने पर \(5|\vec{r}|^2 - \frac{1}{16} = 1 \implies |\vec{r}|^2 = \frac{17}{80}\) प्राप्त होता है, जो हमारी गणना से मेल खाता है। दोनों राशियाँ विमाहीन हैं क्योंकि \(\vec{p}\) और \(\vec{q}\) मात्रक सदिश हैं। अतः अंतिम उत्तर \(\frac{29}{80}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{23}{80}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{29}{80}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{31}{80}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{37}{80}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

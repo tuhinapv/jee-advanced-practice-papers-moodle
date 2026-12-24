@@ -1,0 +1,702 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch004-electricity-and-magnetism] JEE_ADVANCED_PHYSICS_EMI_Q01 - Thermal energy dissipated after opening inductive circuit switch</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the circuit shown below, the battery has an emf \(E = 18\text{ V}\) and negligible internal resistance. The resistances are \(R_1 = 4\,\Omega\), \(R_2 = 6\,\Omega\), and \(R_3 = 3\,\Omega\), and the ideal inductor has inductance \(L = 0.9\text{ H}\). Switch \(S\) is kept closed for a long time until steady state is reached, and is then opened at \(t = 0\). Find the total thermal energy dissipated in the resistor \(R_2\) after the switch is opened.&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" style="max-width:100%;height:auto;background:#ffffff;"&gt;
+  &lt;defs&gt;
+    &lt;style&gt;
+      .wire { stroke:#111111; stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+      .lbl { font-family: Arial, sans-serif; font-size: 14px; fill:#111111; }
+      .node { fill:#111111; }
+    &lt;/style&gt;
+  &lt;/defs&gt;
+  &lt;!-- Left battery branch --&gt;
+  &lt;line class="wire" x1="50" y1="40" x2="50" y2="95"/&gt;
+  &lt;line class="wire" x1="34" y1="95" x2="66" y2="95"/&gt;
+  &lt;line class="wire" x1="41" y1="107" x2="59" y2="107" stroke-width="3"/&gt;
+  &lt;line class="wire" x1="50" y1="107" x2="50" y2="180"/&gt;
+  &lt;text class="lbl" x="14" y="106"&gt;E&lt;/text&gt;
+
+  &lt;!-- Top wire with switch S and R1 --&gt;
+  &lt;line class="wire" x1="50" y1="40" x2="90" y2="40"/&gt;
+  &lt;circle class="node" cx="90" cy="40" r="3"/&gt;
+  &lt;line class="wire" x1="90" y1="40" x2="128" y2="24"/&gt;
+  &lt;circle class="node" cx="130" cy="40" r="3"/&gt;
+  &lt;text class="lbl" x="104" y="22"&gt;S&lt;/text&gt;
+
+  &lt;line class="wire" x1="130" y1="40" x2="160" y2="40"/&gt;
+  &lt;!-- R1 zigzag --&gt;
+  &lt;polyline class="wire" points="160,40 166,30 176,50 186,30 196,50 206,30 212,40"/&gt;
+  &lt;text class="lbl" x="176" y="22"&gt;R₁&lt;/text&gt;
+  &lt;line class="wire" x1="212" y1="40" x2="260" y2="40"/&gt;
+
+  &lt;!-- Node A and Node B --&gt;
+  &lt;circle class="node" cx="260" cy="40" r="3.5"/&gt;
+  &lt;text class="lbl" x="255" y="24"&gt;A&lt;/text&gt;
+  &lt;circle class="node" cx="260" cy="180" r="3.5"/&gt;
+  &lt;text class="lbl" x="255" y="202"&gt;B&lt;/text&gt;
+
+  &lt;!-- Bottom return wire --&gt;
+  &lt;line class="wire" x1="50" y1="180" x2="390" y2="180"/&gt;
+  &lt;line class="wire" x1="260" y1="40" x2="390" y2="40"/&gt;
+
+  &lt;!-- Middle branch: R2 --&gt;
+  &lt;line class="wire" x1="260" y1="40" x2="260" y2="80"/&gt;
+  &lt;polyline class="wire" points="260,80 250,86 270,96 250,106 270,116 250,126 260,132"/&gt;
+  &lt;text class="lbl" x="224" y="112"&gt;R₂&lt;/text&gt;
+  &lt;line class="wire" x1="260" y1="132" x2="260" y2="180"/&gt;
+
+  &lt;!-- Right branch: L and R3 in series --&gt;
+  &lt;line class="wire" x1="390" y1="40" x2="390" y2="55"/&gt;
+  &lt;!-- Inductor L arcs --&gt;
+  &lt;path class="wire" d="M 390,55 A 8,8 0 0,1 390,71 A 8,8 0 0,1 390,87 A 8,8 0 0,1 390,103"/&gt;
+  &lt;text class="lbl" x="408" y="84"&gt;L&lt;/text&gt;
+  &lt;line class="wire" x1="390" y1="103" x2="390" y2="118"/&gt;
+  &lt;!-- R3 zigzag --&gt;
+  &lt;polyline class="wire" points="390,118 380,124 400,134 380,144 400,154 380,164 390,170"/&gt;
+  &lt;text class="lbl" x="408" y="148"&gt;R₃&lt;/text&gt;
+  &lt;line class="wire" x1="390" y1="170" x2="390" y2="180"/&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Battery emf \(E = 18\text{ V}\) (zero internal resistance), resistances \(R_1 = 4\,\Omega\), \(R_2 = 6\,\Omega\), \(R_3 = 3\,\Omega\), and inductance \(L = 0.9\text{ H}\). Switch \(S\) is closed until steady state is reached, then opened at \(t = 0\). The circuit layout shows the battery, \(S\), and \(R_1\) in the main branch connected across nodes \(A\) and \(B\), while \(R_2\) forms one branch between \(A\) and \(B\) and the series combination of \(L\) and \(R_3\) forms a parallel branch between \(A\) and \(B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The inductor is ideal (zero DC resistance), and the connecting wires have negligible resistance. In DC steady state, an ideal inductor acts as a short circuit. After switch \(S\) is opened, the battery and \(R_1\) are isolated from the closed loop formed by \(L\), \(R_3\), and \(R_2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Equivalent resistance in parallel: \(R_{AB} = \dfrac{R_2 R_3}{R_2 + R_3}\).&lt;br/&gt;2. Magnetic energy stored in an inductor: \(U_L = \dfrac{1}{2} L I_L^2\).&lt;br/&gt;3. Energy conservation in a decaying \(LR\) loop: the total initial magnetic energy is dissipated as Joule heat in the series resistors in proportion to their resistances, \(H_2 = U_L \dfrac{R_2}{R_2 + R_3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;In steady state before opening \(S\), the inductor offers zero opposition to steady DC, so the effective resistance between \(A\) and \(B\) is:
+\[R_{AB} = \frac{6 \times 3}{6 + 3} = 2\,\Omega\]
+The total resistance connected to the battery is:
+\[R_{\text{eq}} = R_1 + R_{AB} = 4 + 2 = 6\,\Omega\]
+Thus, the total battery current is:
+\[I = \frac{E}{R_{\text{eq}}} = \frac{18}{6} = 3\text{ A}\]
+The potential difference across \(A\) and \(B\) is \(V_{AB} = I R_{AB} = 3 \times 2 = 6\text{ V}\). Therefore, the steady-state current through the inductor branch is:
+\[I_L = \frac{V_{AB}}{R_3} = \frac{6}{3} = 2\text{ A}\]
+The magnetic energy stored in the inductor at \(t = 0^-\) is:
+\[U_L = \frac{1}{2} L I_L^2 = \frac{1}{2} (0.9) (2)^2 = 1.8\text{ J}\]
+When switch \(S\) is opened at \(t = 0\), the inductor current \(I_L\) decays to zero through the single closed loop consisting of \(R_2\) and \(R_3\) in series. Since the same instantaneous current \(i(t)\) flows through both \(R_2\) and \(R_3\) at all \(t &gt; 0\), the heat dissipated in each is proportional to its resistance:
+\[H_2 = U_L \left(\frac{R_2}{R_2 + R_3}\right) = 1.8 \times \left(\frac{6}{6 + 3}\right) = 1.8 \times \frac{2}{3} = 1.2\text{ J}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The heat dissipated in \(R_3\) is \(1.8 - 1.2 = 0.6\text{ J}\), and the sum \(1.2 + 0.6 = 1.8\text{ J}\) equals the initial stored energy, confirming energy conservation and unit consistency. The total thermal energy dissipated in \(R_2\) is \(1.2\text{ J}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(0.6\text{ J}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1.2\text{ J}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(1.8\text{ J}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(0.9\text{ J}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-optics] JEE_ADVANCED_PHYSICS_OPTICS_Q02 - Deviation of light ray through right-angled prism</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A right-angled glass prism \(ABC\) with \(\angle A = 90^\circ\), \(\angle B = 60^\circ\), and \(\angle C = 30^\circ\) has a refractive index \(\mu = \sqrt{2}\) and is placed in air. As shown in the diagram, a monochromatic light ray is incident normally on the face \(AB\). What is the net angle of deviation suffered by the ray after emerging from the prism?&lt;/p&gt;
+&lt;div style="text-align:center;margin:12px 0;"&gt;
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" style="max-width:100%;height:auto;background:#ffffff;"&gt;
+  &lt;defs&gt;
+    &lt;style&gt;
+      .prism { fill:#eef5ff; stroke:#111111; stroke-width:2; stroke-linejoin:round; }
+      .ray { stroke:#d92b2b; stroke-width:2.2; fill:none; }
+      .lbl { font-family: Arial, sans-serif; font-size: 14px; fill:#111111; }
+      .ang { font-family: Arial, sans-serif; font-size: 12px; fill:#333333; }
+    &lt;/style&gt;
+    &lt;marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"&gt;
+      &lt;path d="M0,0 L0,6 L7,3 z" fill="#d92b2b"/&gt;
+    &lt;/marker&gt;
+  &lt;/defs&gt;
+  &lt;!-- Prism ABC: A=(120,190), B=(120,50), C=(362,190) --&gt;
+  &lt;polygon class="prism" points="120,190 120,50 362,190"/&gt;
+  &lt;!-- Right angle mark at A --&gt;
+  &lt;polyline points="120,174 136,174 136,190" fill="none" stroke="#111111" stroke-width="1.5"/&gt;
+  &lt;!-- Incident ray normal to AB --&gt;
+  &lt;line class="ray" x1="35" y1="115" x2="118" y2="115" marker-end="url(#arrow)"/&gt;
+  &lt;!-- Labels --&gt;
+  &lt;text class="lbl" x="104" y="206"&gt;A&lt;/text&gt;
+  &lt;text class="lbl" x="104" y="46"&gt;B&lt;/text&gt;
+  &lt;text class="lbl" x="368" y="202"&gt;C&lt;/text&gt;
+  &lt;text class="ang" x="128" y="84"&gt;60°&lt;/text&gt;
+  &lt;text class="ang" x="302" y="182"&gt;30°&lt;/text&gt;
+  &lt;text class="lbl" x="210" y="148"&gt;μ = √2&lt;/text&gt;
+&lt;/svg&gt;
+&lt;/div&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Prism \(ABC\) has \(\angle A = 90^\circ\), \(\angle B = 60^\circ\), \(\angle C = 30^\circ\), and refractive index \(\mu = \sqrt{2}\), surrounded by air (\(\mu_{\text{air}} = 1\)). The incident ray strikes face \(AB\) normally (perpendicular to \(AB\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Geometrical optics applies with sharp interfaces. Angles of incidence and refraction are measured relative to the local surface normal. Clockwise deviations from the initial horizontal direction are taken as positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Critical angle for total internal reflection (TIR) from glass to air: \(\sin \theta_c = \dfrac{1}{\mu}\).&lt;br/&gt;2. Snell's law: \(\mu_1 \sin i = \mu_2 \sin r\).&lt;br/&gt;3. Law of reflection: angle of reflection equals angle of incidence.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, the critical angle for the glass-air interface is:
+\[\sin \theta_c = \frac{1}{\sqrt{2}} \implies \theta_c = 45^\circ\]
+Because the ray is incident normally on face \(AB\) (\(i_1 = 0^\circ\)), it enters the prism undeviated, travelling parallel to base \(AC\). When it strikes the hypotenuse \(BC\), the angle between the ray and face \(BC\) equals \(\angle C = 30^\circ\). Therefore, the angle of incidence at \(BC\) is:
+\[i_{BC} = 90^\circ - 30^\circ = 60^\circ\]
+Since \(i_{BC} = 60^\circ &gt; \theta_c = 45^\circ\), the ray undergoes total internal reflection at \(BC\) with a reflection angle of \(60^\circ\). This deflects the ray clockwise by:
+\[\delta_1 = 180^\circ - 2(60^\circ) = 60^\circ\]
+Next, the reflected ray travels downward and to the right, making an angle of \(60^\circ\) with the horizontal direction, and strikes face \(AC\). Since the normal to \(AC\) is vertical, the angle of incidence on face \(AC\) is:
+\[i_{AC} = 90^\circ - 60^\circ = 30^\circ\]
+Because \(i_{AC} = 30^\circ &lt; \theta_c = 45^\circ\), the ray refracts out of face \(AC\) into air. By Snell's law:
+\[\sqrt{2} \sin 30^\circ = 1 \cdot \sin e \implies \sin e = \sqrt{2} \left(\frac{1}{2}\right) = \frac{1}{\sqrt{2}} \implies e = 45^\circ\]
+The emerging ray bends away from the normal to \(AC\), so it makes an angle of \(45^\circ\) with the vertical (and hence \(45^\circ\) below the original horizontal direction). Equivalently, the refraction at \(AC\) produces a counter-clockwise deviation of \(\delta_2 = 45^\circ - 30^\circ = 15^\circ\), giving a net clockwise deviation of:
+\[\delta_{\text{net}} = 60^\circ - 15^\circ = 45^\circ\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both boundary interactions satisfy Snell's law and the TIR condition, and the emerging ray exits into air at \(45^\circ\) below the incident direction. The net angle of deviation is \(45^\circ\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(30^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(60^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(45^\circ\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(75^\circ\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-electromagnetic-waves] JEE_ADVANCED_PHYSICS_EMW_Q03 - Properties of plane electromagnetic waves in vacuum and media</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following two statements regarding plane electromagnetic waves:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; For a plane electromagnetic wave propagating in vacuum along the \(+z\)-direction, if at a certain instant and location the electric field vector \(\vec{E}\) points along the \(+x\)-direction, then the magnetic field vector \(\vec{B}\) at that instant and location points along the \(+y\)-direction, and the ratio of their magnitudes satisfies \(E/B = c\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; When a plane electromagnetic wave of frequency \(\nu\) enters a non-magnetic transparent dielectric medium of refractive index \(n\) from vacuum, its frequency remains \(\nu\), while the ratio of the electric field amplitude to the magnetic field amplitude inside the medium becomes \(c/n\).&lt;/p&gt;
+&lt;p&gt;Which of the following is correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In a plane electromagnetic wave, the direction of energy propagation is given by the Poynting vector \(\vec{S} = \dfrac{1}{\mu}(\vec{E} \times \vec{B})\), and the electric and magnetic fields are mutually perpendicular and in phase. In a linear, isotropic medium of permittivity \(\varepsilon\) and permeability \(\mu\), the wave speed is \(v = \dfrac{1}{\sqrt{\mu\varepsilon}}\) and the field amplitudes satisfy \(\dfrac{E_0}{B_0} = v\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the Vacuum Propagation Claim&lt;/strong&gt;&lt;br/&gt;For propagation along \(+\hat{k}\) in vacuum, \(\vec{E} \times \vec{B}\) must be directed along \(+\hat{k}\). Since \(\vec{E}\) is along \(+\hat{i}\) and \(\hat{i} \times \hat{j} = \hat{k}\), the magnetic field \(\vec{B}\) must point along \(+\hat{j}\) (the \(+y\)-direction). Furthermore, in vacuum, Maxwell's equations give \(E/B = c\) at every point and instant in a plane wave. Thus, the claim regarding propagation in vacuum is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Dielectric Medium Claim&lt;/strong&gt;&lt;br/&gt;At the boundary between vacuum and a dielectric medium, continuity of the oscillating field components requires the frequency \(\nu\) of the wave to remain unchanged. Inside a non-magnetic medium (\(\mu = \mu_0\)) of refractive index \(n = \sqrt{\varepsilon_r}\), the speed of the electromagnetic wave is \(v = c/n\). Consequently, the ratio of the electric field amplitude to the magnetic field amplitude in the medium is \(E_0/B_0 = v = c/n\). Thus, the second claim is also correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Both statements are physically accurate and consistent with Maxwell's equations for plane electromagnetic waves.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Statement I is correct but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Statement I is incorrect but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electromagnetic-waves</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-general] JEE_ADVANCED_PHYSICS_GENERAL_Q04 - Screw gauge measurement and error propagation in plate volume</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A student measures the thickness of a uniform square metal plate using a screw gauge having a pitch of \(0.5\text{ mm}\) and \(50\) equal divisions on its circular scale. When the spindle is brought into gentle contact with the anvil without the plate, the zero mark of the circular scale lies \(3\) divisions below the reference line of the main scale. With the plate placed between the anvil and spindle, the main scale reads \(2.5\text{ mm}\) and the \(32\text{nd}\) circular scale division coincides with the reference line. Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Pitch \(p = 0.5\text{ mm}\), number of circular scale divisions \(N = 50\). With closed jaws, the circular scale zero is \(3\) divisions below the reference line. With the plate in place, main scale reading \(\text{MSR} = 2.5\text{ mm}\) and circular scale reading \(\text{CSR} = 32\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;When the zero of the circular scale lies below the reference line upon closing the jaws, the screw gauge has a positive zero error that must be subtracted from the observed reading. The instrumental uncertainty in thickness is taken as one least count.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Least count: \(\text{LC} = \dfrac{\text{Pitch}}{N}\).&lt;br/&gt;2. True reading: \(t = \text{MSR} + (\text{CSR} \times \text{LC}) - \text{Zero Error}\).&lt;br/&gt;3. Maximum fractional error in \(V = L^2 t\): \(\dfrac{\Delta V}{V} = 2\dfrac{\Delta L}{L} + \dfrac{\Delta t}{t}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The least count of the screw gauge is:
+\[\text{LC} = \frac{0.5\text{ mm}}{50} = 0.01\text{ mm}\]
+Since the zero of the circular scale is \(3\) divisions below the reference line, the zero error is positive:
+\[\text{Zero Error} = +3 \times 0.01\text{ mm} = +0.03\text{ mm}\]
+The observed thickness is:
+\[t_{\text{obs}} = 2.5\text{ mm} + (32 \times 0.01\text{ mm}) = 2.82\text{ mm}\]
+Subtracting the positive zero error gives the true thickness:
+\[t = 2.82\text{ mm} - 0.03\text{ mm} = 2.79\text{ mm}\]
+For a square plate of side \(L = 20.0 \pm 0.1\text{ mm}\) and thickness \(t = 2.79 \pm 0.01\text{ mm}\), the maximum percentage error in volume \(V = L^2 t\) is:
+\[\frac{\Delta V}{V} \times 100\% = \left(2 \times \frac{0.1}{20.0} + \frac{0.01}{2.79}\right) \times 100\% = (0.01 + 0.003584) \times 100\% \approx 1.36\%\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The least count is \(0.01\text{ mm}\), the zero error is \(+0.03\text{ mm}\) (not \(-0.03\text{ mm}\)), the true thickness is \(2.79\text{ mm}\), and the maximum percentage error in volume is \(1.36\%\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The least count of the screw gauge is \(0.01\text{ mm}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The zero error of the screw gauge is \(-0.03\text{ mm}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The true thickness of the metal plate is \(2.79\text{ mm}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;If the side length of the square plate is measured as \(20.0 \pm 0.1\text{ mm}\) and the uncertainty in thickness is \(\pm 0.01\text{ mm}\), the maximum percentage error in its volume is approximately \(1.36\%\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:general</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch002-mechanics] JEE_ADVANCED_PHYSICS_MECHANICS_Q05 - Elastic collision of point mass with uniform rod</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A uniform thin rod of mass \(M\) and length \(L\) lies at rest on a smooth horizontal surface. A point particle of mass \(m = \dfrac{M}{2}\) moving horizontally with speed \(v_0\) perpendicular to the rod strikes the rod elastically at a distance \(d = \dfrac{L}{4}\) from the centre of mass of the rod. Which of the following statements is/are correct immediately after the collision?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of rod \(M\), length \(L\), moment of inertia about centre of mass \(I_{\text{cm}} = \frac{1}{12} M L^2\). Point particle of mass \(m = M/2\) (so \(M = 2m\)) moves with speed \(v_0\) perpendicular to the rod and collides elastically at distance \(d = L/4\) from the rod's centre of mass on a frictionless horizontal plane.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the initial velocity of the particle be in the \(+x\)-direction. Immediately after collision, let \(v_p\) be the \(x\)-velocity of the particle, \(v_c\) be the \(x\)-velocity of the rod's centre of mass, and \(\omega\) be the angular velocity of the rod about its centre of mass (positive in the sense produced by the impact).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Conservation of linear momentum (no external horizontal force): \(m v_0 = m v_p + M v_c\).&lt;br/&gt;2. Conservation of angular momentum about the rod's initial centre-of-mass position: \(m v_0 d = m v_p d + I_{\text{cm}} \omega\).&lt;br/&gt;3. Coefficient of restitution \(e = 1\) for an elastic collision along the line of impact: \((v_c + \omega d) - v_p = v_0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(M = 2m\) into linear momentum conservation gives:
+\[v_0 - v_p = 2 v_c\]
+Substituting \(I_{\text{cm}} = \frac{1}{12} (2m) L^2 = \frac{1}{6} m L^2\) and \(d = \frac{L}{4}\) into angular momentum conservation gives:
+\[m(v_0 - v_p)\frac{L}{4} = \frac{1}{6} m L^2 \omega \implies v_0 - v_p = \frac{2}{3} L \omega\]
+Equating the two expressions for \(v_0 - v_p\):
+\[2 v_c = \frac{2}{3} L \omega \implies \omega = \frac{3 v_c}{L}\]
+Using \(v_p = v_0 - 2v_c\) and \(\omega d = \left(\frac{3 v_c}{L}\right)\left(\frac{L}{4}\right) = \frac{3}{4} v_c\) in the elastic collision condition:
+\[v_c + \frac{3}{4} v_c - (v_0 - 2 v_c) = v_0 \implies \frac{15}{4} v_c = 2 v_0 \implies v_c = \frac{8}{15} v_0\]
+Then the angular speed of the rod is:
+\[\omega = \frac{3}{L}\left(\frac{8}{15} v_0\right) = \frac{8 v_0}{5 L}\]
+The velocity of the particle after collision is:
+\[v_p = v_0 - 2\left(\frac{8}{15} v_0\right) = -\frac{1}{15} v_0\]
+Thus, the particle rebounds rather than coming to rest. The linear impulse imparted to the rod equals its change in linear momentum:
+\[J = M v_c = (2m)\left(\frac{8}{15} v_0\right) = \frac{16}{15} m v_0\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking kinetic energy conservation:
+\[K_f = \frac{1}{2}m\left(\frac{v_0}{15}\right)^2 + \frac{1}{2}(2m)\left(\frac{8v_0}{15}\right)^2 + \frac{1}{2}\left(\frac{mL^2}{6}\right)\left(\frac{8v_0}{5L}\right)^2 = \frac{1}{2}mv_0^2\left(\frac{1 + 128 + 96}{225}\right) = \frac{1}{2}mv_0^2\]
+Energy is conserved exactly. Thus, the centre-of-mass speed is \(\frac{8}{15}v_0\), the angular speed is \(\frac{8v_0}{5L}\), and the impulse imparted to the rod is \(\frac{16}{15}mv_0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The speed of the centre of mass of the rod is \(\dfrac{8}{15} v_0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The angular speed of the rod is \(\dfrac{8 v_0}{5 L}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The point particle comes to rest immediately after the collision.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The magnitude of the linear impulse imparted to the rod is \(\dfrac{16}{15} m v_0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-thermal-physics] JEE_ADVANCED_PHYSICS_THERMAL_Q06 - Thermodynamic cycle efficiency and bulk modulus of monatomic gas</text></name>
+    <questiontext format="html"><text>&lt;p&gt;One mole of an ideal monatomic gas is taken through a reversible cyclic process \(A \to B \to C \to A\) consisting of three steps:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;\(A \to B\): Isobaric expansion from \((P_0, V_0)\) to \((P_0, 2V_0)\).&lt;/li&gt;
+&lt;li&gt;\(B \to C\): Isochoric cooling from \((P_0, 2V_0)\) to \((P_0/2, 2V_0)\).&lt;/li&gt;
+&lt;li&gt;\(C \to A\): Isothermal compression from \((P_0/2, 2V_0)\) to \((P_0, V_0)\).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of moles \(n = 1\), monatomic ideal gas (\(C_V = \frac{3}{2}R\), \(C_P = \frac{5}{2}R\), \(\gamma = \frac{5}{3}\)). States: \(A(P_0, V_0)\), \(B(P_0, 2V_0)\), \(C(P_0/2, 2V_0)\). All processes are quasi-static and reversible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Ideal gas equation \(PV = nRT\) holds. Work \(W\) done by the gas is positive during expansion; heat \(Q\) absorbed by the gas is positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. First law of thermodynamics: \(Q = \Delta U + W\).&lt;br/&gt;2. Isobaric work: \(W = P\Delta V\); Isothermal work: \(W = nRT \ln(V_f/V_i)\).&lt;br/&gt;3. Thermal efficiency of a cycle: \(\eta = \dfrac{W_{\text{net}}}{Q_{\text{absorbed}}}\).&lt;br/&gt;4. Isothermal bulk modulus: \(B_T = -V\left(\dfrac{\partial P}{\partial V}\right)_T = P\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Temperatures at the three states are:
+\[T_A = \frac{P_0 V_0}{R}, \quad T_B = \frac{2 P_0 V_0}{R} = 2T_A, \quad T_C = \frac{(P_0/2)(2V_0)}{R} = T_A\]
+For \(A \to B\) (isobaric expansion):
+\[W_{AB} = P_0(2V_0 - V_0) = P_0 V_0, \quad \Delta U_{AB} = \frac{3}{2}R(T_B - T_A) = \frac{3}{2}P_0 V_0\]
+\[Q_{AB} = \Delta U_{AB} + W_{AB} = \frac{5}{2}P_0 V_0 &gt; 0 \quad (\text{heat absorbed})\]
+For \(B \to C\) (isochoric cooling):
+\[W_{BC} = 0, \quad \Delta U_{BC} = \frac{3}{2}R(T_C - T_B) = -\frac{3}{2}P_0 V_0, \quad Q_{BC} = -\frac{3}{2}P_0 V_0 &lt; 0 \quad (\text{heat rejected})\]
+For \(C \to A\) (isothermal compression at \(T_A\)):
+\[\Delta U_{CA} = 0, \quad W_{CA} = R T_A \ln\left(\frac{V_0}{2V_0}\right) = -P_0 V_0 \ln 2, \quad Q_{CA} = -P_0 V_0 \ln 2 &lt; 0 \quad (\text{heat rejected})\]
+The net work done by the gas in one cycle is:
+\[W_{\text{net}} = W_{AB} + W_{BC} + W_{CA} = P_0 V_0 (1 - \ln 2)\]
+The total heat absorbed by the gas is only in process \(A \to B\), so \(Q_{\text{in}} = \frac{5}{2}P_0 V_0\). Thus, the thermal efficiency is:
+\[\eta = \frac{W_{\text{net}}}{Q_{\text{in}}} = \frac{P_0 V_0 (1 - \ln 2)}{\frac{5}{2} P_0 V_0} = \frac{2}{5}(1 - \ln 2)\]
+Finally, at state \(A\), the isothermal bulk modulus is \(B_T = P_A = P_0\), whereas \(\frac{5}{3}P_0\) is the adiabatic bulk modulus.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\ln 2 \approx 0.693 &lt; 1\), \(W_{\text{net}} &gt; 0\) and \(\eta \approx 0.123 &gt; 0\), which is physically consistent for a clockwise cycle in the \(P\)-\(V\) diagram. The net work is \(P_0 V_0(1 - \ln 2)\), total heat absorbed is \(\frac{5}{2}P_0 V_0\), and efficiency is \(\frac{2}{5}(1 - \ln 2)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The net work done by the gas in one complete cycle is \(P_0 V_0 (1 - \ln 2)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The total heat absorbed by the gas during the cycle is \(\dfrac{5}{2} P_0 V_0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The thermal efficiency of the cycle is \(\dfrac{2}{5}(1 - \ln 2)\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The isothermal bulk modulus of the gas at state \(A\) is \(\dfrac{5}{3} P_0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:thermal-physics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-electricity-and-magnetism] JEE_ADVANCED_PHYSICS_MAGNETICS_Q07 - Cycloidal trajectory of charged particle in crossed fields</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A particle of mass \(m\) and positive charge \(q\) is released from rest at the origin \((0, 0, 0)\) in a region of uniform electric field \(\vec{E} = E_0 \hat{j}\) and uniform magnetic field \(\vec{B} = B_0 \hat{k}\), where \(E_0 &gt; 0\) and \(B_0 &gt; 0\). Neglect gravity. Which of the following statements is/are correct about the subsequent motion of the particle?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass \(m\), charge \(q &gt; 0\), initial position \(\vec{r}(0) = \vec{0}\), initial velocity \(\vec{v}(0) = \vec{0}\). Uniform fields \(\vec{E} = E_0 \hat{j}\) and \(\vec{B} = B_0 \hat{k}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Non-relativistic motion in a Cartesian coordinate system. Since there is no initial \(z\)-velocity and no \(z\)-component of force, the motion remains confined to the \(x\)-\(y\) plane.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Lorentz force equation:
+\[m \frac{d\vec{v}}{dt} = q(\vec{E} + \vec{v} \times \vec{B})\]
+With \(\vec{v} = v_x \hat{i} + v_y \hat{j}\), \(\vec{v} \times \vec{B} = B_0 v_y \hat{i} - B_0 v_x \hat{j}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The component equations of motion are:
+\[m \frac{dv_x}{dt} = q B_0 v_y, \qquad m \frac{dv_y}{dt} = q E_0 - q B_0 v_x\]
+Let \(\omega = \dfrac{q B_0}{m}\) and \(v_d = \dfrac{E_0}{B_0}\). Differentiating the second equation and substituting \(\dfrac{dv_x}{dt} = \omega v_y\):
+\[\frac{d^2 v_y}{dt^2} + \omega^2 v_y = 0\]
+With \(v_y(0) = 0\) and \(\dot{v}_y(0) = \frac{q E_0}{m} = \omega v_d\), the solution is:
+\[v_y(t) = v_d \sin(\omega t), \qquad v_x(t) = v_d \big(1 - \cos(\omega t)\big)\]
+Integrating with \(x(0) = y(0) = 0\) yields the cycloidal trajectory:
+\[x(t) = \frac{v_d}{\omega}\big(\omega t - \sin(\omega t)\big) = \frac{m E_0}{q B_0^2}\big(\omega t - \sin(\omega t)\big)\]
+\[y(t) = \frac{v_d}{\omega}\big(1 - \cos(\omega t)\big) = \frac{m E_0}{q B_0^2}\big(1 - \cos(\omega t)\big)\]
+From \(y(t)\), the maximum \(y\)-coordinate occurs when \(\cos(\omega t) = -1\) (\(\omega t = \pi\)):
+\[y_{\max} = \frac{2 m E_0}{q B_0^2}\]
+The speed squared is \(v^2 = v_x^2 + v_y^2 = 2 v_d^2 \big(1 - \cos(\omega t)\big)\), which reaches its maximum at \(\omega t = \pi\):
+\[v_{\max} = 2 v_d = \frac{2 E_0}{B_0}\]
+At \(\omega t = \pi\), \(v_y = 0\) and \(v_x = 2 v_d\), so the \(y\)-acceleration is \(a_y = \frac{q E_0}{m} - \frac{q B_0}{m}\left(\frac{2 E_0}{B_0}\right) = -\frac{q E_0}{m} \neq 0\). Thus, the acceleration is not zero at \(y_{\max}\).
+The particle first returns to \(y = 0\) for \(t &gt; 0\) when \(\omega t = 2\pi\), at which time its \(x\)-coordinate is:
+\[x = \frac{m E_0}{q B_0^2}(2\pi - 0) = \frac{2\pi m E_0}{q B_0^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By work-energy theorem, the magnetic force does no work, so \(\frac{1}{2}m v_{\max}^2 = q E_0 y_{\max}\), which holds identically since \(\frac{1}{2}m(2E_0/B_0)^2 = qE_0(2mE_0/qB_0^2)\). Therefore, the maximum \(y\)-coordinate is \(\frac{2mE_0}{qB_0^2}\), the maximum speed is \(\frac{2E_0}{B_0}\), and the first return to the \(x\)-axis occurs at \(x = \frac{2\pi m E_0}{q B_0^2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The maximum \(y\)-coordinate reached by the particle is \(\dfrac{2 m E_0}{q B_0^2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The maximum speed attained by the particle during its motion is \(\dfrac{2 E_0}{B_0}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;At the instant the particle reaches its maximum \(y\)-coordinate, its net acceleration is zero.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;When the particle first returns to the \(x\)-axis (\(y = 0\) for \(t &gt; 0\)), its \(x\)-coordinate is \(\dfrac{2\pi m E_0}{q B_0^2}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-general] JEE_ADVANCED_PHYSICS_GENERAL_Q08 - Specific resistance of wire using meter bridge</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a meter bridge experiment to determine the specific resistance of the material of a uniform wire of length \(L = 1.00\text{ m}\) and uniform cross-sectional area \(A = 0.20\text{ mm}^2\), the wire is connected in the left gap and a standard resistor \(R = 12.0\,\Omega\) is connected in the right gap. Neglecting end corrections, the null point is obtained at a distance \(l = 40.0\text{ cm}\) from the left end of the \(100\text{ cm}\) bridge wire. Find the specific resistance (resistivity) of the material of the wire in units of \(10^{-6}\,\Omega\cdot\text{m}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Length of the test wire \(L = 1.00\text{ m}\), cross-sectional area \(A = 0.20\text{ mm}^2 = 0.20 \times 10^{-6}\text{ m}^2 = 2.0 \times 10^{-7}\text{ m}^2\). Known resistance in right gap \(R = 12.0\,\Omega\), balance length from the left end \(l = 40.0\text{ cm}\). End corrections are negligible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The meter bridge wire has uniform resistance per unit length, and the bridge operates on the balanced Wheatstone bridge principle with zero galvanometer current at the null point.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Meter bridge balance condition: \(\dfrac{X}{R} = \dfrac{l}{100 - l}\), where \(X\) is the resistance of the wire in the left gap.&lt;br/&gt;2. Resistivity relation: \(X = \rho \dfrac{L}{A} \implies \rho = \dfrac{X A}{L}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the balanced bridge condition, the resistance \(X\) of the test wire is:
+\[X = R \left(\frac{l}{100 - l}\right) = 12.0 \times \left(\frac{40.0}{100 - 40.0}\right) = 12.0 \times \frac{40.0}{60.0} = 8.0\,\Omega\]
+Now, substituting \(X\), \(A\), and \(L\) into the resistivity formula:
+\[\rho = \frac{X A}{L} = \frac{8.0\,\Omega \times 2.0 \times 10^{-7}\text{ m}^2}{1.00\text{ m}} = 1.6 \times 10^{-6}\,\Omega\cdot\text{m}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The units simplify to \(\Omega\cdot\text{m}\), and the magnitude is typical for high-resistivity alloy wires. Expressed in units of \(10^{-6}\,\Omega\cdot\text{m}\), the specific resistance is \(1.6\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.6</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:general</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-mechanics] JEE_ADVANCED_PHYSICS_MECHANICS_Q09 - Maximum speed in chordal tunnel inside uniform sphere</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A solid sphere of uniform mass density and radius \(R\) has a narrow, smooth, straight tunnel dug along a chord at a perpendicular distance \(d = \dfrac{R}{2}\) from its centre. A small particle is released from rest at one end of the tunnel on the surface of the sphere. Find the ratio of the maximum speed attained by the particle inside the tunnel to the escape velocity from the surface of the sphere. (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;A uniform solid sphere of mass \(M\) and radius \(R\) has a frictionless straight chordal tunnel at perpendicular distance \(d = R/2\) from the centre. The particle starts from rest at the surface (\(r = R\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The mass removed to make the narrow tunnel is negligible, so the gravitational field inside the sphere remains spherically symmetric. Mechanical energy is conserved as the tunnel is smooth.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Gravitational potential inside a uniform solid sphere at distance \(r \le R\) from the centre:
+\[V(r) = -\frac{GM}{2R^3}(3R^2 - r^2)\]
+2. Conservation of mechanical energy: \(\frac{1}{2} m v^2 + m V(r) = \text{constant}\).&lt;br/&gt;3. Escape velocity from the surface: \(v_e = \sqrt{\dfrac{2GM}{R}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The particle reaches its maximum speed \(v_{\max}\) at the midpoint of the chordal tunnel, where the gravitational potential is minimum and the distance from the centre is \(r = d= \frac{R}{2}\). The gravitational potential at the surface (\(r = R\)) is:
+\[V(R) = -\frac{GM}{2R^3}(3R^2 - R^2) = -\frac{GM}{R}\]
+The gravitational potential at \(r = \frac{R}{2}\) is:
+\[V\left(\frac{R}{2}\right) = -\frac{GM}{2R^3}\left(3R^2 - \frac{R^2}{4}\right) = -\frac{11 GM}{8 R}\]
+By conservation of mechanical energy between the surface (where \(v = 0\)) and the midpoint of the tunnel:
+\[\frac{1}{2} m v_{\max}^2 + m V\left(\frac{R}{2}\right) = m V(R)\]
+\[\frac{1}{2} v_{\max}^2 = V(R) - V\left(\frac{R}{2}\right) = -\frac{GM}{R} + \frac{11 GM}{8 R} = \frac{3 GM}{8 R}\]
+Hence, the maximum speed is:
+\[v_{\max} = \sqrt{\frac{3 GM}{4 R}}\]
+Dividing by the escape velocity \(v_e = \sqrt{\dfrac{2GM}{R}}\):
+\[\frac{v_{\max}}{v_e} = \sqrt{\frac{3/4}{2}} = \sqrt{\frac{3}{8}} = \frac{\sqrt{6}}{4} \approx 0.61237\]
+Truncated to two decimal places, the ratio is \(0.61\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The ratio is dimensionless and less than unity, as expected since the particle starts from rest at the surface and never exceeds the escape speed. The required ratio is \(0.61\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.61</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-thermal-physics] JEE_ADVANCED_PHYSICS_THERMAL_Q10 - Ice melted via steady-state heat conduction in composite rod</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A composite cylindrical rod of uniform cross-sectional area \(A = 1.0 \times 10^{-3}\text{ m}^2\) is formed by joining a copper rod of length \(L_1 = 0.40\text{ m}\) (thermal conductivity \(k_1 = 400\text{ W m}^{-1}\text{ K}^{-1}\)) end-to-end with a steel rod of length \(L_2 = 0.20\text{ m}\) (thermal conductivity \(k_2 = 50\text{ W m}^{-1}\text{ K}^{-1}\)). The free end of the copper rod is maintained at \(100^\circ\text{C}\) and the free end of the steel rod is in contact with an ice-water mixture at \(0^\circ\text{C}\). Assuming steady-state one-dimensional heat conduction with negligible lateral heat loss, find the mass of ice (in grams) melted at the \(0^\circ\text{C}\) end in \(168\text{ s}\). (Latent heat of fusion of ice \(L_f = 3.36 \times 10^5\text{ J kg}^{-1}\)).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Cross-sectional area \(A = 1.0 \times 10^{-3}\text{ m}^2\). Copper segment: \(L_1 = 0.40\text{ m}\), \(k_1 = 400\text{ W m}^{-1}\text{ K}^{-1}\). Steel segment: \(L_2 = 0.20\text{ m}\), \(k_2 = 50\text{ W m}^{-1}\text{ K}^{-1}\). End temperatures: \(T_H = 100^\circ\text{C}\), \(T_C = 0^\circ\text{C}\). Time interval \(t = 168\text{ s}\), latent heat of fusion \(L_f = 3.36 \times 10^5\text{ J kg}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Steady-state one-dimensional conduction applies with zero thermal contact resistance at the junction and perfectly insulated lateral surfaces. All heat reaching the \(0^\circ\text{C}\) end melts ice.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Thermal resistance of a uniform rod: \(R_{\text{th}} = \dfrac{L}{k A}\).&lt;br/&gt;2. Series thermal resistance: \(R_{\text{eq}} = R_1 + R_2\).&lt;br/&gt;3. Steady-state heat current: \(H = \dfrac{\Delta T}{R_{\text{eq}}}\).&lt;br/&gt;4. Heat required for phase change: \(Q = H t = m L_f\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The thermal resistances of the copper and steel segments are:
+\[R_1 = \frac{L_1}{k_1 A} = \frac{0.40}{400 \times 1.0 \times 10^{-3}} = 1.0\text{ K W}^{-1}\]
+\[R_2 = \frac{L_2}{k_2 A} = \frac{0.20}{50 \times 1.0 \times 10^{-3}} = 4.0\text{ K W}^{-1}\]
+Since the two rods are in series, the total thermal resistance is:
+\[R_{\text{eq}} = R_1 + R_2 = 1.0 + 4.0 = 5.0\text{ K W}^{-1}\]
+The steady-state heat current through the composite rod is:
+\[H = \frac{100 - 0}{5.0} = 20\text{ W}\]
+The total heat conducted to the ice-water mixture in \(t = 168\text{ s}\) is:
+\[Q = H t = 20 \times 168 = 3360\text{ J}\]
+The mass of ice melted is:
+\[m = \frac{Q}{L_f} = \frac{3360}{3.36 \times 10^5} = 0.01\text{ kg} = 10\text{ g}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The thermal resistances are in the ratio \(1:4\), giving a junction temperature of \(80^\circ\text{C}\), which is physically between \(0^\circ\text{C}\) and \(100^\circ\text{C}\). The mass of ice melted is \(10\text{ g}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:thermal-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-electricity-and-magnetism] JEE_ADVANCED_PHYSICS_AC_Q11 - Average power dissipated in series LCR AC circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A series \(LCR\) circuit consisting of a resistor \(R = 80\,\Omega\), an ideal inductor \(L = 0.70\text{ H}\), and a capacitor \(C = 25\,\mu\text{F}\) is connected across an alternating voltage source of rms voltage \(V_{\text{rms}} = 200\text{ V}\) and angular frequency \(\omega = 200\text{ rad s}^{-1}\). Find the average power dissipated in the circuit (in watts).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Resistance \(R = 80\,\Omega\), inductance \(L = 0.70\text{ H}\), capacitance \(C = 25\,\mu\text{F} = 25 \times 10^{-6}\text{ F}\), rms source voltage \(V_{\text{rms}} = 200\text{ V}\), and angular frequency \(\omega = 200\text{ rad s}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The circuit is in steady-state sinusoidal AC operation. The inductor and capacitor are ideal (purely reactive), so average power is dissipated only in the resistor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Inductive reactance: \(X_L = \omega L\).&lt;br/&gt;2. Capacitive reactance: \(X_C = \dfrac{1}{\omega C}\).&lt;br/&gt;3. Impedance of series \(LCR\) circuit: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\).&lt;br/&gt;4. Average power: \(P_{\text{avg}} = I_{\text{rms}}^2 R = \left(\dfrac{V_{\text{rms}}}{Z}\right)^2 R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculating the reactances at \(\omega = 200\text{ rad s}^{-1}\):
+\[X_L = 200 \times 0.70 = 140\,\Omega\]
+\[X_C = \frac{1}{200 \times 25 \times 10^{-6}} = \frac{1}{5.0 \times 10^{-3}} = 200\,\Omega\]
+The net reactance is \(|X_L - X_C| = |140 - 200| = 60\,\Omega\). Thus, the impedance of the circuit is:
+\[Z = \sqrt{80^2 + 60^2} = \sqrt{6400 + 3600} = 100\,\Omega\]
+The rms current in the circuit is:
+\[I_{\text{rms}} = \frac{V_{\text{rms}}}{Z} = \frac{200}{100} = 2.0\text{ A}\]
+Therefore, the average power dissipated is:
+\[P_{\text{avg}} = I_{\text{rms}}^2 R = (2.0)^2 \times 80 = 320\text{ W}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using the power factor \(\cos\phi = \frac{R}{Z} = 0.8\), we also obtain \(P_{\text{avg}} = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 2.0 \times 0.8 = 320\text{ W}\), confirming consistency. The average power dissipated is \(320\text{ W}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>320</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-mechanics] JEE_ADVANCED_PHYSICS_RIGIDBODY_Q12 - Acceleration of rolling rigid bodies on inclined plane</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Four uniform rigid bodies of mass \(M\) and radius \(R\) are released from rest on a fixed rough inclined plane of inclination \(\theta\) and roll down without slipping. Match each body in &lt;strong&gt;List-I&lt;/strong&gt; with the corresponding ratio \(\dfrac{a}{g \sin\theta}\) in &lt;strong&gt;List-II&lt;/strong&gt;, where \(a\) is the linear acceleration of its centre of mass down the incline.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I (Rolling Body)&lt;/th&gt;&lt;th&gt;List-II (Value of \(a / (g \sin\theta)\))&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) Solid sphere&lt;/td&gt;&lt;td&gt;(1) \(\dfrac{1}{2}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) Solid cylinder&lt;/td&gt;&lt;td&gt;(2) \(\dfrac{3}{5}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) Thin hollow spherical shell&lt;/td&gt;&lt;td&gt;(3) \(\dfrac{2}{3}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) Thin circular ring&lt;/td&gt;&lt;td&gt;(4) \(\dfrac{5}{7}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(\dfrac{3}{4}\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Select the correct match:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Four uniform rigid bodies (solid sphere, solid cylinder, thin hollow spherical shell, and thin circular ring), each of mass \(M\) and radius \(R\), roll without slipping down an inclined plane of angle \(\theta\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The incline is fixed and sufficiently rough to prevent slipping. Downward direction along the incline is taken as positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a body with moment of inertia \(I = \beta M R^2\) about its symmetry axis, rolling without slipping (\(a = \alpha R\)) down an incline of angle \(\theta\) obeys:
+\[a = \frac{g \sin\theta}{1 + \beta} \implies \frac{a}{g \sin\theta} = \frac{1}{1 + \beta}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For a uniform solid sphere, \(\beta = \frac{2}{5}\), so:
+\[\frac{a}{g\sin\theta} = \frac{1}{1 + 2/5} = \frac{5}{7}\]
+2. For a uniform solid cylinder, \(\beta = \frac{1}{2}\), so:
+\[\frac{a}{g\sin\theta} = \frac{1}{1 + 1/2} = \frac{2}{3}\]
+3. For a thin hollow spherical shell, \(\beta = \frac{2}{3}\), so:
+\[\frac{a}{g\sin\theta} = \frac{1}{1 + 2/3} = \frac{3}{5}\]
+4. For a thin circular ring, \(\beta = 1\), so:
+\[\frac{a}{g\sin\theta} = \frac{1}{1 + 1} = \frac{1}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As the mass distribution moves farther from the axis (\(\beta\) increases), rotational inertia increases and linear acceleration decreases: \(\frac{5}{7} &gt; \frac{2}{3} &gt; \frac{3}{5} &gt; \frac{1}{2}\). Thus, the correct mapping is P–4, Q–3, R–2, S–1.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–3, Q–4, R–2, S–1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–4, Q–2, R–3, S–1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–5, Q–3, R–1, S–2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P–4, Q–3, R–2, S–1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-mechanics] JEE_ADVANCED_PHYSICS_OSCILLATIONS_Q13 - Angular frequency squared of small-amplitude SHM systems</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Four mechanical systems undergo small-amplitude simple harmonic motion under uniform gravity \(g\). Match each system in &lt;strong&gt;List-I&lt;/strong&gt; with the square of its angular frequency \(\omega^2\) in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I (Oscillating System)&lt;/th&gt;&lt;th&gt;List-II (\(\omega^2\))&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) A simple pendulum of length \(L\)&lt;/td&gt;&lt;td&gt;(1) \(\dfrac{2g}{L}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) A uniform thin rod of length \(L\) pivoted smoothly at one end, oscillating in a vertical plane&lt;/td&gt;&lt;td&gt;(2) \(\dfrac{3g}{2L}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) A uniform circular disc of radius \(L\) pivoted smoothly at a point on its rim, oscillating in its own vertical plane&lt;/td&gt;&lt;td&gt;(3) \(\dfrac{g}{L}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) An incompressible, frictionless liquid column of total length \(L\) oscillating in a uniform vertical U-tube&lt;/td&gt;&lt;td&gt;(4) \(\dfrac{2g}{3L}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(\dfrac{5g}{7L}\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Select the correct match:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Four small-amplitude oscillating systems under uniform gravity \(g\), characterized by length parameter \(L\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Small-angle approximation (\(\sin\theta \approx \theta\)) holds for rotational systems, and there is no damping or friction.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Simple pendulum: \(\omega^2 = \dfrac{g}{L}\).&lt;br/&gt;2. Physical pendulum: \(\omega^2 = \dfrac{m g d}{I}\), where \(I\) is the moment of inertia about the pivot and \(d\) is the distance from the pivot to the centre of mass.&lt;br/&gt;3. U-tube liquid column: restoring force for displacement \(x\) in each arm is \(-2 \rho A g x = (\rho A L) \ddot{x}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Simple pendulum of length \(L\):
+\[\omega^2 = \frac{g}{L}\]
+2. Uniform thin rod of mass \(m\) and length \(L\) pivoted at one end: \(I = \frac{1}{3}mL^2\) and \(d = \frac{L}{2}\), so:
+\[\omega^2 = \frac{m g (L/2)}{\frac{1}{3}m L^2} = \frac{3g}{2L}\]
+3. Uniform circular disc of mass \(m\) and radius \(L\) pivoted at its rim: by the parallel-axis theorem, \(I = \frac{1}{2}mL^2 + mL^2 = \frac{3}{2}mL^2\) and \(d = L\), so:
+\[\omega^2 = \frac{m g L}{\frac{3}{2}m L^2} = \frac{2g}{3L}\]
+4. Liquid column of total length \(L\) in a uniform vertical U-tube: displacing the meniscus by \(x\) creates a height difference \(2x\) between the two arms, giving:
+\[(\rho A L)\ddot{x} = -2\rho A g x \implies \omega^2 = \frac{2g}{L}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Every expression has dimensions \([T]^{-2}\) matching \(g/L\). The correct mapping is P–3, Q–2, R–4, S–1.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P–3, Q–2, R–4, S–1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–3, Q–4, R–2, S–1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–1, Q–2, R–4, S–3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–3, Q–2, R–5, S–1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-electricity-and-magnetism] JEE_ADVANCED_PHYSICS_ELECTROSTATICS_Q14 - Electric field magnitude for symmetric charge distributions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Each configuration in &lt;strong&gt;List-I&lt;/strong&gt; carries a total positive charge \(Q\) distributed uniformly. Match each configuration with the dimensionless factor \(k\) in &lt;strong&gt;List-II&lt;/strong&gt; such that the magnitude of the electric field at the specified point is \(E = k \dfrac{Q}{4\pi\varepsilon_0 R^2}\).&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I (Charge Distribution and Point)&lt;/th&gt;&lt;th&gt;List-II (Factor \(k\))&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) Solid non-conducting sphere of radius \(R\), at distance \(r = R/2\) from its centre&lt;/td&gt;&lt;td&gt;(1) \(\dfrac{1}{4}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) Thin spherical shell of radius \(R\), at distance \(r = 2R\) from its centre&lt;/td&gt;&lt;td&gt;(2) \(\dfrac{1}{2\sqrt{2}}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) Thin circular ring of radius \(R\), on its axis at distance \(x = R\) from its centre&lt;/td&gt;&lt;td&gt;(3) \(\dfrac{1}{2}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) Thin semicircular arc of radius \(R\), at its centre of curvature&lt;/td&gt;&lt;td&gt;(4) \(\dfrac{2}{\pi}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(\dfrac{1}{\pi}\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Select the correct match:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Four uniform charge distributions, each with total charge \(Q\) and characteristic radius \(R\), placed in vacuum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Electrostatic superposition and Gauss's law apply in vacuum with permittivity \(\varepsilon_0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Uniform solid sphere (\(r \le R\)): \(E = \dfrac{1}{4\pi\varepsilon_0}\dfrac{Q r}{R^3}\).&lt;br/&gt;2. Spherical shell (\(r &gt; R\)): \(E = \dfrac{1}{4\pi\varepsilon_0}\dfrac{Q}{r^2}\).&lt;br/&gt;3. Axial field of a ring: \(E = \dfrac{1}{4\pi\varepsilon_0}\dfrac{Q x}{(R^2 + x^2)^{3/2}}\).&lt;br/&gt;4. Centre of a circular arc of angle \(\alpha\) and linear charge density \(\lambda\): \(E = \dfrac{2 \lambda \sin(\alpha/2)}{4\pi\varepsilon_0 R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For the solid sphere at \(r = R/2\):
+\[E = \frac{1}{4\pi\varepsilon_0}\frac{Q(R/2)}{R^3} = \frac{1}{2}\left(\frac{Q}{4\pi\varepsilon_0 R^2}\right) \implies k = \frac{1}{2}\]
+2. For the spherical shell at \(r = 2R\):
+\[E = \frac{1}{4\pi\varepsilon_0}\frac{Q}{(2R)^2} = \frac{1}{4}\left(\frac{Q}{4\pi\varepsilon_0 R^2}\right) \implies k = \frac{1}{4}\]
+3. For the circular ring at \(x = R\):
+\[E = \frac{1}{4\pi\varepsilon_0}\frac{Q R}{(R^2 + R^2)^{3/2}} = \frac{1}{2\sqrt{2}}\left(\frac{Q}{4\pi\varepsilon_0 R^2}\right) \implies k = \frac{1}{2\sqrt{2}}\]
+4. For the semicircular arc (\(\alpha = \pi\), \(\lambda = \frac{Q}{\pi R}\)):
+\[E = \frac{2(Q/\pi R)\sin(\pi/2)}{4\pi\varepsilon_0 R} = \frac{2}{\pi}\left(\frac{Q}{4\pi\varepsilon_0 R^2}\right) \implies k = \frac{2}{\pi}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All factors \(k\) are positive dimensionless numbers consistent with the geometry of each distribution. The correct mapping is P–3, Q–1, R–2, S–4.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–1, Q–3, R–2, S–4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–3, Q–1, R–4, S–2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P–3, Q–1, R–2, S–4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–3, Q–1, R–2, S–5&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-optics] JEE_ADVANCED_PHYSICS_WAVEOPTICS_Q15 - Angular positions and widths in diffraction and YDSE</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Monochromatic light of wavelength \(\lambda\) is used in Fraunhofer single-slit diffraction (slit width \(a\)) and Young's double-slit experiment (slit separation \(a\), with negligible individual slit width). Assuming \(\lambda \ll a\) so that \(\sin\theta \approx \theta\), match each angular quantity in &lt;strong&gt;List-I&lt;/strong&gt; with its expression in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;margin:10px 0;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;List-I (Angular Quantity)&lt;/th&gt;&lt;th&gt;List-II (Expression)&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;(P) Angular width of the central maximum in single-slit diffraction&lt;/td&gt;&lt;td&gt;(1) \(\dfrac{\lambda}{2a}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(Q) Angular position of the first secondary maximum in single-slit diffraction&lt;/td&gt;&lt;td&gt;(2) \(\dfrac{\lambda}{a}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(R) Angular separation between the central maximum and the third bright fringe in YDSE&lt;/td&gt;&lt;td&gt;(3) \(\dfrac{3\lambda}{2a}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;(S) Angular position of the first dark fringe from the central maximum in YDSE&lt;/td&gt;&lt;td&gt;(4) \(\dfrac{2\lambda}{a}\)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;(5) \(\dfrac{3\lambda}{a}\)&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Select the correct match:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Monochromatic light of wavelength \(\lambda\), characteristic aperture/slit parameter \(a\), with \(\lambda \ll a\) (small-angle regime \(\sin\theta \approx \theta\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Fraunhofer (far-field) conditions apply. In YDSE, the slits are narrow enough that the single-slit diffraction envelope is uniform across the observed interference fringes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Single-slit diffraction minima: \(a \sin\theta_n = n\lambda\) (\(n = 1, 2, 3, \dots\)).&lt;br/&gt;2. Single-slit secondary maxima (approximate): \(a \sin\theta \approx \left(n + \dfrac{1}{2}\right)\lambda\) (\(n = 1, 2, \dots\)).&lt;br/&gt;3. YDSE bright fringes: \(a \sin\theta_m = m\lambda\) (\(m = 0, 1, 2, \dots\)).&lt;br/&gt;4. YDSE dark fringes: \(a \sin\theta_m = \left(m - \dfrac{1}{2}\right)\lambda\) (\(m = 1, 2, \dots\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. The central diffraction maximum lies between the two first-order minima at \(\theta = \pm \frac{\lambda}{a}\), so its full angular width is:
+\[\Delta\theta_{\text{central}} = \frac{2\lambda}{a}\]
+2. The first secondary maximum (\(n = 1\)) in single-slit diffraction occurs approximately midway between the first and second minima:
+\[\theta_1 \approx \frac{3\lambda}{2a}\]
+3. The third bright fringe (\(m = 3\)) in YDSE is located at an angular separation from the central maximum (\(m = 0\)) of:
+\[\theta_{\text{bright}, 3} = \frac{3\lambda}{a}\]
+4. The first dark fringe (\(m = 1\)) in YDSE occurs at:
+\[\theta_{\text{dark}, 1} = \frac{\lambda}{2a}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All four expressions are positive angles in radians proportional to \(\lambda/a\). The correct mapping is P–4, Q–3, R–5, S–1.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–2, Q–3, R–5, S–1&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P–4, Q–3, R–5, S–1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–4, Q–1, R–5, S–3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P–4, Q–3, R–2, S–1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

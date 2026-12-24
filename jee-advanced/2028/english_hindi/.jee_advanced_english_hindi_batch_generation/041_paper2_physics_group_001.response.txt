@@ -1,0 +1,1025 @@
+<quiz>
+  
+  <question type="multichoice">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_DIAG_Q01 - Acceleration of block attached to rolling cylinder</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A uniform solid cylinder of mass \(M = 6.0\text{ kg}\) and radius \(R = 0.20\text{ m}\) rests on a rough horizontal table. A light inextensible string wound around its outer rim leaves horizontally from the top of the cylinder, passes over a light frictionless pulley fixed at the edge of the table, and supports a hanging block of mass \(m = 2.0\text{ kg}\), as shown in the figure. If the cylinder rolls without slipping on the table, what is the magnitude of the acceleration of the hanging block? (Take \(g = 10\text{ m s}^{-2}\))&lt;/p&gt;
+      &lt;p&gt;
+        &lt;svg viewBox="0 0 440 250" width="440" height="250" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family: Arial, sans-serif;"&gt;
+          &lt;!-- Table surface --&gt;
+          &lt;rect x="20" y="150" width="290" height="16" fill="#d9d9d9" stroke="#333" stroke-width="1.5"/&gt;
+          &lt;line x1="20" y1="150" x2="310" y2="150" stroke="#111" stroke-width="2"/&gt;
+          &lt;!-- Roughness ticks --&gt;
+          &lt;line x1="40" y1="150" x2="35" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;line x1="70" y1="150" x2="65" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;line x1="100" y1="150" x2="95" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;line x1="130" y1="150" x2="125" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;line x1="160" y1="150" x2="155" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;line x1="190" y1="150" x2="185" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;line x1="220" y1="150" x2="215" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;line x1="250" y1="150" x2="245" y2="156" stroke="#555" stroke-width="1"/&gt;
+          &lt;!-- Solid cylinder --&gt;
+          &lt;circle cx="130" cy="105" r="45" fill="#e8f0fe" stroke="#1a4e8a" stroke-width="2.5"/&gt;
+          &lt;circle cx="130" cy="105" r="3" fill="#1a4e8a"/&gt;
+          &lt;line x1="130" y1="105" x2="165" y2="77" stroke="#1a4e8a" stroke-width="1.5" stroke-dasharray="3,2"/&gt;
+          &lt;text x="148" y="88" font-size="13" fill="#1a4e8a" font-style="italic"&gt;R&lt;/text&gt;
+          &lt;text x="108" y="130" font-size="13" fill="#1a4e8a"&gt;M = 6 kg&lt;/text&gt;
+          &lt;!-- Pulley at table edge --&gt;
+          &lt;line x1="310" y1="150" x2="345" y2="85" stroke="#444" stroke-width="3"/&gt;
+          &lt;circle cx="345" cy="85" r="25" fill="#f3f3f3" stroke="#222" stroke-width="2"/&gt;
+          &lt;circle cx="345" cy="85" r="3.5" fill="#222"/&gt;
+          &lt;!-- String from top of cylinder (y=60) horizontally to top of pulley (y=60) --&gt;
+          &lt;line x1="130" y1="60" x2="345" y2="60" stroke="#b33900" stroke-width="2"/&gt;
+          &lt;!-- Vertical string from right side of pulley (x=370, y=85) to block --&gt;
+          &lt;line x1="370" y1="85" x2="370" y2="175" stroke="#b33900" stroke-width="2"/&gt;
+          &lt;!-- Hanging block --&gt;
+          &lt;rect x="348" y="175" width="44" height="40" fill="#fdebd0" stroke="#a04000" stroke-width="2"/&gt;
+          &lt;text x="354" y="200" font-size="13" fill="#7e2f00"&gt;m = 2 kg&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;द्रव्यमान \(M = 6.0\text{ kg}\) तथा त्रिज्या \(R = 0.20\text{ m}\) का एक एकसमान ठोस बेलन एक खुरदरी क्षैतिज मेज़ पर रखा है। इसके बाहरी किनारे पर लिपटी एक हल्की अवितान्य डोरी बेलन के शीर्ष से क्षैतिज रूप से निकलती है, मेज़ के किनारे पर लगी एक हल्की घर्षणरहित घिरनी के ऊपर से गुजरती है, तथा चित्र में दिखाए अनुसार द्रव्यमान \(m = 2.0\text{ kg}\) के एक लटकते हुए गुटके को सहारा देती है। यदि बेलन मेज़ पर बिना फिसले लुढ़कता है, तो लटकते हुए गुटके के त्वरण का परिमाण क्या होगा? (\(g = 10\text{ m s}^{-2}\) लें)&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Mass of the uniform solid cylinder, \(M = 6.0\text{ kg}\); radius, \(R = 0.20\text{ m}\). Mass of the hanging block, \(m = 2.0\text{ kg}\). Acceleration due to gravity, \(g = 10\text{ m s}^{-2}\). In the diagram, the string leaves horizontally from the top point of the cylinder and passes over a massless, frictionless pulley to the vertically hanging block. The cylinder rolls without slipping on the horizontal table.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Let the rightward linear acceleration of the centre of mass of the cylinder be \(a_{\text{cm}}\) and its clockwise angular acceleration be \(\alpha\). Let the tension in the string be \(T\), and assume the static friction force \(f\) exerted by the table on the cylinder acts to the right. Take the downward acceleration of the hanging block to be \(a_b\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Moment of inertia of a solid cylinder about its symmetry axis: \(I = \frac{1}{2}MR^2\).&lt;br/&gt;
+      2. Pure rolling constraint on a stationary surface: \(a_{\text{cm}} = \alpha R\).&lt;br/&gt;
+      3. Acceleration of the topmost point of the rolling cylinder: \(a_{\text{top}} = a_{\text{cm}} + \alpha R = 2a_{\text{cm}}\). Since the string is inextensible, \(a_b = a_{\text{top}} = 2a_{\text{cm}}\).&lt;br/&gt;
+      4. Newton's second law for translation and rotation: \(T + f = Ma_{\text{cm}}\), \((T - f)R = I\alpha\), and \(mg - T = ma_b\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      From the rotational equation of the cylinder:&lt;br/&gt;
+      \[(T - f)R = \left(\frac{1}{2}MR^2\right)\left(\frac{a_{\text{cm}}}{R}\right) \implies T - f = \frac{1}{2}Ma_{\text{cm}}\]
+      Adding this to the translational equation \(T + f = Ma_{\text{cm}}\) eliminates \(f\):&lt;br/&gt;
+      \[2T = \frac{3}{2}Ma_{\text{cm}} \implies T = \frac{3}{4}Ma_{\text{cm}}\]
+      For the hanging block:&lt;br/&gt;
+      \[mg - T = ma_b = 2ma_{\text{cm}} \implies T = mg - 2ma_{\text{cm}}\]
+      Equating the two expressions for \(T\):&lt;br/&gt;
+      \[mg - 2ma_{\text{cm}} = \frac{3}{4}Ma_{\text{cm}} \implies mg = \left(2m + \frac{3}{4}M\right)a_{\text{cm}}\]
+      Substituting \(M = 6.0\text{ kg}\), \(m = 2.0\text{ kg}\), and \(g = 10\text{ m s}^{-2}\):&lt;br/&gt;
+      \[2.0 \times 10 = \left(2 \times 2.0 + \frac{3}{4} \times 6.0\right)a_{\text{cm}} \implies 20 = (4.0 + 4.5)a_{\text{cm}} = \frac{17}{2}a_{\text{cm}}\]
+      \[a_{\text{cm}} = \frac{40}{17}\text{ m s}^{-2}\]
+      Therefore, the acceleration of the hanging block is:&lt;br/&gt;
+      \[a_b = 2a_{\text{cm}} = \frac{80}{17}\text{ m s}^{-2}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Checking the direction of friction: \(f = Ma_{\text{cm}} - T = \frac{1}{4}Ma_{\text{cm}} &gt; 0\), confirming that friction acts to the right and helps propel the cylinder forward. The units are \(\text{m s}^{-2}\) and \(a_b &lt; g\), which is physically consistent. The acceleration of the hanging block is \(\frac{80}{17}\text{ m s}^{-2}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      एकसमान ठोस बेलन का द्रव्यमान \(M = 6.0\text{ kg}\) तथा त्रिज्या \(R = 0.20\text{ m}\) है। लटकते हुए गुटके का द्रव्यमान \(m = 2.0\text{ kg}\) है। गुरुत्वीय त्वरण \(g = 10\text{ m s}^{-2}\) है। चित्र के अनुसार डोरी बेलन के शीर्ष बिंदु से क्षैतिज रूप से निकलती है और भारहीन, घर्षणरहित घिरनी से होकर ऊर्ध्वाधर लटकते गुटके से जुड़ी है। बेलन खुरदरी क्षैतिज मेज़ पर बिना फिसले लुढ़कता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      मान लीजिए बेलन के द्रव्यमान केंद्र का दाईं ओर रैखिक त्वरण \(a_{\text{cm}}\) है तथा इसका दक्षिणावर्त कोणीय त्वरण \(\alpha\) है। डोरी में तनाव \(T\) है तथा मेज़ द्वारा बेलन पर लगने वाला स्थैतिक घर्षण बल \(f\) दाईं ओर कार्यरत है। लटकते गुटके का नीचे की ओर त्वरण \(a_b\) लें।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. ठोस बेलन का सममिति अक्ष के परितः जड़त्व आघूर्ण: \(I = \frac{1}{2}MR^2\)।&lt;br/&gt;
+      2. स्थिर सतह पर शुद्ध लोटनी गति का प्रतिबंध: \(a_{\text{cm}} = \alpha R\)।&lt;br/&gt;
+      3. लुढ़कते बेलन के शीर्ष बिंदु का त्वरण: \(a_{\text{top}} = a_{\text{cm}} + \alpha R = 2a_{\text{cm}}\)। चूँकि डोरी अवितान्य है, इसलिए \(a_b = a_{\text{top}} = 2a_{\text{cm}}\)।&lt;br/&gt;
+      4. स्थानांतरण और घूर्णन के लिए न्यूटन का द्वितीय नियम: \(T + f = Ma_{\text{cm}}\), \((T - f)R = I\alpha\), तथा \(mg - T = ma_b\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      बेलन के घूर्णन समीकरण से:&lt;br/&gt;
+      \[(T - f)R = \left(\frac{1}{2}MR^2\right)\left(\frac{a_{\text{cm}}}{R}\right) \implies T - f = \frac{1}{2}Ma_{\text{cm}}\]
+      इसे स्थानांतरण समीकरण \(T + f = Ma_{\text{cm}}\) में जोड़ने पर \(f\) विलोपित हो जाता है:&lt;br/&gt;
+      \[2T = \frac{3}{2}Ma_{\text{cm}} \implies T = \frac{3}{4}Ma_{\text{cm}}\]
+      लटकते हुए गुटके के लिए:&lt;br/&gt;
+      \[mg - T = ma_b = 2ma_{\text{cm}} \implies T = mg - 2ma_{\text{cm}}\]
+      \(T\) के दोनों व्यंजकों को बराबर करने पर:&lt;br/&gt;
+      \[mg - 2ma_{\text{cm}} = \frac{3}{4}Ma_{\text{cm}} \implies mg = \left(2m + \frac{3}{4}M\right)a_{\text{cm}}\]
+      \(M = 6.0\text{ kg}\), \(m = 2.0\text{ kg}\), तथा \(g = 10\text{ m s}^{-2}\) रखने पर:&lt;br/&gt;
+      \[2.0 \times 10 = \left(2 \times 2.0 + \frac{3}{4} \times 6.0\right)a_{\text{cm}} \implies 20 = (4.0 + 4.5)a_{\text{cm}} = \frac{17}{2}a_{\text{cm}}\]
+      \[a_{\text{cm}} = \frac{40}{17}\text{ m s}^{-2}\]
+      अतः लटकते गुटके का त्वरण:&lt;br/&gt;
+      \[a_b = 2a_{\text{cm}} = \frac{80}{17}\text{ m s}^{-2}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      घर्षण की दिशा की जाँच करने पर: \(f = Ma_{\text{cm}} - T = \frac{1}{4}Ma_{\text{cm}} &gt; 0\), जो पुष्टि करता है कि घर्षण दाईं ओर लगता है। मात्रक \(\text{m s}^{-2}\) है और \(a_b &lt; g\) भौतिक रूप से संगत है। लटकते गुटके का त्वरण \(\frac{80}{17}\text{ m s}^{-2}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{40}{17}\text{ m s}^{-2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{80}{17}\text{ m s}^{-2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{40}{11}\text{ m s}^{-2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{20}{11}\text{ m s}^{-2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_EM_DIAG_Q02 - Charge flowing through switch in RC network</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;In the circuit shown in the figure, an ideal battery of EMF \(\mathcal{E} = 10\text{ V}\) is connected across nodes \(A\) and \(B\) (with node \(A\) at higher potential). The resistances are \(R_1 = 2.0\ \Omega\) and \(R_2 = 3.0\ \Omega\), and the capacitances are \(C_1 = 2.0\ \mu\text{F}\) and \(C_2 = 3.0\ \mu\text{F}\). Initially, the switch \(S\) connecting nodes \(P\) and \(Q\) is kept open for a long time until steady state is achieved. The switch \(S\) is then closed. After a new steady state is reached, what is the magnitude and direction of the total charge that flows through the switch \(S\)?&lt;/p&gt;
+      &lt;p&gt;
+        &lt;svg viewBox="0 0 420 260" width="420" height="260" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family: Arial, sans-serif;"&gt;
+          &lt;!-- Outer rails A (top) and B (bottom) --&gt;
+          &lt;line x1="70" y1="40" x2="330" y2="40" stroke="#222" stroke-width="2"/&gt;
+          &lt;line x1="70" y1="220" x2="330" y2="220" stroke="#222" stroke-width="2"/&gt;
+          &lt;!-- Battery on the left --&gt;
+          &lt;line x1="70" y1="40" x2="70" y2="115" stroke="#222" stroke-width="2"/&gt;
+          &lt;line x1="52" y1="115" x2="88" y2="115" stroke="#222" stroke-width="2.5"/&gt;
+          &lt;line x1="60" y1="127" x2="80" y2="127" stroke="#222" stroke-width="3.5"/&gt;
+          &lt;line x1="70" y1="127" x2="70" y2="220" stroke="#222" stroke-width="2"/&gt;
+          &lt;text x="15" y="125" font-size="14" fill="#111"&gt;E = 10 V&lt;/text&gt;
+          &lt;text x="195" y="30" font-size="14" font-weight="bold" fill="#111"&gt;A&lt;/text&gt;
+          &lt;text x="195" y="242" font-size="14" font-weight="bold" fill="#111"&gt;B&lt;/text&gt;
+          &lt;circle cx="200" cy="40" r="3.5" fill="#111"/&gt;
+          &lt;circle cx="200" cy="220" r="3.5" fill="#111"/&gt;
+          &lt;!-- Left vertical branch: R1 (top) and R2 (bottom) with node P --&gt;
+          &lt;line x1="160" y1="40" x2="160" y2="62" stroke="#222" stroke-width="2"/&gt;
+          &lt;rect x="150" y="62" width="20" height="40" fill="#eef5ff" stroke="#1a4e8a" stroke-width="2"/&gt;
+          &lt;text x="115" y="87" font-size="13" fill="#1a4e8a"&gt;R₁ = 2 Ω&lt;/text&gt;
+          &lt;line x1="160" y1="102" x2="160" y2="158" stroke="#222" stroke-width="2"/&gt;
+          &lt;circle cx="160" cy="130" r="4" fill="#b33900"/&gt;
+          &lt;text x="143" y="135" font-size="14" font-weight="bold" fill="#b33900"&gt;P&lt;/text&gt;
+          &lt;rect x="150" y="158" width="20" height="40" fill="#eef5ff" stroke="#1a4e8a" stroke-width="2"/&gt;
+          &lt;text x="115" y="183" font-size="13" fill="#1a4e8a"&gt;R₂ = 3 Ω&lt;/text&gt;
+          &lt;line x1="160" y1="198" x2="160" y2="220" stroke="#222" stroke-width="2"/&gt;
+          &lt;!-- Right vertical branch: C1 (top) and C2 (bottom) with node Q --&gt;
+          &lt;line x1="330" y1="40" x2="330" y2="76" stroke="#222" stroke-width="2"/&gt;
+          &lt;line x1="312" y1="76" x2="348" y2="76" stroke="#0b5345" stroke-width="3"/&gt;
+          &lt;line x1="312" y1="88" x2="348" y2="88" stroke="#0b5345" stroke-width="3"/&gt;
+          &lt;text x="355" y="87" font-size="13" fill="#0b5345"&gt;C₁ = 2 μF&lt;/text&gt;
+          &lt;line x1="330" y1="88" x2="330" y2="172" stroke="#222" stroke-width="2"/&gt;
+          &lt;circle cx="330" cy="130" r="4" fill="#b33900"/&gt;
+          &lt;text x="340" y="135" font-size="14" font-weight="bold" fill="#b33900"&gt;Q&lt;/text&gt;
+          &lt;line x1="312" y1="172" x2="348" y2="172" stroke="#0b5345" stroke-width="3"/&gt;
+          &lt;line x1="312" y1="184" x2="348" y2="184" stroke="#0b5345" stroke-width="3"/&gt;
+          &lt;text x="355" y="183" font-size="13" fill="#0b5345"&gt;C₂ = 3 μF&lt;/text&gt;
+          &lt;line x1="330" y1="184" x2="330" y2="220" stroke="#222" stroke-width="2"/&gt;
+          &lt;!-- Switch S between P and Q --&gt;
+          &lt;line x1="160" y1="130" x2="225" y2="130" stroke="#222" stroke-width="2"/&gt;
+          &lt;line x1="265" y1="130" x2="330" y2="130" stroke="#222" stroke-width="2"/&gt;
+          &lt;circle cx="225" cy="130" r="3" fill="#222"/&gt;
+          &lt;circle cx="265" cy="130" r="3" fill="#222"/&gt;
+          &lt;line x1="225" y1="130" x2="260" y2="112" stroke="#b33900" stroke-width="2.5"/&gt;
+          &lt;text x="238" y="108" font-size="14" font-weight="bold" fill="#b33900"&gt;S&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;चित्र में दिखाए गए परिपथ में, विद्युत वाहक बल \(\mathcal{E} = 10\text{ V}\) की एक आदर्श बैटरी नोड \(A\) और \(B\) के बीच जुड़ी है (जहाँ नोड \(A\) उच्च विभव पर है)। प्रतिरोध \(R_1 = 2.0\ \Omega\) तथा \(R_2 = 3.0\ \Omega\) हैं, और धारिताएँ \(C_1 = 2.0\ \mu\text{F}\) तथा \(C_2 = 3.0\ \mu\text{F}\) हैं। प्रारंभ में, नोड \(P\) और \(Q\) को जोड़ने वाले स्विच \(S\) को लंबे समय तक खुला रखा जाता है जब तक कि स्थायी अवस्था प्राप्त न हो जाए। इसके बाद स्विच \(S\) को बंद कर दिया जाता है। नई स्थायी अवस्था प्राप्त होने के बाद, स्विच \(S\) से होकर प्रवाहित होने वाले कुल आवेश का परिमाण और दिशा क्या है?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      From the circuit diagram: battery EMF \(\mathcal{E} = 10\text{ V}\) across nodes \(A\) (positive) and \(B\) (negative). Left branch has \(R_1 = 2.0\ \Omega\) between \(A\) and \(P\), and \(R_2 = 3.0\ \Omega\) between \(P\) and \(B\). Right branch has \(C_1 = 2.0\ \mu\text{F}\) between \(A\) and \(Q\), and \(C_2 = 3.0\ \mu\text{F}\) between \(Q\) and \(B\). Switch \(S\) connects \(P\) and \(Q\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Set the reference potential at node \(B\) as \(V_B = 0\text{ V}\), so \(V_A = 10\text{ V}\). In steady state, no current flows through any capacitor. The region containing node \(Q\) (the lower plate of \(C_1\) and the upper plate of \(C_2\)) forms an isolated conducting island before \(S\) is closed; any change in the net charge on this island after closing \(S\) must enter through switch \(S\) from node \(P\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Charge on a capacitor: \(q = C \Delta V\).&lt;br/&gt;
+      2. Conservation of charge at node \(Q\): \(\Delta q_Q = q_{Q,\text{final}} - q_{Q,\text{initial}}\).&lt;br/&gt;
+      3. Series capacitance: \(\frac{1}{C_{\text{eq}}} = \frac{1}{C_1} + \frac{1}{C_2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;Initial steady state (\(S\) open):&lt;/em&gt;&lt;br/&gt;
+      Capacitors \(C_1\) and \(C_2\) are in series across \(\mathcal{E} = 10\text{ V}\):&lt;br/&gt;
+      \[C_{\text{eq}} = \frac{C_1 C_2}{C_1 + C_2} = \frac{2.0 \times 3.0}{2.0 + 3.0} = 1.2\ \mu\text{F}\]
+      The initial charge magnitude on each capacitor is \(q_i = C_{\text{eq}}\mathcal{E} = 1.2 \times 10 = 12\ \mu\text{C}\). On node \(Q\), the lower plate of \(C_1\) holds \(-12\ \mu\text{C}\) and the upper plate of \(C_2\) holds \(+12\ \mu\text{C}\), giving:&lt;br/&gt;
+      \[q_{Q,\text{initial}} = -12 + 12 = 0\ \mu\text{C}\]
+      &lt;em&gt;Final steady state (\(S\) closed):&lt;/em&gt;&lt;br/&gt;
+      In steady state, no current flows through \(C_1\), \(C_2\), or \(S\). Current flows only through \(R_1\) and \(R_2\) in series:&lt;br/&gt;
+      \[I = \frac{\mathcal{E}}{R_1 + R_2} = \frac{10}{2.0 + 3.0} = 2.0\text{ A}\]
+      Thus, the potential at \(P\) (and hence at \(Q\), since \(S\) is closed) is:&lt;br/&gt;
+      \[V_Q = V_P = I R_2 = 2.0 \times 3.0 = 6.0\text{ V}\]
+      The final charges on the plates connected to node \(Q\) are:&lt;br/&gt;
+      \[q_{1f} = C_1(V_Q - V_A) = 2.0\ \mu\text{F} \times (6.0 - 10)\text{ V} = -8.0\ \mu\text{C}\]
+      \[q_{2f} = C_2(V_Q - V_B) = 3.0\ \mu\text{F} \times (6.0 - 0)\text{ V} = +18\ \mu\text{C}\]
+      The net final charge at node \(Q\) is:&lt;br/&gt;
+      \[q_{Q,\text{final}} = -8.0 + 18 = +10\ \mu\text{C}\]
+      Since the net charge at \(Q\) increased from \(0\) to \(+10\ \mu\text{C}\), a positive charge of \(10\ \mu\text{C}\) must have flowed from \(P\) to \(Q\) through the switch \(S\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Checking potentials: before closing \(S\), \(V_{Q,\text{initial}} = \frac{12\ \mu\text{C}}{3.0\ \mu\text{F}} = 4.0\text{ V} &lt; V_P = 6.0\text{ V}\). Hence, upon closing \(S\), positive charge naturally flows from higher potential \(P\) to lower potential \(Q\). The total charge flown is \(10\ \mu\text{C}\) from \(P\) to \(Q\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      परिपथ चित्र से: नोड \(A\) (धनात्मक) और \(B\) (ऋणात्मक) के बीच बैटरी का विद्युत वाहक बल \(\mathcal{E} = 10\text{ V}\) है। बाईं शाखा में \(A\) और \(P\) के बीच \(R_1 = 2.0\ \Omega\) तथा \(P\) और \(B\) के बीच \(R_2 = 3.0\ \Omega\) है। दाईं शाखा में \(A\) और \(Q\) के बीच \(C_1 = 2.0\ \mu\text{F}\) तथा \(Q\) और \(B\) के बीच \(C_2 = 3.0\ \mu\text{F}\) है। स्विच \(S\), नोड \(P\) और \(Q\) को जोड़ता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      नोड \(B\) पर संदर्भ विभव \(V_B = 0\text{ V}\) मानें, जिससे \(V_A = 10\text{ V}\) होगा। स्थायी अवस्था में किसी भी संधारित्र से कोई धारा प्रवाहित नहीं होती। स्विच \(S\) बंद होने से पहले नोड \(Q\) (\(C_1\) की निचली प्लेट और \(C_2\) की ऊपरी प्लेट) एक विलगित चालक द्वीप बनाता है; \(S\) बंद करने के बाद इस द्वीप पर कुल आवेश में होने वाला कोई भी परिवर्तन स्विच \(S\) के माध्यम से नोड \(P\) से ही आ सकता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. संधारित्र पर आवेश: \(q = C \Delta V\)।&lt;br/&gt;
+      2. नोड \(Q\) पर आवेश संरक्षण: \(\Delta q_Q = q_{Q,\text{final}} - q_{Q,\text{initial}}\)।&lt;br/&gt;
+      3. श्रेणीक्रम धारिता: \(\frac{1}{C_{\text{eq}}} = \frac{1}{C_1} + \frac{1}{C_2}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;प्रारंभिक स्थायी अवस्था (\(S\) खुला):&lt;/em&gt;&lt;br/&gt;
+      संधारित्र \(C_1\) और \(C_2\), \(\mathcal{E} = 10\text{ V}\) के सिरों पर श्रेणीक्रम में हैं:&lt;br/&gt;
+      \[C_{\text{eq}} = \frac{C_1 C_2}{C_1 + C_2} = \frac{2.0 \times 3.0}{2.0 + 3.0} = 1.2\ \mu\text{F}\]
+      प्रत्येक संधारित्र पर प्रारंभिक आवेश का परिमाण \(q_i = C_{\text{eq}}\mathcal{E} = 1.2 \times 10 = 12\ \mu\text{C}\) है। नोड \(Q\) पर \(C_1\) की निचली प्लेट पर \(-12\ \mu\text{C}\) तथा \(C_2\) की ऊपरी प्लेट पर \(+12\ \mu\text{C}\) आवेश है, अतः:&lt;br/&gt;
+      \[q_{Q,\text{initial}} = -12 + 12 = 0\ \mu\text{C}\]
+      &lt;em&gt;अंतिम स्थायी अवस्था (\(S\) बंद):&lt;/em&gt;&lt;br/&gt;
+      स्थायी अवस्था में \(C_1\), \(C_2\) या \(S\) से कोई धारा नहीं बहती। धारा केवल श्रेणीक्रम में जुड़े \(R_1\) और \(R_2\) से बहती है:&lt;br/&gt;
+      \[I = \frac{\mathcal{E}}{R_1 + R_2} = \frac{10}{2.0 + 3.0} = 2.0\text{ A}\]
+      अतः \(P\) पर विभव (और चूँकि \(S\) बंद है, इसलिए \(Q\) पर भी) होगा:&lt;br/&gt;
+      \[V_Q = V_P = I R_2 = 2.0 \times 3.0 = 6.0\text{ V}\]
+      नोड \(Q\) से जुड़ी प्लेटों पर अंतिम आवेश:&lt;br/&gt;
+      \[q_{1f} = C_1(V_Q - V_A) = 2.0\ \mu\text{F} \times (6.0 - 10)\text{ V} = -8.0\ \mu\text{C}\]
+      \[q_{2f} = C_2(V_Q - V_B) = 3.0\ \mu\text{F} \times (6.0 - 0)\text{ V} = +18\ \mu\text{C}\]
+      नोड \(Q\) पर कुल अंतिम आवेश:&lt;br/&gt;
+      \[q_{Q,\text{final}} = -8.0 + 18 = +10\ \mu\text{C}\]
+      चूँकि \(Q\) पर कुल आवेश \(0\) से बढ़कर \(+10\ \mu\text{C}\) हो गया, इसलिए \(10\ \mu\text{C}\) का धनावेश स्विच \(S\) से होकर \(P\) से \(Q\) की ओर प्रवाहित हुआ होगा।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      विभव की जाँच: \(S\) बंद करने से पहले \(V_{Q,\text{initial}} = \frac{12\ \mu\text{C}}{3.0\ \mu\text{F}} = 4.0\text{ V} &lt; V_P = 6.0\text{ V}\) था। अतः \(S\) बंद करने पर धनावेश स्वाभाविक रूप से उच्च विभव \(P\) से निम्न विभव \(Q\) की ओर प्रवाहित होता है। प्रवाहित कुल आवेश \(P\) से \(Q\) की ओर \(10\ \mu\text{C}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(10\ \mu\text{C}\) from \(Q\) to \(P\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(14\ \mu\text{C}\) from \(P\) to \(Q\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6.0\ \mu\text{C}\) from \(Q\) to \(P\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(10\ \mu\text{C}\) from \(P\) to \(Q\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-electromagnetic-waves] JEEADV_PHYSICS_EMWAVES_STMT2_Q03 - Plane electromagnetic wave and displacement current</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Consider the following two statements regarding electromagnetic waves and displacement current:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; In vacuum, a plane electromagnetic wave propagating along the \(+z\)-direction has an electric field \(\vec{E} = E_0 \sin(kz - \omega t)\hat{i}\). The associated magnetic field is \(\vec{B} = \dfrac{E_0}{c}\sin(kz - \omega t)\hat{j}\), and the time-averaged electric energy density equals the time-averaged magnetic energy density.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; While charging a parallel-plate capacitor with circular plates of radius \(R\) using a steady conduction current \(I_c\) in the connecting wires, the displacement current through a concentric circular loop of radius \(r &lt; R\) placed entirely between the plates is equal to \(I_c\).&lt;/p&gt;
+      &lt;p&gt;In the light of the above statements, choose the correct answer:&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;विद्युतचुंबकीय तरंगों तथा विस्थापन धारा के संबंध में निम्नलिखित दो कथनों पर विचार कीजिए:&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;कथन I:&lt;/strong&gt; निर्वात में \(+z\)-दिशा के अनुदिश संचरित एक समतल विद्युतचुंबकीय तरंग का विद्युत क्षेत्र \(\vec{E} = E_0 \sin(kz - \omega t)\hat{i}\) है। इससे संबद्ध चुंबकीय क्षेत्र \(\vec{B} = \dfrac{E_0}{c}\sin(kz - \omega t)\hat{j}\) है, तथा समय-औसत विद्युत ऊर्जा घनत्व, समय-औसत चुंबकीय ऊर्जा घनत्व के बराबर होता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;कथन II:&lt;/strong&gt; संयोजक तारों में एक नियत चालन धारा \(I_c\) द्वारा त्रिज्या \(R\) की वृत्ताकार प्लेटों वाले समानांतर प्लेट संधारित्र को आवेशित करते समय, प्लेटों के बीच पूर्णतः स्थित त्रिज्या \(r &lt; R\) के एक संकेंद्री वृत्ताकार लूप से गुजरने वाली विस्थापन धारा \(I_c\) के बराबर होती है।&lt;/p&gt;
+      &lt;p&gt;उपरोक्त कथनों के आलोक में, सही उत्तर चुनिए:&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;
+      For a plane electromagnetic wave in vacuum, \(\vec{E}\), \(\vec{B}\), and the direction of propagation \(\hat{k}\) form a right-handed orthogonal triad such that \(\vec{E} \times \vec{B}\) points along the propagation direction, with \(E_0 = cB_0\) and \(c = 1/\sqrt{\mu_0\varepsilon_0}\). For a charging parallel-plate capacitor (neglecting fringing), the electric field between the plates is uniform and the displacement current through any surface is \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the Electromagnetic Wave Properties&lt;/strong&gt;&lt;br/&gt;
+      With \(\vec{E} = E_0\sin(kz - \omega t)\hat{i}\) and \(\vec{B} = \frac{E_0}{c}\sin(kz - \omega t)\hat{j}\), the cross product \(\vec{E} \times \vec{B}\) is along \(\hat{i} \times \hat{j} = \hat{k}\) (the \(+z\)-direction), and the amplitude relation \(B_0 = E_0/c\) holds. Furthermore, the time-averaged electric energy density is \(\langle u_E \rangle = \frac{1}{4}\varepsilon_0 E_0^2\), and the time-averaged magnetic energy density is:&lt;br/&gt;
+      \[\langle u_B \rangle = \frac{B_0^2}{4\mu_0} = \frac{E_0^2}{4\mu_0 c^2} = \frac{1}{4}\varepsilon_0 E_0^2 = \langle u_E \rangle\]
+      Hence, the claim regarding the plane electromagnetic wave is correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Displacement Current&lt;/strong&gt;&lt;br/&gt;
+      Between the circular plates of radius \(R\), the total displacement current passing through the full cross-sectional area \(\pi R^2\) equals the conduction current \(I_c\). Because the electric flux is uniformly distributed over \(\pi R^2\), the flux through a concentric circular loop of smaller radius \(r &lt; R\) is \(\Phi_E(r) = \Phi_{E,\text{total}} \left(\frac{r^2}{R^2}\right)\). Differentiating with respect to time gives:&lt;br/&gt;
+      \[I_d(r) = \varepsilon_0 \frac{d\Phi_E(r)}{dt} = I_c \left(\frac{r^2}{R^2}\right) &lt; I_c\]
+      Hence, the claim that the displacement current through the smaller loop equals \(I_c\) is incorrect.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;
+      The first statement regarding plane electromagnetic waves is correct, whereas the second statement regarding displacement current through a smaller concentric loop is incorrect.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      निर्वात में एक समतल विद्युतचुंबकीय तरंग के लिए, \(\vec{E}\), \(\vec{B}\), तथा संचरण की दिशा \(\hat{k}\) एक दक्षिणावर्ती लंबकोणीय त्रिक बनाते हैं जिससे \(\vec{E} \times \vec{B}\) संचरण की दिशा में होता है, जहाँ \(E_0 = cB_0\) तथा \(c = 1/\sqrt{\mu_0\varepsilon_0}\) है। आवेशित होते समानांतर प्लेट संधारित्र के लिए (उपांत प्रभावों को नगण्य मानते हुए), प्लेटों के बीच विद्युत क्षेत्र एकसमान होता है और किसी पृष्ठ से विस्थापन धारा \(I_d = \varepsilon_0 \frac{d\Phi_E}{dt}\) होती है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: विद्युतचुंबकीय तरंग के गुणधर्मों का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+      \(\vec{E} = E_0\sin(kz - \omega t)\hat{i}\) और \(\vec{B} = \frac{E_0}{c}\sin(kz - \omega t)\hat{j}\) के साथ, सदिश गुणनफल \(\vec{E} \times \vec{B}\) की दिशा \(\hat{i} \times \hat{j} = \hat{k}\) (\(+z\)-दिशा) के अनुदिश है, और आयाम संबंध \(B_0 = E_0/c\) संतुष्ट होता है। इसके अतिरिक्त, समय-औसत विद्युत ऊर्जा घनत्व \(\langle u_E \rangle = \frac{1}{4}\varepsilon_0 E_0^2\) है, तथा समय-औसत चुंबकीय ऊर्जा घनत्व:&lt;br/&gt;
+      \[\langle u_B \rangle = \frac{B_0^2}{4\mu_0} = \frac{E_0^2}{4\mu_0 c^2} = \frac{1}{4}\varepsilon_0 E_0^2 = \langle u_E \rangle\]
+      अतः समतल विद्युतचुंबकीय तरंग से संबंधित पहला कथन सही है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: विस्थापन धारा का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;
+      त्रिज्या \(R\) की वृत्ताकार प्लेटों के बीच, संपूर्ण अनुप्रस्थ काट क्षेत्रफल \(\pi R^2\) से गुजरने वाली कुल विस्थापन धारा चालन धारा \(I_c\) के बराबर होती है। चूँकि विद्युत फ्लक्स \(\pi R^2\) पर एकसमान रूप से वितरित है, इसलिए छोटी त्रिज्या \(r &lt; R\) के संकेंद्री वृत्ताकार लूप से गुजरने वाला फ्लक्स \(\Phi_E(r) = \Phi_{E,\text{total}} \left(\frac{r^2}{R^2}\right)\) होगा। समय के सापेक्ष अवकलन करने पर:&lt;br/&gt;
+      \[I_d(r) = \varepsilon_0 \frac{d\Phi_E(r)}{dt} = I_c \left(\frac{r^2}{R^2}\right) &lt; I_c\]
+      अतः छोटे लूप से गुजरने वाली विस्थापन धारा के \(I_c\) के बराबर होने का दावा गलत है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;
+      समतल विद्युतचुंबकीय तरंगों के संबंध में पहला कथन सही है, जबकि छोटे संकेंद्री लूप से विस्थापन धारा के संबंध में दूसरा कथन गलत है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct, but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Statement I is incorrect, but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electromagnetic-waves</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_MULTI_Q04 - Orbital parameters after tangential impulse</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A satellite of mass \(m\) is initially moving in a circular orbit of radius \(R\) around a planet of mass \(M\) (\(M \gg m\)) with orbital speed \(v_0 = \sqrt{\dfrac{GM}{R}}\) and time period \(T_0\). At a point \(P\) on its orbit, an onboard thruster fires instantaneously, increasing its speed tangentially to \(v_P = \sqrt{\dfrac{3}{2}}\,v_0\). Which of the following statements is/are correct regarding the subsequent motion of the satellite?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;द्रव्यमान \(m\) का एक उपग्रह प्रारंभ में द्रव्यमान \(M\) (\(M \gg m\)) के एक ग्रह के चारों ओर त्रिज्या \(R\) की वृत्ताकार कक्षा में कक्षीय चाल \(v_0 = \sqrt{\dfrac{GM}{R}}\) और आवर्तकाल \(T_0\) के साथ गति कर रहा है। इसकी कक्षा के एक बिंदु \(P\) पर, एक ऑनबोर्ड थ्रस्टर तात्क्षणिक रूप से प्रज्वलित होता है, जिससे इसकी चाल स्पर्शरेखीय रूप से बढ़कर \(v_P = \sqrt{\dfrac{3}{2}}\,v_0\) हो जाती है। उपग्रह की आगामी गति के संबंध में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Initial circular radius \(r_P = R\), initial speed \(v_0 = \sqrt{GM/R}\), initial period \(T_0 = 2\pi\sqrt{R^3/(GM)}\). After tangential impulse at \(P\), new speed \(v_P = \sqrt{\frac{3GM}{2R}}\), while the position vector \(\vec{r}_P\) remains perpendicular to \(\vec{v}_P\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Gravitational force is central and conservative. Angular momentum \(\vec{L}\) about the centre of the planet and total mechanical energy \(E\) are conserved after the impulse. Since \(v_0 &lt; v_P &lt; \sqrt{2}\,v_0\) (escape speed), the new trajectory is a bound ellipse with \(P\) as the point of closest approach (perigee, \(r_{\min} = R\)).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Total mechanical energy: \(E = \frac{1}{2}mv^2 - \frac{GMm}{r} = -\frac{GMm}{2a}\).&lt;br/&gt;
+      2. Perigee and apogee distances: \(r_{\min} = a(1 - e)\), \(r_{\max} = a(1 + e)\).&lt;br/&gt;
+      3. Conservation of angular momentum: \(mr_{\min}v_P = mr_{\max}v_A\).&lt;br/&gt;
+      4. Kepler's third law: \(T' = 2\pi\sqrt{\frac{a^3}{GM}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      1. Total energy after the impulse:&lt;br/&gt;
+      \[E = \frac{1}{2}m\left(\frac{3GM}{2R}\right) - \frac{GMm}{R} = \left(\frac{3}{4} - 1\right)\frac{GMm}{R} = -\frac{GMm}{4R}\]
+      Equating to \(-\frac{GMm}{2a}\) gives the semi-major axis \(a = 2R\).&lt;br/&gt;
+      2. Eccentricity \(e\): since \(r_{\min} = R = a(1 - e) = 2R(1 - e)\), we get \(1 - e = \frac{1}{2} \implies e = \frac{1}{2}\).&lt;br/&gt;
+      3. Maximum distance (apogee):&lt;br/&gt;
+      \[r_{\max} = a(1 + e) = 2R\left(1 + \frac{1}{2}\right) = 3R\]
+      4. Speed at the farthest point (apogee) \(v_A\):&lt;br/&gt;
+      \[v_A = v_P \frac{r_{\min}}{r_{\max}} = \frac{1}{3}\sqrt{\frac{3GM}{2R}} = \sqrt{\frac{GM}{6R}}\]
+      5. New orbital time period:&lt;br/&gt;
+      \[T' = 2\pi\sqrt{\frac{(2R)^3}{GM}} = 2\sqrt{2}\left(2\pi\sqrt{\frac{R^3}{GM}}\right) = 2\sqrt{2}\,T_0\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The eccentricity is \(e = 1/2\), the maximum distance from the planet's centre is \(3R\), the speed at apogee is \(\sqrt{GM/(6R)}\) (not \(\sqrt{GM/(3R)}\)), and the new orbital period is \(2\sqrt{2}\,T_0\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      प्रारंभिक वृत्ताकार त्रिज्या \(r_P = R\), प्रारंभिक चाल \(v_0 = \sqrt{GM/R}\), प्रारंभिक आवर्तकाल \(T_0 = 2\pi\sqrt{R^3/(GM)}\)। बिंदु \(P\) पर स्पर्शरेखीय आवेग के बाद नई चाल \(v_P = \sqrt{\frac{3GM}{2R}}\) हो जाती है, जबकि स्थिति सदिश \(\vec{r}_P\) वेग \(\vec{v}_P\) के लंबवत रहता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      गुरुत्वाकर्षण बल केंद्रीय और संरक्षी है। आवेग के बाद ग्रह के केंद्र के परितः कोणीय संवेग \(\vec{L}\) और कुल यांत्रिक ऊर्जा \(E\) संरक्षित रहते हैं। चूँकि \(v_0 &lt; v_P &lt; \sqrt{2}\,v_0\) (पलायन वेग), इसलिए नया पथ एक परिबद्ध दीर्घवृत्त है जिसमें \(P\) निकटतम बिंदु (उपभू, \(r_{\min} = R\)) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. कुल यांत्रिक ऊर्जा: \(E = \frac{1}{2}mv^2 - \frac{GMm}{r} = -\frac{GMm}{2a}\)।&lt;br/&gt;
+      2. उपभू और अपभू दूरियाँ: \(r_{\min} = a(1 - e)\), \(r_{\max} = a(1 + e)\)।&lt;br/&gt;
+      3. कोणीय संवेग संरक्षण: \(mr_{\min}v_P = mr_{\max}v_A\)।&lt;br/&gt;
+      4. केप्लर का तृतीय नियम: \(T' = 2\pi\sqrt{\frac{a^3}{GM}}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      1. आवेग के बाद कुल ऊर्जा:&lt;br/&gt;
+      \[E = \frac{1}{2}m\left(\frac{3GM}{2R}\right) - \frac{GMm}{R} = \left(\frac{3}{4} - 1\right)\frac{GMm}{R} = -\frac{GMm}{4R}\]
+      इसे \(-\frac{GMm}{2a}\) के बराबर रखने पर अर्ध-दीर्घ अक्ष \(a = 2R\) प्राप्त होता है।&lt;br/&gt;
+      2. उत्केंद्रता \(e\): चूँकि \(r_{\min} = R = a(1 - e) = 2R(1 - e)\), अतः \(1 - e = \frac{1}{2} \implies e = \frac{1}{2}\)।&lt;br/&gt;
+      3. अधिकतम दूरी (अपभू):&lt;br/&gt;
+      \[r_{\max} = a(1 + e) = 2R\left(1 + \frac{1}{2}\right) = 3R\]
+      4. सबसे दूरस्थ बिंदु (अपभू) पर चाल \(v_A\):&lt;br/&gt;
+      \[v_A = v_P \frac{r_{\min}}{r_{\max}} = \frac{1}{3}\sqrt{\frac{3GM}{2R}} = \sqrt{\frac{GM}{6R}}\]
+      5. नया कक्षीय आवर्तकाल:&lt;br/&gt;
+      \[T' = 2\pi\sqrt{\frac{(2R)^3}{GM}} = 2\sqrt{2}\left(2\pi\sqrt{\frac{R^3}{GM}}\right) = 2\sqrt{2}\,T_0\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      उत्केंद्रता \(e = 1/2\) है, ग्रह के केंद्र से अधिकतम दूरी \(3R\) है, अपभू पर चाल \(\sqrt{GM/(6R)}\) है (न कि \(\sqrt{GM/(3R)}\)), और नया आवर्तकाल \(2\sqrt{2}\,T_0\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The new orbit is an ellipse of eccentricity \(e = \dfrac{1}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The maximum distance of the satellite from the centre of the planet is \(3R\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The speed of the satellite at the farthest point from the planet is \(\sqrt{\dfrac{GM}{3R}}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The time period of the new orbit is \(2\sqrt{2}\,T_0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-thermal-physics] JEEADV_PHYSICS_THERMAL_MULTI_Q05 - Cyclic thermodynamic process of monoatomic gas</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;One mole of an ideal monoatomic gas (\(C_V = \dfrac{3}{2}R\)) is taken through a reversible cyclic process \(A \to B \to C \to A\) starting from state \(A(P_0, V_0)\):&lt;/p&gt;
+      &lt;p&gt;\(A \to B\): Isobaric expansion from \((P_0, V_0)\) to \((P_0, 2V_0)\).&lt;br/&gt;
+      \(B \to C\): Isochoric cooling from \((P_0, 2V_0)\) to \((P_0/2, 2V_0)\).&lt;br/&gt;
+      \(C \to A\): Isothermal compression from \((P_0/2, 2V_0)\) back to \((P_0, V_0)\).&lt;/p&gt;
+      &lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;एक आदर्श एकपरमाणुक गैस (\(C_V = \dfrac{3}{2}R\)) के एक मोल को अवस्था \(A(P_0, V_0)\) से प्रारंभ करते हुए एक उत्क्रमणीय चक्रीय प्रक्रम \(A \to B \to C \to A\) से गुजारा जाता है:&lt;/p&gt;
+      &lt;p&gt;\(A \to B\): \((P_0, V_0)\) से \((P_0, 2V_0)\) तक समदाबी प्रसार।&lt;br/&gt;
+      \(B \to C\): \((P_0, 2V_0)\) से \((P_0/2, 2V_0)\) तक समआयतनिक शीतलन।&lt;br/&gt;
+      \(C \to A\): \((P_0/2, 2V_0)\) से वापस \((P_0, V_0)\) तक समतापी संपीडन।&lt;/p&gt;
+      &lt;p&gt;निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      \(n = 1\text{ mol}\) of an ideal monoatomic gas with \(C_V = \frac{3}{2}R\) and \(C_P = \frac{5}{2}R\). States: \(A(P_0, V_0)\), \(B(P_0, 2V_0)\), \(C(P_0/2, 2V_0)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Use the ideal gas law \(PV = RT\) (for \(1\text{ mol}\)) and the first law of thermodynamics \(\Delta Q = \Delta U + W\), where \(W\) is work done by the gas and \(\Delta Q &gt; 0\) denotes heat absorbed by the gas.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Temperatures: \(T_A = \frac{P_0 V_0}{R} = T_0\), \(T_B = \frac{2P_0 V_0}{R} = 2T_0\), \(T_C = \frac{(P_0/2)(2V_0)}{R} = T_0\).&lt;br/&gt;
+      2. Work done: \(W_{\text{isobaric}} = P\Delta V\), \(W_{\text{isochoric}} = 0\), \(W_{\text{isothermal}} = RT\ln(V_f/V_i)\).&lt;br/&gt;
+      3. Internal energy change: \(\Delta U = nC_V\Delta T\).&lt;br/&gt;
+      4. Thermal efficiency: \(\eta = \frac{W_{\text{net}}}{Q_{\text{in}}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;Process \(A \to B\) (isobaric):&lt;/em&gt;&lt;br/&gt;
+      \[W_{AB} = P_0(2V_0 - V_0) = P_0 V_0\]
+      \[\Delta U_{AB} = \frac{3}{2}R(2T_0 - T_0) = \frac{3}{2}P_0 V_0\]
+      \[Q_{AB} = \Delta U_{AB} + W_{AB} = \frac{5}{2}P_0 V_0 &gt; 0\quad (\text{heat absorbed})\]
+      &lt;em&gt;Process \(B \to C\) (isochoric):&lt;/em&gt;&lt;br/&gt;
+      \[W_{BC} = 0, \quad \Delta U_{BC} = \frac{3}{2}R(T_0 - 2T_0) = -\frac{3}{2}P_0 V_0\]
+      \[Q_{BC} = -\frac{3}{2}P_0 V_0 &lt; 0\quad (\text{heat rejected})\]
+      &lt;em&gt;Process \(C \to A\) (isothermal at \(T_0\)):&lt;/em&gt;&lt;br/&gt;
+      \[\Delta U_{CA} = 0, \quad W_{CA} = RT_0 \ln\left(\frac{V_0}{2V_0}\right) = -P_0 V_0 \ln 2\]
+      \[Q_{CA} = -P_0 V_0 \ln 2 &lt; 0\quad (\text{heat rejected})\]
+      &lt;em&gt;Net quantities for the cycle:&lt;/em&gt;&lt;br/&gt;
+      \[W_{\text{net}} = W_{AB} + W_{BC} + W_{CA} = P_0 V_0(1 - \ln 2)\]
+      \[Q_{\text{rejected}} = |Q_{BC}| + |Q_{CA}| = P_0 V_0\left(\frac{3}{2} + \ln 2\right)\]
+      \[\eta = \frac{W_{\text{net}}}{Q_{AB}} = \frac{P_0 V_0(1 - \ln 2)}{\frac{5}{2}P_0 V_0} = \frac{2(1 - \ln 2)}{5}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Checking energy balance: \(Q_{\text{in}} - Q_{\text{rejected}} = \frac{5}{2}P_0 V_0 - \left(\frac{3}{2} + \ln 2\right)P_0 V_0 = P_0 V_0(1 - \ln 2) = W_{\text{net}}\). Thus, the net work done is \(P_0 V_0(1 - \ln 2)\) and the thermal efficiency is \(\frac{2(1 - \ln 2)}{5}\), while the total heat rejected is \(P_0 V_0\left(\frac{3}{2} + \ln 2\right)\) and \(\Delta U_{BC} = -\frac{3}{2}P_0 V_0\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      आदर्श एकपरमाणुक गैस के \(n = 1\text{ mol}\) के लिए \(C_V = \frac{3}{2}R\) तथा \(C_P = \frac{5}{2}R\) है। अवस्थाएँ: \(A(P_0, V_0)\), \(B(P_0, 2V_0)\), \(C(P_0/2, 2V_0)\) हैं।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      आदर्श गैस नियम \(PV = RT\) (\(1\text{ mol}\) के लिए) और ऊष्मागतिकी के प्रथम नियम \(\Delta Q = \Delta U + W\) का उपयोग करें, जहाँ \(W\) गैस द्वारा किया गया कार्य है और \(\Delta Q &gt; 0\) गैस द्वारा अवशोषित ऊष्मा को दर्शाता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. तापमान: \(T_A = \frac{P_0 V_0}{R} = T_0\), \(T_B = 2T_0\), \(T_C = T_0\)।&lt;br/&gt;
+      2. कार्य: \(W_{\text{isobaric}} = P\Delta V\), \(W_{\text{isochoric}} = 0\), \(W_{\text{isothermal}} = RT\ln(V_f/V_i)\)।&lt;br/&gt;
+      3. आंतरिक ऊर्जा में परिवर्तन: \(\Delta U = nC_V\Delta T\)।&lt;br/&gt;
+      4. ऊष्मीय दक्षता: \(\eta = \frac{W_{\text{net}}}{Q_{\text{in}}}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;प्रक्रम \(A \to B\) (समदाबी):&lt;/em&gt;&lt;br/&gt;
+      \[W_{AB} = P_0(2V_0 - V_0) = P_0 V_0, \quad \Delta U_{AB} = \frac{3}{2}P_0 V_0, \quad Q_{AB} = \frac{5}{2}P_0 V_0 &gt; 0\]
+      &lt;em&gt;प्रक्रम \(B \to C\) (समआयतनिक):&lt;/em&gt;&lt;br/&gt;
+      \[W_{BC} = 0, \quad \Delta U_{BC} = \frac{3}{2}R(T_0 - 2T_0) = -\frac{3}{2}P_0 V_0, \quad Q_{BC} = -\frac{3}{2}P_0 V_0 &lt; 0\]
+      &lt;em&gt;प्रक्रम \(C \to A\) (\(T_0\) पर समतापी):&lt;/em&gt;&lt;br/&gt;
+      \[\Delta U_{CA} = 0, \quad W_{CA} = RT_0 \ln\left(\frac{V_0}{2V_0}\right) = -P_0 V_0 \ln 2, \quad Q_{CA} = -P_0 V_0 \ln 2 &lt; 0\]
+      &lt;em&gt;चक्र के लिए कुल राशियाँ:&lt;/em&gt;&lt;br/&gt;
+      \[W_{\text{net}} = P_0 V_0(1 - \ln 2), \quad Q_{\text{rejected}} = P_0 V_0\left(\frac{3}{2} + \ln 2\right)\]
+      \[\eta = \frac{W_{\text{net}}}{Q_{AB}} = \frac{2(1 - \ln 2)}{5}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      ऊर्जा संतुलन की जाँच करने पर: \(Q_{\text{in}} - Q_{\text{rejected}} = W_{\text{net}}\)। अतः चक्र में किया गया कुल कार्य \(P_0 V_0(1 - \ln 2)\) और ऊष्मीय दक्षता \(\frac{2(1 - \ln 2)}{5}\) है, जबकि निष्कासित कुल ऊष्मा \(P_0 V_0\left(\frac{3}{2} + \ln 2\right)\) और \(\Delta U_{BC} = -\frac{3}{2}P_0 V_0\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The net work done by the gas in one complete cycle is \(P_0 V_0(1 - \ln 2)\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The total heat rejected by the gas in one complete cycle is \(P_0 V_0\left(\dfrac{3}{2} - \ln 2\right)\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The thermal efficiency of the cycle is \(\dfrac{2(1 - \ln 2)}{5}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The change in internal energy of the gas during the process \(B \to C\) is \(+\dfrac{3}{2}P_0 V_0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:thermal-physics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_EM_MULTI_Q06 - Magnetic field and energy in non-uniform current cylinder</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A long solid cylindrical conductor of radius \(R\) carries a steady total current \(I\) along its length. The current density \(J(r)\) varies with radial distance \(r\) from the cylinder axis as \(J(r) = J_0\left(\dfrac{r}{R}\right)\) for \(0 \le r \le R\), where \(J_0\) is a positive constant. Which of the following statements is/are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;त्रिज्या \(R\) का एक लंबा ठोस बेलनाकार चालक अपनी लंबाई के अनुदिश एक नियत कुल धारा \(I\) प्रवाहित करता है। धारा घनत्व \(J(r)\), बेलन के अक्ष से त्रिज्यीय दूरी \(r\) के साथ \(0 \le r \le R\) के लिए \(J(r) = J_0\left(\dfrac{r}{R}\right)\) के अनुसार परिवर्तित होता है, जहाँ \(J_0\) एक धनात्मक नियतांक है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Long solid cylinder of radius \(R\) carrying total steady current \(I\) with radial current density \(J(r) = J_0(r/R)\) for \(0 \le r \le R\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      By cylindrical symmetry, the magnetic field \(\vec{B}\) at radial distance \(r\) is tangential (azimuthal) and uniform in magnitude along any concentric circle of radius \(r\) perpendicular to the cylinder axis.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Total current: \(I = \int_0^R J(r)(2\pi r\,dr)\).&lt;br/&gt;
+      2. Ampere's circuital law: \(\oint \vec{B}\cdot d\vec{l} = B(r)(2\pi r) = \mu_0 I_{\text{enc}}(r)\).&lt;br/&gt;
+      3. Magnetic energy density: \(u_B = \frac{B^2}{2\mu_0}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      1. Finding \(J_0\):&lt;br/&gt;
+      \[I = \int_0^R J_0\left(\frac{r}{R}\right)(2\pi r\,dr) = \frac{2\pi J_0}{R}\int_0^R r^2\,dr = \frac{2\pi J_0 R^2}{3} \implies J_0 = \frac{3I}{2\pi R^2}\]
+      2. Magnetic field inside (\(r &lt; R\)):&lt;br/&gt;
+      \[I_{\text{enc}}(r) = \int_0^r \frac{2\pi J_0}{R}r'^2\,dr' = \frac{2\pi J_0 r^3}{3R} = I\left(\frac{r}{R}\right)^3\]
+      By Ampere's law:&lt;br/&gt;
+      \[B(r)(2\pi r) = \mu_0 I\left(\frac{r}{R}\right)^3 \implies B(r) = \frac{\mu_0 I r^2}{2\pi R^3}\]
+      3. Maximum magnetic field: for \(r \le R\), \(B(r) \propto r^2\) increases monotonically up to \(r = R\), where \(B(R) = \frac{\mu_0 I}{2\pi R}\). For \(r \ge R\), \(B(r) = \frac{\mu_0 I}{2\pi r}\) decreases monotonically. Thus, the maximum magnetic field occurs at the surface \(r = R\), not at \(r = R/\sqrt{2}\).&lt;br/&gt;
+      4. Magnetic energy per unit length inside the cylinder (\(0 \le r \le R\)):&lt;br/&gt;
+      \[\frac{U}{L} = \int_0^R \frac{B(r)^2}{2\mu_0}(2\pi r\,dr) = \int_0^R \frac{1}{2\mu_0}\left(\frac{\mu_0^2 I^2 r^4}{4\pi^2 R^6}\right)(2\pi r\,dr) = \frac{\mu_0 I^2}{4\pi R^6}\int_0^R r^5\,dr = \frac{\mu_0 I^2}{4\pi R^6}\cdot\frac{R^6}{6} = \frac{\mu_0 I^2}{24\pi}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Dimensional check: \([\mu_0 I^2] = \text{N} = \text{J m}^{-1}\), which matches energy per unit length. Therefore, \(J_0 = \frac{3I}{2\pi R^2}\), \(B(r) = \frac{\mu_0 I r^2}{2\pi R^3}\) for \(r &lt; R\), and the magnetic energy per unit length inside is \(\frac{\mu_0 I^2}{24\pi}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      त्रिज्या \(R\) का एक लंबा ठोस बेलन जो कुल नियत धारा \(I\) प्रवाहित करता है तथा जिसमें \(0 \le r \le R\) के लिए त्रिज्यीय धारा घनत्व \(J(r) = J_0(r/R)\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      बेलनाकार सममिति के कारण, त्रिज्यीय दूरी \(r\) पर चुंबकीय क्षेत्र \(\vec{B}\) स्पर्शरेखीय है तथा बेलन अक्ष के लंबवत त्रिज्या \(r\) के किसी भी संकेंद्री वृत्त पर परिमाण में एकसमान है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. कुल धारा: \(I = \int_0^R J(r)(2\pi r\,dr)\)।&lt;br/&gt;
+      2. ऐम्पियर का परिपथीय नियम: \(\oint \vec{B}\cdot d\vec{l} = B(r)(2\pi r) = \mu_0 I_{\text{enc}}(r)\)।&lt;br/&gt;
+      3. चुंबकीय ऊर्जा घनत्व: \(u_B = \frac{B^2}{2\mu_0}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      1. \(J_0\) ज्ञात करना:&lt;br/&gt;
+      \[I = \int_0^R J_0\left(\frac{r}{R}\right)(2\pi r\,dr) = \frac{2\pi J_0}{R}\int_0^R r^2\,dr = \frac{2\pi J_0 R^2}{3} \implies J_0 = \frac{3I}{2\pi R^2}\]
+      2. अंदर चुंबकीय क्षेत्र (\(r &lt; R\)):&lt;br/&gt;
+      \[I_{\text{enc}}(r) = \int_0^r \frac{2\pi J_0}{R}r'^2\,dr' = \frac{2\pi J_0 r^3}{3R} = I\left(\frac{r}{R}\right)^3\]
+      ऐम्पियर के नियम से:&lt;br/&gt;
+      \[B(r)(2\pi r) = \mu_0 I\left(\frac{r}{R}\right)^3 \implies B(r) = \frac{\mu_0 I r^2}{2\pi R^3}\]
+      3. अधिकतम चुंबकीय क्षेत्र: \(r \le R\) के लिए \(B(r) \propto r^2\) एकदिष्ट रूप से \(r = R\) तक बढ़ता है, जहाँ \(B(R) = \frac{\mu_0 I}{2\pi R}\) है। \(r \ge R\) के लिए \(B(r) = \frac{\mu_0 I}{2\pi r}\) घटता है। अतः अधिकतम चुंबकीय क्षेत्र सतह \(r = R\) पर होता है, न कि \(r = R/\sqrt{2}\) पर।&lt;br/&gt;
+      4. बेलन के भीतर प्रति एकांक लंबाई चुंबकीय ऊर्जा (\(0 \le r \le R\)):&lt;br/&gt;
+      \[\frac{U}{L} = \int_0^R \frac{B(r)^2}{2\mu_0}(2\pi r\,dr) = \frac{\mu_0 I^2}{4\pi R^6}\int_0^R r^5\,dr = \frac{\mu_0 I^2}{24\pi}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      विमीय जाँच: \([\mu_0 I^2] = \text{N} = \text{J m}^{-1}\), जो प्रति एकांक लंबाई ऊर्जा से मेल खाता है। अतः \(J_0 = \frac{3I}{2\pi R^2}\), \(r &lt; R\) के लिए \(B(r) = \frac{\mu_0 I r^2}{2\pi R^3}\), तथा भीतर प्रति एकांक लंबाई चुंबकीय ऊर्जा \(\frac{\mu_0 I^2}{24\pi}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The constant \(J_0\) is equal to \(\dfrac{3I}{2\pi R^2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The magnitude of the magnetic field attains its maximum value at \(r = \dfrac{R}{\sqrt{2}}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;For \(r &lt; R\), the magnitude of the magnetic field is \(B(r) = \dfrac{\mu_0 I r^2}{2\pi R^3}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The magnetic field energy per unit length stored within the volume of the cylinder (\(0 \le r \le R\)) is \(\dfrac{\mu_0 I^2}{24\pi}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-general] JEEADV_PHYSICS_GENERAL_NUM_Q07 - Maximum percentage error in resistivity via meter bridge</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;In a meter bridge experiment to determine the specific resistance \(\rho\) of a uniform wire of length \(L = 1.00\text{ m}\), the wire is connected in the left gap and a standard resistance \(S = 10.0\ \Omega\) (with negligible error) is connected in the right gap. The null point is obtained at a distance \(l = 50.0\text{ cm}\) from the left end. Both \(L\) and \(l\) are measured using a meter scale of least count \(1\text{ mm}\). The diameter \(d\) of the wire is measured using a screw gauge (with no zero error) having a pitch of \(0.5\text{ mm}\) and \(50\) divisions on its circular scale; the main scale reads \(1.0\text{ mm}\) and the \(0^{\text{th}}\) circular scale division coincides with the reference line. Find the maximum percentage error in the calculated value of \(\rho\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;लंबाई \(L = 1.00\text{ m}\) के एक एकसमान तार का विशिष्ट प्रतिरोध \(\rho\) ज्ञात करने के लिए मीटर सेतु प्रयोग में, तार को बाएँ रिक्त स्थान में तथा एक मानक प्रतिरोध \(S = 10.0\ \Omega\) (नगण्य त्रुटि सहित) को दाएँ रिक्त स्थान में जोड़ा जाता है। शून्य विक्षेप बिंदु बाएँ सिरे से \(l = 50.0\text{ cm}\) की दूरी पर प्राप्त होता है। \(L\) और \(l\) दोनों को \(1\text{ mm}\) अल्पतमांक वाले मीटर पैमाने से मापा जाता है। तार का व्यास \(d\) एक ऐसे स्क्रू गेज (बिना किसी शून्यांक त्रुटि के) से मापा जाता है जिसका चूड़ी अंतराल (पिच) \(0.5\text{ mm}\) है तथा वृत्ताकार पैमाने पर \(50\) भाग हैं; मुख्य पैमाने का पाठ्यांक \(1.0\text{ mm}\) है तथा वृत्ताकार पैमाने का \(0^{\text{वाँ}}\) भाग संदर्भ रेखा के संपाती है। \(\rho\) के परिकलित मान में अधिकतम प्रतिशत त्रुटि ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Length of wire \(L = 1.00\text{ m} = 1000\text{ mm}\), least count \(\Delta L = 1\text{ mm}\). Null point \(l = 50.0\text{ cm}\), least count \(\Delta l = 1\text{ mm} = 0.1\text{ cm}\). Screw gauge pitch \(= 0.5\text{ mm}\), circular divisions \(= 50\), main scale reading \(= 1.0\text{ mm}\), circular scale reading \(= 0\). Standard resistance \(S = 10.0\ \Omega\) has negligible error.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      For maximum percentage error, all individual fractional errors add constructively. For the meter bridge balance condition \(R = S\frac{l}{100 - l}\), an error \(\Delta l\) in \(l\) shifts \((100 - l)\) in the opposite direction.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Least count of screw gauge: \(\Delta d = \frac{\text{Pitch}}{\text{Number of circular divisions}}\).&lt;br/&gt;
+      2. Resistance of wire: \(R = S\frac{l}{100 - l} \implies \frac{\Delta R}{R} = \Delta l\left(\frac{1}{l} + \frac{1}{100 - l}\right) = \frac{100\,\Delta l}{l(100 - l)}\).&lt;br/&gt;
+      3. Specific resistance: \(\rho = \frac{R \pi d^2}{4L} \implies \frac{\Delta \rho}{\rho} = \frac{\Delta R}{R} + 2\frac{\Delta d}{d} + \frac{\Delta L}{L}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      1. Screw gauge least count and diameter:&lt;br/&gt;
+      \[\Delta d = \frac{0.5\text{ mm}}{50} = 0.01\text{ mm}, \quad d = 1.0\text{ mm} + 0 \times 0.01\text{ mm} = 1.00\text{ mm}\]
+      2. Individual percentage errors:&lt;br/&gt;
+      \[\frac{\Delta R}{R}\times 100\% = \frac{100 \times 0.1}{50.0 \times 50.0}\times 100\% = 0.004 \times 100\% = 0.40\%\]
+      \[2\frac{\Delta d}{d}\times 100\% = 2\times \frac{0.01}{1.00}\times 100\% = 2.00\%\]
+      \[\frac{\Delta L}{L}\times 100\% = \frac{1}{1000}\times 100\% = 0.10\%\]
+      3. Total maximum percentage error:&lt;br/&gt;
+      \[\frac{\Delta \rho}{\rho}\times 100\% = 0.40\% + 2.00\% + 0.10\% = 2.50\%\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The diameter term dominates the total error because \(d\) is squared and smallest in magnitude, which is physically expected in resistivity experiments. The maximum percentage error in \(\rho\) is \(2.5\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      तार की लंबाई \(L = 1.00\text{ m} = 1000\text{ mm}\), अल्पतमांक \(\Delta L = 1\text{ mm}\)। शून्य विक्षेप बिंदु \(l = 50.0\text{ cm}\), अल्पतमांक \(\Delta l = 1\text{ mm} = 0.1\text{ cm}\)। स्क्रू गेज का चूड़ी अंतराल \(= 0.5\text{ mm}\), वृत्ताकार भाग \(= 50\), मुख्य पैमाने का पाठ्यांक \(= 1.0\text{ mm}\), वृत्ताकार पैमाने का पाठ्यांक \(= 0\)। मानक प्रतिरोध \(S = 10.0\ \Omega\) में त्रुटि नगण्य है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      अधिकतम प्रतिशत त्रुटि के लिए, सभी व्यक्तिगत भिन्नात्मक त्रुटियाँ योगात्मक रूप से जुड़ती हैं। मीटर सेतु की संतुलन अवस्था \(R = S\frac{l}{100 - l}\) के लिए, \(l\) में त्रुटि \(\Delta l\), \((100 - l)\) को विपरीत दिशा में परिवर्तित करती है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. स्क्रू गेज का अल्पतमांक: \(\Delta d = \frac{\text{चूड़ी अंतराल}}{\text{वृत्ताकार भागों की संख्या}}\)।&lt;br/&gt;
+      2. तार का प्रतिरोध: \(R = S\frac{l}{100 - l} \implies \frac{\Delta R}{R} = \Delta l\left(\frac{1}{l} + \frac{1}{100 - l}\right) = \frac{100\,\Delta l}{l(100 - l)}\)।&lt;br/&gt;
+      3. विशिष्ट प्रतिरोध: \(\rho = \frac{R \pi d^2}{4L} \implies \frac{\Delta \rho}{\rho} = \frac{\Delta R}{R} + 2\frac{\Delta d}{d} + \frac{\Delta L}{L}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      1. स्क्रू गेज का अल्पतमांक और व्यास:&lt;br/&gt;
+      \[\Delta d = \frac{0.5\text{ mm}}{50} = 0.01\text{ mm}, \quad d = 1.0\text{ mm} + 0 \times 0.01\text{ mm} = 1.00\text{ mm}\]
+      2. व्यक्तिगत प्रतिशत त्रुटियाँ:&lt;br/&gt;
+      \[\frac{\Delta R}{R}\times 100\% = \frac{100 \times 0.1}{50.0 \times 50.0}\times 100\% = 0.40\%\]
+      \[2\frac{\Delta d}{d}\times 100\% = 2\times \frac{0.01}{1.00}\times 100\% = 2.00\%\]
+      \[\frac{\Delta L}{L}\times 100\% = \frac{1}{1000}\times 100\% = 0.10\%\]
+      3. कुल अधिकतम प्रतिशत त्रुटि:&lt;br/&gt;
+      \[\frac{\Delta \rho}{\rho}\times 100\% = 0.40\% + 2.00\% + 0.10\% = 2.50\%\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      कुल त्रुटि में व्यास का पद प्रमुख है क्योंकि \(d\) वर्गित है और परिमाण में सबसे छोटा है, जो प्रतिरोधकता प्रयोगों में भौतिक रूप से अपेक्षित है। \(\rho\) में अधिकतम प्रतिशत त्रुटि \(2.5\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:general</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_NUM_Q08 - Elastic collision of point mass with free rod</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A uniform thin rod of mass \(M = 3.0\text{ kg}\) and length \(L = 1.2\text{ m}\) lies at rest on a smooth horizontal table. A point mass \(m = 1.0\text{ kg}\) moving horizontally on the table with speed \(v_0 = 5.0\text{ m s}^{-1}\) perpendicular to the rod strikes the rod elastically at a distance \(d = 0.40\text{ m}\) from its centre. Find the angular speed \(\omega\) (in \(\text{rad s}^{-1}\)) of the rod immediately after the collision.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;द्रव्यमान \(M = 3.0\text{ kg}\) तथा लंबाई \(L = 1.2\text{ m}\) की एक एकसमान पतली छड़ एक चिकनी क्षैतिज मेज़ पर विराम में रखी है। मेज़ पर क्षैतिज रूप से छड़ के लंबवत चाल \(v_0 = 5.0\text{ m s}^{-1}\) से गतिमान एक बिंदु द्रव्यमान \(m = 1.0\text{ kg}\), छड़ के केंद्र से \(d = 0.40\text{ m}\) की दूरी पर छड़ से प्रत्यास्थ रूप से टकराता है। टक्कर के ठीक बाद छड़ की कोणीय चाल \(\omega\) (\(\text{rad s}^{-1}\) में) ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Rod mass \(M = 3.0\text{ kg}\), length \(L = 1.2\text{ m}\); point mass \(m = 1.0\text{ kg}\), initial speed \(v_0 = 5.0\text{ m s}^{-1}\), impact offset \(d = 0.40\text{ m}\) from rod's centre. The table is smooth and the collision is elastic (\(e = 1\)).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2:&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Take the initial direction of motion of the point mass as the \(+x\)-direction. Immediately after the collision, let the centre of mass of the rod move with speed \(V\) in the \(+x\)-direction, let the rod rotate with angular speed \(\omega\) about its centre of mass, and let the point mass have velocity \(v\) along the \(+x\)-direction (negative if it rebounds). Since there are no external horizontal forces or torques, linear momentum and angular momentum about the rod's initial centre of mass are conserved; since the collision is elastic, kinetic energy is also conserved.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Moment of inertia of a uniform rod about its centre: \(I = \frac{1}{12}ML^2\).&lt;br/&gt;
+      2. Impulse-momentum relations for impulse \(J\) at impact:&lt;br/&gt;
+      \[J = MV, \quad Jd = I\omega, \quad J = m(v_0 - v)\]
+      3. Elastic collision condition (coefficient of restitution \(e = 1\) at the point of impact):&lt;br/&gt;
+      \[v_{\text{rod, contact}} - v = v_0, \quad \text{where } v_{\text{rod, contact}} = V + \omega d\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Moment of inertia of the rod:&lt;br/&gt;
+      \[I = \frac{1}{12}(3.0)(1.2)^2 = \frac{1}{12}(3.0)(1.44) = 0.36\text{ kg m}^2\]
+      Expressing \(V\), \(\omega\), and \(v\) in terms of \(J\) and substituting into the restitution equation:&lt;br/&gt;
+      \[J\left(\frac{1}{M} + \frac{d^2}{I}\right) - \left(v_0 - \frac{J}{m}\right) = v_0 \implies J\left(\frac{1}{m} + \frac{1}{M} + \frac{d^2}{I}\right) = 2v_0\]
+      Substituting \(m = 1.0\text{ kg}\), \(M = 3.0\text{ kg}\), \(d = 0.40\text{ m}\), \(I = 0.36\text{ kg m}^2\), and \(v_0 = 5.0\text{ m s}^{-1}\):&lt;br/&gt;
+      \[\frac{1}{1.0} + \frac{1}{3.0} + \frac{0.16}{0.36} = 1 + \frac{1}{3} + \frac{4}{9} = \frac{16}{9}\text{ kg}^{-1}\]
+      \[J\left(\frac{16}{9}\right) = 2(5.0) = 10 \implies J = \frac{90}{16} = 5.625\text{ N s}\]
+      Therefore, the angular speed of the rod is:&lt;br/&gt;
+      \[\omega = \frac{Jd}{I} = \frac{5.625 \times 0.40}{0.36} = \frac{2.25}{0.36} = 6.25\text{ rad s}^{-1}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Checking kinetic energy conservation: \(V = 5.625/3 = 1.875\text{ m s}^{-1}\) and \(v = 5.0 - 5.625 = -0.625\text{ m s}^{-1}\). Final kinetic energy is \(\frac{1}{2}(1.0)(-0.625)^2 + \frac{1}{2}(3.0)(1.875)^2 + \frac{1}{2}(0.36)(6.25)^2 = 0.1953 + 5.2734 + 7.0313 = 12.5\text{ J}\), which equals the initial kinetic energy \(\frac{1}{2}(1.0)(5.0)^2 = 12.5\text{ J}\). The angular speed of the rod is \(6.25\text{ rad s}^{-1}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      छड़ का द्रव्यमान \(M = 3.0\text{ kg}\), लंबाई \(L = 1.2\text{ m}\); बिंदु द्रव्यमान \(m = 1.0\text{ kg}\), प्रारंभिक चाल \(v_0 = 5.0\text{ m s}^{-1}\), छड़ के केंद्र से संघट्ट की दूरी \(d = 0.40\text{ m}\)। मेज़ चिकनी है और टक्कर प्रत्यास्थ (\(e = 1\)) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      बिंदु द्रव्यमान की प्रारंभिक गति की दिशा को \(+x\)-दिशा मानें। टक्कर के ठीक बाद, छड़ का द्रव्यमान केंद्र \(+x\)-दिशा में चाल \(V\) से चलता है, छड़ अपने द्रव्यमान केंद्र के परितः कोणीय चाल \(\omega\) से घूमती है, और बिंदु द्रव्यमान का वेग \(+x\)-दिशा में \(v\) है। चूँकि कोई बाह्य क्षैतिज बल या बलाघूर्ण नहीं है, इसलिए रैखिक संवेग और कोणीय संवेग संरक्षित रहते हैं; प्रत्यास्थ टक्कर होने के कारण गतिज ऊर्जा भी संरक्षित रहती है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. एकसमान छड़ का केंद्र के परितः जड़त्व आघूर्ण: \(I = \frac{1}{12}ML^2\)।&lt;br/&gt;
+      2. आवेग-संवेग संबंध (आवेग \(J\) के लिए):&lt;br/&gt;
+      \[J = MV, \quad Jd = I\omega, \quad J = m(v_0 - v)\]
+      3. प्रत्यास्थ टक्कर का प्रतिबंध (संपर्क बिंदु पर प्रत्यावस्थान गुणांक \(e = 1\)):&lt;br/&gt;
+      \[v_{\text{rod, contact}} - v = v_0, \quad \text{जहाँ } v_{\text{rod, contact}} = V + \omega d\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      छड़ का जड़त्व आघूर्ण:&lt;br/&gt;
+      \[I = \frac{1}{12}(3.0)(1.2)^2 = \frac{1}{12}(3.0)(1.44) = 0.36\text{ kg m}^2\]
+      \(V\), \(\omega\), और \(v\) को \(J\) के पदों में लिखकर प्रत्यावस्थान समीकरण में रखने पर:&lt;br/&gt;
+      \[J\left(\frac{1}{M} + \frac{d^2}{I}\right) - \left(v_0 - \frac{J}{m}\right) = v_0 \implies J\left(\frac{1}{m} + \frac{1}{M} + \frac{d^2}{I}\right) = 2v_0\]
+      \(m = 1.0\text{ kg}\), \(M = 3.0\text{ kg}\), \(d = 0.40\text{ m}\), \(I = 0.36\text{ kg m}^2\), तथा \(v_0 = 5.0\text{ m s}^{-1}\) रखने पर:&lt;br/&gt;
+      \[\frac{1}{1.0} + \frac{1}{3.0} + \frac{0.16}{0.36} = 1 + \frac{1}{3} + \frac{4}{9} = \frac{16}{9}\text{ kg}^{-1}\]
+      \[J\left(\frac{16}{9}\right) = 2(5.0) = 10 \implies J = \frac{90}{16} = 5.625\text{ N s}\]
+      अतः छड़ की कोणीय चाल:&lt;br/&gt;
+      \[\omega = \frac{Jd}{I} = \frac{5.625 \times 0.40}{0.36} = \frac{2.25}{0.36} = 6.25\text{ rad s}^{-1}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      गतिज ऊर्जा संरक्षण की जाँच: \(V = 5.625/3 = 1.875\text{ m s}^{-1}\) और \(v = 5.0 - 5.625 = -0.625\text{ m s}^{-1}\)। अंतिम गतिज ऊर्जा \(\frac{1}{2}(1.0)(-0.625)^2 + \frac{1}{2}(3.0)(1.875)^2 + \frac{1}{2}(0.36)(6.25)^2 = 12.5\text{ J}\) है, जो प्रारंभिक गतिज ऊर्जा \(\frac{1}{2}(1.0)(5.0)^2 = 12.5\text{ J}\) के बराबर है। छड़ की कोणीय चाल \(6.25\text{ rad s}^{-1}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-thermal-physics] JEEADV_PHYSICS_THERMAL_NUM_Q09 - Steady-state temperature at junction of composite rods</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Two uniform cylindrical rods \(A\) and \(B\) of equal length \(L = 0.50\text{ m}\) and equal cross-sectional area are joined end-to-end in series to form a composite rod. Their thermal conductivities are \(K_A = 120\text{ W m}^{-1}\text{ K}^{-1}\) and \(K_B = 240\text{ W m}^{-1}\text{ K}^{-1}\), respectively, and their lateral surfaces are completely insulated. The free end of rod \(A\) is maintained at \(T_1 = 100^\circ\text{C}\), and the free end of rod \(B\) is maintained at \(T_2 = 10^\circ\text{C}\). Find the temperature (in \(^\circ\text{C}\)) of the junction between the two rods in the steady state.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;समान लंबाई \(L = 0.50\text{ m}\) तथा समान अनुप्रस्थ काट क्षेत्रफल की दो एकसमान बेलनाकार छड़ों \(A\) और \(B\) को सिरे से सिरा मिलाकर श्रेणीक्रम में जोड़कर एक संयुक्त छड़ बनाई जाती है। इनकी ऊष्मीय चालकताएँ क्रमशः \(K_A = 120\text{ W m}^{-1}\text{ K}^{-1}\) तथा \(K_B = 240\text{ W m}^{-1}\text{ K}^{-1}\) हैं, तथा इनके पार्श्व पृष्ठ पूर्णतः ऊष्मारोधी हैं। छड़ \(A\) के मुक्त सिरे को \(T_1 = 100^\circ\text{C}\) पर तथा छड़ \(B\) के मुक्त सिरे को \(T_2 = 10^\circ\text{C}\) पर बनाए रखा जाता है। स्थायी अवस्था में दोनों छड़ों के बीच की संधि का तापमान (\(^\circ\text{C}\) में) ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Two rods \(A\) and \(B\) in series with equal lengths \(L_A = L_B = L = 0.50\text{ m}\) and equal cross-sectional area \(A_c\). Thermal conductivities: \(K_A = 120\text{ W m}^{-1}\text{ K}^{-1}\), \(K_B = 240\text{ W m}^{-1}\text{ K}^{-1}\). Boundary temperatures: \(T_1 = 100^\circ\text{C}\) and \(T_2 = 10^\circ\text{C}\). Lateral surfaces are insulated.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      In steady state, one-dimensional heat conduction occurs from the hotter end (\(T_1\)) to the colder end (\(T_2\)) with no heat loss through the sides, so the heat current (rate of heat flow) \(H = \frac{dQ}{dt}\) is identical through both rods.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Fourier's law of heat conduction in steady state:&lt;br/&gt;
+      \[H = \frac{K A_c \Delta T}{L}\]
+      Equating heat currents through \(A\) and \(B\) with junction temperature \(T_J\):&lt;br/&gt;
+      \[\frac{K_A A_c (T_1 - T_J)}{L} = \frac{K_B A_c (T_J - T_2)}{L}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Canceling common factors \(A_c\) and \(L\):&lt;br/&gt;
+      \[K_A (T_1 - T_J) = K_B (T_J - T_2)\]
+      Substituting \(K_A = 120\), \(K_B = 240\), \(T_1 = 100^\circ\text{C}\), and \(T_2 = 10^\circ\text{C}\):&lt;br/&gt;
+      \[120(100 - T_J) = 240(T_J - 10)\]
+      Dividing both sides by \(120\):&lt;br/&gt;
+      \[100 - T_J = 2(T_J - 10) = 2T_J - 20\]
+      \[3T_J = 120 \implies T_J = 40^\circ\text{C}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Since \(K_B = 2K_A\), the thermal resistance of rod \(A\) is twice that of rod \(B\), so the temperature drop across \(A\) (\(100 - 40 = 60^\circ\text{C}\)) is twice the drop across \(B\) (\(40 - 10 = 30^\circ\text{C}\)). The junction temperature is \(40^\circ\text{C}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      श्रेणीक्रम में जुड़ी दो छड़ों \(A\) और \(B\) की लंबाइयाँ \(L_A = L_B = L = 0.50\text{ m}\) तथा अनुप्रस्थ काट क्षेत्रफल \(A_c\) समान हैं। ऊष्मीय चालकताएँ: \(K_A = 120\text{ W m}^{-1}\text{ K}^{-1}\), \(K_B = 240\text{ W m}^{-1}\text{ K}^{-1}\)। सिरों के तापमान: \(T_1 = 100^\circ\text{C}\) तथा \(T_2 = 10^\circ\text{C}\)। पार्श्व पृष्ठ ऊष्मारोधी हैं।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      स्थायी अवस्था में, पार्श्व सतहों से बिना किसी ऊष्मा हानि के एक-विमीय ऊष्मा चालन गर्म सिरे (\(T_1\)) से ठंडे सिरे (\(T_2\)) की ओर होता है, इसलिए दोनों छड़ों से होकर ऊष्मा प्रवाह की दर (ऊष्मा धारा) \(H = \frac{dQ}{dt}\) समान रहती है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      स्थायी अवस्था में ऊष्मा चालन का फूरिये नियम:&lt;br/&gt;
+      \[H = \frac{K A_c \Delta T}{L}\]
+      संधि तापमान \(T_J\) के साथ \(A\) और \(B\) से ऊष्मा धाराओं को बराबर करने पर:&lt;br/&gt;
+      \[\frac{K_A A_c (T_1 - T_J)}{L} = \frac{K_B A_c (T_J - T_2)}{L}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      उभयनिष्ठ गुणनखंड \(A_c\) और \(L\) को निरस्त करने पर:&lt;br/&gt;
+      \[K_A (T_1 - T_J) = K_B (T_J - T_2)\]
+      \(K_A = 120\), \(K_B = 240\), \(T_1 = 100^\circ\text{C}\), तथा \(T_2 = 10^\circ\text{C}\) रखने पर:&lt;br/&gt;
+      \[120(100 - T_J) = 240(T_J - 10)\]
+      दोनों पक्षों को \(120\) से भाग देने पर:&lt;br/&gt;
+      \[100 - T_J = 2(T_J - 10) = 2T_J - 20\]
+      \[3T_J = 120 \implies T_J = 40^\circ\text{C}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      चूँकि \(K_B = 2K_A\), छड़ \(A\) का ऊष्मीय प्रतिरोध छड़ \(B\) के प्रतिरोध का दोगुना है, इसलिए \(A\) के सिरों पर तापांतर (\(100 - 40 = 60^\circ\text{C}\)), \(B\) के सिरों पर तापांतर (\(40 - 10 = 30^\circ\text{C}\)) का दोगुना है। संधि का तापमान \(40^\circ\text{C}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>40</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:thermal-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_EM_NUM_Q10 - Sliding conducting rod on rails in magnetic field</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Two long, parallel, smooth horizontal conducting rails separated by a distance \(l = 0.50\text{ m}\) are connected at one end through a resistor \(R = 2.0\ \Omega\). A uniform vertical magnetic field \(B = 0.80\text{ T}\) is directed perpendicular to the plane of the rails. A conducting rod of mass \(m = 0.20\text{ kg}\) and negligible resistance is placed perpendicular to the rails and given an initial velocity \(v_0 = 10\text{ m s}^{-1}\) along the rails away from the resistor. Neglecting the resistance of the rails and any self-inductance, find the total distance (in \(\text{m}\)) travelled by the rod before it comes to rest.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;एक-दूसरे से \(l = 0.50\text{ m}\) की दूरी पर स्थित दो लंबी, समानांतर, चिकनी क्षैतिज चालक पटरियों को एक सिरे पर \(R = 2.0\ \Omega\) के प्रतिरोध से जोड़ा गया है। पटरियों के तल के लंबवत दिशा में एक एकसमान ऊर्ध्वाधर चुंबकीय क्षेत्र \(B = 0.80\text{ T}\) कार्यरत है। द्रव्यमान \(m = 0.20\text{ kg}\) तथा नगण्य प्रतिरोध वाली एक चालक छड़ को पटरियों के लंबवत रखकर प्रतिरोध से दूर पटरियों के अनुदिश \(v_0 = 10\text{ m s}^{-1}\) का प्रारंभिक वेग दिया जाता है। पटरियों के प्रतिरोध और किसी भी स्व-प्रेरकत्व को नगण्य मानते हुए, विराम में आने से पहले छड़ द्वारा तय की गई कुल दूरी (\(\text{m}\) में) ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Rail separation \(l = 0.50\text{ m}\), resistance \(R = 2.0\ \Omega\), uniform magnetic field \(B = 0.80\text{ T}\), rod mass \(m = 0.20\text{ kg}\), initial velocity \(v_0 = 10\text{ m s}^{-1}\). Rails are frictionless and have negligible resistance.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Take the direction of initial motion as the \(+x\)-direction. As the rod moves at speed \(v(t)\), a motional EMF is induced, driving a current \(I(t)\) that produces a magnetic braking force opposing the motion (in the \(-x\)-direction).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Motional EMF: \(\mathcal{E} = B l v\).&lt;br/&gt;
+      2. Induced current: \(I = \frac{\mathcal{E}}{R} = \frac{B l v}{R}\).&lt;br/&gt;
+      3. Magnetic braking force: \(F = -I l B = -\frac{B^2 l^2}{R} v\).&lt;br/&gt;
+      4. Newton's second law written in terms of position \(x\): \(m \frac{dv}{dt} = m v \frac{dv}{dx} = -\frac{B^2 l^2}{R} v \implies m\,dv = -\frac{B^2 l^2}{R}\,dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Integrating from \(v = v_0\) (at \(x = 0\)) to \(v = 0\) (at \(x = x_{\max}\)):&lt;br/&gt;
+      \[m \int_{v_0}^{0} dv = -\frac{B^2 l^2}{R} \int_{0}^{x_{\max}} dx \implies m v_0 = \frac{B^2 l^2}{R} x_{\max}\]
+      Solving for \(x_{\max}\):&lt;br/&gt;
+      \[x_{\max} = \frac{m v_0 R}{B^2 l^2}\]
+      Substituting \(m = 0.20\text{ kg}\), \(v_0 = 10\text{ m s}^{-1}\), \(R = 2.0\ \Omega\), \(B = 0.80\text{ T}\), and \(l = 0.50\text{ m}\):&lt;br/&gt;
+      \[x_{\max} = \frac{0.20 \times 10 \times 2.0}{(0.80)^2 \times (0.50)^2} = \frac{4.0}{0.64 \times 0.25} = \frac{4.0}{0.16} = 25\text{ m}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Dimensional check: \(\frac{[\text{kg}][\text{m s}^{-1}][\Omega]}{[\text{T}^2 \text{m}^2]} = \frac{\text{N s}\cdot\text{V A}^{-1}}{\text{N}^2 \text{A}^{-2}} = \text{m}\). Also, the total heat dissipated in \(R\) equals the initial kinetic energy \(\frac{1}{2}mv_0^2 = 10\text{ J}\). The total distance travelled before stopping is \(25\text{ m}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      पटरियों के बीच की दूरी \(l = 0.50\text{ m}\), प्रतिरोध \(R = 2.0\ \Omega\), एकसमान चुंबकीय क्षेत्र \(B = 0.80\text{ T}\), छड़ का द्रव्यमान \(m = 0.20\text{ kg}\), प्रारंभिक वेग \(v_0 = 10\text{ m s}^{-1}\)। पटरियाँ घर्षणरहित हैं और उनका प्रतिरोध नगण्य है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      प्रारंभिक गति की दिशा को \(+x\)-दिशा मानें। जैसे ही छड़ चाल \(v(t)\) से चलती है, एक गतिक विद्युत वाहक बल प्रेरित होता है, जिससे धारा \(I(t)\) प्रवाहित होती है जो गति का विरोध करने वाला चुंबकीय अवमंदन बल (\(-x\)-दिशा में) उत्पन्न करती है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. गतिक विद्युत वाहक बल: \(\mathcal{E} = B l v\)।&lt;br/&gt;
+      2. प्रेरित धारा: \(I = \frac{\mathcal{E}}{R} = \frac{B l v}{R}\)।&lt;br/&gt;
+      3. चुंबकीय अवमंदन बल: \(F = -I l B = -\frac{B^2 l^2}{R} v\)।&lt;br/&gt;
+      4. स्थिति \(x\) के पदों में न्यूटन का द्वितीय नियम: \(m v \frac{dv}{dx} = -\frac{B^2 l^2}{R} v \implies m\,dv = -\frac{B^2 l^2}{R}\,dx\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      \(v = v_0\) (जब \(x = 0\)) से \(v = 0\) (जब \(x = x_{\max}\)) तक समाकलन करने पर:&lt;br/&gt;
+      \[m \int_{v_0}^{0} dv = -\frac{B^2 l^2}{R} \int_{0}^{x_{\max}} dx \implies m v_0 = \frac{B^2 l^2}{R} x_{\max}\]
+      \(x_{\max}\) के लिए हल करने पर:&lt;br/&gt;
+      \[x_{\max} = \frac{m v_0 R}{B^2 l^2}\]
+      \(m = 0.20\text{ kg}\), \(v_0 = 10\text{ m s}^{-1}\), \(R = 2.0\ \Omega\), \(B = 0.80\text{ T}\), तथा \(l = 0.50\text{ m}\) रखने पर:&lt;br/&gt;
+      \[x_{\max} = \frac{0.20 \times 10 \times 2.0}{(0.80)^2 \times (0.50)^2} = \frac{4.0}{0.64 \times 0.25} = \frac{4.0}{0.16} = 25\text{ m}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      विमीय जाँच से मात्रक \(\text{m}\) प्राप्त होता है, तथा \(R\) में क्षयित कुल ऊष्मा प्रारंभिक गतिज ऊर्जा \(\frac{1}{2}mv_0^2 = 10\text{ J}\) के बराबर है। रुकने से पहले तय की गई कुल दूरी \(25\text{ m}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_STEM1_Q11 - Efflux speed from pressurized tank</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Stem for Questions 11 and 12:&lt;/strong&gt; A large cylindrical tank of cross-sectional area \(A = 0.50\text{ m}^2\) contains an incompressible, non-viscous liquid of density \(\rho = 1000\text{ kg m}^{-3}\) up to a height \(H = 2.0\text{ m}\) above the base. A small sharp-edged circular orifice of area \(a = 5.0 \times 10^{-4}\text{ m}^2\) (\(a \ll A\)) is located in the vertical wall at a height \(h = 0.75\text{ m}\) above the base. The space above the liquid in the tank is sealed and maintained at a constant gauge pressure \(P_g = 6.25\text{ kPa}\), while the outside atmosphere is at atmospheric pressure \(P_0\). (Take \(g = 10\text{ m s}^{-2}\))&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Question 11:&lt;/strong&gt; Find the initial speed of efflux \(v\) (in \(\text{m s}^{-1}\)) of the liquid emerging from the orifice.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;प्रश्न 11 और 12 के लिए मुख्य अनुच्छेद (Stem):&lt;/strong&gt; अनुप्रस्थ काट क्षेत्रफल \(A = 0.50\text{ m}^2\) वाले एक बड़े बेलनाकार टैंक में आधार से \(H = 2.0\text{ m}\) ऊँचाई तक घनत्व \(\rho = 1000\text{ kg m}^{-3}\) का एक असंपीड्य, अश्यान द्रव भरा है। आधार से \(h = 0.75\text{ m}\) की ऊँचाई पर ऊर्ध्वाधर दीवार में क्षेत्रफल \(a = 5.0 \times 10^{-4}\text{ m}^2\) (\(a \ll A\)) का एक छोटा तीक्ष्ण किनारों वाला वृत्ताकार छिद्र है। टैंक में द्रव के ऊपर का स्थान सील बंद है और उसे एक नियत गेज दाब \(P_g = 6.25\text{ kPa}\) पर बनाए रखा गया है, जबकि बाहर का वातावरण वायुमंडलीय दाब \(P_0\) पर है। (\(g = 10\text{ m s}^{-2}\) लें)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;प्रश्न 11:&lt;/strong&gt; छिद्र से निकलने वाले द्रव की प्रारंभिक बहिःस्राव चाल \(v\) (\(\text{m s}^{-1}\) में) ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Tank area \(A = 0.50\text{ m}^2\), orifice area \(a = 5.0 \times 10^{-4}\text{ m}^2\) (\(a \ll A\)). Liquid density \(\rho = 1000\text{ kg m}^{-3}\), liquid height \(H = 2.0\text{ m}\), orifice height \(h = 0.75\text{ m}\). Gauge pressure above liquid \(P_g = 6.25\text{ kPa} = 6250\text{ Pa}\), outside pressure \(P_0\), \(g = 10\text{ m s}^{-2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      The liquid is incompressible and non-viscous, and the flow is steady. Since \(a \ll A\), the downward speed of the free liquid surface inside the tank is negligible compared to the efflux speed \(v\). Take the base of the tank as \(y = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Bernoulli's equation applied along a streamline from the free surface (pressure \(P_0 + P_g\), height \(H\), speed \(\approx 0\)) to the orifice jet (pressure \(P_0\), height \(h\), speed \(v\)):&lt;br/&gt;
+      \[(P_0 + P_g) + \rho g H + 0 = P_0 + \rho g h + \frac{1}{2}\rho v^2\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Simplifying Bernoulli's equation:&lt;br/&gt;
+      \[\frac{1}{2}\rho v^2 = P_g + \rho g (H - h)\]
+      \[v = \sqrt{\frac{2P_g}{\rho} + 2g(H - h)}\]
+      Substituting \(P_g = 6250\text{ Pa}\), \(\rho = 1000\text{ kg m}^{-3}\), \(g = 10\text{ m s}^{-2}\), \(H = 2.0\text{ m}\), and \(h = 0.75\text{ m}\):&lt;br/&gt;
+      \[v = \sqrt{\frac{2 \times 6250}{1000} + 2 \times 10 \times (2.0 - 0.75)} = \sqrt{12.5 + 25} = \sqrt{37.5}\text{ m s}^{-1}\]
+      Evaluating \(\sqrt{37.5}\):&lt;br/&gt;
+      \[6.12^2 = 37.4544, \quad 6.1237^2 \approx 37.5 \implies v \approx 6.12\text{ m s}^{-1}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Without gauge pressure, Torricelli's speed would be \(\sqrt{25} = 5\text{ m s}^{-1}\); the added gauge pressure increases it to \(\sqrt{37.5} \approx 6.12\text{ m s}^{-1}\). Truncated to two decimal places, the efflux speed is \(6.12\text{ m s}^{-1}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      टैंक का क्षेत्रफल \(A = 0.50\text{ m}^2\), छिद्र का क्षेत्रफल \(a = 5.0 \times 10^{-4}\text{ m}^2\) (\(a \ll A\))। द्रव का घनत्व \(\rho = 1000\text{ kg m}^{-3}\), द्रव की ऊँचाई \(H = 2.0\text{ m}\), छिद्र की ऊँचाई \(h = 0.75\text{ m}\)। द्रव के ऊपर गेज दाब \(P_g = 6.25\text{ kPa} = 6250\text{ Pa}\), बाह्य दाब \(P_0\), \(g = 10\text{ m s}^{-2}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      द्रव असंपीड्य और अश्यान है, तथा प्रवाह धारा रेखीय है। चूँकि \(a \ll A\), टैंक के भीतर मुक्त द्रव सतह के नीचे उतरने की चाल बहिःस्राव चाल \(v\) की तुलना में नगण्य है। टैंक के आधार को \(y = 0\) लें।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      मुक्त सतह (दाब \(P_0 + P_g\), ऊँचाई \(H\), चाल \(\approx 0\)) से छिद्र जेट (दाब \(P_0\), ऊँचाई \(h\), चाल \(v\)) तक बर्नूली का समीकरण लागू करने पर:&lt;br/&gt;
+      \[(P_0 + P_g) + \rho g H + 0 = P_0 + \rho g h + \frac{1}{2}\rho v^2\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      बर्नूली समीकरण को सरल करने पर:&lt;br/&gt;
+      \[\frac{1}{2}\rho v^2 = P_g + \rho g (H - h) \implies v = \sqrt{\frac{2P_g}{\rho} + 2g(H - h)}\]
+      \(P_g = 6250\text{ Pa}\), \(\rho = 1000\text{ kg m}^{-3}\), \(g = 10\text{ m s}^{-2}\), \(H = 2.0\text{ m}\), और \(h = 0.75\text{ m}\) रखने पर:&lt;br/&gt;
+      \[v = \sqrt{\frac{2 \times 6250}{1000} + 2 \times 10 \times (2.0 - 0.75)} = \sqrt{12.5 + 25} = \sqrt{37.5} \approx 6.12\text{ m s}^{-1}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      बिना गेज दाब के टोरीसेली चाल \(\sqrt{25} = 5\text{ m s}^{-1}\) होती; अतिरिक्त गेज दाब के कारण यह बढ़कर \(\sqrt{37.5} \approx 6.12\text{ m s}^{-1}\) हो जाती है। दो दशमलव स्थानों तक बहिःस्राव चाल \(6.12\text{ m s}^{-1}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6.12</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_STEM1_Q12 - Minimum friction coefficient to prevent tank sliding</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Stem for Questions 11 and 12:&lt;/strong&gt; A large cylindrical tank of cross-sectional area \(A = 0.50\text{ m}^2\) contains an incompressible, non-viscous liquid of density \(\rho = 1000\text{ kg m}^{-3}\) up to a height \(H = 2.0\text{ m}\) above the base. A small sharp-edged circular orifice of area \(a = 5.0 \times 10^{-4}\text{ m}^2\) (\(a \ll A\)) is located in the vertical wall at a height \(h = 0.75\text{ m}\) above the base. The space above the liquid in the tank is sealed and maintained at a constant gauge pressure \(P_g = 6.25\text{ kPa}\), while the outside atmosphere is at atmospheric pressure \(P_0\). (Take \(g = 10\text{ m s}^{-2}\))&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Question 12:&lt;/strong&gt; Suppose the tank itself has negligible mass and rests on a rough horizontal floor. Assuming no vena contracta (jet cross-sectional area equals \(a\)), find the minimum value of the coefficient of static friction \(\mu_s\) between the tank and the floor required to prevent the tank from sliding immediately after the orifice is opened. (Express your answer as \(\mu_s \times 10^3\))&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;प्रश्न 11 और 12 के लिए मुख्य अनुच्छेद (Stem):&lt;/strong&gt; अनुप्रस्थ काट क्षेत्रफल \(A = 0.50\text{ m}^2\) वाले एक बड़े बेलनाकार टैंक में आधार से \(H = 2.0\text{ m}\) ऊँचाई तक घनत्व \(\rho = 1000\text{ kg m}^{-3}\) का एक असंपीड्य, अश्यान द्रव भरा है। आधार से \(h = 0.75\text{ m}\) की ऊँचाई पर ऊर्ध्वाधर दीवार में क्षेत्रफल \(a = 5.0 \times 10^{-4}\text{ m}^2\) (\(a \ll A\)) का एक छोटा तीक्ष्ण किनारों वाला वृत्ताकार छिद्र है। टैंक में द्रव के ऊपर का स्थान सील बंद है और उसे एक नियत गेज दाब \(P_g = 6.25\text{ kPa}\) पर बनाए रखा गया है, जबकि बाहर का वातावरण वायुमंडलीय दाब \(P_0\) पर है। (\(g = 10\text{ m s}^{-2}\) लें)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;प्रश्न 12:&lt;/strong&gt; मान लीजिए टैंक का स्वयं का द्रव्यमान नगण्य है और यह एक खुरदरे क्षैतिज फर्श पर रखा है। कोई जेट संकोच (vena contracta) न मानते हुए (जेट का अनुप्रस्थ काट क्षेत्रफल \(a\) के बराबर है), छिद्र खुलने के ठीक बाद टैंक को फिसलने से रोकने के लिए टैंक और फर्श के बीच स्थैतिक घर्षण गुणांक \(\mu_s\) का न्यूनतम मान ज्ञात कीजिए। (अपना उत्तर \(\mu_s \times 10^3\) के रूप में व्यक्त कीजिए)&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      From the stem: \(A = 0.50\text{ m}^2\), \(H = 2.0\text{ m}\), \(\rho = 1000\text{ kg m}^{-3}\), \(a = 5.0 \times 10^{-4}\text{ m}^2\), \(P_g = 6250\text{ Pa}\), \(g = 10\text{ m s}^{-2}\), and \(v^2 = 37.5\text{ m}^2\text{ s}^{-2}\). Mass of empty tank is negligible.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      The horizontal reaction thrust \(F_{\text{thrust}}\) exerted by the escaping liquid jet on the tank is balanced by the static friction force \(f_s \le \mu_s N\) from the floor. The normal force \(N\) on the floor equals the weight of the liquid plus the net downward force from the gauge pressure \(P_g\)? Wait: let us check carefully! The sealed air inside the tank pushes downward on the liquid with force \((P_0 + P_g)A\), and upward on the top lid of the tank with the exact same force \((P_0 + P_g)A\)! Those internal forces cancel for the tank-plus-liquid system. Outside the tank, atmospheric pressure \(P_0\) acts everywhere, so the net downward normal force \(N\) exerted by the tank on the floor is simply the weight of the liquid, \(N = \rho A H g\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Horizontal thrust force on the tank: \(F_{\text{thrust}} = \rho a v^2\).&lt;br/&gt;
+      2. Normal reaction from the floor: \(N = \rho A H g\).&lt;br/&gt;
+      3. Limiting static friction condition: \(F_{\text{thrust}} \le \mu_s N \implies \mu_{s,\min} = \frac{F_{\text{thrust}}}{N}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      1. Thrust force:&lt;br/&gt;
+      \[F_{\text{thrust}} = \rho a v^2 = 1000 \times (5.0 \times 10^{-4}) \times 37.5 = 18.75\text{ N}\]
+      2. Normal force:&lt;br/&gt;
+      \[N = \rho A H g = 1000 \times 0.50 \times 2.0 \times 10 = 10000\text{ N}\]
+      3. Minimum coefficient of static friction:&lt;br/&gt;
+      \[\mu_{s,\min} = \frac{18.75}{10000} = 1.875 \times 10^{-3}\]
+      Therefore:&lt;br/&gt;
+      \[\mu_s \times 10^3 = 1.875\]
+      Truncating to two decimal places gives \(1.87\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Checking the normal force: since the tank is closed at the top, the air pressure force on the top inner wall cancels the air pressure force on the liquid surface, leaving only the liquid weight \(10000\text{ N}\). Truncated to two decimal places, \(\mu_s \times 10^3 = 1.87\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      मुख्य अनुच्छेद से: \(A = 0.50\text{ m}^2\), \(H = 2.0\text{ m}\), \(\rho = 1000\text{ kg m}^{-3}\), \(a = 5.0 \times 10^{-4}\text{ m}^2\), \(P_g = 6250\text{ Pa}\), \(g = 10\text{ m s}^{-2}\), तथा \(v^2 = 37.5\text{ m}^2\text{ s}^{-2}\)। खाली टैंक का द्रव्यमान नगण्य है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      बाहर निकलने वाले द्रव जेट द्वारा टैंक पर लगाया गया क्षैतिज प्रणोद बल \(F_{\text{thrust}}\) फर्श के स्थैतिक घर्षण बल \(f_s \le \mu_s N\) द्वारा संतुलित होता है। टैंक के भीतर सील बंद हवा द्रव पर नीचे की ओर \((P_0 + P_g)A\) बल लगाती है और टैंक के ऊपरी ढक्कन पर ऊपर की ओर उतना ही बल लगाती है; अतः ये आंतरिक बल टैंक-तथा-द्रव निकाय के लिए परस्पर निरस्त हो जाते हैं। इसलिए फर्श द्वारा लगाया गया अभिलंब बल \(N = \rho A H g\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. टैंक पर क्षैतिज प्रणोद बल: \(F_{\text{thrust}} = \rho a v^2\)।&lt;br/&gt;
+      2. फर्श से अभिलंब प्रतिक्रिया: \(N = \rho A H g\)।&lt;br/&gt;
+      3. सीमांत स्थैतिक घर्षण प्रतिबंध: \(\mu_{s,\min} = \frac{F_{\text{thrust}}}{N}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      1. प्रणोद बल:&lt;br/&gt;
+      \[F_{\text{thrust}} = \rho a v^2 = 1000 \times (5.0 \times 10^{-4}) \times 37.5 = 18.75\text{ N}\]
+      2. अभिलंब बल:&lt;br/&gt;
+      \[N = \rho A H g = 1000 \times 0.50 \times 2.0 \times 10 = 10000\text{ N}\]
+      3. स्थैतिक घर्षण गुणांक का न्यूनतम मान:&lt;br/&gt;
+      \[\mu_{s,\min} = \frac{18.75}{10000} = 1.875 \times 10^{-3} \implies \mu_s \times 10^3 = 1.875\]
+      दो दशमलव स्थानों तक छोटा (truncate) करने पर \(1.87\) प्राप्त होता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      अभिलंब बल केवल द्रव के भार \(10000\text{ N}\) के बराबर है। दो दशमलव स्थानों तक छोटा करने पर \(\mu_s \times 10^3 = 1.87\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.87</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_EM_STEM2_Q13 - Electrostatic force on dipole in field of charged wire</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Stem for Question 13:&lt;/strong&gt; An infinitely long, straight, uniformly charged wire with linear charge density \(\lambda = 2.0 \times 10^{-6}\text{ C m}^{-1}\) lies along the \(z\)-axis in vacuum. A small electric dipole of dipole moment \(p = 5.0 \times 10^{-9}\text{ C m}\) is placed at a radial distance \(r = 0.30\text{ m}\) from the wire, with its dipole moment vector \(\vec{p}\) pointing radially outward along the \(+r\)-direction. (Take \(\dfrac{1}{4\pi\varepsilon_0} = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\))&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Question 13:&lt;/strong&gt; Find the magnitude of the net electrostatic force (in \(\text{mN}\)) exerted by the charged wire on the electric dipole.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;प्रश्न 13 के लिए मुख्य अनुच्छेद (Stem):&lt;/strong&gt; निर्वात में \(z\)-अक्ष के अनुदिश एक अनंत लंबा, सीधा, एकसमान रूप से आवेशित तार स्थित है जिसका रैखिक आवेश घनत्व \(\lambda = 2.0 \times 10^{-6}\text{ C m}^{-1}\) है। तार से त्रिज्यीय दूरी \(r = 0.30\text{ m}\) पर द्विध्रुव आघूर्ण \(p = 5.0 \times 10^{-9}\text{ C m}\) का एक छोटा विद्युत द्विध्रुव इस प्रकार रखा है कि इसका द्विध्रुव आघूर्ण सदिश \(\vec{p}\) त्रिज्यीय रूप से बाहर की ओर (\(+r\)-दिशा में) दिष्ट है। (\(\dfrac{1}{4\pi\varepsilon_0} = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\) लें)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;प्रश्न 13:&lt;/strong&gt; आवेशित तार द्वारा विद्युत द्विध्रुव पर लगाए गए कुल स्थिरवैद्युत बल का परिमाण (\(\text{mN}\) में) ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Infinite line charge with linear charge density \(\lambda = 2.0 \times 10^{-6}\text{ C m}^{-1}\), dipole moment \(p = 5.0 \times 10^{-9}\text{ C m}\) directed radially outward (\(+r\)), radial distance \(r = 0.30\text{ m}\), and \(\frac{1}{4\pi\varepsilon_0} = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      The dipole is ideal (its length is negligible compared to \(r\)). The electric field due to the positive line charge points radially outward along \(+\hat{r}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      1. Electric field of an infinite line charge at radial distance \(r\):&lt;br/&gt;
+      \[E(r) = \frac{\lambda}{2\pi\varepsilon_0 r} = \frac{2k\lambda}{r}, \quad \text{where } k = \frac{1}{4\pi\varepsilon_0}\]
+      2. Force on an electric dipole aligned along the field gradient:&lt;br/&gt;
+      \[F_r = p \frac{dE}{dr}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      Differentiating \(E(r)\) with respect to \(r\):&lt;br/&gt;
+      \[\frac{dE}{dr} = -\frac{2k\lambda}{r^2}\]
+      The magnitude of the force on the dipole is:&lt;br/&gt;
+      \[|F_r| = \frac{2k\lambda p}{r^2}\]
+      Substituting \(k = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\), \(\lambda = 2.0 \times 10^{-6}\text{ C m}^{-1}\), \(p = 5.0 \times 10^{-9}\text{ C m}\), and \(r = 0.30\text{ m}\):&lt;br/&gt;
+      \[|F_r| = \frac{2 \times (9.0 \times 10^9) \times (2.0 \times 10^{-6}) \times (5.0 \times 10^{-9})}{(0.30)^2} = \frac{1.8 \times 10^{-4}}{0.09} = 2.0 \times 10^{-3}\text{ N} = 2.0\text{ mN}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Since \(F_r &lt; 0\), the force is radially inward (attractive), as expected when a dipole aligns with a diverging electric field. The magnitude of the force is \(2\text{ mN}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और स्थितियाँ&lt;/strong&gt;&lt;br/&gt;
+      रैखिक आवेश घनत्व \(\lambda = 2.0 \times 10^{-6}\text{ C m}^{-1}\) वाला अनंत रेखीय आवेश, त्रिज्यीय रूप से बाहर की ओर (\(+r\)) दिष्ट द्विध्रुव आघूर्ण \(p = 5.0 \times 10^{-9}\text{ C m}\), त्रिज्यीय दूरी \(r = 0.30\text{ m}\), तथा \(\frac{1}{4\pi\varepsilon_0} = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      द्विध्रुव आदर्श है (इसकी लंबाई \(r\) की तुलना में नगण्य है)। धनात्मक रेखीय आवेश के कारण विद्युत क्षेत्र त्रिज्यीय रूप से बाहर की ओर \(+\hat{r}\) दिशा में होता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      1. त्रिज्यीय दूरी \(r\) पर अनंत रेखीय आवेश का विद्युत क्षेत्र:&lt;br/&gt;
+      \[E(r) = \frac{\lambda}{2\pi\varepsilon_0 r} = \frac{2k\lambda}{r}, \quad \text{जहाँ } k = \frac{1}{4\pi\varepsilon_0}\]
+      2. क्षेत्र प्रवणता के अनुदिश संरेखित विद्युत द्विध्रुव पर बल:&lt;br/&gt;
+      \[F_r = p \frac{dE}{dr}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+      \(r\) के सापेक्ष \(E(r)\) का अवकलन करने पर:&lt;br/&gt;
+      \[\frac{dE}{dr} = -\frac{2k\lambda}{r^2}\]
+      द्विध्रुव पर बल का परिमाण:&lt;br/&gt;
+      \[|F_r| = \frac{2k\lambda p}{r^2}\]
+      \(k = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\), \(\lambda = 2.0 \times 10^{-6}\text{ C m}^{-1}\), \(p = 5.0 \times 10^{-9}\text{ C m}\), तथा \(r = 0.30\text{ m}\) रखने पर:&lt;br/&gt;
+      \[|F_r| = \frac{2 \times (9.0 \times 10^9) \times (2.0 \times 10^{-6}) \times (5.0 \times 10^{-9})}{(0.30)^2} = \frac{1.8 \times 10^{-4}}{0.09} = 2.0 \times 10^{-3}\text{ N} = 2.0\text{ mN}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      चूँकि \(F_r &lt; 0\), बल त्रिज्यीय रूप से अंदर की ओर (आकर्षी) है, जो अपसारी विद्युत क्षेत्र के अनुदिश संरेखित द्विध्रुव के लिए अपेक्षित है। बल का परिमाण \(2\text{ mN}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

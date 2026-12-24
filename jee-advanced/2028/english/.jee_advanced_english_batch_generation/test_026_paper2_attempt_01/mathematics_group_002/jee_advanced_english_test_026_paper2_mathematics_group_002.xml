@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Definite integral of an integral equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : [0, \infty) \to \mathbb{R}\) be a continuous function satisfying the equation&lt;/p&gt;\[f(x) = x^2 + \int_{0}^{x} e^{-t} f(x - t)\,dt\]&lt;p&gt;for all \(x \ge 0\). The value of the definite integral \(\displaystyle \int_{0}^{3} f(x)\,dx\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(f : [0, \infty) \to \mathbb{R}\) is continuous and satisfies \(f(x) = x^2 + \int_{0}^{x} e^{-t} f(x - t)\,dt\) for all \(x \ge 0\). We need to evaluate \(\int_{0}^{3} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is continuous on \([0, \infty)\), the integral \(\int_{0}^{x} e^{u} f(u)\,du\) is differentiable with respect to \(x\) by the Fundamental Theorem of Calculus. Standard definite integral orientation from lower limit \(0\) to upper limit \(3\) is used.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Definite integral substitution: \(\int_{0}^{x} g(x - t)\,dt = \int_{0}^{x} g(u)\,du\) via \(u = x - t\).&lt;br/&gt;2. Fundamental Theorem of Calculus: \(\frac{d}{dx}\int_{0}^{x} h(u)\,du = h(x)\).&lt;br/&gt;3. Product rule of differentiation: \(\frac{d}{dx}\big(e^{x}f(x)\big) = e^{x}f'(x) + e^{x}f(x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;In the given integral, substitute \(u = x - t\) (so \(du = -dt\); when \(t = 0\), \(u = x\), and when \(t = x\), \(u = 0\)):&lt;br/&gt;\[\int_{0}^{x} e^{-t} f(x - t)\,dt = \int_{0}^{x} e^{-(x - u)} f(u)\,du = e^{-x} \int_{0}^{x} e^{u} f(u)\,du.\]&lt;br/&gt;Thus, the given equation becomes:&lt;br/&gt;\[f(x) = x^2 + e^{-x} \int_{0}^{x} e^{u} f(u)\,du.\]&lt;br/&gt;Setting \(x = 0\) gives \(f(0) = 0 + 1 \cdot 0 = 0\). Multiplying both sides by \(e^{x}\) yields:&lt;br/&gt;\[e^{x} f(x) = x^2 e^{x} + \int_{0}^{x} e^{u} f(u)\,du.\]&lt;br/&gt;Since the right-hand side is differentiable for all \(x \ge 0\), \(f(x)\) is differentiable on \((0, \infty)\). Differentiating both sides with respect to \(x\):&lt;br/&gt;\[e^{x} f'(x) + e^{x} f(x) = (x^2 + 2x)e^{x} + e^{x} f(x).\]&lt;br/&gt;Cancelling \(e^{x} f(x)\) from both sides and dividing by \(e^{x} &amp;gt; 0\) gives:&lt;br/&gt;\[f'(x) = x^2 + 2x.\]&lt;br/&gt;Integrating with respect to \(x\) and using \(f(0) = 0\):&lt;br/&gt;\[f(x) = \int_{0}^{x} (t^2 + 2t)\,dt = \frac{x^3}{3} + x^2.\]&lt;br/&gt;Now compute the required definite integral:&lt;br/&gt;\[\int_{0}^{3} f(x)\,dx = \int_{0}^{3} \left(\frac{x^3}{3} + x^2\right)dx = \left[\frac{x^4}{12} + \frac{x^3}{3}\right]_{0}^{3} = \frac{81}{12} + \frac{27}{3} = \frac{27}{4} + 9 = \frac{63}{4}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(u) = \frac{u^3}{3} + u^2\) back into \(\int_{0}^{x} e^{u} f(u)\,du\) gives \(\left[e^{u}\frac{u^3}{3}\right]_{0}^{x} = \frac{x^3}{3}e^{x}\), so \(x^2 + e^{-x}\left(\frac{x^3}{3}e^{x}\right) = \frac{x^3}{3} + x^2 = f(x)\), confirming the solution. Hence, the value of the definite integral is \(\frac{63}{4}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{45}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{51}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{63}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{81}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q02 - Vector equations involving cross products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(\vec{a} \cdot \vec{b} = 1\). Suppose \(\vec{r}_1\) and \(\vec{r}_2\) are two vectors in \(\mathbb{R}^3\) satisfying&lt;/p&gt;\[\vec{r}_1 \times \vec{a} + \vec{r}_1 = \vec{b} \quad \text{and} \quad \vec{r}_2 \times \vec{b} + \vec{r}_2 = \vec{a}.\]&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(\vec{a} \cdot \vec{b} = 1\), and the vector equations \(\vec{r}_1 \times \vec{a} + \vec{r}_1 = \vec{b}\) and \(\vec{r}_2 \times \vec{b} + \vec{r}_2 = \vec{a}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in \(\mathbb{R}^3\) with the standard Euclidean inner product and right-handed cross product.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \((\vec{p} \times \vec{q}) \times \vec{q} = (\vec{p} \cdot \vec{q})\vec{q} - |\vec{q}|^2 \vec{p}\).&lt;br/&gt;2. Lagrange's identity: \(|\vec{p} \times \vec{q}|^2 = |\vec{p}|^2 |\vec{q}|^2 - (\vec{p} \cdot \vec{q})^2\).&lt;br/&gt;3. Coplanarity criterion: Three vectors are coplanar if and only if they are linearly dependent (equivalently, their scalar triple product is zero).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(|\vec{a} + \vec{b}|^2\) and \(|\vec{a} \times \vec{b}|^2\):&lt;br/&gt;\[|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + 2(\vec{a} \cdot \vec{b}) = 1 + 4 + 2(1) = 7,\]&lt;br/&gt;\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = 1(4) - 1^2 = 3.\]&lt;br/&gt;Note that \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\), hence orthogonal to \(\vec{a} + \vec{b}\).&lt;br/&gt;&lt;br/&gt;To find \(\vec{r}_1\), take the dot product of \(\vec{r}_1 \times \vec{a} + \vec{r}_1 = \vec{b}\) with \(\vec{a}\):&lt;br/&gt;\[(\vec{r}_1 \times \vec{a}) \cdot \vec{a} + \vec{r}_1 \cdot \vec{a} = \vec{b} \cdot \vec{a} \implies \vec{r}_1 \cdot \vec{a} = 1.\]&lt;br/&gt;Now take the cross product of \(\vec{r}_1 \times \vec{a} + \vec{r}_1 = \vec{b}\) with \(\vec{a}\) on the right:&lt;br/&gt;\[(\vec{r}_1 \times \vec{a}) \times \vec{a} + \vec{r}_1 \times \vec{a} = \vec{b} \times \vec{a}.\]&lt;br/&gt;Using \((\vec{r}_1 \times \vec{a}) \times \vec{a} = (\vec{r}_1 \cdot \vec{a})\vec{a} - |\vec{a}|^2 \vec{r}_1 = \vec{a} - \vec{r}_1\) and \(\vec{r}_1 \times \vec{a} = \vec{b} - \vec{r}_1\):&lt;br/&gt;\[(\vec{a} - \vec{r}_1) + (\vec{b} - \vec{r}_1) = -\vec{a} \times \vec{b} \implies 2\vec{r}_1 = \vec{a} + \vec{b} + \vec{a} \times \vec{b},\]&lt;br/&gt;so \(\vec{r}_1 = \frac{1}{2}(\vec{a} + \vec{b} + \vec{a} \times \vec{b})\). Therefore,&lt;br/&gt;\[|\vec{r}_1|^2 = \frac{1}{4}\left(|\vec{a} + \vec{b}|^2 + |\vec{a} \times \vec{b}|^2\right) = \frac{7 + 3}{4} = \frac{5}{2}.\]&lt;br/&gt;&lt;br/&gt;Next, to find \(\vec{r}_2\), take the dot product of \(\vec{r}_2 \times \vec{b} + \vec{r}_2 = \vec{a}\) with \(\vec{b}\):&lt;br/&gt;\[\vec{r}_2 \cdot \vec{b} = \vec{a} \cdot \vec{b} = 1.\]&lt;br/&gt;Take the cross product with \(\vec{b}\) on the right:&lt;br/&gt;\[(\vec{r}_2 \times \vec{b}) \times \vec{b} + \vec{r}_2 \times \vec{b} = \vec{a} \times \vec{b}.\]&lt;br/&gt;Using \((\vec{r}_2 \times \vec{b}) \times \vec{b} = (\vec{r}_2 \cdot \vec{b})\vec{b} - |\vec{b}|^2 \vec{r}_2 = \vec{b} - 4\vec{r}_2\) and \(\vec{r}_2 \times \vec{b} = \vec{a} - \vec{r}_2\):&lt;br/&gt;\[(\vec{b} - 4\vec{r}_2) + (\vec{a} - \vec{r}_2) = \vec{a} \times \vec{b} \implies 5\vec{r}_2 = \vec{a} + \vec{b} - \vec{a} \times \vec{b},\]&lt;br/&gt;so \(\vec{r}_2 = \frac{1}{5}(\vec{a} + \vec{b} - \vec{a} \times \vec{b})\). Therefore,&lt;br/&gt;\[|\vec{r}_2|^2 = \frac{1}{25}\left(|\vec{a} + \vec{b}|^2 + |\vec{a} \times \vec{b}|^2\right) = \frac{7 + 3}{25} = \frac{2}{5}.\]&lt;br/&gt;&lt;br/&gt;Now evaluate the required quantities:&lt;br/&gt;1. \(|\vec{r}_1|^2 + |\vec{r}_2|^2 = \frac{5}{2} + \frac{2}{5} = \frac{29}{10}\).&lt;br/&gt;2. \(\vec{r}_1 \cdot \vec{r}_2 = \frac{1}{10}\left(|\vec{a} + \vec{b}|^2 - |\vec{a} \times \vec{b}|^2\right) = \frac{7 - 3}{10} = \frac{2}{5}\).&lt;br/&gt;3. \(|\vec{r}_1 \times \vec{r}_2| = \sqrt{|\vec{r}_1|^2 |\vec{r}_2|^2 - (\vec{r}_1 \cdot \vec{r}_2)^2} = \sqrt{\frac{5}{2} \cdot \frac{2}{5} - \left(\frac{2}{5}\right)^2} = \sqrt{1 - \frac{4}{25}} = \frac{\sqrt{21}}{5}\).&lt;br/&gt;4. Both \(\vec{r}_1\) and \(\vec{r}_2\) are linear combinations of \(\vec{a} + \vec{b}\) and \(\vec{a} \times \vec{b}\), so \(\vec{r}_1\), \(\vec{r}_2\), and \(\vec{a} \times \vec{b}\) all lie in the plane spanned by \(\vec{a} + \vec{b}\) and \(\vec{a} \times \vec{b}\); hence they are coplanar.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(\vec{r}_1\): \(\vec{r}_1 \times \vec{a} = \frac{1}{2}(\vec{b} \times \vec{a} + (\vec{a} \times \vec{b}) \times \vec{a}) = \frac{1}{2}(-\vec{a} \times \vec{b} + \vec{b} - \vec{a})\), and adding \(\vec{r}_1 = \frac{1}{2}(\vec{a} + \vec{b} + \vec{a} \times \vec{b})\) yields \(\vec{b}\). Thus, the correct statements are \(|\vec{r}_1|^2 + |\vec{r}_2|^2 = \frac{29}{10}\) and that the vectors \(\vec{r}_1\), \(\vec{r}_2\), and \(\vec{a} \times \vec{b}\) are coplanar.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}_1|^2 + |\vec{r}_2|^2 = \dfrac{29}{10}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{r}_1 \cdot \vec{r}_2 = \dfrac{3}{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}_1 \times \vec{r}_2| = \dfrac{\sqrt{19}}{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The vectors \(\vec{r}_1\), \(\vec{r}_2\), and \(\vec{a} \times \vec{b}\) are coplanar.&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Area bounded by piecewise quadratic curves</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the region \(R\) in the \(xy\)-plane defined by&lt;/p&gt;\[R = \{(x, y) \in \mathbb{R}^2 : |x^2 - 1| \le y \le 7 - x^2\}.\]&lt;p&gt;If \(A\) denotes the area of the region \(R\), find the value of \(3A\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) consists of all points \((x, y) \in \mathbb{R}^2\) satisfying \(|x^2 - 1| \le y \le 7 - x^2\). Let \(A\) be the area of \(R\); we must find \(3A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is non-negative and computed by integrating the vertical height (upper curve minus lower curve) over the \(x\)-interval where the lower curve does not exceed the upper curve.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Definition of absolute value: \(|x^2 - 1| = 1 - x^2\) for \(|x| \le 1\), and \(|x^2 - 1| = x^2 - 1\) for \(|x| &amp;gt; 1\).&lt;br/&gt;2. Symmetry of even functions: if \(g(-x) = g(x)\), then \(\int_{-a}^{a} g(x)\,dx = 2\int_{0}^{a} g(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine the values of \(x\) for which \(|x^2 - 1| \le 7 - x^2\):&lt;br/&gt;- For \(|x| \le 1\): the inequality is \(1 - x^2 \le 7 - x^2 \iff 1 \le 7\), which holds for all \(x \in [-1, 1]\).&lt;br/&gt;- For \(|x| &amp;gt; 1\): the inequality is \(x^2 - 1 \le 7 - x^2 \iff 2x^2 \le 8 \iff x^2 \le 4\), which gives \(1 &amp;lt; |x| \le 2\).&lt;br/&gt;&lt;br/&gt;Hence, the region \(R\) lies over the interval \(x \in [-2, 2]\). Since both \(y = |x^2 - 1|\) and \(y = 7 - x^2\) are even functions of \(x\), the region \(R\) is symmetric about the \(y\)-axis. Thus, its area \(A\) is:&lt;br/&gt;\[A = \int_{-2}^{2} \left((7 - x^2) - |x^2 - 1|\right)dx = 2 \int_{0}^{2} \left((7 - x^2) - |x^2 - 1|\right)dx.\]&lt;br/&gt;Splitting the integral at \(x = 1\):&lt;br/&gt;\[A = 2 \left[ \int_{0}^{1} \big((7 - x^2) - (1 - x^2)\big)\,dx + \int_{1}^{2} \big((7 - x^2) - (x^2 - 1)\big)\,dx \right]\]&lt;br/&gt;\[= 2 \left[ \int_{0}^{1} 6\,dx + \int_{1}^{2} (8 - 2x^2)\,dx \right].\]&lt;br/&gt;Evaluating each integral:&lt;br/&gt;\[\int_{0}^{1} 6\,dx = 6,\]&lt;br/&gt;\[\int_{1}^{2} (8 - 2x^2)\,dx = \left[8x - \frac{2}{3}x^3\right]_{1}^{2} = \left(16 - \frac{16}{3}\right) - \left(8 - \frac{2}{3}\right) = 8 - \frac{14}{3} = \frac{10}{3}.\]&lt;br/&gt;Therefore,&lt;br/&gt;\[A = 2 \left(6 + \frac{10}{3}\right) = 2 \cdot \frac{28}{3} = \frac{56}{3}.\]&lt;br/&gt;Multiplying by \(3\) gives \(3A = 56\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), the vertical slice has height \(7 - 1 = 6\); at \(x = \pm 1\), the height is \(6 - 0 = 6\); at \(x = \pm 2\), the height is \(3 - 3 = 0\). On \([-1, 1]\) the region is a rectangle of width \(2\) and height \(6\) (area \(12\)), and the two symmetric side lobes on \([-2, -1]\) and \([1, 2]\) together have area \(2 \cdot \frac{10}{3} = \frac{20}{3}\), giving \(A = 12 + \frac{20}{3} = \frac{56}{3}\). Thus, \(3A = 56\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>56</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

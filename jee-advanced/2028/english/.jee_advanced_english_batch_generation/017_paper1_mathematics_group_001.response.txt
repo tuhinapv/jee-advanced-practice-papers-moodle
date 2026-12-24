@@ -1,0 +1,593 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q01 - Equivalence relation via symmetric difference parity</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(S\) be a non-empty finite set and let \(\mathcal{P}(S)\) denote its power set. Define a relation \(R\) on \(\mathcal{P}(S)\) by \(A \, R \, B\) if and only if the symmetric difference \(A \Delta B = (A \setminus B) \cup (B \setminus A)\) contains an even number of elements. Which of the following statements is always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a set \(\mathcal{P}(S)\) is an equivalence relation if and only if it is reflexive, symmetric, and transitive. For any two finite subsets \(X, Y \subseteq S\), the symmetric difference satisfies the associativity property \((X \Delta Y) \Delta Z = X \Delta (Y \Delta Z)\) and the cardinality identity \(|X \Delta Y| = |X| + |Y| - 2|X \cap Y| \equiv |X| + |Y| \pmod{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;First, check reflexivity: for any \(A \in \mathcal{P}(S)\), \(A \Delta A = \emptyset\), which has \(0\) elements. Since \(0\) is even, \(A \, R \, A\) holds for all \(A \in \mathcal{P}(S)\).&lt;br/&gt;Second, check symmetry: since \(A \Delta B = B \Delta A\), if \(|A \Delta B|\) is even, then \(|B \Delta A|\) is also even. Thus \(A \, R \, B \implies B \, R \, A\).&lt;br/&gt;Third, check transitivity: suppose \(A \, R \, B\) and \(B \, R \, C\), so \(|A \Delta B|\) and \(|B \Delta C|\) are both even. Using \(A \Delta C = (A \Delta B) \Delta (B \Delta C)\), we have \(|A \Delta C| \equiv |A \Delta B| + |B \Delta C| \equiv 0 + 0 \equiv 0 \pmod{2}\). Hence \(|A \Delta C|\) is even, so \(A \, R \, C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since \(|A \Delta B| \equiv |A| + |B| \pmod{2}\), \(A \, R \, B\) holds if and only if \(|A|\) and \(|B|\) have the same parity (both even or both odd). Because \(S\) is non-empty, \(\emptyset\) has even cardinality (\(0\)) and any singleton \(\{x\} \subseteq S\) has odd cardinality (\(1\)). Therefore, both the class of even-sized subsets and the class of odd-sized subsets are non-empty, partitioning \(\mathcal{P}(S)\) into exactly two equivalence classes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;\(R\) is an equivalence relation on \(\mathcal{P}(S)\) with exactly two equivalence classes.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is reflexive and symmetric, but not transitive.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(\mathcal{P}(S)\) with exactly two equivalence classes.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(\mathcal{P}(S)\) with \(|S|\) equivalence classes.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is transitive and symmetric, but not reflexive.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q02 - Modulus of linear combination of complex numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1\) and \(z_2\) be two complex numbers satisfying \(|z_1| = 2\), \(|z_2| = 3\), and \(|z_1 + z_2| = \sqrt{19}\). What is the value of \(|2z_1 - 3z_2|\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two complex numbers \(z_1, z_2 \in \mathbb{C}\) with moduli \(|z_1| = 2\), \(|z_2| = 3\), and \(|z_1 + z_2| = \sqrt{19}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For any complex number \(w\), \(|w|^2 = w\overline{w}\), and \(w + \overline{w} = 2\operatorname{Re}(w)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(z_1, z_2 \in \mathbb{C}\) and real scalars \(a, b \in \mathbb{R}\):
+\[|a z_1 + b z_2|^2 = a^2 |z_1|^2 + b^2 |z_2|^2 + 2ab \operatorname{Re}(z_1 \overline{z_2}).\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, expand \(|z_1 + z_2|^2\):
+\[|z_1 + z_2|^2 = |z_1|^2 + |z_2|^2 + 2\operatorname{Re}(z_1 \overline{z_2}).\]
+Substituting the given values:
+\[(\sqrt{19})^2 = 2^2 + 3^2 + 2\operatorname{Re}(z_1 \overline{z_2}) \implies 19 = 4 + 9 + 2\operatorname{Re}(z_1 \overline{z_2}).\]
+Thus, \(2\operatorname{Re}(z_1 \overline{z_2}) = 6\), which gives \(\operatorname{Re}(z_1 \overline{z_2}) = 3\).
+Now, expand \(|2z_1 - 3z_2|^2\):
+\[|2z_1 - 3z_2|^2 = 4|z_1|^2 + 9|z_2|^2 - 12\operatorname{Re}(z_1 \overline{z_2}).\]
+Substituting \(|z_1|^2 = 4\), \(|z_2|^2 = 9\), and \(\operatorname{Re}(z_1 \overline{z_2}) = 3\):
+\[|2z_1 - 3z_2|^2 = 4(4) + 9(9) - 12(3) = 16 + 81 - 36 = 61.\]
+Taking the positive square root, we obtain \(|2z_1 - 3z_2| = \sqrt{61}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By the triangle inequality, \(||2z_1| - |3z_2|| = |4 - 9| = 5 \le |2z_1 - 3z_2| \le 4 + 9 = 13\). Since \(5 \le \sqrt{61} \approx 7.81 \le 13\), the result is consistent. The value of \(|2z_1 - 3z_2|\) is \(\sqrt{61}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\sqrt{43}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(7\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\sqrt{61}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\sqrt{133}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEE_ADVANCED_MATHEMATICS_Q03 - Telescoping sum of inverse tangent series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The value of the sum
+\[S = \sum_{k=1}^{10} \tan^{-1}\left(\frac{2k}{k^4 + k^2 + 2}\right)\]
+is equal to:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the finite series \(S = \sum_{k=1}^{10} \tan^{-1}\left(\frac{2k}{k^4 + k^2 + 2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The inverse tangent function \(\tan^{-1}(x)\) takes values in the principal branch \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For positive real numbers \(a &gt; b &gt; 0\),
+\[\tan^{-1}(a) - \tan^{-1}(b) = \tan^{-1}\left(\frac{a - b}{1 + ab}\right).\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Factor the denominator term \(k^4 + k^2 + 2\) by rewriting it as \(1 + (k^4 + k^2 + 1)\):
+\[k^4 + k^2 + 1 = (k^2 + 1)^2 - k^2 = (k^2 + k + 1)(k^2 - k + 1).\]
+Notice that the difference of these two factors is:
+\[(k^2 + k + 1) - (k^2 - k + 1) = 2k.\]
+Therefore, for each \(k \ge 1\):
+\[\frac{2k}{k^4 + k^2 + 2} = \frac{(k^2 + k + 1) - (k^2 - k + 1)}{1 + (k^2 + k + 1)(k^2 - k + 1)}.\]
+Since \(k^2 + k + 1 &gt; k^2 - k + 1 &gt; 0\) for all \(k \ge 1\), we can split the term as:
+\[\tan^{-1}\left(\frac{2k}{k^4 + k^2 + 2}\right) = \tan^{-1}(k^2 + k + 1) - \tan^{-1}(k^2 - k + 1).\]
+Let \(u_k = \tan^{-1}(k^2 - k + 1)\). Then \(u_{k+1} = \tan^{-1}((k+1)^2 - (k+1) + 1) = \tan^{-1}(k^2 + k + 1)\).
+Summing from \(k = 1\) to \(10\), the series telescopes:
+\[S = \sum_{k=1}^{10} (u_{k+1} - u_k) = u_{11} - u_1 = \tan^{-1}(11^2 - 11 + 1) - \tan^{-1}(1^2 - 1 + 1) = \tan^{-1}(111) - \tan^{-1}(1).\]
+Using the difference formula once more (since \(111 \cdot 1 &gt; -1\)):
+\[S = \tan^{-1}\left(\frac{111 - 1}{1 + 111 \cdot 1}\right) = \tan^{-1}\left(\frac{110}{112}\right) = \tan^{-1}\left(\frac{55}{56}\right).\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each term in the sum is positive and the sum is strictly less than \(\tan^{-1}(111) &lt; \frac{\pi}{2}\), so \(\tan^{-1}\left(\frac{55}{56}\right) \in \left(0, \frac{\pi}{4}\right)\) is valid. The value of the sum is \(\tan^{-1}\left(\frac{55}{56}\right)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\tan^{-1}\left(\frac{55}{56}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\tan^{-1}\left(\frac{56}{55}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\tan^{-1}\left(\frac{110}{111}\right)\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\tan^{-1}\left(\frac{45}{46}\right)\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q04 - Roots of composite quadratic polynomial</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P(x) = x^2 + bx + c\), where \(b, c \in \mathbb{R}\). Suppose the equation \(P(P(x)) = 0\) has four distinct real roots \(x_1 &lt; x_2 &lt; x_3 &lt; x_4\). Which of the following statements is/are necessarily true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(P(x) = x^2 + bx + c\) with \(b, c \in \mathbb{R}\), and \(P(P(x)) = 0\) has four distinct real roots \(x_1 &lt; x_2 &lt; x_3 &lt; x_4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\alpha\) and \(\beta\) be the roots of \(P(y) = 0\). For \(P(P(x)) = 0\) to have four distinct real roots, \(\alpha\) and \(\beta\) must be distinct real numbers (so \(b^2 - 4c &gt; 0\)), and each of the equations \(P(x) = \alpha\) and \(P(x) = \beta\) must have two distinct real roots.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas for \(x^2 + bx + k = 0\), the sum of the two roots is \(-b\) and the product is \(k\). Also, the parabola \(y = x^2 + bx + c\) is symmetric about the vertical line \(x = -\frac{b}{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Sum of the roots: The two roots of \(x^2 + bx + (c - \alpha) = 0\) sum to \(-b\), and the two roots of \(x^2 + bx + (c - \beta) = 0\) also sum to \(-b\). Hence:
+\[x_1 + x_2 + x_3 + x_4 = -2b.\]
+2. Product of the roots: The product of the roots of \(P(x) - \alpha = 0\) is \(c - \alpha\), and that of \(P(x) - \beta = 0\) is \(c - \beta\). Thus:
+\[x_1 x_2 x_3 x_4 = (c - \alpha)(c - \beta) = P(c) = c^2 + bc + c.\]
+3. Symmetry of the ordered roots: Without loss of generality, let \(\alpha &lt; \beta\). Since \(P(x)\) is an upward-opening parabola symmetric about \(x = -\frac{b}{2}\), the horizontal line \(y = \beta\) intersects the parabola further from the axis of symmetry than \(y = \alpha\). Thus, the outermost roots \(x_1, x_4\) satisfy \(P(x) = \beta\) and the innermost roots \(x_2, x_3\) satisfy \(P(x) = \alpha\). Consequently:
+\[x_1 + x_4 = -b \quad \text{and} \quad x_2 + x_3 = -b.\]
+4. Testing \(b^2 - 4c &gt; 4\): Consider \(b = -10\) and \(c = 24\), for which \(b^2 - 4c = 100 - 96 = 4\). Then \(P(y) = 0\) has roots \(\alpha = 4\) and \(\beta = 6\). The equations \(x^2 - 10x + 20 = 0\) and \(x^2 - 10x + 18 = 0\) have discriminants \(20 &gt; 0\) and \(28 &gt; 0\), respectively, yielding four distinct real roots. Thus, \(b^2 - 4c &gt; 4\) is not necessarily true.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The necessarily true statements are \(x_1 + x_2 + x_3 + x_4 = -2b\), \(x_1 x_2 x_3 x_4 = c^2 + bc + c\), and \(x_1 + x_4 = x_2 + x_3 = -b\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(x_1 + x_2 + x_3 + x_4 = -2b\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(x_1 x_2 x_3 x_4 = c^2 + bc + c\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(b^2 - 4c &gt; 4\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(x_1 + x_4 = x_2 + x_3 = -b\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q05 - Mutual independence and conditional probabilities of three events</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(E_1, E_2, E_3\) be three events in a sample space \(S\) such that \(P(E_1) = \frac{1}{2}\), \(P(E_2) = \frac{1}{3}\), \(P(E_3) = \frac{1}{4}\), \(P(E_2 \mid E_1) = \frac{1}{3}\), \(P(E_3 \mid E_1 \cap E_2) = \frac{1}{4}\), \(P(E_2 \cap E_3) = \frac{1}{12}\), and \(P(E_1 \cup E_2 \cup E_3) = \frac{3}{4}\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(P(E_1) = \frac{1}{2}\), \(P(E_2) = \frac{1}{3}\), \(P(E_3) = \frac{1}{4}\), \(P(E_2 \mid E_1) = \frac{1}{3}\), \(P(E_3 \mid E_1 \cap E_2) = \frac{1}{4}\), \(P(E_2 \cap E_3) = \frac{1}{12}\), and \(P(E_1 \cup E_2 \cup E_3) = \frac{3}{4}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All probabilities lie in \([0, 1]\), and conditional probability is defined by \(P(A \mid B) = \frac{P(A \cap B)}{P(B)}\) for \(P(B) &gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Inclusion-Exclusion Principle for three events:
+\[P(E_1 \cup E_2 \cup E_3) = P(E_1) + P(E_2) + P(E_3) - P(E_1 \cap E_2) - P(E_2 \cap E_3) - P(E_1 \cap E_3) + P(E_1 \cap E_2 \cap E_3).\]
+2. Three events \(E_1, E_2, E_3\) are mutually independent if they are pairwise independent and \(P(E_1 \cap E_2 \cap E_3) = P(E_1)P(E_2)P(E_3)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the intersection probabilities:
+\[P(E_1 \cap E_2) = P(E_1) P(E_2 \mid E_1) = \frac{1}{2} \cdot \frac{1}{3} = \frac{1}{6} = P(E_1)P(E_2).\]
+\[P(E_1 \cap E_2 \cap E_3) = P(E_1 \cap E_2) P(E_3 \mid E_1 \cap E_2) = \frac{1}{6} \cdot \frac{1}{4} = \frac{1}{24} = P(E_1)P(E_2)P(E_3).\]
+Using the inclusion-exclusion formula:
+\[\frac{3}{4} = \frac{1}{2} + \frac{1}{3} + \frac{1}{4} - \frac{1}{6} - \frac{1}{12} - P(E_1 \cap E_3) + \frac{1}{24} = \frac{12 + 8 + 6 - 4 - 2 + 1}{24} - P(E_1 \cap E_3) = \frac{7}{8} - P(E_1 \cap E_3).\]
+Thus, \(P(E_1 \cap E_3) = \frac{7}{8} - \frac{3}{4} = \frac{1}{8} = P(E_1)P(E_3)\).
+Since \(P(E_2 \cap E_3) = \frac{1}{12} = P(E_2)P(E_3)\) as well, \(E_1, E_2, E_3\) are mutually independent.&lt;br/&gt;Now evaluate the remaining probabilities:&lt;br/&gt;- By De Morgan's law, \(P(E_1^c \cap E_2^c \cap E_3^c) = 1 - P(E_1 \cup E_2 \cup E_3) = 1 - \frac{3}{4} = \frac{1}{4}\).&lt;br/&gt;- Because \(E_1, E_2, E_3\) are mutually independent, \(E_1\) is independent of \(E_2 \cup E_3\), so \(P(E_1 \mid E_2 \cup E_3) = P(E_1) = \frac{1}{2}\).&lt;br/&gt;- Similarly, \(E_1 \cap E_2\) is independent of \(E_3^c\), so \(P(E_1 \cap E_2 \mid E_3^c) = P(E_1 \cap E_2) = \frac{1}{6} \neq \frac{1}{8}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The correct statements are that \(E_1, E_2, E_3\) are mutually independent events, \(P(E_1^c \cap E_2^c \cap E_3^c) = \frac{1}{4}\), and \(P(E_1 \mid E_2 \cup E_3) = \frac{1}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(E_1, E_2, E_3\) are mutually independent events.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(P(E_1^c \cap E_2^c \cap E_3^c) = \frac{1}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(P(E_1 \mid E_2 \cup E_3) = \frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(P(E_1 \cap E_2 \mid E_3^c) = \frac{1}{8}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q06 - Properties of normal chord to a parabola</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P(t^2, 2t)\) with \(t \neq 0\) be a point on the parabola \(y^2 = 4x\). The normal to the parabola at \(P\) intersects the parabola again at \(Q(t_1^2, 2t_1)\). Let \(O(0,0)\) be the vertex and \(S(1,0)\) be the focus of the parabola. Which of the following statements is/are true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the parabola \(y^2 = 4x\) (so \(a = 1\)), a point \(P(t^2, 2t)\) with \(t \neq 0\), and the second intersection point \(Q(t_1^2, 2t_1)\) of the normal at \(P\) with the parabola.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In standard parametric form for \(y^2 = 4ax\) with \(a = 1\), the normal at \((t^2, 2t)\) has equation \(y + tx = 2t + t^3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If the normal at \(t\) meets \(y^2 = 4ax\) again at \(t_1\), then \(t_1 = -t - \frac{2}{t}\). The slope of \(OP\) is \(\frac{2}{t}\), and the slope of \(OQ\) is \(\frac{2}{t_1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Minimum length of \(PQ\): Using \(t_1 = -t - \frac{2}{t}\), we have \(t_1 - t = -2\left(t + \frac{1}{t}\right)\) and \(t_1 + t = -\frac{2}{t}\). The squared length of \(PQ\) is:
+\[PQ^2 = (t_1^2 - t^2)^2 + (2t_1 - 2t)^2 = (t_1 - t)^2 \left[(t_1 + t)^2 + 4\right] = 4\left(t + \frac{1}{t}\right)^2 \left(\frac{4}{t^2} + 4\right) = 16 \frac{(t^2 + 1)^3}{t^4}.\]
+Setting \(u = t^2 &gt; 0\), let \(g(u) = \frac{(u + 1)^3}{u^2}\). Differentiating gives:
+\[g'(u) = \frac{3(u+1)^2 u^2 - 2u(u+1)^3}{u^4} = \frac{(u+1)^2(u - 2)}{u^3}.\]
+Thus \(g(u)\) attains its minimum at \(u = 2\) (i.e., \(t^2 = 2\)), where \(g(2) = \frac{27}{4}\). Hence the minimum length is \(PQ_{\min} = \sqrt{16 \cdot \frac{27}{4}} = 6\sqrt{3}\).&lt;br/&gt;2. Right angle at the vertex: \(OP \perp OQ\) if and only if the product of their slopes is \(-1\):
+\[\left(\frac{2}{t}\right)\left(\frac{2}{t_1}\right) = -1 \iff t t_1 = -4.\]
+Substituting \(t_1 = -t - \frac{2}{t}\) gives \(-t^2 - 2 = -4\), so \(t^2 = 2\).&lt;br/&gt;3. Abscissa of \(Q\): The \(x\)-coordinate of \(Q\) is:
+\[x_Q = t_1^2 = \left(t + \frac{2}{t}\right)^2 = t^2 + \frac{4}{t^2} + 4.\]
+By the AM-GM inequality, \(t^2 + \frac{4}{t^2} \ge 2\sqrt{t^2 \cdot \frac{4}{t^2}} = 4\), so \(x_Q \ge 8\) for all \(t \neq 0\).&lt;br/&gt;4. Passing through the focus: Substituting \(S(1, 0)\) into the normal equation \(y + tx = 2t + t^3\) gives \(t = 2t + t^3 \implies t(t^2 + 1) = 0\), which has no real solution for \(t \neq 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The true statements are that the minimum possible length of \(PQ\) is \(6\sqrt{3}\), \(PQ\) subtends a right angle at \((0,0)\) when \(t^2 = 2\), and the abscissa of \(Q\) is always greater than or equal to \(8\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The minimum possible length of the normal chord \(PQ\) is \(6\sqrt{3}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;If \(PQ\) subtends a right angle at the vertex \(O(0,0)\), then \(t^2 = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The abscissa of \(Q\) is always greater than or equal to \(8\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;There exists a point \(P\) with \(t \neq 0\) such that the normal at \(P\) passes through the focus \(S(1,0)\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q07 - Local extrema and critical points of exponential-polynomial function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f: \mathbb{R} \to \mathbb{R}\) defined by \(f(x) = (x - 1)^2 (x - 3)^3 e^{-x}\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = (x - 1)^2 (x - 3)^3 e^{-x}\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The function \(f\) is infinitely differentiable on \(\mathbb{R}\), and \(e^{-x} &gt; 0\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A point \(c\) is a local maximum if \(f'(x)\) changes sign from positive to negative as \(x\) increases through \(c\), and a local minimum if \(f'(x)\) changes sign from negative to positive. By Rolle's theorem, if \(f(a) = f(b) = 0\) for a differentiable function, there exists \(c \in (a, b)\) with \(f'(c) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiate \(f(x)\) using the product rule:
+\[f'(x) = e^{-x} \left[ 2(x - 1)(x - 3)^3 + 3(x - 1)^2(x - 3)^2 - (x - 1)^2(x - 3)^3 \right]\]
+Factor out \(e^{-x}(x - 1)(x - 3)^2\):
+\[f'(x) = e^{-x}(x - 1)(x - 3)^2 \left[ 2(x - 3) + 3(x - 1) - (x - 1)(x - 3) \right] = e^{-x}(x - 1)(x - 3)^2 (-x^2 + 9x - 12).\]
+The quadratic \(-x^2 + 9x - 12 = 0\) has two real roots:
+\[x_1 = \frac{9 - \sqrt{33}}{2} \approx 1.63, \qquad x_2 = \frac{9 + \sqrt{33}}{2} \approx 7.37.\]
+Note that \(1 &lt; x_1 &lt; 3 &lt; x_2\). Writing \(f'(x) = -e^{-x}(x - 1)(x - 3)^2 (x - x_1)(x - x_2)\), we analyze the sign of \(f'(x)\) across the intervals:&lt;br/&gt;- For \(x &lt; 1\): \(f'(x) &gt; 0\).&lt;br/&gt;- For \(1 &lt; x &lt; x_1\): \(f'(x) &lt; 0\). Thus \(x = 1\) is a local maximum.&lt;br/&gt;- For \(x_1 &lt; x &lt; 3\): \(f'(x) &gt; 0\). Thus \(x = x_1\) is a local minimum.&lt;br/&gt;- For \(3 &lt; x &lt; x_2\): \(f'(x) &gt; 0\) (since \((x-3)^2 &gt; 0\)). Thus \(f'(x)\) does not change sign at \(x = 3\), so \(x = 3\) is neither a local maximum nor a local minimum.&lt;br/&gt;- For \(x &gt; x_2\): \(f'(x) &lt; 0\). Thus \(x = x_2\) is a local maximum.&lt;br/&gt;Furthermore, \(f(1) = f(3) = 0\), so Rolle's theorem guarantees \(f'(c) = 0\) for some \(c \in (1, 3)\) (specifically \(c = x_1\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The correct statements are that \(f\) has a local maximum at \(x = 1\), \(f\) has exactly two points of local maxima and one point of local minimum in \(\mathbb{R}\), and there exists at least one \(c \in (1, 3)\) such that \(f'(c) = 0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) has a local maximum at \(x = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) has a local minimum at \(x = 3\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) has exactly two points of local maxima and one point of local minimum in \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There exists at least one \(c \in (1, 3)\) such that \(f'(c) = 0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q08 - Linear combination for fourth power of a 3x3 matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \begin{pmatrix} 2 &amp; 0 &amp; 1 \\ 0 &amp; 3 &amp; 0 \\ 1 &amp; 0 &amp; 2 \end{pmatrix}\) and let \(I\) be the \(3 \times 3\) identity matrix. If \(A^4 = \alpha A + \beta I\) for real numbers \(\alpha\) and \(\beta\), find the value of \(\alpha - \beta\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(A = \begin{pmatrix} 2 &amp; 0 &amp; 1 \\ 0 &amp; 3 &amp; 0 \\ 1 &amp; 0 &amp; 2 \end{pmatrix}\) and the relation \(A^4 = \alpha A + \beta I\) for \(\alpha, \beta \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard matrix multiplication and scalar multiplication over \(\mathbb{R}\) apply.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If a matrix \(A\) satisfies a quadratic polynomial equation \(A^2 - sA + pI = O\) with distinct roots \(\lambda_1, \lambda_2\), then any polynomial \(A^n\) can be written as \(\alpha A + \beta I\) where \(\lambda_i^n = \alpha \lambda_i + \beta\) for \(i = 1, 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(A^2\):
+\[A^2 = \begin{pmatrix} 2 &amp; 0 &amp; 1 \\ 0 &amp; 3 &amp; 0 \\ 1 &amp; 0 &amp; 2 \end{pmatrix} \begin{pmatrix} 2 &amp; 0 &amp; 1 \\ 0 &amp; 3 &amp; 0 \\ 1 &amp; 0 &amp; 2 \end{pmatrix} = \begin{pmatrix} 5 &amp; 0 &amp; 4 \\ 0 &amp; 9 &amp; 0 \\ 4 &amp; 0 &amp; 5 \end{pmatrix}.\]
+Notice that:
+\[4A - 3I = \begin{pmatrix} 8 &amp; 0 &amp; 4 \\ 0 &amp; 12 &amp; 0 \\ 4 &amp; 0 &amp; 8 \end{pmatrix} - \begin{pmatrix} 3 &amp; 0 &amp; 0 \\ 0 &amp; 3 &amp; 0 \\ 0 &amp; 0 &amp; 3 \end{pmatrix} = \begin{pmatrix} 5 &amp; 0 &amp; 4 \\ 0 &amp; 9 &amp; 0 \\ 4 &amp; 0 &amp; 5 \end{pmatrix} = A^2.\]
+Thus \(A^2 - 4A + 3I = O\), i.e., \((A - I)(A - 3I) = O\).
+By repeated substitution of \(A^2 = 4A - 3I\):
+\[A^3 = A(4A - 3I) = 4A^2 - 3A = 4(4A - 3I) - 3A = 13A - 12I.\]
+\[A^4 = A(13A - 12I) = 13A^2 - 12A = 13(4A - 3I) - 12A = 40A - 39I.\]
+Comparing with \(A^4 = \alpha A + \beta I\) (and noting \(A\) and \(I\) are linearly independent), we get \(\alpha = 40\) and \(\beta = -39\).
+Therefore, \(\alpha - \beta = 40 - (-39) = 79\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking with the roots \(\lambda = 1\) and \(\lambda = 3\) of \(\lambda^2 - 4\lambda + 3 = 0\): \(1^4 = 40(1) - 39 = 1\) and \(3^4 = 40(3) - 39 = 81\). Both hold. The value of \(\alpha - \beta\) is \(79\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>79</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q09 - Shortest distance between two skew lines in space</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the shortest distance between the two skew lines
+\[L_1: \frac{x - 1}{1} = \frac{y + 1}{2} = \frac{z - 2}{0} \quad \text{and} \quad L_2: \frac{x - 3}{0} = \frac{y - 1}{2} = \frac{z - 5}{1}.\]
+(Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\) passes through \(A(1, -1, 2)\) with direction vector \(\vec{d}_1 = \hat{i} + 2\hat{j}\). Line \(L_2\) passes through \(B(3, 1, 5)\) with direction vector \(\vec{d}_2 = 2\hat{j} + \hat{k}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In symmetric form, a zero in the denominator indicates that the corresponding direction ratio is \(0\) (the coordinate remains constant along the line).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines passing through points \(A, B\) with direction vectors \(\vec{d}_1, \vec{d}_2\) is:
+\[d = \frac{\left|\overrightarrow{AB} \cdot (\vec{d}_1 \times \vec{d}_2)\right|}{\left|\vec{d}_1 \times \vec{d}_2\right|}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\overrightarrow{AB}\):
+\[\overrightarrow{AB} = (3 - 1)\hat{i} + (1 - (-1))\hat{j} + (5 - 2)\hat{k} = 2\hat{i} + 2\hat{j} + 3\hat{k}.\]
+Next, compute the cross product \(\vec{d}_1 \times \vec{d}_2\):
+\[\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 2 &amp; 0 \\ 0 &amp; 2 &amp; 1 \end{vmatrix} = (2 - 0)\hat{i} - (1 - 0)\hat{j} + (2 - 0)\hat{k} = 2\hat{i} - \hat{j} + 2\hat{k}.\]
+Its magnitude is:
+\[\left|\vec{d}_1 \times \vec{d}_2\right| = \sqrt{2^2 + (-1)^2 + 2^2} = \sqrt{4 + 1 + 4} = 3.\]
+Now compute the scalar triple product:
+\[\overrightarrow{AB} \cdot (\vec{d}_1 \times \vec{d}_2) = (2)(2) + (2)(-1) + (3)(2) = 4 - 2 + 6 = 8.\]
+Therefore, the shortest distance is:
+\[d = \frac{|8|}{3} = \frac{8}{3} = 2.6666\ldots\]
+Truncated to two decimal places, this is \(2.66\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{d}_1 \times \vec{d}_2 \neq \vec{0}\) and \(\overrightarrow{AB} \cdot (\vec{d}_1 \times \vec{d}_2) \neq 0\), the lines are indeed skew. The shortest distance truncated to two decimal places is \(2.66\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.66</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q10 - Evaluation of definite integral using symmetry property</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let
+\[I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x} \, dx.\]
+Find the value of \(\dfrac{64 I}{\pi^2}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^4 x + \cos^4 x} \, dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand is continuous on \(\left[0, \frac{\pi}{2}\right]\) because \(\sin^4 x + \cos^4 x &gt; 0\) everywhere.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. King's property of definite integrals: \(\int_{0}^{a} f(x) \, dx = \int_{0}^{a} f(a - x) \, dx\).&lt;br/&gt;2. Standard integral: \(\int \frac{du}{1 + u^2} = \tan^{-1}(u) + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying King's property with \(a = \frac{\pi}{2}\):
+\[I = \int_{0}^{\pi/2} \frac{\left(\frac{\pi}{2} - x\right) \cos x \sin x}{\cos^4 x + \sin^4 x} \, dx.\]
+Adding the two expressions for \(I\):
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\sin x \cos x}{\sin^4 x + \cos^4 x} \, dx.\]
+Divide the numerator and denominator by \(\cos^4 x\) (valid on \([0, \pi/2)\)):
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\tan x \sec^2 x}{\tan^4 x + 1} \, dx.\]
+Substitute \(u = \tan^2 x\), so \(du = 2\tan x \sec^2 x \, dx\). As \(x\) goes from \(0\) to \(\frac{\pi}{2}\), \(u\) goes from \(0\) to \(\infty\):
+\[2I = \frac{\pi}{4} \int_{0}^{\infty} \frac{du}{u^2 + 1} = \frac{\pi}{4} \Big[\tan^{-1}(u)\Big]_{0}^{\infty} = \frac{\pi}{4} \left(\frac{\pi}{2} - 0\right) = \frac{\pi^2}{8}.\]
+Thus \(I = \frac{\pi^2}{16}\), and therefore:
+\[\frac{64 I}{\pi^2} = \frac{64}{\pi^2} \cdot \frac{\pi^2}{16} = 4.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is non-negative on \([0, \pi/2]\), \(I &gt; 0\), and \(I = \frac{\pi^2}{16} \approx 0.617\) is reasonable. The value of \(\frac{64 I}{\pi^2}\) is \(4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q11 - Limit and continuity of exponential and logarithmic expression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f(x) = \dfrac{e^{\tan x} - e^x + \ln(\sec x + \tan x) - x}{x^3}\) for \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \setminus \{0\}\). If \(f\) is continuous at \(x = 0\), find the value of \(12 f(0)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = \frac{e^{\tan x} - e^x + \ln(\sec x + \tan x) - x}{x^3}\) for \(x \neq 0\), and \(f\) is continuous at \(x = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Continuity at \(x = 0\) means \(f(0) = \lim_{x \to 0} f(x)\). Near \(x = 0\), \(\sec x + \tan x &gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard expansions near \(x = 0\): \(\tan x = x + \frac{x^3}{3} + O(x^5)\), \(e^u = 1 + u + O(u^2)\).&lt;br/&gt;2. Derivative of \(\ln(\sec x + \tan x)\) is \(\sec x\), which allows using L'Hôpital's rule or series expansion.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Split the limit into two parts:
+\[L_1 = \lim_{x \to 0} \frac{e^{\tan x} - e^x}{x^3}, \qquad L_2 = \lim_{x \to 0} \frac{\ln(\sec x + \tan x) - x}{x^3}.\]
+For \(L_1\):
+\[L_1 = \lim_{x \to 0} e^x \cdot \frac{e^{\tan x - x} - 1}{\tan x - x} \cdot \frac{\tan x - x}{x^3}.\]
+Since \(\lim_{x \to 0} e^x = 1\) and \(\lim_{u \to 0} \frac{e^u - 1}{u} = 1\), we evaluate \(\lim_{x \to 0} \frac{\tan x - x}{x^3}\) by L'Hôpital's rule:
+\[\lim_{x \to 0} \frac{\sec^2 x - 1}{3x^2} = \lim_{x \to 0} \frac{\tan^2 x}{3x^2} = \frac{1}{3}.\]
+Thus \(L_1 = \frac{1}{3}\).&lt;br/&gt;For \(L_2\), apply L'Hôpital's rule (form \(\frac{0}{0}\)):
+\[L_2 = \lim_{x \to 0} \frac{\sec x - 1}{3x^2} = \lim_{x \to 0} \frac{1 - \cos x}{3x^2 \cos x} = \frac{1}{3} \cdot \frac{1}{2} = \frac{1}{6}.\]
+Combining the two limits:
+\[f(0) = L_1 + L_2 = \frac{1}{3} + \frac{1}{6} = \frac{1}{2}.\]
+Hence, \(12 f(0) = 12 \times \frac{1}{2} = 6\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(L_1\) and \(L_2\) exist finitely, confirming continuity at \(x = 0\) with \(f(0) = \frac{1}{2}\). The value of \(12 f(0)\) is \(6\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q12 - Matching functions and sets to cardinalities and extrema</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each quantity in List-I with its exact numerical value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; Number of elements in the range of \(f(x) = \operatorname{sgn}(\sin x) + \operatorname{sgn}(\cos x)\) for \(x \in \mathbb{R}\), where \(\operatorname{sgn}(t)\) is \(1\) for \(t &amp;gt; 0\), \(0\) for \(t = 0\), and \(-1\) for \(t &amp;lt; 0\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(2\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; Number of integers in the domain of \(g(x) = \sqrt{25 - x^2} + \dfrac{1}{\ln(x - 1)}\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(3\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; Number of onto (surjective) functions from \(A = \{1, 2, 3\}\) to \(B = \{1, 2\}\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(4\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; Minimum value of \(h(x) = |x - 1| + |x - 2| + |x - 3| + |x - 4|\) for \(x \in \mathbb{R}\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(6\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate four quantities involving signum functions, domains of real functions, surjective mappings, and absolute value extrema.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The logarithm \(\ln(u)\) is defined only for \(u &gt; 0\), and \(\sqrt{v}\) is defined for \(v \ge 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The number of onto functions from a set of size \(m\) to a set of size \(2\) is \(2^m - 2\).&lt;br/&gt;2. For sorted points \(a_1 \le a_2 \le \dots \le a_n\), \(\sum_{i=1}^n |x - a_i|\) is minimized at the median(s).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For \(f(x) = \operatorname{sgn}(\sin x) + \operatorname{sgn}(\cos x)\): in the four open quadrants, \((\sin x, \cos x)\) takes signs \((+,+), (+,-), (-,-), (-,+)\), giving sums \(2, 0, -2, 0\). On the axes (\(x = 0, \frac{\pi}{2}, \pi, \frac{3\pi}{2}\)), the sums are \(1, 1, -1, -1\). Thus the range is \(\{-2, -1, 0, 1, 2\}\), which has \(5\) elements.&lt;br/&gt;2. For \(g(x) = \sqrt{25 - x^2} + \frac{1}{\ln(x - 1)}\): we require \(25 - x^2 \ge 0 \implies x \in [-5, 5]\), \(x - 1 &gt; 0 \implies x &gt; 1\), and \(\ln(x - 1) \neq 0 \implies x \neq 2\). Thus the domain is \((1, 2) \cup (2, 5]\), which contains \(3\) integers: \(3, 4, 5\).&lt;br/&gt;3. For onto functions from \(\{1, 2, 3\}\) to \(\{1, 2\}\): total functions \(= 2^3 = 8\), and subtracting the \(2\) constant functions leaves \(8 - 2 = 6\) onto functions.&lt;br/&gt;4. For \(h(x) = |x - 1| + |x - 2| + |x - 3| + |x - 4|\): by the triangle inequality, \(|x - 1| + |x - 4| \ge 3\) (with equality on \([1, 4]\)) and \(|x - 2| + |x - 3| \ge 1\) (with equality on \([2, 3]\)). Thus for \(x \in [2, 3]\), \(h(x)\) attains its minimum value \(3 + 1 = 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four quantities evaluate to \(5\), \(3\), \(6\), and \(4\), respectively.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 1; R &amp;rarr; 5; S &amp;rarr; 3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 3; Q &amp;rarr; 2; R &amp;rarr; 5; S &amp;rarr; 4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 2; R &amp;rarr; 3; S &amp;rarr; 1&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 2; R &amp;rarr; 5; S &amp;rarr; 3&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q13 - Matching binomial, series, and combinatorics values</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each algebraic expression in List-I with its exact value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; Coefficient of \(x^4\) in the expansion of \((1 + x + x^2)^5\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(6\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; Sum of the infinite series \(\displaystyle \sum_{n=1}^{\infty} \frac{n^2}{2^n}\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(10\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; Number of ways to distribute \(6\) identical balls into \(3\) distinct boxes such that no box is empty.&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(36\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; Number of \(4\)-digit numbers greater than \(3000\) that can be formed using the digits \(1, 2, 3, 4, 5\) without repetition.&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(45\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(72\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to compute a multinomial coefficient, the sum of an infinite arithmetico-geometric series, a stars-and-bars distribution count, and a permutation count.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For the infinite series, \(|x| = \frac{1}{2} &lt; 1\), so the series converges absolutely.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Multinomial expansion: \((1 + x + x^2)^5 = \sum_{a+b+c=5} \frac{5!}{a!b!c!} x^{b+2c}\).&lt;br/&gt;2. For \(|x| &lt; 1\), \(\sum_{n=1}^{\infty} n^2 x^n = \frac{x(1+x)}{(1-x)^3}\).&lt;br/&gt;3. The number of positive integer solutions to \(x_1 + x_2 + \dots + x_r = n\) is \(\binom{n-1}{r-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Coefficient of \(x^4\) in \((1 + x + x^2)^5\): we need non-negative integers \(a, b, c\) with \(a + b + c = 5\) and \(b + 2c = 4\). The valid triples \((a, b, c)\) are \((1, 4, 0)\), \((2, 2, 1)\), and \((3, 0, 2)\). Summing their multinomial coefficients:
+\[\frac{5!}{1!4!0!} + \frac{5!}{2!2!1!} + \frac{5!}{3!0!2!} = 5 + 30 + 10 = 45.\]
+2. Infinite series \(\sum_{n=1}^{\infty} \frac{n^2}{2^n}\): substituting \(x = \frac{1}{2}\) into \(\frac{x(1+x)}{(1-x)^3}\) gives:
+\[\frac{\frac{1}{2}\left(1 + \frac{1}{2}\right)}{\left(1 - \frac{1}{2}\right)^3} = \frac{3/4}{1/8} = 6.\]
+3. Distributing \(6\) identical balls into \(3\) distinct boxes with no box empty: the number of ways is \(\binom{6 - 1}{3 - 1} = \binom{5}{2} = 10\).&lt;br/&gt;4. Four-digit numbers greater than \(3000\) from \(\{1, 2, 3, 4, 5\}\) without repetition: the thousands digit must be chosen from \(\{3, 4, 5\}\) (\(3\) choices), and the remaining three digits can be arranged from the remaining \(4\) digits in \(4 \times 3 \times 2 = 24\) ways. Total numbers \(= 3 \times 24 = 72\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four quantities evaluate to \(45\), \(6\), \(10\), and \(72\), respectively.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 1; R &amp;rarr; 3; S &amp;rarr; 5&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 1; R &amp;rarr; 2; S &amp;rarr; 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 3; Q &amp;rarr; 1; R &amp;rarr; 2; S &amp;rarr; 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 2; R &amp;rarr; 1; S &amp;rarr; 5&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q14 - Matching variance, conditional probability, and mean deviation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each statistical or probability quantity in List-I with its exact value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; Variance of the data set \(\{1, 3, 5, 7, 9\}\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(4\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; Value of \(8 \operatorname{Var}(X)\), where \(X\) is a random variable taking values \(0, 1, 2, 3\) with probabilities \(\frac{1}{8}, \frac{3}{8}, \frac{3}{8}, \frac{1}{8}\), respectively.&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; Value of \(10 P(A \mid B)\), given \(P(A) = 0.4\), \(P(B) = 0.5\), and \(P(A \cup B) = 0.7\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(6\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; Mean deviation about the median for the data set \(\{1, 3, 8, 13, 16\}\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(8\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(10\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to find the variance of a discrete data set, the scaled variance of a binomial-type random variable, a scaled conditional probability, and the mean deviation about the median.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Variance of a finite data set \(\{x_1, \dots, x_n\}\) is \(\sigma^2 = \frac{1}{n}\sum_{i=1}^n (x_i - \bar{x})^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\operatorname{Var}(X) = E(X^2) - (E(X))^2\).&lt;br/&gt;2. \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\) and \(P(A \mid B) = \frac{P(A \cap B)}{P(B)}\).&lt;br/&gt;3. Mean deviation about median \(M\) is \(\frac{1}{n}\sum_{i=1}^n |x_i - M|\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Variance of \(\{1, 3, 5, 7, 9\}\): the mean is \(\bar{x} = 5\). The squared deviations from \(5\) are \(16, 4, 0, 4, 16\), whose sum is \(40\). Thus \(\sigma^2 = \frac{40}{5} = 8\).&lt;br/&gt;2. Variance of \(X\): the distribution is symmetric about \(E(X) = \frac{3}{2}\) (binomial \(B(3, \frac{1}{2})\)), so \(\operatorname{Var}(X) = 3 \cdot \frac{1}{2} \cdot \frac{1}{2} = \frac{3}{4}\). Hence \(8\operatorname{Var}(X) = 8 \times \frac{3}{4} = 6\).&lt;br/&gt;3. Conditional probability: \(P(A \cap B) = 0.4 + 0.5 - 0.7 = 0.2\). Thus \(P(A \mid B) = \frac{0.2}{0.5} = 0.4\), giving \(10 P(A \mid B) = 4\).&lt;br/&gt;4. Mean deviation about the median for \(\{1, 3, 8, 13, 16\}\): the data is sorted with \(5\) observations, so the median is \(M = 8\). The absolute deviations are \(|1 - 8| = 7\), \(|3 - 8| = 5\), \(|8 - 8| = 0\), \(|13 - 8| = 5\), and \(|16 - 8| = 8\). Their sum is \(7 + 5 + 0 + 5 + 8 = 25\), so the mean deviation is \(\frac{25}{5} = 5\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four quantities evaluate to \(8\), \(6\), \(4\), and \(5\), respectively.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 3; R &amp;rarr; 1; S &amp;rarr; 2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 1; R &amp;rarr; 3; S &amp;rarr; 2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 5; Q &amp;rarr; 3; R &amp;rarr; 1; S &amp;rarr; 2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 4; Q &amp;rarr; 3; R &amp;rarr; 2; S &amp;rarr; 1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q15 - Matching conic section parameters and distances</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each geometric quantity in List-I with its exact value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; Radius of the director circle of the ellipse \(\dfrac{x^2}{25} + \dfrac{y^2}{11} = 1\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(4\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; Length of the latus rectum of the hyperbola \(\dfrac{x^2}{9} - \dfrac{y^2}{18} = 1\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(6\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; Distance between the parallel lines \(3x + 4y - 7 = 0\) and \(6x + 8y + 26 = 0\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(8\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; Square of the shortest distance between the parabola \(y^2 = 8x\) and the line \(x - y + 6 = 0\).&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(10\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(12\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to compute the radius of a director circle of an ellipse, the latus rectum of a hyperbola, the distance between two parallel lines, and the squared shortest distance between a parabola and a non-intersecting line.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Cartesian coordinates in \(\mathbb{R}^2\) are used throughout.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Director circle of \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) is \(x^2 + y^2 = a^2 + b^2\).&lt;br/&gt;2. Latus rectum of \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) is \(\frac{2b^2}{a}\).&lt;br/&gt;3. Distance between \(Ax + By + C_1 = 0\) and \(Ax + By + C_2 = 0\) is \(\frac{|C_1 - C_2|}{\sqrt{A^2 + B^2}}\).&lt;br/&gt;4. Tangent of slope \(m\) to \(y^2 = 4ax\) is \(y = mx + \frac{a}{m}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Director circle of \(\frac{x^2}{25} + \frac{y^2}{11} = 1\): here \(a^2 = 25\) and \(b^2 = 11\), so \(r^2 = a^2 + b^2 = 36\), giving radius \(r = 6\).&lt;br/&gt;2. Latus rectum of \(\frac{x^2}{9} - \frac{y^2}{18} = 1\): here \(a = 3\) and \(b^2 = 18\), so the length is \(\frac{2(18)}{3} = 12\).&lt;br/&gt;3. Distance between \(3x + 4y - 7 = 0\) and \(6x + 8y + 26 = 0\): divide the second equation by \(2\) to get \(3x + 4y + 13 = 0\). The distance is \(\frac{|13 - (-7)|}{\sqrt{3^2 + 4^2}} = \frac{20}{5} = 4\).&lt;br/&gt;4. Shortest distance between \(y^2 = 8x\) (\(a = 2\)) and \(x - y + 6 = 0\) (slope \(m = 1\)): the tangent to \(y^2 = 8x\) parallel to the line has slope \(m = 1\), so its equation is \(y = x + \frac{2}{1} = x + 2\), or \(x - y + 2 = 0\). The shortest distance is the distance between \(x - y + 2 = 0\) and \(x - y + 6 = 0\), which is \(d = \frac{|6 - 2|}{\sqrt{1^2 + (-1)^2}} = \frac{4}{\sqrt{2}} = 2\sqrt{2}\). Thus \(d^2 = (2\sqrt{2})^2 = 8\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four geometric quantities evaluate to \(6\), \(12\), \(4\), and \(8\), respectively.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 2; Q &amp;rarr; 5; R &amp;rarr; 3; S &amp;rarr; 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 1; Q &amp;rarr; 5; R &amp;rarr; 2; S &amp;rarr; 3&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 2; Q &amp;rarr; 5; R &amp;rarr; 1; S &amp;rarr; 3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P &amp;rarr; 2; Q &amp;rarr; 4; R &amp;rarr; 1; S &amp;rarr; 3&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

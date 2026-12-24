@@ -1,0 +1,143 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Volume of tetrahedron using vector products</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and their pairwise dot products satisfy \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), and \(\vec{c} \cdot \vec{a} = 1\). Define three vectors \(\vec{p}\), \(\vec{q}\), and \(\vec{r}\) by&lt;/p&gt;
+\[
+\vec{p} = (\vec{a} \times \vec{b}) \times \vec{c}, \qquad \vec{q} = \vec{a} \times (\vec{b} \times \vec{c}), \qquad \vec{r} = \vec{a} + \vec{b} + \vec{c}.
+\]
+&lt;p&gt;What is the volume (in cubic units) of the tetrahedron whose three coterminous edges are represented by the vectors \(\vec{p}\), \(\vec{q}\), and \(\vec{r}\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(\mathbb{R}^3\) में \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) तीन सदिश इस प्रकार हैं कि \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\) है, तथा उनके युग्मानुसार अदिश गुणनफल \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\) और \(\vec{c} \cdot \vec{a} = 1\) को संतुष्ट करते हैं। तीन सदिश \(\vec{p}\), \(\vec{q}\) और \(\vec{r}\) निम्न प्रकार परिभाषित हैं:&lt;/p&gt;
+\[
+\vec{p} = (\vec{a} \times \vec{b}) \times \vec{c}, \qquad \vec{q} = \vec{a} \times (\vec{b} \times \vec{c}), \qquad \vec{r} = \vec{a} + \vec{b} + \vec{c}.
+\]
+&lt;p&gt;सदिशों \(\vec{p}\), \(\vec{q}\) और \(\vec{r}\) द्वारा निरूपित तीन सह-आदिम (coterminous) कोरों वाले चतुष्फलक का आयतन (घन इकाई में) क्या है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), \(\vec{c} \cdot \vec{a} = 1\). The edge vectors of the tetrahedron are \(\vec{p} = (\vec{a} \times \vec{b}) \times \vec{c}\), \(\vec{q} = \vec{a} \times (\vec{b} \times \vec{c})\), and \(\vec{r} = \vec{a} + \vec{b} + \vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the usual right-handed cross product and standard dot product. The volume of a tetrahedron is always non-negative, so we take the absolute value of the scalar triple product \([\vec{p}\ \vec{q}\ \vec{r}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identities:&lt;br/&gt;
+\[
+(\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}
+\]
+\[
+\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}
+\]
+2. Scalar triple product of linear combinations: If \(\vec{p} = x_1\vec{a} + y_1\vec{b} + z_1\vec{c}\), \(\vec{q} = x_2\vec{a} + y_2\vec{b} + z_2\vec{c}\), and \(\vec{r} = x_3\vec{a} + y_3\vec{b} + z_3\vec{c}\), then&lt;br/&gt;
+\[
+[\vec{p}\ \vec{q}\ \vec{r}] = \begin{vmatrix} x_1 &amp; y_1 &amp; z_1 \\ x_2 &amp; y_2 &amp; z_2 \\ x_3 &amp; y_3 &amp; z_3 \end{vmatrix} [\vec{a}\ \vec{b}\ \vec{c}].
+\]
+3. Magnitude of the scalar triple product via the Gram determinant:&lt;br/&gt;
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.
+\]
+4. Volume of a tetrahedron with coterminous edges \(\vec{p}, \vec{q}, \vec{r}\):&lt;br/&gt;
+\[
+V = \frac{1}{6} \left| [\vec{p}\ \vec{q}\ \vec{r}] \right|.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, expand \(\vec{p}\) and \(\vec{q}\) in terms of \(\vec{a}, \vec{b}, \vec{c}\):&lt;br/&gt;
+\[
+\vec{p} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = (1)\vec{b} - (3)\vec{a} = -3\vec{a} + \vec{b} + 0\vec{c},
+\]
+\[
+\vec{q} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = (1)\vec{b} - (1)\vec{c} = 0\vec{a} + \vec{b} - \vec{c}.
+\]
+Also, \(\vec{r} = \vec{a} + \vec{b} + \vec{c}\). Thus, the scalar triple product \([\vec{p}\ \vec{q}\ \vec{r}]\) is&lt;br/&gt;
+\[
+[\vec{p}\ \vec{q}\ \vec{r}] = \begin{vmatrix} -3 &amp; 1 &amp; 0 \\ 0 &amp; 1 &amp; -1 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} [\vec{a}\ \vec{b}\ \vec{c}].
+\]
+Evaluating the \(3 \times 3\) determinant along the first row:&lt;br/&gt;
+\[
+\begin{vmatrix} -3 &amp; 1 &amp; 0 \\ 0 &amp; 1 &amp; -1 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = -3(1 \cdot 1 - (-1)\cdot 1) - 1(0 \cdot 1 - (-1)\cdot 1) + 0 = -3(2) - 1(1) = -7.
+\]
+Hence, \([\vec{p}\ \vec{q}\ \vec{r}] = -7[\vec{a}\ \vec{b}\ \vec{c}]\).&lt;br/&gt;&lt;br/&gt;
+Next, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using \(\vec{a}\cdot\vec{a} = 1\), \(\vec{b}\cdot\vec{b} = 4\), and \(\vec{c}\cdot\vec{c} = 9\):&lt;br/&gt;
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 4 &amp; 3 \\ 1 &amp; 3 &amp; 9 \end{vmatrix} = 1(36 - 9) - 1(9 - 3) + 1(3 - 4) = 27 - 6 - 1 = 20.
+\]
+Therefore, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{20} = 2\sqrt{5}\).&lt;br/&gt;&lt;br/&gt;
+Substituting this into the volume formula for the tetrahedron:&lt;br/&gt;
+\[
+V = \frac{1}{6} \left| -7[\vec{a}\ \vec{b}\ \vec{c}] \right| = \frac{7}{6} \times 2\sqrt{5} = \frac{7\sqrt{5}}{3}.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram determinant \(20 &gt; 0\) (with positive leading principal minors \(1 &gt; 0\) and \(1\cdot 4 - 1 = 3 &gt; 0\)), confirming that the vectors \(\vec{a}, \vec{b}, \vec{c}\) genuinely exist in \(\mathbb{R}^3\) and are non-coplanar. Since the determinant \(-7\) is non-zero, \(\vec{p}, \vec{q}, \vec{r}\) are also non-coplanar and yield a positive volume. Thus, the volume of the tetrahedron is \(\frac{7\sqrt{5}}{3}\) cubic units.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}^3\) में तीन सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जिनके परिमाण \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\) हैं, तथा उनके अदिश गुणनफल \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\) और \(\vec{c} \cdot \vec{a} = 1\) हैं। चतुष्फलक की कोरें सदिशों \(\vec{p} = (\vec{a} \times \vec{b}) \times \vec{c}\), \(\vec{q} = \vec{a} \times (\vec{b} \times \vec{c})\) तथा \(\vec{r} = \vec{a} + \vec{b} + \vec{c}\) द्वारा दी गई हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम मानक त्रिविमीय यूक्लिडियन समष्टि \(\mathbb{R}^3\) में सामान्य दक्षिणावर्ती सदिश गुणनफल और मानक अदिश गुणनफल के साथ कार्य कर रहे हैं। चतुष्फलक का आयतन सदैव ऋणेतर होता है, इसलिए हम अदिश त्रिक गुणनफल \([\vec{p}\ \vec{q}\ \vec{r}]\) का निरपेक्ष मान लेते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणनफल की सर्वसमिकाएँ:&lt;br/&gt;
+\[
+(\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}
+\]
+\[
+\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}
+\]
+2. रैखिक संचयों का अदिश त्रिक गुणनफल: यदि \(\vec{p} = x_1\vec{a} + y_1\vec{b} + z_1\vec{c}\), \(\vec{q} = x_2\vec{a} + y_2\vec{b} + z_2\vec{c}\) और \(\vec{r} = x_3\vec{a} + y_3\vec{b} + z_3\vec{c}\) हो, तो&lt;br/&gt;
+\[
+[\vec{p}\ \vec{q}\ \vec{r}] = \begin{vmatrix} x_1 &amp; y_1 &amp; z_1 \\ x_2 &amp; y_2 &amp; z_2 \\ x_3 &amp; y_3 &amp; z_3 \end{vmatrix} [\vec{a}\ \vec{b}\ \vec{c}].
+\]
+3. ग्राम सारणिक (Gram determinant) द्वारा अदिश त्रिक गुणनफल का परिमाण:&lt;br/&gt;
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.
+\]
+4. सह-आदिम कोरों \(\vec{p}, \vec{q}, \vec{r}\) वाले चतुष्फलक का आयतन:&lt;br/&gt;
+\[
+V = \frac{1}{6} \left| [\vec{p}\ \vec{q}\ \vec{r}] \right|.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, \(\vec{p}\) और \(\vec{q}\) को \(\vec{a}, \vec{b}, \vec{c}\) के पदों में व्यक्त करते हैं:&lt;br/&gt;
+\[
+\vec{p} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = (1)\vec{b} - (3)\vec{a} = -3\vec{a} + \vec{b} + 0\vec{c},
+\]
+\[
+\vec{q} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = (1)\vec{b} - (1)\vec{c} = 0\vec{a} + \vec{b} - \vec{c}.
+\]
+साथ ही, \(\vec{r} = \vec{a} + \vec{b} + \vec{c}\) है। अतः अदिश त्रिक गुणनफल \([\vec{p}\ \vec{q}\ \vec{r}]\) होगा:&lt;br/&gt;
+\[
+[\vec{p}\ \vec{q}\ \vec{r}] = \begin{vmatrix} -3 &amp; 1 &amp; 0 \\ 0 &amp; 1 &amp; -1 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} [\vec{a}\ \vec{b}\ \vec{c}].
+\]
+प्रथम पंक्ति के अनुदिश \(3 \times 3\) सारणिक का मान निकालने पर:&lt;br/&gt;
+\[
+\begin{vmatrix} -3 &amp; 1 &amp; 0 \\ 0 &amp; 1 &amp; -1 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = -3(1 \cdot 1 - (-1)\cdot 1) - 1(0 \cdot 1 - (-1)\cdot 1) + 0 = -3(2) - 1(1) = -7.
+\]
+इस प्रकार, \([\vec{p}\ \vec{q}\ \vec{r}] = -7[\vec{a}\ \vec{b}\ \vec{c}]\)।&lt;br/&gt;&lt;br/&gt;
+अब, \(\vec{a}\cdot\vec{a} = 1\), \(\vec{b}\cdot\vec{b} = 4\) और \(\vec{c}\cdot\vec{c} = 9\) का उपयोग करके \([\vec{a}\ \vec{b}\ \vec{c}]^2\) ज्ञात करते हैं:&lt;br/&gt;
+\[
+[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 4 &amp; 3 \\ 1 &amp; 3 &amp; 9 \end{vmatrix} = 1(36 - 9) - 1(9 - 3) + 1(3 - 4) = 27 - 6 - 1 = 20.
+\]
+अतः \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{20} = 2\sqrt{5}\)।&lt;br/&gt;&lt;br/&gt;
+इस मान को चतुष्फलक के आयतन के सूत्र में रखने पर:&lt;br/&gt;
+\[
+V = \frac{1}{6} \left| -7[\vec{a}\ \vec{b}\ \vec{c}] \right| = \frac{7}{6} \times 2\sqrt{5} = \frac{7\sqrt{5}}{3}.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;ग्राम सारणिक का मान \(20 &gt; 0\) है (तथा मुख्य उपसारणिक \(1 &gt; 0\) और \(1\cdot 4 - 1 = 3 &gt; 0\) धनात्मक हैं), जो यह सुनिश्चित करता है कि सदिश \(\vec{a}, \vec{b}, \vec{c}\) वास्तव में \(\mathbb{R}^3\) में विद्यमान हैं और असमतलीय हैं। चूँकि सारणिक \(-7\) शून्येतर है, अतः \(\vec{p}, \vec{q}, \vec{r}\) भी असमतलीय हैं और एक धनात्मक आयतन प्रदान करते हैं। इस प्रकार, चतुष्फलक का आयतन \(\frac{7\sqrt{5}}{3}\) घन इकाई है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5\sqrt{5}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{14\sqrt{5}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{7\sqrt{5}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{7\sqrt{5}}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

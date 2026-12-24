@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q01 - Definite integral of differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function on \(\mathbb{R}\) satisfying the differential equation&lt;/p&gt;
+\[\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\]
+&lt;p&gt;with the initial condition \(f(0) = 0\). Find the value of \(\displaystyle\int_{0}^{1} (1 + x^2)f(x)\,dx\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y = f(x)\), \(\mathbb{R}\) पर एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+\[\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\]
+&lt;p&gt;को प्रारंभिक प्रतिबंध \(f(0) = 0\) के साथ संतुष्ट करता है। \(\displaystyle\int_{0}^{1} (1 + x^2)f(x)\,dx\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order linear differential equation \(\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\) for \(x \in \mathbb{R}\), along with the initial condition \(y(0) = f(0) = 0\). We need to evaluate the definite integral \(I = \int_{0}^{1} (1 + x^2)f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^2 \ge 1 &gt; 0\) for all \(x \in \mathbb{R}\), the integrating factor and all rational/logarithmic expressions \(\ln(1 + x^2)\) are well-defined and real-valued on \([0, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is given by \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\). Integration by parts states that \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here, \(P(x) = \frac{2x}{1 + x^2}\) and \(Q(x) = \frac{4x^3}{(1 + x^2)^2}\).&lt;br/&gt;The integrating factor is:
+\[\text{IF} = \exp\left(\int \frac{2x}{1 + x^2}\,dx\right) = e^{\ln(1 + x^2)} = 1 + x^2.\]
+Multiplying the differential equation by \(1 + x^2\) gives:
+\[\frac{d}{dx}\big[(1 + x^2)y\big] = \frac{4x^3}{1 + x^2} = 4x - \frac{4x}{1 + x^2}.\]
+Integrating both sides with respect to \(x\):
+\[(1 + x^2)y = \int \left(4x - \frac{4x}{1 + x^2}\right)dx = 2x^2 - 2\ln(1 + x^2) + C.\]
+Applying \(y(0) = 0\):
+\[(1 + 0)(0) = 0 - 2\ln(1) + C \implies C = 0.\]
+Hence, \((1 + x^2)f(x) = 2x^2 - 2\ln(1 + x^2)\).&lt;br/&gt;Now, evaluate the required definite integral:
+\[I = \int_{0}^{1} \big(2x^2 - 2\ln(1 + x^2)\big)\,dx = \left[\frac{2x^3}{3}\right]_{0}^{1} - 2\int_{0}^{1} \ln(1 + x^2)\,dx = \frac{2}{3} - 2J,\]
+where \(J = \int_{0}^{1} \ln(1 + x^2)\,dx\). Using integration by parts with \(u = \ln(1 + x^2)\) and \(dv = dx\):
+\[J = \Big[x\ln(1 + x^2)\Big]_{0}^{1} - \int_{0}^{1} x \cdot \frac{2x}{1 + x^2}\,dx = \ln 2 - 2\int_{0}^{1} \frac{x^2}{1 + x^2}\,dx.\]
+Rewriting \(\frac{x^2}{1 + x^2} = 1 - \frac{1}{1 + x^2}\):
+\[J = \ln 2 - 2\int_{0}^{1} \left(1 - \frac{1}{1 + x^2}\right)dx = \ln 2 - 2\Big[x - \tan^{-1} x\Big]_{0}^{1} = \ln 2 - 2\left(1 - \frac{\pi}{4}\right) = \ln 2 - 2 + \frac{\pi}{2}.\]
+Substituting \(J\) back into the expression for \(I\):
+\[I = \frac{2}{3} - 2\left(\ln 2 - 2 + \frac{\pi}{2}\right) = \frac{2}{3} - 2\ln 2 + 4 - \pi = \frac{14}{3} - \pi - 2\ln 2.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(2x^2 - 2\ln(1 + x^2) &gt; 0\) on \((0, 1]\) (as \(x^2 &gt; \ln(1 + x^2)\) for \(x &gt; 0\)), the integral must be positive. Numerically, \(\frac{14}{3} - \pi - 2\ln 2 \approx 4.6667 - 3.1416 - 1.3863 \approx 0.1388 &gt; 0\), which is consistent. Therefore, the value of the integral is \(\frac{14}{3} - \pi - 2\ln 2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in \mathbb{R}\) के लिए प्रथम कोटि का रैखिक अवकल समीकरण \(\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\) तथा प्रारंभिक प्रतिबंध \(y(0) = f(0) = 0\) दिया गया है। हमें निश्चित समाकल \(I = \int_{0}^{1} (1 + x^2)f(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि सभी \(x \in \mathbb{R}\) के लिए \(1 + x^2 \ge 1 &gt; 0\) है, इसलिए समाकलन गुणक तथा लघुगणकीय व्यंजक \(\ln(1 + x^2)\) अंतराल \([0, 1]\) पर सुपरिभाषित एवं वास्तविक मान वाले हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;रैखिक अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) के लिए समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है और व्यापक हल \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\) द्वारा प्राप्त होता है। खंडशः समाकलन का सूत्र \(\int u\,dv = uv - \int v\,du\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;यहाँ \(P(x) = \frac{2x}{1 + x^2}\) तथा \(Q(x) = \frac{4x^3}{(1 + x^2)^2}\) है।&lt;br/&gt;समाकलन गुणक:
+\[\text{IF} = \exp\left(\int \frac{2x}{1 + x^2}\,dx\right) = e^{\ln(1 + x^2)} = 1 + x^2.\]
+अवकल समीकरण को \(1 + x^2\) से गुणा करने पर:
+\[\frac{d}{dx}\big[(1 + x^2)y\big] = \frac{4x^3}{1 + x^2} = 4x - \frac{4x}{1 + x^2}.\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[(1 + x^2)y = \int \left(4x - \frac{4x}{1 + x^2}\right)dx = 2x^2 - 2\ln(1 + x^2) + C.\]
+प्रारंभिक प्रतिबंध \(y(0) = 0\) रखने पर:
+\[(1 + 0)(0) = 0 - 2\ln(1) + C \implies C = 0.\]
+अतः \((1 + x^2)f(x) = 2x^2 - 2\ln(1 + x^2)\)।&lt;br/&gt;अब, अभीष्ट निश्चित समाकल का मान ज्ञात करते हैं:
+\[I = \int_{0}^{1} \big(2x^2 - 2\ln(1 + x^2)\big)\,dx = \left[\frac{2x^3}{3}\right]_{0}^{1} - 2\int_{0}^{1} \ln(1 + x^2)\,dx = \frac{2}{3} - 2J,\]
+जहाँ \(J = \int_{0}^{1} \ln(1 + x^2)\,dx\) है। \(u = \ln(1 + x^2)\) और \(dv = dx\) लेकर खंडशः समाकलन करने पर:
+\[J = \Big[x\ln(1 + x^2)\Big]_{0}^{1} - \int_{0}^{1} x \cdot \frac{2x}{1 + x^2}\,dx = \ln 2 - 2\int_{0}^{1} \frac{x^2}{1 + x^2}\,dx.\]
+\(\frac{x^2}{1 + x^2} = 1 - \frac{1}{1 + x^2}\) लिखने पर:
+\[J = \ln 2 - 2\int_{0}^{1} \left(1 - \frac{1}{1 + x^2}\right)dx = \ln 2 - 2\Big[x - \tan^{-1} x\Big]_{0}^{1} = \ln 2 - 2\left(1 - \frac{\pi}{4}\right) = \ln 2 - 2 + \frac{\pi}{2}.\]
+\(J\) का मान \(I\) के व्यंजक में रखने पर:
+\[I = \frac{2}{3} - 2\left(\ln 2 - 2 + \frac{\pi}{2}\right) = \frac{2}{3} - 2\ln 2 + 4 - \pi = \frac{14}{3} - \pi - 2\ln 2.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \((0, 1]\) पर \(x^2 &gt; \ln(1 + x^2)\) होता है, इसलिए समाकल्य धनात्मक है और समाकल का मान धनात्मक होना चाहिए। संख्यात्मक रूप से, \(\frac{14}{3} - \pi - 2\ln 2 \approx 4.6667 - 3.1416 - 1.3863 \approx 0.1388 &gt; 0\), जो संगत है। अतः अभीष्ट समाकल का मान \(\frac{14}{3} - \pi - 2\ln 2\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{14}{3} - \pi + 2\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{10}{3} - \pi - 2\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{14}{3} - \pi - 2\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{14}{3} - \frac{\pi}{2} - 2\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_Q02 - Triple products and projections of unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) satisfying \(\vec{a} \cdot \vec{b} = \frac{1}{2}\), \(\vec{b} \cdot \vec{c} = \frac{1}{2}\), and \(\vec{c} \cdot \vec{a} = 0\). Suppose a vector \(\vec{v}\) satisfies \(\vec{v} \cdot \vec{a} = 1\), \(\vec{v} \cdot \vec{b} = 1\), and \(\vec{v} \cdot \vec{c} = 2\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\), \(\mathbb{R}^3\) में तीन मात्रक सदिश हैं जो \(\vec{a} \cdot \vec{b} = \frac{1}{2}\), \(\vec{b} \cdot \vec{c} = \frac{1}{2}\) और \(\vec{c} \cdot \vec{a} = 0\) को संतुष्ट करते हैं। मान लीजिए एक सदिश \(\vec{v}\) संबंधों \(\vec{v} \cdot \vec{a} = 1\), \(\vec{v} \cdot \vec{b} = 1\) और \(\vec{v} \cdot \vec{c} = 2\) को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b}, \vec{c}\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), dot products \(\vec{a}\cdot\vec{b} = \frac{1}{2}\), \(\vec{b}\cdot\vec{c} = \frac{1}{2}\), \(\vec{c}\cdot\vec{a} = 0\), and a vector \(\vec{v}\) such that \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 1\), \(\vec{v}\cdot\vec{c} = 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;First we verify that \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar by computing the determinant of their Gram matrix. Volumes, areas, and projection magnitudes are taken as non-negative scalar quantities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The square of the scalar triple product is \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;2. Any vector \(\vec{v}\) in \(\mathbb{R}^3\) can be uniquely expressed as a linear combination of three non-coplanar vectors: \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\).&lt;br/&gt;3. Volume of a parallelepiped with coterminous edges \(\vec{p}, \vec{q}, \vec{r}\) is \(|[\vec{p}\ \vec{q}\ \vec{r}]|\).&lt;br/&gt;4. Area of a triangle with adjacent sides \(\vec{p}, \vec{q}\) is \(\frac{1}{2}|\vec{p} \times \vec{q}|\), and \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 0 \\ 1/2 &amp; 1 &amp; 1/2 \\ 0 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - 0\right) = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}.\]
+Thus \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}} \neq 0\), confirming \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar.&lt;br/&gt;Express \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\). Taking dot products with \(\vec{a}, \vec{b}, \vec{c}\) respectively:
+\[x + \frac{1}{2}y = 1, \qquad \frac{1}{2}x + y + \frac{1}{2}z = 1, \qquad \frac{1}{2}y + z = 2.\]
+Adding the first and third equations gives \(x + y + z = 3\). Subtracting the second equation from this gives \(\frac{1}{2}x + \frac{1}{2}z = 2 \implies x + z = 4\). Hence \(y = 3 - 4 = -1\).&lt;br/&gt;Substituting \(y = -1\) back yields \(x = 1 - \frac{1}{2}(-1) = \frac{3}{2}\) and \(z = 2 - \frac{1}{2}(-1) = \frac{5}{2}\). Thus:
+\[\vec{v} = \frac{3}{2}\vec{a} - \vec{b} + \frac{5}{2}\vec{c}.\]
+Now evaluate each quantity:&lt;br/&gt;1. Magnitude squared of \(\vec{v}\):
+\[|\vec{v}|^2 = \vec{v} \cdot \left(\frac{3}{2}\vec{a} - \vec{b} + \frac{5}{2}\vec{c}\right) = \frac{3}{2}(1) - 1(1) + \frac{5}{2}(2) = \frac{3}{2} - 1 + 5 = \frac{11}{2}.\]
+2. Volume of the parallelepiped with coterminous edges \(\vec{v}, \vec{a}, \vec{b}\):
+\[|[\vec{v}\ \vec{a}\ \vec{b}]| = \left|\left(\frac{3}{2}\vec{a} - \vec{b} + \frac{5}{2}\vec{c}\right) \cdot (\vec{a} \times \vec{b})\right| = \frac{5}{2}|[\vec{c}\ \vec{a}\ \vec{b}]| = \frac{5}{2\sqrt{2}}.\]
+3. Area of the triangle with adjacent sides \(\vec{a} \times \vec{b}\) and \(\vec{b} \times \vec{c}\):
+\[\text{Area} = \frac{1}{2}\big|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\big| = \frac{1}{2}\big|[\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\big| = \frac{1}{2}|[\vec{a}\ \vec{b}\ \vec{c}]||\vec{b}| = \frac{1}{2\sqrt{2}}.\]
+4. Magnitude of the projection of \(\vec{v}\) onto \(\vec{a} \times \vec{c}\):&lt;br/&gt;Since \(\vec{a} \cdot \vec{c} = 0\) and \(|\vec{a}| = |\vec{c}| = 1\), we have \(|\vec{a} \times \vec{c}| = 1\). Therefore,
+\[\frac{|\vec{v} \cdot (\vec{a} \times \vec{c})|}{|\vec{a} \times \vec{c}|} = |[\vec{v}\ \vec{a}\ \vec{c}]| = |-[\vec{b}\ \vec{a}\ \vec{c}]| = |[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking against a concrete orthonormal basis realization \(\vec{a} = (1, 0, 0)\), \(\vec{c} = (0, 1, 0)\), \(\vec{b} = \left(\frac{1}{2}, \frac{1}{2}, \frac{1}{\sqrt{2}}\right)\) confirms \(\vec{v} = \left(1, 2, \frac{1}{\sqrt{2}}\right)\) and \(|\vec{v}|^2 = 1 + 4 + \frac{1}{2} = \frac{11}{2}\). Thus, the correct statements are \(|\vec{v}|^2 = \frac{11}{2}\) and that the magnitude of the projection of \(\vec{v}\) onto \(\vec{a} \times \vec{c}\) is \(\frac{1}{\sqrt{2}}\). The triangle area is \(\frac{1}{2\sqrt{2}}\) (not \(\frac{1}{\sqrt{2}}\)), and the parallelepiped volume is \(\frac{5}{2\sqrt{2}}\) (not \(\frac{3}{2\sqrt{2}}\)).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें तीन मात्रक सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जहाँ \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), बिंदु गुणनफल \(\vec{a}\cdot\vec{b} = \frac{1}{2}\), \(\vec{b}\cdot\vec{c} = \frac{1}{2}\), \(\vec{c}\cdot\vec{a} = 0\) हैं, तथा सदिश \(\vec{v}\) के लिए \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 1\), \(\vec{v}\cdot\vec{c} = 2\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम हम ग्राम आव्यूह के सारणिक द्वारा सत्यापित करते हैं कि \(\vec{a}, \vec{b}, \vec{c}\) असमतलीय हैं। आयतन, क्षेत्रफल और प्रक्षेप के परिमाण को ऋणेतर अदिश राशियों के रूप में लिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल का वर्ग: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{pmatrix}\)।&lt;br/&gt;2. \(\mathbb{R}^3\) में किसी भी सदिश \(\vec{v}\) को तीन असमतलीय सदिशों के रैखिक संचय \(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\) के रूप में अद्वितीय रूप से लिखा जा सकता है।&lt;br/&gt;3. संलग्न भुजाओं \(\vec{p}, \vec{q}, \vec{r}\) वाले समांतरषट्फलक का आयतन \(|[\vec{p}\ \vec{q}\ \vec{r}]|\) होता है।&lt;br/&gt;4. संलग्न भुजाओं \(\vec{p}, \vec{q}\) वाले त्रिभुज का क्षेत्रफल \(\frac{1}{2}|\vec{p} \times \vec{q}|\) होता है, तथा \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;ग्राम सारणिक की गणना करने पर:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 0 \\ 1/2 &amp; 1 &amp; 1/2 \\ 0 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - 0\right) = \frac{3}{4} - \frac{1}{4} = \frac{1}{2}.\]
+अतः \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}} \neq 0\), जिससे सिद्ध होता है कि \(\vec{a}, \vec{b}, \vec{c}\) असमतलीय हैं।&lt;br/&gt;\(\vec{v} = x\vec{a} + y\vec{b} + z\vec{c}\) मानकर \(\vec{a}, \vec{b}, \vec{c}\) के साथ क्रमशः बिंदु गुणनफल लेने पर:
+\[x + \frac{1}{2}y = 1, \qquad \frac{1}{2}x + y + \frac{1}{2}z = 1, \qquad \frac{1}{2}y + z = 2.\]
+पहले और तीसरे समीकरण को जोड़ने पर \(x + y + z = 3\) प्राप्त होता है। इसमें से दूसरा समीकरण घटाने पर \(\frac{1}{2}x + \frac{1}{2}z = 2 \implies x + z = 4\) मिलता है। अतः \(y = 3 - 4 = -1\)।&lt;br/&gt;\(y = -1\) रखने पर \(x = 1 - \frac{1}{2}(-1) = \frac{3}{2}\) तथा \(z = 2 - \frac{1}{2}(-1) = \frac{5}{2}\) प्राप्त होता है। इस प्रकार:
+\[\vec{v} = \frac{3}{2}\vec{a} - \vec{b} + \frac{5}{2}\vec{c}.\]
+अब प्रत्येक राशि का मान ज्ञात करते हैं:&lt;br/&gt;1. \(\vec{v}\) के परिमाण का वर्ग:
+\[|\vec{v}|^2 = \vec{v} \cdot \left(\frac{3}{2}\vec{a} - \vec{b} + \frac{5}{2}\vec{c}\right) = \frac{3}{2}(1) - 1(1) + \frac{5}{2}(2) = \frac{3}{2} - 1 + 5 = \frac{11}{2}.\]
+2. सह-आदिम कोरों \(\vec{v}, \vec{a}, \vec{b}\) वाले समांतरषट्फलक का आयतन:
+\[|[\vec{v}\ \vec{a}\ \vec{b}]| = \left|\left(\frac{3}{2}\vec{a} - \vec{b} + \frac{5}{2}\vec{c}\right) \cdot (\vec{a} \times \vec{b})\right| = \frac{5}{2}|[\vec{c}\ \vec{a}\ \vec{b}]| = \frac{5}{2\sqrt{2}}.\]
+3. संलग्न भुजाओं \(\vec{a} \times \vec{b}\) और \(\vec{b} \times \vec{c}\) वाले त्रिभुज का क्षेत्रफल:
+\[\text{क्षेत्रफल} = \frac{1}{2}\big|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\big| = \frac{1}{2}\big|[\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\big| = \frac{1}{2}|[\vec{a}\ \vec{b}\ \vec{c}]||\vec{b}| = \frac{1}{2\sqrt{2}}.\]
+4. \(\vec{a} \times \vec{c}\) पर \(\vec{v}\) के प्रक्षेप का परिमाण:&lt;br/&gt;चूँकि \(\vec{a} \cdot \vec{c} = 0\) तथा \(|\vec{a}| = |\vec{c}| = 1\) है, इसलिए \(|\vec{a} \times \vec{c}| = 1\) है। अतः,
+\[\frac{|\vec{v} \cdot (\vec{a} \times \vec{c})|}{|\vec{a} \times \vec{c}|} = |[\vec{v}\ \vec{a}\ \vec{c}]| = |-[\vec{b}\ \vec{a}\ \vec{c}]| = |[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;एक विशिष्ट लांबिक आधार \(\vec{a} = (1, 0, 0)\), \(\vec{c} = (0, 1, 0)\), \(\vec{b} = \left(\frac{1}{2}, \frac{1}{2}, \frac{1}{\sqrt{2}}\right)\) में जाँच करने पर \(\vec{v} = \left(1, 2, \frac{1}{\sqrt{2}}\right)\) तथा \(|\vec{v}|^2 = 1 + 4 + \frac{1}{2} = \frac{11}{2}\) प्राप्त होता है। इस प्रकार, सही कथन \(|\vec{v}|^2 = \frac{11}{2}\) तथा \(\vec{a} \times \vec{c}\) पर \(\vec{v}\) के प्रक्षेप का परिमाण \(\frac{1}{\sqrt{2}}\) हैं। त्रिभुज का क्षेत्रफल \(\frac{1}{2\sqrt{2}}\) है (\(\frac{1}{\sqrt{2}}\) नहीं), और समांतरषट्फलक का आयतन \(\frac{5}{2\sqrt{2}}\) है (\(\frac{3}{2\sqrt{2}}\) नहीं)।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The area of the triangle with adjacent sides \(\vec{a} \times \vec{b}\) and \(\vec{b} \times \vec{c}\) is \(\frac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{v}|^2 = \frac{11}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{v}, \vec{a}, \vec{b}\) is \(\frac{3}{2\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of the projection of \(\vec{v}\) onto \(\vec{a} \times \vec{c}\) is \(\frac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q03 - Area bounded by piecewise quadratic and linear curves</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the total area (in square units) of the region bounded by the curves \(y = |x^2 - 4|\) and \(y = 2|x| + 4\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;वक्रों \(y = |x^2 - 4|\) तथा \(y = 2|x| + 4\) से परिबद्ध क्षेत्र का कुल क्षेत्रफल (वर्ग इकाइयों में) ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the area of the closed region bounded by the two curves \(y = |x^2 - 4|\) and \(y = 2|x| + 4\) in the \(xy\)-plane.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both functions \(f(x) = |x^2 - 4|\) and \(g(x) = 2|x| + 4\) are even functions, meaning \(f(-x) = f(x)\) and \(g(-x) = g(x)\). Thus, the bounded region is symmetric about the \(y\)-axis, and the total area is twice the area in the first quadrant (\(x \ge 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(g(x) \ge f(x)\) on an interval \([a, b]\), the area enclosed between \(y = g(x)\) and \(y = f(x)\) on \([a, b]\) is \(\int_{a}^{b} \big(g(x) - f(x)\big)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(x \ge 0\), \(g(x) = 2x + 4\), and:
+\[f(x) = \begin{cases} 4 - x^2, &amp; 0 \le x \le 2, \\ x^2 - 4, &amp; x &gt; 2. \end{cases}\]
+Find the intersection points for \(x \ge 0\):&lt;br/&gt;- On \([0, 2]\): \(4 - x^2 = 2x + 4 \implies x^2 + 2x = 0 \implies x = 0\) (since \(x \ge 0\)).&lt;br/&gt;- On \((2, \infty)\): \(x^2 - 4 = 2x + 4 \implies x^2 - 2x - 8 = 0 \implies (x - 4)(x + 2) = 0 \implies x = 4\).&lt;br/&gt;On the interval \([0, 4]\), we verify that \(g(x) \ge f(x)\): at \(x = 1\), \(g(1) = 6 &gt; 3 = f(1)\); at \(x = 3\), \(g(3) = 10 &gt; 5 = f(3)\).&lt;br/&gt;By symmetry about the \(y\)-axis, the total bounded area \(A\) is:
+\[A = 2 \int_{0}^{4} \big(2x + 4 - |x^2 - 4|\big)\,dx.\]
+Splitting the integral at \(x = 2\):
+\[A = 2\left[\int_{0}^{2} \big((2x + 4) - (4 - x^2)\big)\,dx + \int_{2}^{4} \big((2x + 4) - (x^2 - 4)\big)\,dx\right]\]
+\[A = 2\left[\int_{0}^{2} (x^2 + 2x)\,dx + \int_{2}^{4} (2x + 8 - x^2)\,dx\right].\]
+Evaluate the first integral:
+\[\int_{0}^{2} (x^2 + 2x)\,dx = \left[\frac{x^3}{3} + x^2\right]_{0}^{2} = \frac{8}{3} + 4 = \frac{20}{3}.\]
+Evaluate the second integral:
+\[\int_{2}^{4} (2x + 8 - x^2)\,dx = \left[x^2 + 8x - \frac{x^3}{3}\right]_{2}^{4} = \left(16 + 32 - \frac{64}{3}\right) - \left(4 + 16 - \frac{8}{3}\right) = \left(48 - \frac{64}{3}\right) - \left(20 - \frac{8}{3}\right) = 28 - \frac{56}{3} = \frac{28}{3}.\]
+Therefore:
+\[A = 2\left(\frac{20}{3} + \frac{28}{3}\right) = 2\left(\frac{48}{3}\right) = 2(16) = 32.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x \in [0, 4]\), the region fits inside a rectangle of width \(4\) and height \(12\) (since \(y \le 2(4) + 4 = 12\)), so the area in the first quadrant must be less than \(48\). Indeed, \(16 &lt; 48\), and the total area is \(32\) square units. Thus, the required answer is \(32\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(xy\)-तल में दो वक्रों \(y = |x^2 - 4|\) तथा \(y = 2|x| + 4\) से परिबद्ध बंद क्षेत्र का क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दोनों फलन \(f(x) = |x^2 - 4|\) तथा \(g(x) = 2|x| + 4\) सम फलन हैं, अर्थात् \(f(-x) = f(x)\) और \(g(-x) = g(x)\)। अतः परिबद्ध क्षेत्र \(y\)-अक्ष के परितः सममित है, और कुल क्षेत्रफल प्रथम चतुर्थांश (\(x \ge 0\)) के क्षेत्रफल का दोगुना होगा।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;यदि अंतराल \([a, b]\) पर \(g(x) \ge f(x)\) है, तो \([a, b]\) पर \(y = g(x)\) और \(y = f(x)\) के बीच परिबद्ध क्षेत्रफल \(\int_{a}^{b} \big(g(x) - f(x)\big)\,dx\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;\(x \ge 0\) के लिए \(g(x) = 2x + 4\), तथा:
+\[f(x) = \begin{cases} 4 - x^2, &amp; 0 \le x \le 2, \\ x^2 - 4, &amp; x &gt; 2. \end{cases}\]
+\(x \ge 0\) के लिए प्रतिच्छेदन बिंदु ज्ञात करने पर:&lt;br/&gt;- \([0, 2]\) पर: \(4 - x^2 = 2x + 4 \implies x^2 + 2x = 0 \implies x = 0\) (चूँकि \(x \ge 0\))।&lt;br/&gt;- \((2, \infty)\) पर: \(x^2 - 4 = 2x + 4 \implies x^2 - 2x - 8 = 0 \implies (x - 4)(x + 2) = 0 \implies x = 4\)।&lt;br/&gt;अंतराल \([0, 4]\) पर \(g(x) \ge f(x)\) है: \(x = 1\) पर \(g(1) = 6 &gt; 3 = f(1)\) और \(x = 3\) पर \(g(3) = 10 &gt; 5 = f(3)\)।&lt;br/&gt;\(y\)-अक्ष के परितः सममिति से, कुल परिबद्ध क्षेत्रफल \(A\) है:
+\[A = 2 \int_{0}^{4} \big(2x + 4 - |x^2 - 4|\big)\,dx.\]
+\(x = 2\) पर समाकल को विभाजित करने पर:
+\[A = 2\left[\int_{0}^{2} \big((2x + 4) - (4 - x^2)\big)\,dx + \int_{2}^{4} \big((2x + 4) - (x^2 - 4)\big)\,dx\right]\]
+\[A = 2\left[\int_{0}^{2} (x^2 + 2x)\,dx + \int_{2}^{4} (2x + 8 - x^2)\,dx\right].\]
+प्रथम समाकल का मान:
+\[\int_{0}^{2} (x^2 + 2x)\,dx = \left[\frac{x^3}{3} + x^2\right]_{0}^{2} = \frac{8}{3} + 4 = \frac{20}{3}.\]
+द्वितीय समाकल का मान:
+\[\int_{2}^{4} (2x + 8 - x^2)\,dx = \left[x^2 + 8x - \frac{x^3}{3}\right]_{2}^{4} = \left(16 + 32 - \frac{64}{3}\right) - \left(4 + 16 - \frac{8}{3}\right) = \left(48 - \frac{64}{3}\right) - \left(20 - \frac{8}{3}\right) = 28 - \frac{56}{3} = \frac{28}{3}.\]
+अतः:
+\[A = 2\left(\frac{20}{3} + \frac{28}{3}\right) = 2\left(\frac{48}{3}\right) = 2(16) = 32.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x \in [0, 4]\) के लिए क्षेत्र की चौड़ाई \(4\) और अधिकतम ऊँचाई \(12\) (चूँकि \(y \le 2(4) + 4 = 12\)) के आयत के अंदर है, इसलिए प्रथम चतुर्थांश में क्षेत्रफल \(48\) से कम होना चाहिए। प्राप्त मान \(16 &lt; 48\) संगत है, और कुल क्षेत्रफल \(32\) वर्ग इकाई है। अतः अभीष्ट उत्तर \(32\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>32</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

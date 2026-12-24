@@ -1,0 +1,475 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q01 - Symmetry of composite functions under reflection</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a strictly increasing function satisfying \(f(x) + f(-x) = 2f(0)\) for all \(x \in \mathbb{R}\), and let \(g : \mathbb{R} \to \mathbb{R}\) be an odd function. Define \(h : \mathbb{R} \to \mathbb{R}\) by \(h(x) = f(g(x)) - f(0)\). Which of the following statements is necessarily true for all choices of \(f\) and \(g\) satisfying these conditions?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h : \mathbb{R} \to \mathbb{R}\) is odd if \(h(-x) = -h(x)\) for all \(x \in \mathbb{R}\), and even if \(h(-x) = h(x)\) for all \(x \in \mathbb{R}\). Monotonicity and bijectivity of a composite function \(f \circ g\) depend on the individual monotonicity and range properties of both \(f\) and \(g\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Since \(g\) is an odd function, \(g(-x) = -g(x)\) for all \(x \in \mathbb{R}\). Using the given functional relation for \(f\), we have \(f(-u) = 2f(0) - f(u)\) for any real number \(u\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Evaluate \(h(-x)\):
+\[h(-x) = f(g(-x)) - f(0) = f(-g(x)) - f(0)\]
+Substituting \(u = g(x)\) into \(f(-u) = 2f(0) - f(u)\) gives:
+\[h(-x) = \bigl(2f(0) - f(g(x))\bigr) - f(0) = f(0) - f(g(x)) = -\bigl(f(g(x)) - f(0)\bigr) = -h(x)\]
+To see why the other properties are not necessarily true, take \(f(x) = x\) and \(g(x) = \sin x\). Here \(f\) is strictly increasing with \(f(x)+f(-x)=0=2f(0)\), and \(g\) is odd, yet \(h(x) = \sin x\) is neither strictly increasing, nor a bijection from \(\mathbb{R}\) onto \(\mathbb{R}\), nor an even function.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(h\) is always an odd function on \(\mathbb{R}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(h\) is always a strictly increasing function on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(h\) is always an odd function on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(h\) is always a bijection from \(\mathbb{R}\) onto \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(h\) is always an even function on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q02 - Sum involving powers of quadratic roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\alpha\) and \(\beta\) be the roots of the quadratic equation \(x^2 - 2x\cos\theta + 1 = 0\), where \(\theta = \dfrac{\pi}{7}\). Evaluate the sum
+\[S = \sum_{k=1}^{6} \left(\alpha^{2k} + \beta^{2k} + 1\right)^2\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The quadratic equation is \(x^2 - 2x\cos\theta + 1 = 0\) with \(\theta = \dfrac{\pi}{7}\), and its roots are \(\alpha\) and \(\beta\). We need to find \(S = \sum_{k=1}^{6} (\alpha^{2k} + \beta^{2k} + 1)^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The roots are complex conjugates on the unit circle in the complex plane, represented in polar form using \(e^{\pm i\theta}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the quadratic formula, \(\alpha, \beta = \cos\theta \pm i\sin\theta = e^{\pm i\theta}\). By De Moivre's theorem, \(\alpha^n + \beta^n = 2\cos(n\theta)\). For \(7\)th roots of unity, \(\sum_{k=0}^{6} e^{i\frac{2\pi m k}{7}} = 0\) whenever \(7 \nmid m\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For each \(k \in \{1, 2, \dots, 6\}\):
+\[\alpha^{2k} + \beta^{2k} = 2\cos\left(\frac{2k\pi}{7}\right)\]
+Squaring the term inside the summation and using \(2\cos^2\phi = 1 + \cos(2\phi)\):
+\[\left(2\cos\left(\frac{2k\pi}{7}\right) + 1\right)^2 = 4\cos^2\left(\frac{2k\pi}{7}\right) + 4\cos\left(\frac{2k\pi}{7}\right) + 1 = 3 + 2\cos\left(\frac{4k\pi}{7}\right) + 4\cos\left(\frac{2k\pi}{7}\right)\]
+Summing from \(k=1\) to \(6\):
+\[S = 18 + 2\sum_{k=1}^{6} \cos\left(\frac{4k\pi}{7}\right) + 4\sum_{k=1}^{6} \cos\left(\frac{2k\pi}{7}\right)\]
+Since \(\sum_{k=0}^{6} \cos\left(\frac{2k\pi}{7}\right) = 0\) and the \(k=0\) term is \(1\), we get \(\sum_{k=1}^{6} \cos\left(\frac{2k\pi}{7}\right) = -1\). Similarly, since \(\gcd(2, 7) = 1\), \(\sum_{k=1}^{6} \cos\left(\frac{4k\pi}{7}\right) = -1\).
+Therefore:
+\[S = 18 + 2(-1) + 4(-1) = 12\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Every term in the sum is a real non-negative square, and the trigonometric sums of complete non-trivial cycles of \(7\)th roots of unity are exact integers. The value of \(S\) is \(12\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(10\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(12\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEEADVANCED_MATHEMATICS_Q03 - Sum of solutions of tangent equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the sum of all real values of \(x \in [0, 2\pi]\) that satisfy the trigonometric equation
+\[\tan x + \tan\left(x + \frac{\pi}{3}\right) + \tan\left(x + \frac{2\pi}{3}\right) = 3\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\tan x + \tan\left(x + \frac{\pi}{3}\right) + \tan\left(x + \frac{2\pi}{3}\right) = 3\) for \(x \in [0, 2\pi]\). Domain restrictions require \(\cos x \ne 0\), \(\cos\left(x + \frac{\pi}{3}\right) \ne 0\), and \(\cos\left(x + \frac{2\pi}{3}\right) \ne 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All angles are in radians within the closed interval \([0, 2\pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By periodicity \(\tan(\theta + \pi) = \tan\theta\), we have \(\tan\left(x + \frac{2\pi}{3}\right) = \tan\left(x - \frac{\pi}{3}\right)\). The triple-angle identity gives \(\tan x + \tan\left(x + \frac{\pi}{3}\right) + \tan\left(x - \frac{\pi}{3}\right) = 3\tan 3x\), and \(\tan\alpha = 1 \implies \alpha = \frac{\pi}{4} + k\pi\) for \(k \in \mathbb{Z}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, simplify the sum of the two shifted tangents:
+\[\tan\left(x + \frac{\pi}{3}\right) + \tan\left(x - \frac{\pi}{3}\right) = \frac{\sin 2x}{\cos\left(x + \frac{\pi}{3}\right)\cos\left(x - \frac{\pi}{3}\right)} = \frac{2\sin 2x}{\cos 2x + \cos\frac{2\pi}{3}} = \frac{4\sin 2x}{2\cos 2x - 1}\]
+Adding \(\tan x = \frac{\sin x}{\cos x}\):
+\[\frac{4\sin 2x\cos x + \sin x(2\cos 2x - 1)}{\cos x(2\cos 2x - 1)} = \frac{2(\sin 3x + \sin x) + (\sin 3x - \sin x) - \sin x}{\cos 3x + \cos x - \cos x} = \frac{3\sin 3x}{\cos 3x} = 3\tan 3x\]
+Thus \(3\tan 3x = 3\), so \(\tan 3x = 1\). For \(x \in [0, 2\pi]\), \(3x \in [0, 6\pi]\), giving:
+\[3x = \frac{\pi}{4} + k\pi \implies x_k = \frac{\pi}{12} + \frac{k\pi}{3} = \frac{(4k + 1)\pi}{12}, \quad k \in \{0, 1, 2, 3, 4, 5\}\]
+None of these values make any denominator zero, since zeros of \(\cos x, \cos(x+\pi/3), \cos(x+2\pi/3)\) occur at even multiples of \(\frac{\pi}{12}\) or odd multiples of \(\frac{6\pi}{12}\), while \(4k + 1\) is always odd and not divisible by \(3\).
+Summing all six solutions:
+\[\sum_{k=0}^{5} \left(\frac{\pi}{12} + \frac{k\pi}{3}\right) = 6\left(\frac{\pi}{12}\right) + \frac{\pi}{3}(15) = \frac{\pi}{2} + 5\pi = \frac{11\pi}{2}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All six roots lie strictly inside \((0, 2\pi)\) and satisfy the domain constraints. The sum of all solutions is \(\dfrac{11\pi}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{11\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{9\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(5\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6\pi\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q04 - Differentiable function satisfying polynomial functional equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a differentiable function satisfying
+\[f(x + y) = f(x) + f(y) + 2xy(x + y)\]
+for all \(x, y \in \mathbb{R}\), and \(f'(0) = 1\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f : \mathbb{R} \to \mathbb{R}\) with \(f'(0) = 1\) and \(f(x + y) = f(x) + f(y) + 2xy(x + y)\) for all \(x, y \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is differentiable on \(\mathbb{R}\), the limit definition of the derivative applies at every real number \(x\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The derivative is \(f'(x) = \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h}\). A differentiable function with \(f'(x) &gt; 0\) everywhere on \(\mathbb{R}\) is strictly increasing and one-to-one.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Setting \(x = y = 0\) gives \(f(0) = 2f(0)\), so \(f(0) = 0\). Computing \(f'(x)\):
+\[f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h} = \lim_{h \to 0} \left(\frac{f(h) - f(0)}{h} + 2x(x + h)\right) = f'(0) + 2x^2 = 1 + 2x^2\]
+Integrating with \(f(0) = 0\) yields \(f(x) = x + \frac{2}{3}x^3\).
+1. Since \(f'(x) = 1 + 2x^2 \ge 1 &gt; 0\) for all \(x \in \mathbb{R}\), \(f\) is strictly increasing (one-to-one). Also, \(\lim_{x \to \pm\infty} f(x) = \pm\infty\), so by the intermediate value property of continuous functions, the range is \(\mathbb{R}\) (onto). Thus \(f\) is a strictly increasing bijection from \(\mathbb{R}\) onto \(\mathbb{R}\).
+2. \(f(-x) = -x - \frac{2}{3}x^3 = -f(x)\), so \(f\) is an odd function on \(\mathbb{R}\).
+3. Because \(f\) is strictly increasing, \(f(x) = 5\) has a unique real root, not more than one real root.
+4. Differentiating \(f'(x) = 1 + 2x^2\) gives \(f''(x) = 4x\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(x) = x + \frac{2}{3}x^3\) back into the functional equation confirms \(f(x+y) = f(x) + f(y) + 2xy(x+y)\). Thus, \(f\) is a strictly increasing bijection from \(\mathbb{R}\) onto \(\mathbb{R}\), \(f\) is an odd function on \(\mathbb{R}\), and \(f''(x) = 4x\) for all \(x \in \mathbb{R}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is a strictly increasing bijection from \(\mathbb{R}\) onto \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is an odd function on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The equation \(f(x) = 5\) has more than one real root.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f''(x) = 4x\) for all \(x \in \mathbb{R}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q05 - Properties of a matrix satisfying quadratic equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix satisfying \(A^2 - 3A + 2I = O\), where \(I\) is the \(3 \times 3\) identity matrix and \(O\) is the \(3 \times 3\) zero matrix. Which of the following statements is/are necessarily or possibly true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A^2 - 3A + 2I = O\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard matrix algebra over \(\mathbb{R}\) applies; matrix multiplication is associative and distributive, and \(AI = IA = A\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A square matrix \(A\) is invertible if there exists a matrix \(B\) such that \(AB = BA = I\), in which case \(B = A^{-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Rearranging \(A^2 - 3A + 2I = O\) gives \(3A - A^2 = 2I\), so:
+\[A\left(\frac{3I - A}{2}\right) = \left(\frac{3I - A}{2}\right)A = I\]
+Hence \(A\) is necessarily invertible and \(A^{-1} = \dfrac{1}{2}(3I - A)\).
+2. For \(A = \operatorname{diag}(1, 2, 2)\), we have \((A - I)(A - 2I) = O\) and \(\det(A) = 4\), so \(\det(A)\) can be \(4\).
+3. From \(A^2 = 3A - 2I\), multiplying by \(A\) gives:
+\[A^3 = 3A^2 - 2A = 3(3A - 2I) - 2A = 7A - 6I\]
+4. For the upper-triangular matrix
+\[A = \begin{pmatrix} 1 &amp; 1 &amp; 0 \\ 0 &amp; 2 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\]
+we have \((A - I)(A - 2I) = O\), yet \(A^T \ne A\), so \(A\) need not be symmetric.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, \(A\) is necessarily invertible with \(A^{-1} = \frac{1}{2}(3I - A)\), \(\det(A)\) can be \(4\), and \(A^3 = 7A - 6I\) is always true, whereas \(A\) need not be symmetric.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(A\) is necessarily invertible and \(A^{-1} = \dfrac{1}{2}(3I - A)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(A)\) can be equal to \(4\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(A^3 = 7A - 6I\) is always true.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(A\) must be a symmetric matrix.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q06 - Tangent to an ellipse intersecting coordinate axes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a point in the first quadrant lying on the ellipse \(\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1\). The tangent to the ellipse at \(P\) intersects the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\), and \(O\) denotes the origin. Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse is \(\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1\) (\(a = 3, b = 2\)). Point \(P\) lies in the first quadrant, and the tangent at \(P\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;In parametric form, \(P = (3\cos\theta, 2\sin\theta)\) with \(\theta \in \left(0, \dfrac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The tangent at \((a\cos\theta, b\sin\theta)\) is \(\dfrac{x\cos\theta}{a} + \dfrac{y\sin\theta}{b} = 1\). By the AM-GM inequality, \(u + v \ge 2\sqrt{uv}\) for \(u, v &gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The tangent at \(P\) is \(\dfrac{x\cos\theta}{3} + \dfrac{y\sin\theta}{2} = 1\), so \(A = (3\sec\theta, 0)\) and \(B = (0, 2\csc\theta)\).
+1. Length of \(AB\):
+\[AB^2 = 9\sec^2\theta + 4\csc^2\theta = 13 + 9\tan^2\theta + 4\cot^2\theta \ge 13 + 2\sqrt{36} = 25\]
+Thus the minimum length of \(AB\) is \(5\), occurring when \(9\tan^2\theta = 4\cot^2\theta \implies \tan\theta = \sqrt{\frac{2}{3}}\).
+2. Area of \(\triangle OAB\):
+\[\text{Area}(\triangle OAB) = \frac{1}{2}(3\sec\theta)(2\csc\theta) = \frac{6}{\sin 2\theta} \ge 6\]
+Thus the minimum area is \(6\), occurring when \(\sin 2\theta = 1\), i.e., \(\theta = \frac{\pi}{4}\) (\(\tan\theta = 1\)).
+3. Since \(\tan\theta = \sqrt{\frac{2}{3}} \ne 1\), the two minima do not occur at the same point \(P\).
+4. For the midpoint \(M(h, k)\) of \(AB\): \(h = \frac{3\sec\theta}{2} \implies \cos\theta = \frac{3}{2h}\) and \(k = \csc\theta \implies \sin\theta = \frac{1}{k}\). Using \(\cos^2\theta + \sin^2\theta = 1\) gives \(\dfrac{9}{4h^2} + \dfrac{1}{k^2} = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, the minimum length of \(AB\) is \(5\), the minimum area of \(\triangle OAB\) is \(6\), and the midpoint of \(AB\) lies on \(\dfrac{9}{4x^2} + \dfrac{1}{y^2} = 1\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The minimum length of the segment \(AB\) is \(5\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The minimum area of \(\triangle OAB\) is \(6\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The minimum length of \(AB\) and the minimum area of \(\triangle OAB\) occur at the same point \(P\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The midpoint of \(AB\) lies on the curve \(\dfrac{9}{4x^2} + \dfrac{1}{y^2} = 1\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q07 - Continuity, differentiability, and extrema of piecewise function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f : [0, 3] \to \mathbb{R}\) defined by
+\[f(x) = |x - 1| + |x - 2| + (x - 1)(x - 2)\]
+Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = |x - 1| + |x - 2| + (x - 1)(x - 2)\) on \([0, 3]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Split \([0, 3]\) at \(x = 1\) and \(x = 2\) where \(x - 1\) and \(x - 2\) change sign.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function is continuous at \(c\) if \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\), and differentiable at \(c\) if \(f'_-(c) = f'_+(c)\). Rolle's theorem on \([0, 3]\) requires differentiability everywhere on \((0, 3)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;In piecewise form:
+- On \([0, 1]\): \(f(x) = x^2 - 5x + 5\), with \(f'(x) = 2x - 5\).
+- On \([1, 2]\): \(f(x) = x^2 - 3x + 3\), with \(f'(x) = 2x - 3\).
+- On \([2, 3]\): \(f(x) = x^2 - x - 1\), with \(f'(x) = 2x - 1\).
+1. At \(x = 1\): \(\lim_{x \to 1^-} f(x) = 1 = \lim_{x \to 1^+} f(x) = f(1)\), while \(f'_-(1) = -3 \ne -1 = f'_+(1)\). At \(x = 2\): \(\lim_{x \to 2^-} f(x) = 1 = \lim_{x \to 2^+} f(x) = f(2)\), while \(f'_-(2) = 1 \ne 3 = f'_+(2)\). Elsewhere in \((0, 3)\), \(f\) is a polynomial. Thus \(f\) is continuous on \([0, 3]\) and differentiable everywhere in \((0, 3)\) except at \(x = 1\) and \(x = 2\).
+2. Because \(f\) is not differentiable at \(x = 1\) and \(x = 2\), it does not satisfy all hypotheses of Rolle's theorem on \([0, 3]\).
+3. On \([0, 1]\), \(f'(x) &lt; 0\) (\(f\) decreases from \(f(0) = 5\) to \(f(1) = 1\)). On \([1, 2]\), \(f'(x) = 0\) at \(x = \frac{3}{2}\) with \(f\left(\frac{3}{2}\right) = \frac{3}{4}\). On \([2, 3]\), \(f'(x) &gt; 0\) (\(f\) increases from \(f(2) = 1\) to \(f(3) = 5\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(f\) is continuous on \([0, 3]\) and differentiable on \((0, 3) \setminus \{1, 2\}\), its global minimum is \(\dfrac{3}{4}\), and its global maximum is \(5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is continuous on \([0, 3]\) and differentiable at all points in \((0, 3)\) except \(x = 1\) and \(x = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The global minimum value of \(f\) on \([0, 3]\) is \(\dfrac{3}{4}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) satisfies all hypotheses of Rolle's theorem on \([0, 3]\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The global maximum value of \(f\) on \([0, 3]\) is \(5\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q08 - Four-digit numbers with fixed digit sum</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the total number of \(4\)-digit natural numbers whose sum of digits is equal to \(14\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We seek the count of \(4\)-digit natural numbers \(abcd\) such that \(a + b + c + d = 14\), where \(a \in \{1, 2, \dots, 9\}\) and \(b, c, d \in \{0, 1, \dots, 9\}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(a' = a - 1\), so \(a' \in \{0, 1, \dots, 8\}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of non-negative integer solutions to \(x_1 + x_2 + \dots + x_r = n\) is \(\binom{n + r - 1}{r - 1}\). Upper-bound restrictions are handled by the Principle of Inclusion-Exclusion.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(a = a' + 1\) gives \(a' + b + c + d = 13\) with \(0 \le a' \le 8\) and \(0 \le b, c, d \le 9\).
+Total non-negative integer solutions without upper bounds:
+\[\binom{13 + 4 - 1}{4 - 1} = \binom{16}{3} = \frac{16 \times 15 \times 14}{6} = 560\]
+Subtract invalid solutions violating the upper bounds:
+- For \(a' \ge 9\): \(a'' + b + c + d = 4\) has \(\binom{7}{3} = 35\) solutions.
+- For \(b \ge 10\): \(a' + b' + c + d = 3\) has \(\binom{6}{3} = 20\) solutions. Similarly, \(c \ge 10\) gives \(20\) and \(d \ge 10\) gives \(20\).
+No two variables can simultaneously exceed their upper bounds because \(9 + 10 = 19 &gt; 13\).
+Thus:
+\[N = 560 - 35 - 3(20) = 560 - 95 = 465\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All pairwise intersections of violation events are empty. The total number of such \(4\)-digit natural numbers is \(465\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>465</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q09 - Determinant of adjoint of matrix product</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the two \(3 \times 3\) matrices
+\[A = \begin{pmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 2 &amp; 3 \\ 1 &amp; 3 &amp; k \end{pmatrix} \quad \text{and} \quad B = \begin{pmatrix} 2 &amp; 1 &amp; 0 \\ 1 &amp; 2 &amp; 1 \\ 0 &amp; 1 &amp; 2 \end{pmatrix}\]
+where \(k \in \mathbb{R}\). If \(\det(\operatorname{adj}(AB)) = 64\), find the sum of all possible real values of \(k\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(3 \times 3\) matrices \(A\) and \(B\) with real parameter \(k\), and \(\det(\operatorname{adj}(AB)) = 64\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both \(A\) and \(B\) are square matrices of order \(n = 3\) with real entries.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n \times n\) matrices \(A, B\), \(\det(AB) = \det(A)\det(B)\) and \(\det(\operatorname{adj}(M)) = (\det(M))^{n - 1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding along the first row:
+\[\det(A) = 1(2k - 9) - 1(k - 3) + 1(3 - 2) = k - 5\]
+\[\det(B) = 2(4 - 1) - 1(2 - 0) + 0 = 4\]
+Hence \(\det(AB) = 4(k - 5)\). For \(n = 3\):
+\[\det(\operatorname{adj}(AB)) = (\det(AB))^2 = 16(k - 5)^2\]
+Setting \(16(k - 5)^2 = 64\) gives \((k - 5)^2 = 4 \implies k - 5 = \pm 2\), so \(k = 7\) or \(k = 3\).
+The sum of all possible real values of \(k\) is \(7 + 3 = 10\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(k = 7\), \(\det(AB) = 8\), and for \(k = 3\), \(\det(AB) = -8\); both yield \((\det(AB))^2 = 64\). The sum is \(10\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q10 - Conditional probability with three unbiased dice</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Three unbiased six-sided dice are thrown simultaneously. Given that the sum of the numbers appearing on the three dice is \(10\), find the conditional probability that at least one die shows \(4\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Three fair dice give outcomes \((x_1, x_2, x_3) \in \{1, \dots, 6\}^3\). Let \(E\) be the event \(x_1 + x_2 + x_3 = 10\), and \(F\) be the event that at least one \(x_i = 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All \(216\) ordered outcomes are equally likely, so \(P(F \mid E) = \dfrac{|F \cap E|}{|E|}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of ordered solutions to \(x_1 + x_2 + x_3 = 10\) with \(1 \le x_i \le 6\) equals the coefficient of \(x^{10}\) in \((x + x^2 + \dots + x^6)^3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;\(|E|\) is the coefficient of \(x^7\) in \((1 - x^6)^3(1 - x)^{-3}\):
+\[|E| = \binom{7 + 2}{2} - 3\binom{1 + 2}{2} = 36 - 9 = 27\]
+For \(|F \cap E|\), if one die shows \(4\), the remaining two sum to \(6\). The possible unordered multisets containing at least one \(4\) are \(\{4, 5, 1\}\) (\(3! = 6\) permutations), \(\{4, 4, 2\}\) (\(3!/2! = 3\) permutations), and \(\{4, 3, 3\}\) (\(3!/2! = 3\) permutations), giving \(|F \cap E| = 6 + 3 + 3 = 12\).
+Thus:
+\[P(F \mid E) = \frac{12}{27} = \frac{4}{9} = 0.4444\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Triples summing to \(10\) without \(4\) are permutations of \(\{6,3,1\}\) (\(6\)), \(\{6,2,2\}\) (\(3\)), and \(\{5,3,2\}\) (\(6\)), totaling \(15\), and \(15 + 12 = 27\). Truncated to two decimal places, the answer is \(0.44\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.44</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q11 - Shortest distance between two skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(d\) be the shortest distance between the two skew lines
+\[L_1 : \frac{x - 1}{2} = \frac{y + 1}{-1} = \frac{z - 2}{1} \quad \text{and} \quad L_2 : \frac{x - 2}{1} = \frac{y - 1}{2} = \frac{z + 1}{-1}\]
+Find the value of \(7d^2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\) passes through \(A_1(1, -1, 2)\) with direction vector \(\vec{d}_1 = (2, -1, 1)\). Line \(L_2\) passes through \(A_2(2, 1, -1)\) with direction vector \(\vec{d}_2 = (1, 2, -1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard 3D Cartesian coordinates and vector shortest-distance formula apply.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;\[d = \frac{\left|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{d}_1 \times \vec{d}_2)\right|}{|\vec{d}_1 \times \vec{d}_2|}\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{a}_2 - \vec{a}_1 = (1, 2, -3)\) and:
+\[\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; -1 &amp; 1 \\ 1 &amp; 2 &amp; -1 \end{vmatrix} = (-1, 3, 5)\]
+Then \(|\vec{d}_1 \times \vec{d}_2| = \sqrt{1 + 9 + 25} = \sqrt{35}\), and \((\vec{a}_2 - \vec{a}_1) \cdot (\vec{d}_1 \times \vec{d}_2) = 1(-1) + 2(3) + (-3)(5) = -10\).
+Hence \(d = \dfrac{10}{\sqrt{35}}\), and:
+\[7d^2 = 7 \cdot \frac{100}{35} = 20\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{d}_1 \times \vec{d}_2 \ne \vec{0}\) and the scalar triple product is non-zero, the lines are skew and \(7d^2 = 20\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>20</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q12 - Weighted sum of binomial expansion coefficients</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; Consider the polynomial \(P(x) = (1 + 2x)^6\). Let \(a_0, a_1, a_2, \dots, a_6\) be the coefficients in its expansion
+\[P(x) = \sum_{k=0}^{6} a_k x^k\]&lt;/p&gt;&lt;p&gt;Find the value of \(\displaystyle \sum_{k=1}^{6} k a_k\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P(x) = (1 + 2x)^6 = \sum_{k=0}^{6} a_k x^k\). We need \(\sum_{k=1}^{6} k a_k\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(P(x)\) is a polynomial, so term-by-term differentiation is valid for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Differentiating \(P(x) = \sum_{k=0}^{6} a_k x^k\) gives \(P'(x) = \sum_{k=1}^{6} k a_k x^{k-1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;By the chain rule, \(P'(x) = 6(1 + 2x)^5 \cdot 2 = 12(1 + 2x)^5\). Evaluating at \(x = 1\):
+\[\sum_{k=1}^{6} k a_k = P'(1) = 12(1 + 2)^5 = 12 \cdot 243 = 2916\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, \(a_k = \binom{6}{k}2^k\) and \(k\binom{6}{k} = 6\binom{5}{k-1}\), giving \(12(1+2)^5 = 2916\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2916</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q13 - Variance of random variable from binomial coefficients</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; Consider the polynomial \(P(x) = (1 + 2x)^6\). Let \(a_0, a_1, a_2, \dots, a_6\) be the coefficients in its expansion
+\[P(x) = \sum_{k=0}^{6} a_k x^k\]&lt;/p&gt;&lt;p&gt;A discrete random variable \(X\) takes values \(0, 1, 2, \dots, 6\) with probabilities \(P(X = k) = \dfrac{a_k}{\sum_{j=0}^{6} a_j}\) for \(k = 0, 1, \dots, 6\). Find the variance \(\operatorname{Var}(X)\) of \(X\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From \(P(x) = (1 + 2x)^6 = \sum_{k=0}^{6} a_k x^k\), we have \(a_k = \binom{6}{k}2^k\), and \(P(X = k) = \dfrac{a_k}{\sum_{j=0}^{6} a_j}\) for \(k \in \{0, 1, \dots, 6\}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a_k &gt; 0\), the probabilities are non-negative and sum to \(1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;\(\mathbb{E}[X] = \sum_{k=0}^{6} k P(X = k)\), \(\mathbb{E}[X(X-1)] = \sum_{k=2}^{6} k(k-1) P(X = k)\), and \(\operatorname{Var}(X) = \mathbb{E}[X^2] - (\mathbb{E}[X])^2 = \mathbb{E}[X(X-1)] + \mathbb{E}[X] - (\mathbb{E}[X])^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Note that \(\sum_{j=0}^{6} a_j = P(1) = 3^6\).
+Using \(P'(x) = 12(1 + 2x)^5\) and \(P''(x) = 120(1 + 2x)^4\):
+\[\mathbb{E}[X] = \frac{P'(1)}{P(1)} = \frac{12 \cdot 3^5}{3^6} = \frac{12}{3} = 4\]
+\[\mathbb{E}[X(X - 1)] = \frac{P''(1)}{P(1)} = \frac{120 \cdot 3^4}{3^6} = \frac{120}{9} = \frac{40}{3}\]
+Therefore:
+\[\operatorname{Var}(X) = \frac{40}{3} + 4 - 4^2 = \frac{40}{3} - 12 = \frac{4}{3} = 1.3333\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Equivalently, \(P(X = k) = \binom{6}{k}\left(\frac{2}{3}\right)^k\left(\frac{1}{3}\right)^{6-k}\), which is a binomial distribution with \(n = 6\) and \(p = \frac{2}{3}\), giving \(\operatorname{Var}(X) = np(1 - p) = 6 \cdot \frac{2}{3} \cdot \frac{1}{3} = \frac{4}{3}\). Truncated to two decimal places, the answer is \(1.33\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.33</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q14 - Area of triangle formed by tangent and axes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; Consider the curve \(C\) defined by \(y = x + \dfrac{4}{x^2}\) for \(x &gt; 0\). For any \(t \in (0, 2)\), the tangent to \(C\) at the point \(P\left(t, t + \dfrac{4}{t^2}\right)\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\), and \(O\) denotes the origin.&lt;/p&gt;&lt;p&gt;If \(t = 1\), find the area of \(\triangle OAB\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The curve is \(y = x + \dfrac{4}{x^2}\) (\(x &gt; 0\)), and we consider the tangent at \(P\) for \(t = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Cartesian coordinates apply, with \(O(0, 0)\) as the origin.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The tangent at \((t, y(t))\) is \(y - y(t) = y'(t)(x - t)\). If the \(x\)- and \(y\)-intercepts are \(a\) and \(b\), the area of \(\triangle OAB\) is \(\dfrac{1}{2}|ab|\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;At \(t = 1\), \(y(1) = 1 + \frac{4}{1} = 5\), so \(P = (1, 5)\).
+Differentiating \(y = x + 4x^{-2}\) gives \(y'(x) = 1 - \dfrac{8}{x^3}\). At \(t = 1\), \(y'(1) = 1 - 8 = -7\).
+The tangent line at \(P(1, 5)\) is:
+\[y - 5 = -7(x - 1) \implies 7x + y = 12\]
+Setting \(y = 0\) gives \(A = \left(\dfrac{12}{7}, 0\right)\), and setting \(x = 0\) gives \(B = (0, 12)\).
+Thus, the area of \(\triangle OAB\) is:
+\[\text{Area}(\triangle OAB) = \frac{1}{2} \cdot \frac{12}{7} \cdot 12 = \frac{72}{7} = 10.2857\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both intercepts are positive, confirming a non-degenerate triangle in the first quadrant. Truncated to two decimal places, the area is \(10.28\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10.28</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q15 - Minimum area of triangle formed by tangent</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem:&lt;/strong&gt; Consider the curve \(C\) defined by \(y = x + \dfrac{4}{x^2}\) for \(x &gt; 0\). For any \(t \in (0, 2)\), the tangent to \(C\) at the point \(P\left(t, t + \dfrac{4}{t^2}\right)\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\), and \(O\) denotes the origin.&lt;/p&gt;&lt;p&gt;Find the minimum possible area of \(\triangle OAB\) as \(t\) varies over the interval \((0, 2)\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For \(t \in (0, 2)\), \(P\left(t, t + \frac{4}{t^2}\right)\) lies on \(y = x + \frac{4}{x^2}\). The tangent at \(P\) meets the axes at \(A\) and \(B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(t \in (0, 2)\), the slope \(y'(t) = 1 - \frac{8}{t^3} &lt; 0\), so both intercepts \(x_A\) and \(y_B\) are positive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;To minimize \(\dfrac{c}{f(t)}\) where \(c &gt; 0\) and \(f(t) &gt; 0\), we maximize \(f(t)\) using the first and second derivative tests.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The tangent at \(P\) is \(y - \left(t + \frac{4}{t^2}\right) = \left(1 - \frac{8}{t^3}\right)(x - t)\).
+Setting \(x = 0\) gives the \(y\)-intercept:
+\[y_B = t + \frac{4}{t^2} - t\left(1 - \frac{8}{t^3}\right) = \frac{12}{t^2}\]
+Setting \(y = 0\) gives the \(x\)-intercept:
+\[x_A = t - \frac{t + \frac{4}{t^2}}{1 - \frac{8}{t^3}} = t - \frac{t(t^3 + 4)}{t^3 - 8} = \frac{-12t}{t^3 - 8} = \frac{12t}{8 - t^3}\]
+Hence the area of \(\triangle OAB\) as a function of \(t\) is:
+\[\text{Area}(t) = \frac{1}{2} x_A y_B = \frac{1}{2} \cdot \frac{12t}{8 - t^3} \cdot \frac{12}{t^2} = \frac{72}{8t - t^4}\]
+To minimize \(\text{Area}(t)\) on \((0, 2)\), we maximize \(f(t) = 8t - t^4\). Differentiating:
+\[f'(t) = 8 - 4t^3 = 0 \implies t^3 = 2 \implies t = 2^{1/3} \in (0, 2)\]
+Since \(f''(t) = -12t^2 &lt; 0\) on \((0, 2)\), \(t = 2^{1/3}\) gives the unique global maximum of \(f(t)\), which is:
+\[f\left(2^{1/3}\right) = 8(2^{1/3}) - 2(2^{1/3}) = 6 \cdot 2^{1/3}\]
+Thus the minimum area is:
+\[\text{Area}_{\min} = \frac{72}{6 \cdot 2^{1/3}} = \frac{12}{2^{1/3}} = 6 \cdot 4^{1/3} \approx 6 \times 1.587401 = 9.5244\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(t = 1\), \(\text{Area}(1) = \frac{72}{7} \approx 10.2857 &gt; 9.5244\), and as \(t \to 0^+\) or \(t \to 2^-\), \(\text{Area}(t) \to \infty\). Truncated to two decimal places, the minimum area is \(9.52\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9.52</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

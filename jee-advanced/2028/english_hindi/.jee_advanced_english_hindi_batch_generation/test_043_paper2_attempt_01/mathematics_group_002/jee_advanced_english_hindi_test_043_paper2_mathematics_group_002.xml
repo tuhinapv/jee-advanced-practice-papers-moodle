@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Definite integral of differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function satisfying the differential equation
+\[\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\]
+with the initial condition \(y(0) = 1\). What is the value of \(\int_{0}^{1} (1 + x^2) y(x)\, dx\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y = y(x)\) एक अवकलनीय फलन है जो अवकल समीकरण
+\[\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\]
+को प्रारंभिक प्रतिबंध \(y(0) = 1\) के साथ संतुष्ट करता है। \(\int_{0}^{1} (1 + x^2) y(x)\, dx\) का मान क्या है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \(\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\) for \(x \in \mathbb{R}\), with the initial condition \(y(0) = 1\). We need to evaluate the definite integral \(I = \int_{0}^{1} (1 + x^2) y(x)\, dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(1 + x^2 \ge 1 &amp;gt; 0\) for all real \(x\), all rational terms and \(\ln(1 + x^2)\) are well-defined and continuous on \([0, 1]\). Standard principal values are used for \(\arctan(1) = \frac{\pi}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear first-order differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\mu(x) = e^{\int P(x)\, dx}\), and the equation becomes \(\frac{d}{dx}\big(\mu(x) y\big) = \mu(x) Q(x)\). Integration by parts is given by \(\int u\, dv = uv - \int v\, du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(P(x) = \frac{2x}{1 + x^2}\), so the integrating factor is
+\[\mu(x) = \exp\left(\int \frac{2x}{1 + x^2}\, dx\right) = \exp\big(\ln(1 + x^2)\big) = 1 + x^2.\]
+Multiplying the differential equation by \(1 + x^2\) gives
+\[\frac{d}{dx}\big((1 + x^2) y(x)\big) = \frac{4x^3}{1 + x^2} = 4x - \frac{4x}{1 + x^2}.\]
+Integrating both sides from \(0\) to \(x\):
+\[(1 + x^2) y(x) - (1 + 0^2) y(0) = \int_{0}^{x} \left(4t - \frac{4t}{1 + t^2}\right) dt = \left[2t^2 - 2\ln(1 + t^2)\right]_{0}^{x} = 2x^2 - 2\ln(1 + x^2).\]
+Using \(y(0) = 1\), we obtain
+\[(1 + x^2) y(x) = 1 + 2x^2 - 2\ln(1 + x^2).\]
+Now substitute this into the required integral:
+\[I = \int_{0}^{1} \big(1 + 2x^2 - 2\ln(1 + x^2)\big)\, dx = \left[x + \frac{2x^3}{3}\right]_{0}^{1} - 2\int_{0}^{1} \ln(1 + x^2)\, dx = \frac{5}{3} - 2\int_{0}^{1} \ln(1 + x^2)\, dx.\]
+Evaluate \(\int_{0}^{1} \ln(1 + x^2)\, dx\) using integration by parts with \(u = \ln(1 + x^2)\) and \(dv = dx\):
+\[\int_{0}^{1} \ln(1 + x^2)\, dx = \Big[x\ln(1 + x^2)\Big]_{0}^{1} - \int_{0}^{1} \frac{2x^2}{1 + x^2}\, dx = \ln 2 - 2\int_{0}^{1} \left(1 - \frac{1}{1 + x^2}\right) dx.\]
+\[= \ln 2 - 2\Big[x - \arctan x\Big]_{0}^{1} = \ln 2 - 2\left(1 - \frac{\pi}{4}\right) = \ln 2 - 2 + \frac{\pi}{2}.\]
+Therefore,
+\[I = \frac{5}{3} - 2\left(\ln 2 - 2 + \frac{\pi}{2}\right) = \frac{5}{3} + 4 - \pi - 2\ln 2 = \frac{17}{3} - \pi - 2\ln 2.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Let us check the sign and bounds: on \([0, 1]\), \(2x^2 \ge 2\ln(1 + x^2)\) because \(\ln(1 + u) \le u\) for \(u \ge 0\). Thus \((1 + x^2) y(x) \ge 1\), which implies \(I &amp;gt; 1\). Numerically, \(\frac{17}{3} - \pi - 2\ln 2 \approx 5.667 - 3.142 - 1.386 = 1.139 &amp;gt; 1\), confirming consistency. Hence, the value of the definite integral is \(\frac{17}{3} - \pi - 2\ln 2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in \mathbb{R}\) के लिए प्रथम-कोटि का अवकल समीकरण \(\frac{dy}{dx} + \frac{2x}{1 + x^2}y = \frac{4x^3}{(1 + x^2)^2}\) तथा प्रारंभिक प्रतिबंध \(y(0) = 1\) दिया गया है। हमें निश्चित समाकल \(I = \int_{0}^{1} (1 + x^2) y(x)\, dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि सभी वास्तविक \(x\) के लिए \(1 + x^2 \ge 1 &amp;gt; 0\) है, सभी परिमेय पद और \(\ln(1 + x^2)\) अंतराल \([0, 1]\) पर सुपरिभाषित और संतत हैं। \(\arctan(1) = \frac{\pi}{4}\) के लिए मानक मुख्य मान का उपयोग किया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;रैखिक प्रथम-कोटि अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) के लिए समाकलन गुणांक \(\mu(x) = e^{\int P(x)\, dx}\) होता है, और समीकरण \(\frac{d}{dx}\big(\mu(x) y\big) = \mu(x) Q(x)\) के रूप में लिखा जाता है। खंडशः समाकलन का सूत्र \(\int u\, dv = uv - \int v\, du\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;यहाँ \(P(x) = \frac{2x}{1 + x^2}\) है, अतः समाकलन गुणांक है:
+\[\mu(x) = \exp\left(\int \frac{2x}{1 + x^2}\, dx\right) = \exp\big(\ln(1 + x^2)\big) = 1 + x^2.\]
+अवकल समीकरण को \(1 + x^2\) से गुणा करने पर प्राप्त होता है:
+\[\frac{d}{dx}\big((1 + x^2) y(x)\big) = \frac{4x^3}{1 + x^2} = 4x - \frac{4x}{1 + x^2}.\]
+दोनों पक्षों का \(0\) से \(x\) तक समाकलन करने पर:
+\[(1 + x^2) y(x) - (1 + 0^2) y(0) = \int_{0}^{x} \left(4t - \frac{4t}{1 + t^2}\right) dt = \left[2t^2 - 2\ln(1 + t^2)\right]_{0}^{x} = 2x^2 - 2\ln(1 + x^2).\]
+\(y(0) = 1\) का उपयोग करने पर हमें प्राप्त होता है:
+\[(1 + x^2) y(x) = 1 + 2x^2 - 2\ln(1 + x^2).\]
+अब इसे अभीष्ट समाकल में प्रतिस्थापित करने पर:
+\[I = \int_{0}^{1} \big(1 + 2x^2 - 2\ln(1 + x^2)\big)\, dx = \left[x + \frac{2x^3}{3}\right]_{0}^{1} - 2\int_{0}^{1} \ln(1 + x^2)\, dx = \frac{5}{3} - 2\int_{0}^{1} \ln(1 + x^2)\, dx.\]
+\(u = \ln(1 + x^2)\) और \(dv = dx\) लेकर खंडशः समाकलन द्वारा \(\int_{0}^{1} \ln(1 + x^2)\, dx\) का मान निकालने पर:
+\[\int_{0}^{1} \ln(1 + x^2)\, dx = \Big[x\ln(1 + x^2)\Big]_{0}^{1} - \int_{0}^{1} \frac{2x^2}{1 + x^2}\, dx = \ln 2 - 2\int_{0}^{1} \left(1 - \frac{1}{1 + x^2}\right) dx.\]
+\[= \ln 2 - 2\Big[x - \arctan x\Big]_{0}^{1} = \ln 2 - 2\left(1 - \frac{\pi}{4}\right) = \ln 2 - 2 + \frac{\pi}{2}.\]
+अतः,
+\[I = \frac{5}{3} - 2\left(\ln 2 - 2 + \frac{\pi}{2}\right) = \frac{5}{3} + 4 - \pi - 2\ln 2 = \frac{17}{3} - \pi - 2\ln 2.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;आइए चिह्न और सीमाओं की जाँच करें: अंतराल \([0, 1]\) पर \(2x^2 \ge 2\ln(1 + x^2)\) है क्योंकि \(u \ge 0\) के लिए \(\ln(1 + u) \le u\) होता है। इस प्रकार \((1 + x^2) y(x) \ge 1\), जिससे \(I &amp;gt; 1\) प्राप्त होता है। संख्यात्मक रूप से, \(\frac{17}{3} - \pi - 2\ln 2 \approx 5.667 - 3.142 - 1.386 = 1.139 &amp;gt; 1\), जो संगतता की पुष्टि करता है। अतः, निश्चित समाकल का मान \(\frac{17}{3} - \pi - 2\ln 2\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{11}{3} - \pi + 2\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{17}{3} - \frac{\pi}{2} - 2\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{17}{3} - \pi - 2\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{14}{3} - \pi - \ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_MULTIPLE_CORRECT_Q02 - Scalar triple product and reciprocal vector triad</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\), and
+\[\vec{a} \cdot \vec{b} = 1, \quad \vec{b} \cdot \vec{c} = 2, \quad \vec{c} \cdot \vec{a} = 1.\]
+Define the reciprocal vectors \(\vec{p} = \frac{\vec{b} \times \vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]}\), \(\vec{q} = \frac{\vec{c} \times \vec{a}}{[\vec{a}\ \vec{b}\ \vec{c}]}\), and \(\vec{r} = \frac{\vec{a} \times \vec{b}}{[\vec{a}\ \vec{b}\ \vec{c}]}\), where \([\vec{a}\ \vec{b}\ \vec{c}] = \vec{a} \cdot (\vec{b} \times \vec{c})\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\mathbb{R}^3\) में \(\vec{a}, \vec{b}, \vec{c}\) तीन असमतलीय सदिश हैं, जो इस प्रकार हैं कि \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\), तथा
+\[\vec{a} \cdot \vec{b} = 1, \quad \vec{b} \cdot \vec{c} = 2, \quad \vec{c} \cdot \vec{a} = 1.\]
+व्युत्क्रम सदिशों को \(\vec{p} = \frac{\vec{b} \times \vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]}\), \(\vec{q} = \frac{\vec{c} \times \vec{a}}{[\vec{a}\ \vec{b}\ \vec{c}]}\), और \(\vec{r} = \frac{\vec{a} \times \vec{b}}{[\vec{a}\ \vec{b}\ \vec{c}]}\) के रूप में परिभाषित किया गया है, जहाँ \([\vec{a}\ \vec{b}\ \vec{c}] = \vec{a} \cdot (\vec{b} \times \vec{c})\) है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\) and dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), \(\vec{c} \cdot \vec{a} = 1\). The reciprocal vectors are \(\vec{p}, \vec{q}, \vec{r}\) defined via the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the vectors are non-coplanar, \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\), so \(\vec{p}, \vec{q}, \vec{r}\) are well-defined. Standard right-handed cross product conventions apply in \(\mathbb{R}^3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The square of the scalar triple product equals the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. Lagrange's identity for cross products: \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2 |\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2\).&lt;br/&gt;
+3. Vector triple product identity: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\).&lt;br/&gt;
+4. Reciprocal system orthogonality: \(\vec{a} \cdot \vec{p} = \vec{b} \cdot \vec{q} = \vec{c} \cdot \vec{r} = 1\), while all mixed dot products between \(\{\vec{a}, \vec{b}, \vec{c}\}\) and \(\{\vec{p}, \vec{q}, \vec{r}\}\) vanish.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 4 &amp;amp; 2 \\ 1 &amp;amp; 2 &amp;amp; 4 \end{vmatrix} = 1(16 - 4) - 1(4 - 2) + 1(2 - 4) = 12 - 2 - 2 = 8.\]
+Taking the absolute value gives \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \sqrt{8} = 2\sqrt{2}\). Thus, the relation \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = 2\sqrt{2}\) is true.&lt;br/&gt;&lt;br/&gt;
+Next, compute \(|\vec{a} \times (\vec{b} \times \vec{c})|\):
+\[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 1\vec{b} - 1\vec{c} = \vec{b} - \vec{c}.\]
+Taking the squared magnitude:
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b} \cdot \vec{c}) = 4 + 4 - 2(2) = 4.\]
+Hence \(|\vec{a} \times (\vec{b} \times \vec{c})| = 2\), not \(4\).&lt;br/&gt;&lt;br/&gt;
+Next, compute \(|\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2\):
+\[|\vec{b} \times \vec{c}|^2 = |\vec{b}|^2 |\vec{c}|^2 - (\vec{b} \cdot \vec{c})^2 = 4 \cdot 4 - 2^2 = 12,\]
+\[|\vec{c} \times \vec{a}|^2 = |\vec{c}|^2 |\vec{a}|^2 - (\vec{c} \cdot \vec{a})^2 = 4 \cdot 1 - 1^2 = 3,\]
+\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = 1 \cdot 4 - 1^2 = 3.\]
+Dividing by \([\vec{a}\ \vec{b}\ \vec{c}]^2 = 8\):
+\[|\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2 = \frac{12 + 3 + 3}{8} = \frac{18}{8} = \frac{9}{4},\]
+which is not \(\frac{9}{2}\).&lt;br/&gt;&lt;br/&gt;
+Finally, evaluate \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r})\):
+Using \(\vec{a}\cdot\vec{p} = \frac{\vec{a}\cdot(\vec{b}\times\vec{c})}{[\vec{a}\ \vec{b}\ \vec{c}]} = 1\), \(\vec{b}\cdot\vec{q} = 1\), \(\vec{c}\cdot\vec{r} = 1\), and \(\vec{a}\cdot\vec{q} = \vec{a}\cdot\vec{r} = \vec{b}\cdot\vec{p} = \vec{b}\cdot\vec{r} = \vec{c}\cdot\vec{p} = \vec{c}\cdot\vec{q} = 0\), we get
+\[(\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r}) = 1 + 1 + 1 = 3.\]
+Thus, the relation \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r}) = 3\) is true.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the Gram determinant is \(8 &amp;gt; 0\), the vectors are indeed non-coplanar and all magnitudes satisfy the triangle and Cauchy–Schwarz inequalities. The two correct statements are \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = 2\sqrt{2}\) and \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r}) = 3\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}^3\) में तीन असमतलीय सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जिनके परिमाण \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\) तथा अदिश गुणनफल \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), \(\vec{c} \cdot \vec{a} = 1\) हैं। व्युत्क्रम सदिश \(\vec{p}, \vec{q}, \vec{r}\) को अदिश त्रिक गुणनफल \([\vec{a}\ \vec{b}\ \vec{c}]\) के पदों में परिभाषित किया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि सदिश असमतलीय हैं, \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\) है, अतः \(\vec{p}, \vec{q}, \vec{r}\) सुपरिभाषित हैं। \(\mathbb{R}^3\) में सदिश गुणनफल के लिए मानक दक्षिणावर्त परिपाटी लागू होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल का वर्ग ग्राम सारणिक (Gram determinant) के बराबर होता है:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. सदिश गुणनफल के लिए लग्रांज की सर्वसमिका: \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2 |\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2\)।&lt;br/&gt;
+3. सदिश त्रिक गुणनफल सर्वसमिका: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\)।&lt;br/&gt;
+4. व्युत्क्रम निकाय की लांबिकता: \(\vec{a} \cdot \vec{p} = \vec{b} \cdot \vec{q} = \vec{c} \cdot \vec{r} = 1\), जबकि \(\{\vec{a}, \vec{b}, \vec{c}\}\) और \(\{\vec{p}, \vec{q}, \vec{r}\}\) के बीच अन्य सभी मिश्रित अदिश गुणनफल शून्य होते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, ग्राम सारणिक से \([\vec{a}\ \vec{b}\ \vec{c}]^2\) की गणना करते हैं:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 4 &amp;amp; 2 \\ 1 &amp;amp; 2 &amp;amp; 4 \end{vmatrix} = 1(16 - 4) - 1(4 - 2) + 1(2 - 4) = 12 - 2 - 2 = 8.\]
+निरपेक्ष मान लेने पर \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \sqrt{8} = 2\sqrt{2}\) प्राप्त होता है। अतः संबंध \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = 2\sqrt{2}\) सत्य है।&lt;br/&gt;&lt;br/&gt;
+अब \(|\vec{a} \times (\vec{b} \times \vec{c})|\) की गणना करते हैं:
+\[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 1\vec{b} - 1\vec{c} = \vec{b} - \vec{c}.\]
+परिमाण का वर्ग लेने पर:
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b} \cdot \vec{c}) = 4 + 4 - 2(2) = 4.\]
+इसलिए \(|\vec{a} \times (\vec{b} \times \vec{c})| = 2\) है, न कि \(4\)।&lt;br/&gt;&lt;br/&gt;
+आगे, \(|\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2\) की गणना करते हैं:
+\[|\vec{b} \times \vec{c}|^2 = |\vec{b}|^2 |\vec{c}|^2 - (\vec{b} \cdot \vec{c})^2 = 4 \cdot 4 - 2^2 = 12,\]
+\[|\vec{c} \times \vec{a}|^2 = |\vec{c}|^2 |\vec{a}|^2 - (\vec{c} \cdot \vec{a})^2 = 4 \cdot 1 - 1^2 = 3,\]
+\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = 1 \cdot 4 - 1^2 = 3.\]
+\([\vec{a}\ \vec{b}\ \vec{c}]^2 = 8\) से भाग देने पर:
+\[|\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2 = \frac{12 + 3 + 3}{8} = \frac{18}{8} = \frac{9}{4},\]
+जो \(\frac{9}{2}\) के बराबर नहीं है।&lt;br/&gt;&lt;br/&gt;
+अंत में, \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r})\) का मान निकालते हैं:
+\(\vec{a}\cdot\vec{p} = \frac{\vec{a}\cdot(\vec{b}\times\vec{c})}{[\vec{a}\ \vec{b}\ \vec{c}]} = 1\), \(\vec{b}\cdot\vec{q} = 1\), \(\vec{c}\cdot\vec{r} = 1\), तथा \(\vec{a}\cdot\vec{q} = \vec{a}\cdot\vec{r} = \vec{b}\cdot\vec{p} = \vec{b}\cdot\vec{r} = \vec{c}\cdot\vec{p} = \vec{c}\cdot\vec{q} = 0\) का उपयोग करने पर:
+\[(\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r}) = 1 + 1 + 1 = 3.\]
+अतः संबंध \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r}) = 3\) सत्य है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि ग्राम सारणिक \(8 &amp;gt; 0\) है, सदिश वास्तव में असमतलीय हैं और सभी परिमाण त्रिभुज तथा कॉशी–श्वार्ज़ असमिकाओं को संतुष्ट करते हैं। दो सही कथन \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = 2\sqrt{2}\) तथा \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r}) = 3\) हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = 2\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{a} \times (\vec{b} \times \vec{c})| = 4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2 = \frac{9}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{p} + \vec{q} + \vec{r}) = 3\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Area bounded by parabola and piecewise lines</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area of the region \(R = \{(x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(2x + 3,\ 6 - x)\}\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;क्षेत्र \(R = \{(x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(2x + 3,\ 6 - x)\}\) का क्षेत्रफल ज्ञात कीजिए। (अपना उत्तर दशमलव के दो स्थानों तक संक्षिप्त करके दर्ज करें।)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R \subset \mathbb{R}^2\) is defined by the inequalities \(y \ge x^2\) and \(y \le \min(2x + 3,\ 6 - x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is a non-negative quantity obtained by integrating the vertical height \(y_{\text{upper}}(x) - y_{\text{lower}}(x)\) over all \(x\) for which \(y_{\text{upper}}(x) \ge y_{\text{lower}}(x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area enclosed between \(y = f(x)\) (upper boundary) and \(y = g(x)\) (lower boundary) on \([a, b]\) is \(A = \int_{a}^{b} \big(f(x) - g(x)\big)\, dx\), split at points where the analytic formula of \(f(x)\) changes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine where the two linear functions defining the upper boundary intersect:
+\[2x + 3 = 6 - x \implies 3x = 3 \implies x = 1, \quad y = 5.\]
+For \(x \le 1\), \(2x + 3 \le 6 - x\), so \(\min(2x + 3, 6 - x) = 2x + 3\).&lt;br/&gt;
+For \(x \ge 1\), \(6 - x \le 2x + 3\), so \(\min(2x + 3, 6 - x) = 6 - x\).&lt;br/&gt;&lt;br/&gt;
+Next, find the intersection of the lower boundary \(y = x^2\) with \(y = 2x + 3\) in the domain \(x \le 1\):
+\[x^2 = 2x + 3 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0.\]
+Since \(x \le 1\), the valid intersection is \(x = -1\).&lt;br/&gt;&lt;br/&gt;
+Next, find the intersection of \(y = x^2\) with \(y = 6 - x\) in the domain \(x \ge 1\):
+\[x^2 = 6 - x \implies x^2 + x - 6 = 0 \implies (x + 3)(x - 2) = 0.\]
+Since \(x \ge 1\), the valid intersection is \(x = 2\).&lt;br/&gt;&lt;br/&gt;
+Thus, the region \(R\) spans \(x \in [-1, 2]\), and the area is
+\[A = \int_{-1}^{1} (2x + 3 - x^2)\, dx + \int_{1}^{2} (6 - x - x^2)\, dx.\]
+Evaluating the first integral:
+\[\int_{-1}^{1} (2x + 3 - x^2)\, dx = \left[x^2 + 3x - \frac{x^3}{3}\right]_{-1}^{1} = \left(1 + 3 - \frac{1}{3}\right) - \left(1 - 3 + \frac{1}{3}\right) = \frac{11}{3} - \left(-\frac{5}{3}\right) = \frac{16}{3}.\]
+Evaluating the second integral:
+\[\int_{1}^{2} (6 - x - x^2)\, dx = \left[6x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{13}{6}.\]
+Adding both parts:
+\[A = \frac{16}{3} + \frac{13}{6} = \frac{32 + 13}{6} = \frac{45}{6} = \frac{15}{2} = 7.5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 1\), the parabola has \(y = 1 &amp;lt; 5\), so the region is strictly non-empty across \([-1, 2]\). The bounding rectangle \([-1, 2] \times [0, 5]\) has area \(3 \times 5 = 15\), and \(A = 7.5\) is half of this rectangle, which is geometrically plausible. Thus, the required area is \(7.5\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;क्षेत्र \(R \subset \mathbb{R}^2\) असमिकाओं \(y \ge x^2\) तथा \(y \le \min(2x + 3,\ 6 - x)\) द्वारा परिभाषित है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;क्षेत्रफल एक ऋणेतर राशि है जिसे उन सभी \(x\) पर ऊर्ध्वाधर ऊँचाई \(y_{\text{upper}}(x) - y_{\text{lower}}(x)\) का समाकलन करके प्राप्त किया जाता है, जहाँ \(y_{\text{upper}}(x) \ge y_{\text{lower}}(x)\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;अंतराल \([a, b]\) पर \(y = f(x)\) (ऊपरी सीमा) और \(y = g(x)\) (निचली सीमा) के बीच घिरा क्षेत्रफल \(A = \int_{a}^{b} \big(f(x) - g(x)\big)\, dx\) होता है, जिसे उन बिंदुओं पर विभाजित किया जाता है जहाँ \(f(x)\) का बीजीय सूत्र बदलता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, वह बिंदु ज्ञात करते हैं जहाँ ऊपरी सीमा को परिभाषित करने वाले दो रैखिक फलन प्रतिच्छेद करते हैं:
+\[2x + 3 = 6 - x \implies 3x = 3 \implies x = 1, \quad y = 5.\]
+\(x \le 1\) के लिए, \(2x + 3 \le 6 - x\), अतः \(\min(2x + 3, 6 - x) = 2x + 3\) है।&lt;br/&gt;
+\(x \ge 1\) के लिए, \(6 - x \le 2x + 3\), अतः \(\min(2x + 3, 6 - x) = 6 - x\) है।&lt;br/&gt;&lt;br/&gt;
+अब प्रांत \(x \le 1\) में निचली सीमा \(y = x^2\) का \(y = 2x + 3\) के साथ प्रतिच्छेद बिंदु ज्ञात करते हैं:
+\[x^2 = 2x + 3 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0.\]
+चूँकि \(x \le 1\) है, मान्य प्रतिच्छेद बिंदु \(x = -1\) है।&lt;br/&gt;&lt;br/&gt;
+अब प्रांत \(x \ge 1\) में \(y = x^2\) का \(y = 6 - x\) के साथ प्रतिच्छेद बिंदु ज्ञात करते हैं:
+\[x^2 = 6 - x \implies x^2 + x - 6 = 0 \implies (x + 3)(x - 2) = 0.\]
+चूँकि \(x \ge 1\) है, मान्य प्रतिच्छेद बिंदु \(x = 2\) है।&lt;br/&gt;&lt;br/&gt;
+इस प्रकार, क्षेत्र \(R\) अंतराल \(x \in [-1, 2]\) में फैला है, और क्षेत्रफल है:
+\[A = \int_{-1}^{1} (2x + 3 - x^2)\, dx + \int_{1}^{2} (6 - x - x^2)\, dx.\]
+पहले समाकल का मान निकालने पर:
+\[\int_{-1}^{1} (2x + 3 - x^2)\, dx = \left[x^2 + 3x - \frac{x^3}{3}\right]_{-1}^{1} = \left(1 + 3 - \frac{1}{3}\right) - \left(1 - 3 + \frac{1}{3}\right) = \frac{11}{3} - \left(-\frac{5}{3}\right) = \frac{16}{3}.\]
+दूसरे समाकल का मान निकालने पर:
+\[\int_{1}^{2} (6 - x - x^2)\, dx = \left[6x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{13}{6}.\]
+दोनों भागों को जोड़ने पर:
+\[A = \frac{16}{3} + \frac{13}{6} = \frac{32 + 13}{6} = \frac{45}{6} = \frac{15}{2} = 7.5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x = 1\) पर, परवलय के लिए \(y = 1 &amp;lt; 5\) है, अतः क्षेत्र \([-1, 2]\) पर पूर्णतः अरिक्त है। परिबद्ध आयत \([-1, 2] \times [0, 5]\) का क्षेत्रफल \(3 \times 5 = 15\) है, और \(A = 7.5\) इस आयत का आधा है, जो ज्यामितीय रूप से युक्तिसंगत है। अतः, अभीष्ट क्षेत्रफल \(7.5\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

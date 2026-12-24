@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral from first order differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+\[x \frac{dy}{dx} - 2y = x^4 \sin(x^2)\]
+&lt;p&gt;with \(y(\sqrt{\pi}) = \dfrac{3\pi}{2}\). Assuming \(f(x)\) is extended continuously to \(x = 0\), the value of \(\displaystyle\int_{0}^{\sqrt{\pi}} x\, y(x) \, dx\) is&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(y = f(x)\) on \((0, \infty)\) satisfying the differential equation \(x \dfrac{dy}{dx} - 2y = x^4 \sin(x^2)\), along with the boundary condition \(y(\sqrt{\pi}) = \dfrac{3\pi}{2}\). We need to evaluate the definite integral \(I = \displaystyle\int_{0}^{\sqrt{\pi}} x\, y(x) \, dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) on the domain \((0, \infty)\), we may divide the differential equation by \(x\) without losing solutions or dividing by zero. The function \(y(x)\) is extended continuously to \(x = 0\) so that the definite integral on \([0, \sqrt{\pi}]\) is well-defined.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation in standard form \(\dfrac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\mu(x) = e^{\int P(x)\,dx}\), and its general solution satisfies \(y \cdot \mu(x) = \displaystyle\int Q(x)\mu(x)\,dx + C\). Integration by parts is given by \(\displaystyle\int u\,dv = uv - \displaystyle\int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given differential equation by \(x\) yields the standard linear form:
+\[\frac{dy}{dx} - \frac{2}{x}y = x^3 \sin(x^2).\]
+Here \(P(x) = -\dfrac{2}{x}\), so the integrating factor is \(\mu(x) = \exp\left(\int -\frac{2}{x}\,dx\right) = e^{-2\ln x} = \frac{1}{x^2}\). Multiplying both sides by \(\dfrac{1}{x^2}\) gives:
+\[\frac{d}{dx}\left(\frac{y}{x^2}\right) = x \sin(x^2).\]
+Integrating both sides with respect to \(x\) using the substitution \(t = x^2\), \(dt = 2x\,dx\):
+\[\frac{y}{x^2} = \int x \sin(x^2)\,dx = \frac{1}{2}\int \sin t\,dt = -\frac{1}{2}\cos(x^2) + C,\]
+where \(C\) is an arbitrary constant. Thus \(y(x) = x^2\left(C - \frac{1}{2}\cos(x^2)\right)\). Applying \(y(\sqrt{\pi}) = \dfrac{3\pi}{2}\):
+\[\frac{3\pi}{2} = \pi\left(C - \frac{1}{2}\cos(\pi)\right) = \pi\left(C + \frac{1}{2}\right) \implies C = 1.\]
+Hence \(y(x) = x^2\left(1 - \dfrac{1}{2}\cos(x^2)\right)\), with \(\lim_{x \to 0^+} y(x) = 0\). Now we evaluate:
+\[I = \int_{0}^{\sqrt{\pi}} x\, y(x)\,dx = \int_{0}^{\sqrt{\pi}} x^3 \left(1 - \frac{1}{2}\cos(x^2)\right) dx.\]
+Let \(u = x^2\), so \(du = 2x\,dx\). When \(x = 0\), \(u = 0\); when \(x = \sqrt{\pi}\), \(u = \pi\):
+\[I = \frac{1}{2}\int_{0}^{\pi} u\left(1 - \frac{1}{2}\cos u\right) du = \frac{1}{2}\int_{0}^{\pi} u\,du - \frac{1}{4}\int_{0}^{\pi} u\cos u\,du.\]
+The first term is \(\frac{1}{2}\left[\frac{u^2}{2}\right]_{0}^{\pi} = \frac{\pi^2}{4}\). For the second term, integration by parts gives:
+\[\int_{0}^{\pi} u\cos u\,du = \Big[u\sin u\Big]_{0}^{\pi} - \int_{0}^{\pi} \sin u\,du = \Big[\cos u\Big]_{0}^{\pi} = -1 - 1 = -2.\]
+Combining both parts gives \(I = \dfrac{\pi^2}{4} - \dfrac{1}{4}(-2) = \dfrac{\pi^2 + 2}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([0, \sqrt{\pi}]\), \(1 - \frac{1}{2}\cos(x^2) \in \left[\frac{1}{2}, \frac{3}{2}\right]\), so \(I\) lies between \(\frac{\pi^2}{8} \approx 1.23\) and \(\frac{3\pi^2}{8} \approx 3.70\). Indeed, \(\dfrac{\pi^2 + 2}{4} \approx 2.97\) lies within this interval. Differentiating \(y(x) = x^2 - \frac{1}{2}x^2\cos(x^2)\) confirms \(x y^\prime(x) - 2y(x) = x^4\sin(x^2)\). Therefore, the value of the integral is \(\dfrac{\pi^2 + 2}{4}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 - 2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 + 2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 + 2}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi^2 - 1}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Properties of vector satisfying dot product conditions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and the angle between any two of them is \(\dfrac{\pi}{3}\). If \(\vec{v}\) is a vector in \(\mathbb{R}^3\) satisfying&lt;/p&gt;
+\[\vec{v} \cdot \vec{a} = 1, \quad \vec{v} \cdot \vec{b} = 2, \quad \text{and} \quad \vec{v} \cdot \vec{c} = 3,\]
+&lt;p&gt;then which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\). The angle between every pair of these vectors is \(\dfrac{\pi}{3}\). A vector \(\vec{v} \in \mathbb{R}^3\) satisfies \(\vec{v} \cdot \vec{a} = 1\), \(\vec{v} \cdot \vec{b} = 2\), and \(\vec{v} \cdot \vec{c} = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Because \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar, they form a basis of \(\mathbb{R}^3\). We define unit vectors \(\hat{a} = \vec{a}\), \(\hat{b} = \dfrac{\vec{b}}{2}\), and \(\hat{c} = \dfrac{\vec{c}}{3}\), so that \(\vec{v} = x\hat{a} + y\hat{b} + z\hat{c}\) for unique scalars \(x, y, z \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{p} \cdot \vec{q} = |\vec{p}||\vec{q}|\cos\theta\).&lt;br/&gt;2. Gram determinant for scalar triple product: \([\hat{a}\ \hat{b}\ \hat{c}]^2 = \det\begin{pmatrix} \hat{a}\cdot\hat{a} &amp; \hat{a}\cdot\hat{b} &amp; \hat{a}\cdot\hat{c} \\ \hat{b}\cdot\hat{a} &amp; \hat{b}\cdot\hat{b} &amp; \hat{b}\cdot\hat{c} \\ \hat{c}\cdot\hat{a} &amp; \hat{c}\cdot\hat{b} &amp; \hat{c}\cdot\hat{c} \end{pmatrix}\).&lt;br/&gt;3. Lagrange identity for cross products: \((\vec{p} \times \vec{q}) \cdot (\vec{r} \times \vec{s}) = (\vec{p} \cdot \vec{r})(\vec{q} \cdot \vec{s}) - (\vec{p} \cdot \vec{s})(\vec{q} \cdot \vec{r})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;In terms of the unit vectors \(\hat{a}, \hat{b}, \hat{c}\), we have \(\vec{v} \cdot \hat{a} = 1\), \(\vec{v} \cdot \hat{b} = 1\), \(\vec{v} \cdot \hat{c} = 1\), and \(\hat{a}\cdot\hat{b} = \hat{b}\cdot\hat{c} = \hat{c}\cdot\hat{a} = \cos\dfrac{\pi}{3} = \dfrac{1}{2}\). Taking dot products of \(\vec{v} = x\hat{a} + y\hat{b} + z\hat{c}\) with \(\hat{a}, \hat{b}, \hat{c}\) gives:
+\[x + \frac{1}{2}y + \frac{1}{2}z = 1, \quad \frac{1}{2}x + y + \frac{1}{2}z = 1, \quad \frac{1}{2}x + \frac{1}{2}y + z = 1.\]
+Adding all three equations yields \(2(x + y + z) = 3 \implies x + y + z = \dfrac{3}{2}\), and subtracting each equation gives \(x = y = z = \dfrac{1}{2}\). Therefore,
+\[\vec{v} = \frac{1}{2}\hat{a} + \frac{1}{2}\hat{b} + \frac{1}{2}\hat{c} = \frac{1}{2}\vec{a} + \frac{1}{4}\vec{b} + \frac{1}{6}\vec{c}.\]
+Hence, the relation \(\vec{v} = \dfrac{1}{2}\vec{a} + \dfrac{1}{3}\vec{b} + \dfrac{1}{6}\vec{c}\) is false because the coefficient of \(\vec{b}\) is \(\dfrac{1}{4}\), not \(\dfrac{1}{3}\).
+
+Next, \(|\vec{v}|^2 = \vec{v} \cdot \left(\frac{1}{2}\hat{a} + \frac{1}{2}\hat{b} + \frac{1}{2}\hat{c}\right) = \frac{1}{2}(1) + \frac{1}{2}(1) + \frac{1}{2}(1) = \frac{3}{2}\), so \(|\vec{v}| = \sqrt{\dfrac{3}{2}}\).
+
+Using Lagrange identity with \(\vec{a} \cdot \vec{b} = (1)(2)\cos\frac{\pi}{3} = 1\) and \(\vec{a} \cdot \vec{c} = (1)(3)\cos\frac{\pi}{3} = \frac{3}{2}\):
+\[(\vec{v} \times \vec{a}) \cdot (\vec{b} \times \vec{c}) = (\vec{v} \cdot \vec{b})(\vec{a} \cdot \vec{c}) - (\vec{v} \cdot \vec{c})(\vec{a} \cdot \vec{b}) = (2)\left(\frac{3}{2}\right) - (3)(1) = 0.\]
+
+From the Gram determinant of the unit vectors:
+\[[\hat{a}\ \hat{b}\ \hat{c}]^2 = \det\begin{pmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{pmatrix} = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2} \implies |[\hat{a}\ \hat{b}\ \hat{c}]| = \frac{1}{\sqrt{2}}.\]
+Thus \(|[\vec{a}\ \vec{b}\ \vec{c}]| = 1 \cdot 2 \cdot 3 \cdot \dfrac{1}{\sqrt{2}} = 3\sqrt{2}\). By multilinearity:
+\[[\vec{v}\ \vec{a}\ \vec{b}] = \left[\frac{1}{2}\vec{a} + \frac{1}{4}\vec{b} + \frac{1}{6}\vec{c}\ \ \vec{a}\ \ \vec{b}\right] = \frac{1}{6}[\vec{c}\ \vec{a}\ \vec{b}] = \frac{1}{6}[\vec{a}\ \vec{b}\ \vec{c}],\]
+so \(|[\vec{v}\ \vec{a}\ \vec{b}]| = \dfrac{3\sqrt{2}}{6} = \dfrac{1}{\sqrt{2}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the angle \(\phi\) between \(\vec{v}\) and \(\vec{a}\): \(\cos\phi = \dfrac{\vec{v}\cdot\vec{a}}{|\vec{v}||\vec{a}|} = \dfrac{1}{\sqrt{3/2}} = \sqrt{\dfrac{2}{3}} &lt; 1\), confirming geometric consistency. Thus, the three correct statements are \(|\vec{v}| = \sqrt{\dfrac{3}{2}}\), \((\vec{v} \times \vec{a}) \cdot (\vec{b} \times \vec{c}) = 0\), and \(|[\vec{v}\ \vec{a}\ \vec{b}]| = \dfrac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(|\vec{v}| = \sqrt{\dfrac{3}{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{v} = \dfrac{1}{2}\vec{a} + \dfrac{1}{3}\vec{b} + \dfrac{1}{6}\vec{c}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\((\vec{v} \times \vec{a}) \cdot (\vec{b} \times \vec{c}) = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(\left|[\vec{v}\ \vec{a}\ \vec{b}]\right| = \dfrac{1}{\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Definite integral using trigonometric identities and substitution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral&lt;/p&gt;
+\[I = \int_{0}^{\pi/2} \frac{8 \sin(2x)}{1 + \sin^4 x + \cos^4 x} \, dx.\]
+&lt;p&gt;(Enter your answer truncated to two decimal places.)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \displaystyle\int_{0}^{\pi/2} \frac{8 \sin(2x)}{1 + \sin^4 x + \cos^4 x} \, dx\) and express the result truncated to two decimal places.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(\left[0, \frac{\pi}{2}\right]\), both \(\sin(2x) \ge 0\) and \(1 + \sin^4 x + \cos^4 x \ge \frac{3}{2} &gt; 0\), so the integrand is continuous, bounded, and non-negative. Thus \(I &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Trigonometric identities: \(\sin^4 x + \cos^4 x = (\sin^2 x + \cos^2 x)^2 - 2\sin^2 x\cos^2 x = 1 - \dfrac{1}{2}\sin^2(2x)\) and \(\sin^2(2x) = 1 - \cos^2(2x)\).&lt;br/&gt;2. Standard integral: \(\displaystyle\int \frac{du}{a^2 + u^2} = \frac{1}{a}\arctan\left(\frac{u}{a}\right) + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the denominator in terms of \(\cos(2x)\):
+\[1 + \sin^4 x + \cos^4 x = 1 + \left(1 - \frac{1}{2}\sin^2(2x)\right) = 2 - \frac{1}{2}\big(1 - \cos^2(2x)\big) = \frac{3 + \cos^2(2x)}{2}.\]
+Substituting this into the integral gives:
+\[I = \int_{0}^{\pi/2} \frac{8 \sin(2x)}{\frac{3 + \cos^2(2x)}{2}} \, dx = 16 \int_{0}^{\pi/2} \frac{\sin(2x)}{3 + \cos^2(2x)} \, dx.\]
+Let \(u = \cos(2x)\), so that \(du = -2\sin(2x)\,dx\), or \(\sin(2x)\,dx = -\dfrac{du}{2}\). When \(x = 0\), \(u = 1\); when \(x = \dfrac{\pi}{2}\), \(u = -1\). Substituting gives:
+\[I = 16 \int_{1}^{-1} \frac{-du/2}{3 + u^2} = 8 \int_{-1}^{1} \frac{du}{3 + u^2} = 16 \int_{0}^{1} \frac{du}{(\sqrt{3})^2 + u^2} = \frac{16}{\sqrt{3}} \left[\arctan\left(\frac{u}{\sqrt{3}}\right)\right]_{0}^{1} = \frac{16}{\sqrt{3}} \cdot \frac{\pi}{6} = \frac{8\pi}{3\sqrt{3}}.\]
+Computing the numerical value: \(\dfrac{8\pi}{3\sqrt{3}} \approx 4.836798\ldots\), which truncated to two decimal places is \(4.83\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \(\left[0, \frac{\pi}{2}\right]\), the denominator \(1 + \sin^4 x + \cos^4 x\) lies between \(\frac{3}{2}\) and \(2\). Thus \(I\) must lie between \(\frac{1}{2}\int_{0}^{\pi/2} 8\sin(2x)\,dx = 4\) and \(\frac{2}{3}\int_{0}^{\pi/2} 8\sin(2x)\,dx = \frac{16}{3} \approx 5.33\). Indeed, \(4.83\) lies within this interval. Therefore, the required value truncated to two decimal places is \(4.83\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4.83</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

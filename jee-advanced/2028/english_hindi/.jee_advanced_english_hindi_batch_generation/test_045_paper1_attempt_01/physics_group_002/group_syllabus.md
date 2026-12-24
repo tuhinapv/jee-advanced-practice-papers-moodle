@@ -1,0 +1,3 @@
+## Modern Physics
+- Atomic nucleus; $\alpha, \beta$ and $\gamma$ radiations; Law of radioactive decay; Decay constant; Half-life and mean life; Binding energy and its calculation; Fission and fusion processes; Energy calculation in these processes.
+- Photoelectric effect; Bohr's theory of hydrogen-like atoms; Characteristic and continuous X-rays, Moseley's law; de Broglie wavelength of matter waves.

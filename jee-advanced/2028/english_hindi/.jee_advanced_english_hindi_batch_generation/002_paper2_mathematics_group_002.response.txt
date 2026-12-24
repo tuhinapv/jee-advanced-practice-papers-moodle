@@ -1,0 +1,210 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Definite integral involving exponential and modulus</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Evaluate the definite integral:&lt;/p&gt;
+      &lt;p&gt;\[I = \int_{-1}^{1} \frac{x^2 + |x| + 1}{x^2 + 2|x| + 1} \, e^{|x|} \, dx\]&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;निश्चित समाकल का मान ज्ञात कीजिए:&lt;/p&gt;
+      &lt;p&gt;\[I = \int_{-1}^{1} \frac{x^2 + |x| + 1}{x^2 + 2|x| + 1} \, e^{|x|} \, dx\]&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{-1}^{1} \frac{x^2 + |x| + 1}{x^2 + 2|x| + 1} \, e^{|x|} \, dx\) over the symmetric interval \([-1, 1]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(g(x) = \frac{x^2 + |x| + 1}{x^2 + 2|x| + 1} \, e^{|x|}\). Since \(|-x| = |x|\) and \((-x)^2 = x^2\), we have \(g(-x) = g(x)\), so \(g(x)\) is an even continuous function on \([-1, 1]\). For \(x \in [0, 1]\), we have \(|x| = x\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For an even continuous function on \([-a, a]\): \(\int_{-a}^{a} g(x) \, dx = 2 \int_{0}^{a} g(x) \, dx\).&lt;br/&gt;2. Standard exponential integration identity: \(\int e^x \big(f(x) + f'(x)\big) \, dx = e^x f(x) + C\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the even-function property on \([-1, 1]\):
+      \[I = 2 \int_{0}^{1} \frac{x^2 + x + 1}{x^2 + 2x + 1} \, e^x \, dx = 2 \int_{0}^{1} \frac{x^2 + x + 1}{(x + 1)^2} \, e^x \, dx\]
+      Rewrite the rational factor as:
+      \[\frac{x^2 + x + 1}{(x + 1)^2} = \frac{x(x + 1) + 1}{(x + 1)^2} = \frac{x}{x + 1} + \frac{1}{(x + 1)^2}\]
+      Let \(f(x) = \frac{x}{x + 1}\). Differentiating with respect to \(x\) gives:
+      \[f'(x) = \frac{(x + 1)(1) - x(1)}{(x + 1)^2} = \frac{1}{(x + 1)^2}\]
+      Therefore, the integrand is \(e^x \big(f(x) + f'(x)\big)\), whose antiderivative is \(e^x \frac{x}{x + 1}\). Applying the Fundamental Theorem of Integral Calculus:
+      \[I = 2 \left[ \frac{x e^x}{x + 1} \right]_{0}^{1} = 2 \left( \frac{1 \cdot e^1}{1 + 1} - \frac{0 \cdot e^0}{0 + 1} \right) = 2 \left( \frac{e}{2} - 0 \right) = e\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([0, 1]\), the integrand is strictly positive and lies between \(1\) and \(e\), so \(2 \int_0^1 g(x) \, dx\) must be positive and bounded by \(2e\). The value \(e \approx 2.718\) satisfies these bounds. Thus, the value of the definite integral is \(e\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें सममित अंतराल \([-1, 1]\) पर निश्चित समाकल \(I = \int_{-1}^{1} \frac{x^2 + |x| + 1}{x^2 + 2|x| + 1} \, e^{|x|} \, dx\) दिया गया है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;माना \(g(x) = \frac{x^2 + |x| + 1}{x^2 + 2|x| + 1} \, e^{|x|}\) है। चूँकि \(|-x| = |x|\) तथा \((-x)^2 = x^2\) है, इसलिए \(g(-x) = g(x)\) होगा, अर्थात \(g(x)\) अंतराल \([-1, 1]\) पर एक सम संतत फलन है। \(x \in [0, 1]\) के लिए \(|x| = x\) होता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अंतराल \([-a, a]\) पर सम संतत फलन के लिए: \(\int_{-a}^{a} g(x) \, dx = 2 \int_{0}^{a} g(x) \, dx\)।&lt;br/&gt;2. मानक चरघातांकी समाकलन सर्वसमिका: \(\int e^x \big(f(x) + f'(x)\big) \, dx = e^x f(x) + C\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;अंतराल \([-1, 1]\) पर सम फलन के गुणधर्म का उपयोग करने पर:
+      \[I = 2 \int_{0}^{1} \frac{x^2 + x + 1}{x^2 + 2x + 1} \, e^x \, dx = 2 \int_{0}^{1} \frac{x^2 + x + 1}{(x + 1)^2} \, e^x \, dx\]
+      परिमेय व्यंजक को इस प्रकार लिखने पर:
+      \[\frac{x^2 + x + 1}{(x + 1)^2} = \frac{x(x + 1) + 1}{(x + 1)^2} = \frac{x}{x + 1} + \frac{1}{(x + 1)^2}\]
+      माना \(f(x) = \frac{x}{x + 1}\) है। \(x\) के सापेक्ष अवकलन करने पर:
+      \[f'(x) = \frac{(x + 1)(1) - x(1)}{(x + 1)^2} = \frac{1}{(x + 1)^2}\]
+      अतः समाकल्य \(e^x \big(f(x) + f'(x)\big)\) के रूप का है, जिसका प्रतिअवकलज \(e^x \frac{x}{x + 1}\) है। समाकलन के मूलभूत प्रमेय को लागू करने पर:
+      \[I = 2 \left[ \frac{x e^x}{x + 1} \right]_{0}^{1} = 2 \left( \frac{1 \cdot e^1}{1 + 1} - \frac{0 \cdot e^0}{0 + 1} \right) = 2 \left( \frac{e}{2} - 0 \right) = e\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\([0, 1]\) पर समाकल्य पूर्णतः धनात्मक है तथा \(1\) और \(e\) के बीच रहता है, इसलिए \(2 \int_0^1 g(x) \, dx\) धनात्मक और \(2e\) से कम होना चाहिए। मान \(e \approx 2.718\) इन सीमाओं को संतुष्ट करता है। अतः निश्चित समाकल का मान \(e\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{e}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2e\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(e\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(e - 1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_MULTIPLE_CORRECT_Q02 - Triple products and reciprocal vector properties</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{2}\) and the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Define \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\), and \(\vec{r} = \vec{c} \times \vec{a}\). Which of the following statements is/are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;माना \(\mathbb{R}^3\) में तीन मात्रक सदिश \(\vec{a}, \vec{b}, \vec{c}\) इस प्रकार हैं कि \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{2}\) तथा अदिश त्रिक गुणनफल \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है। \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\) और \(\vec{r} = \vec{c} \times \vec{a}\) परिभाषित कीजिए। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{2}\), and \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Also, \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\), and \(\vec{r} = \vec{c} \times \vec{a}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The vectors \(\vec{a}, \vec{b}, \vec{c}\) form a right-handed non-coplanar triad because \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Since each pair has dot product \(\frac{1}{2}\) and unit magnitudes, the angle between any two of \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{\pi}{3}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Gram determinant for scalar triple product: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;2. Triple product of cross products: \([\vec{a} \times \vec{b}\ \ \vec{b} \times \vec{c}\ \ \vec{c} \times \vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}]^2\).&lt;br/&gt;3. Lagrange's identity: \((\vec{u} \times \vec{v}) \cdot (\vec{w} \times \vec{z}) = (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{z}) - (\vec{u}\cdot\vec{z})(\vec{v}\cdot\vec{w})\).&lt;br/&gt;4. Vector triple product: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\):
+      \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]
+      Therefore, \([\vec{p}\ \vec{q}\ \vec{r}] = [\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{1}{2}\). Thus, the statement \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{2}\) is correct.&lt;br/&gt;&lt;br/&gt;Second, find the angle between \(\vec{p}\) and \(\vec{q}\). Since the angle between \(\vec{a}\) and \(\vec{b}\) (and between \(\vec{b}\) and \(\vec{c}\)) is \(\frac{\pi}{3}\), we have:
+      \[|\vec{p}| = |\vec{a} \times \vec{b}| = (1)(1)\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}, \qquad |\vec{q}| = |\vec{b} \times \vec{c}| = \frac{\sqrt{3}}{2}\]
+      Using Lagrange's identity:
+      \[\vec{p} \cdot \vec{q} = (\vec{a} \times \vec{b}) \cdot (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{b})(\vec{b}\cdot\vec{c}) - (\vec{a}\cdot\vec{c})(\vec{b}\cdot\vec{b}) = \left(\frac{1}{2}\right)\left(\frac{1}{2}\right) - \left(\frac{1}{2}\right)(1) = \frac{1}{4} - \frac{1}{2} = -\frac{1}{4}\]
+      Hence, the cosine of the angle between \(\vec{p}\) and \(\vec{q}\) is:
+      \[\cos\alpha = \frac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} = \frac{-1/4}{(\sqrt{3}/2)(\sqrt{3}/2)} = \frac{-1/4}{3/4} = -\frac{1}{3}\]
+      Thus, the statement that the cosine of the angle between \(\vec{p}\) and \(\vec{q}\) is \(-\frac{1}{3}\) is correct.&lt;br/&gt;&lt;br/&gt;Third, evaluate \(|\vec{a} \times (\vec{b} \times \vec{c})|\):
+      \[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c})\]
+      Taking the squared magnitude:
+      \[|\vec{a} \times (\vec{b} \times \vec{c})|^2 = \frac{1}{4}\left(|\vec{b}|^2 + |\vec{c}|^2 - 2\vec{b}\cdot\vec{c}\right) = \frac{1}{4}(1 + 1 - 1) = \frac{1}{4} \implies |\vec{a} \times (\vec{b} \times \vec{c})| = \frac{1}{2}\]
+      Hence, the claim that \(|\vec{a} \times (\vec{b} \times \vec{c})| = \frac{\sqrt{3}}{2}\) is incorrect.&lt;br/&gt;&lt;br/&gt;Fourth, suppose \(\vec{d}\) satisfies \(\vec{d}\cdot\vec{a} = \vec{d}\cdot\vec{b} = \vec{d}\cdot\vec{c} = 1\). Since \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent (non-coplanar), \(\vec{d}\) is uniquely determined. By symmetry, write \(\vec{d} = \lambda(\vec{a} + \vec{b} + \vec{c})\). Taking the dot product with \(\vec{a}\):
+      \[1 = \vec{d} \cdot \vec{a} = \lambda\left(|\vec{a}|^2 + \vec{b}\cdot\vec{a} + \vec{c}\cdot\vec{a}\right) = \lambda\left(1 + \frac{1}{2} + \frac{1}{2}\right) = 2\lambda \implies \lambda = \frac{1}{2}\]
+      Indeed, \(\vec{d} \cdot \vec{b} = \vec{d} \cdot \vec{c} = 1\) holds as well. Then:
+      \[|\vec{d}|^2 = \frac{1}{4}|\vec{a} + \vec{b} + \vec{c}|^2 = \frac{1}{4}\big(1 + 1 + 1 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a})\big) = \frac{1}{4}(3 + 3) = \frac{3}{2}\]
+      Thus, the statement \(|\vec{d}|^2 = \frac{3}{2}\) is correct.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All dot and triple product identities are consistent with unit vectors at mutual angles of \(60^\circ\) (forming edges of a regular tetrahedron of side \(1\)). The correct statements are: \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{2}\), the cosine of the angle between \(\vec{p}\) and \(\vec{q}\) is \(-\frac{1}{3}\), and \(|\vec{d}|^2 = \frac{3}{2}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दिया गया है कि \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{2}\), तथा \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है। साथ ही, \(\vec{p} = \vec{a} \times \vec{b}\), \(\vec{q} = \vec{b} \times \vec{c}\) और \(\vec{r} = \vec{c} \times \vec{a}\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सदिश \(\vec{a}, \vec{b}, \vec{c}\) एक दक्षिणावर्ती असमतलीय त्रिक बनाते हैं क्योंकि \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है। चूँकि प्रत्येक युग्म का अदिश गुणनफल \(\frac{1}{2}\) है और उनके परिमाण \(1\) हैं, इसलिए \(\vec{a}, \vec{b}, \vec{c}\) के किसी भी दो सदिशों के बीच का कोण \(\frac{\pi}{3}\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}\)।&lt;br/&gt;2. सदिश गुणनफलों का त्रिक गुणनफल: \([\vec{a} \times \vec{b}\ \ \vec{b} \times \vec{c}\ \ \vec{c} \times \vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}]^2\)।&lt;br/&gt;3. लाग्रांज सर्वसमिका: \((\vec{u} \times \vec{v}) \cdot (\vec{w} \times \vec{z}) = (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{z}) - (\vec{u}\cdot\vec{z})(\vec{v}\cdot\vec{w})\)।&lt;br/&gt;4. सदिश त्रिक गुणनफल: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले \([\vec{a}\ \vec{b}\ \vec{c}]^2\) की गणना करते हैं:
+      \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]
+      अतः \([\vec{p}\ \vec{q}\ \vec{r}] = [\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{1}{2}\) है। इसलिए कथन \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{2}\) सही है।&lt;br/&gt;&lt;br/&gt;दूसरा, \(\vec{p}\) और \(\vec{q}\) के बीच का कोण ज्ञात करते हैं। चूँकि \(\vec{a}\) व \(\vec{b}\) (तथा \(\vec{b}\) व \(\vec{c}\)) के बीच का कोण \(\frac{\pi}{3}\) है, इसलिए:
+      \[|\vec{p}| = |\vec{a} \times \vec{b}| = (1)(1)\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}, \qquad |\vec{q}| = |\vec{b} \times \vec{c}| = \frac{\sqrt{3}}{2}\]
+      लाग्रांज सर्वसमिका का उपयोग करने पर:
+      \[\vec{p} \cdot \vec{q} = (\vec{a} \times \vec{b}) \cdot (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{b})(\vec{b}\cdot\vec{c}) - (\vec{a}\cdot\vec{c})(\vec{b}\cdot\vec{b}) = \left(\frac{1}{2}\right)\left(\frac{1}{2}\right) - \left(\frac{1}{2}\right)(1) = \frac{1}{4} - \frac{1}{2} = -\frac{1}{4}\]
+      अतः \(\vec{p}\) और \(\vec{q}\) के बीच के कोण की कोज्या है:
+      \[\cos\alpha = \frac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} = \frac{-1/4}{(\sqrt{3}/2)(\sqrt{3}/2)} = \frac{-1/4}{3/4} = -\frac{1}{3}\]
+      इसलिए यह कथन सही है कि \(\vec{p}\) और \(\vec{q}\) के बीच के कोण की कोज्या \(-\frac{1}{3}\) है।&lt;br/&gt;&lt;br/&gt;तीसरा, \(|\vec{a} \times (\vec{b} \times \vec{c})|\) का मान निकालते हैं:
+      \[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c})\]
+      परिमाण का वर्ग लेने पर:
+      \[|\vec{a} \times (\vec{b} \times \vec{c})|^2 = \frac{1}{4}\left(|\vec{b}|^2 + |\vec{c}|^2 - 2\vec{b}\cdot\vec{c}\right) = \frac{1}{4}(1 + 1 - 1) = \frac{1}{4} \implies |\vec{a} \times (\vec{b} \times \vec{c})| = \frac{1}{2}\]
+      अतः \(|\vec{a} \times (\vec{b} \times \vec{c})| = \frac{\sqrt{3}}{2}\) वाला कथन गलत है।&lt;br/&gt;&lt;br/&gt;चौथा, माना \(\vec{d}\) शर्त \(\vec{d}\cdot\vec{a} = \vec{d}\cdot\vec{b} = \vec{d}\cdot\vec{c} = 1\) को संतुष्ट करता है। चूँकि \(\vec{a}, \vec{b}, \vec{c}\) रैखिकतः स्वतंत्र (असमतलीय) हैं, इसलिए \(\vec{d}\) अद्वितीय है। सममिति से \(\vec{d} = \lambda(\vec{a} + \vec{b} + \vec{c})\) लिखने और \(\vec{a}\) के साथ अदिश गुणनफल लेने पर:
+      \[1 = \vec{d} \cdot \vec{a} = \lambda\left(|\vec{a}|^2 + \vec{b}\cdot\vec{a} + \vec{c}\cdot\vec{a}\right) = \lambda\left(1 + \frac{1}{2} + \frac{1}{2}\right) = 2\lambda \implies \lambda = \frac{1}{2}\]
+      इसी प्रकार \(\vec{d} \cdot \vec{b} = \vec{d} \cdot \vec{c} = 1\) भी संतुष्ट होता है। तब:
+      \[|\vec{d}|^2 = \frac{1}{4}|\vec{a} + \vec{b} + \vec{c}|^2 = \frac{1}{4}\big(1 + 1 + 1 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a})\big) = \frac{1}{4}(3 + 3) = \frac{3}{2}\]
+      अतः कथन \(|\vec{d}|^2 = \frac{3}{2}\) सही है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सभी अदिश और त्रिक गुणनफल सर्वसमिकाएँ \(60^\circ\) के परस्पर कोण पर स्थित मात्रक सदिशों (जो \(1\) भुजा वाले समचतुष्फलक के किनारे बनाते हैं) के अनुरूप हैं। सही कथन हैं: \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{2}\), \(\vec{p}\) और \(\vec{q}\) के बीच के कोण की कोज्या \(-\frac{1}{3}\) है, तथा \(|\vec{d}|^2 = \frac{3}{2}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The cosine of the angle between \(\vec{p}\) and \(\vec{q}\) is \(-\frac{1}{3}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(|\vec{a} \times (\vec{b} \times \vec{c})| = \frac{\sqrt{3}}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;If a vector \(\vec{d}\) satisfies \(\vec{d} \cdot \vec{a} = \vec{d} \cdot \vec{b} = \vec{d} \cdot \vec{c} = 1\), then \(|\vec{d}|^2 = \frac{3}{2}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Linear first order differential equation integral</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Let \(y(x)\) be a differentiable function for \(x &amp;gt; 0\) satisfying the differential equation&lt;/p&gt;
+      &lt;p&gt;\[x \frac{dy}{dx} + (2x^2 + 1)y = x e^{-x^2}\]&lt;/p&gt;
+      &lt;p&gt;with the condition \(y(1) = \frac{1}{2e}\). Find the value of \(\displaystyle \int_{0}^{\infty} y(x) \, dx\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;माना \(x &amp;gt; 0\) के लिए \(y(x)\) एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+      &lt;p&gt;\[x \frac{dy}{dx} + (2x^2 + 1)y = x e^{-x^2}\]&lt;/p&gt;
+      &lt;p&gt;को शर्त \(y(1) = \frac{1}{2e}\) के साथ संतुष्ट करता है। \(\displaystyle \int_{0}^{\infty} y(x) \, dx\) का मान ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order ordinary differential equation \(x \frac{dy}{dx} + (2x^2 + 1)y = x e^{-x^2}\) for \(x &amp;gt; 0\), with the initial condition \(y(1) = \frac{1}{2e}\). We need to evaluate \(\int_{0}^{\infty} y(x) \, dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 0\), we can divide the differential equation by \(x\) without division by zero, and \(\ln|x| = \ln x\). The improper integral at \(0\) and \(\infty\) is evaluated using the continuous extension of \(y(x)\) at \(x = 0\) and the limit as the upper bound tends to \(\infty\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard linear first-order differential equation: \(\frac{dy}{dx} + P(x)y = Q(x)\), with integrating factor \(\text{IF} = e^{\int P(x) \, dx}\) and general solution \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF} \, dx + C\).&lt;br/&gt;2. Improper definite integral: \(\int_{0}^{\infty} f(x) \, dx = \lim_{b \to \infty} \int_{0}^{b} f(x) \, dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the differential equation by \(x &amp;gt; 0\):
+      \[\frac{dy}{dx} + \left(2x + \frac{1}{x}\right) y = e^{-x^2}\]
+      Here \(P(x) = 2x + \frac{1}{x}\) and \(Q(x) = e^{-x^2}\). The integrating factor is:
+      \[\text{IF} = \exp\left(\int \left(2x + \frac{1}{x}\right) dx\right) = e^{x^2 + \ln x} = x e^{x^2}\]
+      Multiplying the equation by \(x e^{x^2}\):
+      \[\frac{d}{dx}\left(x e^{x^2} y\right) = x e^{x^2} \cdot e^{-x^2} = x\]
+      Integrating both sides with respect to \(x\):
+      \[x e^{x^2} y = \int x \, dx = \frac{x^2}{2} + C\]
+      Substituting the condition \(y(1) = \frac{1}{2e}\):
+      \[1 \cdot e^1 \cdot \frac{1}{2e} = \frac{1^2}{2} + C \implies \frac{1}{2} = \frac{1}{2} + C \implies C = 0\]
+      Thus, the particular solution is:
+      \[y(x) = \frac{x}{2} e^{-x^2}\]
+      Now, compute the definite integral:
+      \[\int_{0}^{\infty} y(x) \, dx = \lim_{b \to \infty} \int_{0}^{b} \frac{x}{2} e^{-x^2} \, dx\]
+      Let \(u = x^2\), so \(du = 2x \, dx\), or \(\frac{x}{2} \, dx = \frac{1}{4} \, du\). When \(x = 0\), \(u = 0\), and when \(x = b\), \(u = b^2\):
+      \[\int_{0}^{\infty} y(x) \, dx = \lim_{b \to \infty} \frac{1}{4} \int_{0}^{b^2} e^{-u} \, du = \lim_{b \to \infty} \frac{1}{4} \left[-e^{-u}\right]_{0}^{b^2} = \frac{1}{4} \lim_{b \to \infty} \left(1 - e^{-b^2}\right) = \frac{1}{4} = 0.25\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{x}{2}e^{-x^2}\) gives \(y'(x) = \left(\frac{1}{2} - x^2\right)e^{-x^2}\), so \(x y'(x) + (2x^2 + 1)y(x) = \left(\frac{x}{2} - x^3 + x^3 + \frac{x}{2}\right)e^{-x^2} = x e^{-x^2}\), which verifies the differential equation, and \(y(1) = \frac{1}{2e}\) holds. The final answer is \(0.25\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x &amp;gt; 0\) के लिए प्रथम कोटि का साधारण अवकल समीकरण \(x \frac{dy}{dx} + (2x^2 + 1)y = x e^{-x^2}\) तथा प्रारंभिक शर्त \(y(1) = \frac{1}{2e}\) दी गई है। हमें \(\int_{0}^{\infty} y(x) \, dx\) का मान ज्ञात करना है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &amp;gt; 0\) है, इसलिए हम शून्य से भाग की समस्या के बिना अवकल समीकरण को \(x\) से भाग दे सकते हैं, और \(\ln|x| = \ln x\) होगा। \(0\) और \(\infty\) पर विषम समाकल का मूल्यांकन \(x = 0\) पर \(y(x)\) के संतत विस्तार तथा ऊपरी सीमा के \(\infty\) की ओर अग्रसर होने की सीमा लेकर किया जाता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. मानक रैखिक प्रथम-कोटि अवकल समीकरण: \(\frac{dy}{dx} + P(x)y = Q(x)\), जिसका समाकलन गुणक \(\text{IF} = e^{\int P(x) \, dx}\) तथा व्यापक हल \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF} \, dx + C\) होता है।&lt;br/&gt;2. विषम निश्चित समाकल: \(\int_{0}^{\infty} f(x) \, dx = \lim_{b \to \infty} \int_{0}^{b} f(x) \, dx\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;अवकल समीकरण को \(x &amp;gt; 0\) से भाग देने पर:
+      \[\frac{dy}{dx} + \left(2x + \frac{1}{x}\right) y = e^{-x^2}\]
+      यहाँ \(P(x) = 2x + \frac{1}{x}\) और \(Q(x) = e^{-x^2}\) है। समाकलन गुणक है:
+      \[\text{IF} = \exp\left(\int \left(2x + \frac{1}{x}\right) dx\right) = e^{x^2 + \ln x} = x e^{x^2}\]
+      समीकरण को \(x e^{x^2}\) से गुणा करने पर:
+      \[\frac{d}{dx}\left(x e^{x^2} y\right) = x e^{x^2} \cdot e^{-x^2} = x\]
+      दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+      \[x e^{x^2} y = \int x \, dx = \frac{x^2}{2} + C\]
+      शर्त \(y(1) = \frac{1}{2e}\) रखने पर:
+      \[1 \cdot e^1 \cdot \frac{1}{2e} = \frac{1^2}{2} + C \implies \frac{1}{2} = \frac{1}{2} + C \implies C = 0\]
+      अतः विशिष्ट हल है:
+      \[y(x) = \frac{x}{2} e^{-x^2}\]
+      अब निश्चित समाकल की गणना करने पर:
+      \[\int_{0}^{\infty} y(x) \, dx = \lim_{b \to \infty} \int_{0}^{b} \frac{x}{2} e^{-x^2} \, dx\]
+      माना \(u = x^2\), जिससे \(du = 2x \, dx\) या \(\frac{x}{2} \, dx = \frac{1}{4} \, du\)। जब \(x = 0\) तब \(u = 0\), और जब \(x = b\) तब \(u = b^2\):
+      \[\int_{0}^{\infty} y(x) \, dx = \lim_{b \to \infty} \frac{1}{4} \int_{0}^{b^2} e^{-u} \, du = \lim_{b \to \infty} \frac{1}{4} \left[-e^{-u}\right]_{0}^{b^2} = \frac{1}{4} \lim_{b \to \infty} \left(1 - e^{-b^2}\right) = \frac{1}{4} = 0.25\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \frac{x}{2}e^{-x^2}\) का अवकलन करने पर \(y'(x) = \left(\frac{1}{2} - x^2\right)e^{-x^2}\) प्राप्त होता है, जिससे \(x y'(x) + (2x^2 + 1)y(x) = \left(\frac{x}{2} - x^3 + x^3 + \frac{x}{2}\right)e^{-x^2} = x e^{-x^2}\) मिलता है, जो अवकल समीकरण को सत्यापित करता है, तथा \(y(1) = \frac{1}{2e}\) भी संतुष्ट होता है। अंतिम उत्तर \(0.25\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

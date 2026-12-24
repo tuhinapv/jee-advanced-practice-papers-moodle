@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q01 - Linear differential equation and definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+with the initial condition \(y(1) = \frac{15}{16}\). Then the value of \(\int_{1}^{e} x y(x) \, dx\) is equal to:&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y = y(x)\), \((0, \infty)\) पर एक अवकलनीय फलन है जो अवकल समीकरण
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+तथा प्रारंभिक प्रतिबंध \(y(1) = \frac{15}{16}\) को संतुष्ट करता है। तब \(\int_{1}^{e} x y(x) \, dx\) का मान बराबर है:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \(x \frac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), with the initial condition \(y(1) = \frac{15}{16}\). We need to evaluate the definite integral \(I = \int_{1}^{e} x y(x) \, dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the domain is \(x &gt; 0\), dividing the equation by \(x\) is valid everywhere on the domain, and \(\ln x\) is well-defined and continuous on \([1, e]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard form of a linear first-order differential equation: \(\frac{dy}{dx} + P(x)y = Q(x)\), with integrating factor \(\text{IF} = e^{\int P(x)\,dx}\).&lt;br/&gt;2. General solution: \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF}) \, dx + C\).&lt;br/&gt;3. Integration by parts: \(\int u \, dv = uv - \int v \, du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given differential equation by \(x\), we obtain:
+\[\frac{dy}{dx} + \frac{2}{x} y = x \ln x\]
+Here, \(P(x) = \frac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2 \ln x} = x^2\]
+Multiplying the linear equation by \(x^2\) gives:
+\[\frac{d}{dx}(x^2 y) = x^3 \ln x\]
+Integrating both sides with respect to \(x\):
+\[x^2 y = \int x^3 \ln x \, dx\]
+Applying integration by parts with \(u = \ln x\) and \(dv = x^3 \, dx\) (so \(du = \frac{1}{x} dx\) and \(v = \frac{x^4}{4}\)):
+\[x^2 y = \frac{x^4}{4} \ln x - \int \frac{x^4}{4} \cdot \frac{1}{x} \, dx = \frac{x^4}{4} \ln x - \frac{x^4}{16} + C\]
+Using the initial condition \(y(1) = \frac{15}{16}\):
+\[1^2 \cdot \frac{15}{16} = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies \frac{15}{16} = -\frac{1}{16} + C \implies C = 1\]
+Thus, the particular solution is:
+\[x^2 y(x) = \frac{x^4}{4} \ln x - \frac{x^4}{16} + 1 \implies y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} + \frac{1}{x^2}\]
+Now, we compute the required definite integral:
+\[I = \int_{1}^{e} x y(x) \, dx = \int_{1}^{e} \left(\frac{x^3}{4} \ln x - \frac{x^3}{16} + \frac{1}{x}\right) dx\]
+Evaluating each term separately:
+\[\int_{1}^{e} \frac{x^3}{4} \ln x \, dx = \frac{1}{4}\left[\frac{x^4}{4}\ln x - \frac{x^4}{16}\right]_{1}^{e} = \frac{1}{4}\left[\left(\frac{e^4}{4} - \frac{e^4}{16}\right) - \left(0 - \frac{1}{16}\right)\right] = \frac{1}{4}\left(\frac{3e^4 + 1}{16}\right) = \frac{3e^4 + 1}{64}\]
+\[\int_{1}^{e} \frac{x^3}{16} \, dx = \frac{1}{16}\left[\frac{x^4}{4}\right]_{1}^{e} = \frac{e^4 - 1}{64}\]
+\[\int_{1}^{e} \frac{1}{x} \, dx = \left[\ln x\right]_{1}^{e} = 1 - 0 = 1\]
+Combining all three parts:
+\[I = \frac{3e^4 + 1}{64} - \frac{e^4 - 1}{64} + 1 = \frac{2e^4 + 2}{64} + 1 = \frac{e^4 + 1}{32} + 1 = \frac{e^4 + 33}{32}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(x^2 y = \frac{x^4}{4}\ln x - \frac{x^4}{16} + 1\) yields \(2xy + x^2 y' = x^3 \ln x + \frac{x^3}{4} - \frac{x^3}{4} = x^3 \ln x\), which matches the given differential equation upon dividing by \(x\). Also, at \(x = 1\), \(y(1) = -\frac{1}{16} + 1 = \frac{15}{16}\). Therefore, the value of the definite integral is \(\frac{e^4 + 33}{32}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें \(x \in (0, \infty)\) के लिए प्रथम कोटि का अवकल समीकरण \(x \frac{dy}{dx} + 2y = x^2 \ln x\) और प्रारंभिक प्रतिबंध \(y(1) = \frac{15}{16}\) दिया गया है। हमें निश्चित समाकल \(I = \int_{1}^{e} x y(x) \, dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि प्रांत \(x &gt; 0\) है, समीकरण को \(x\) से विभाजित करना पूरे प्रांत में मान्य है, तथा \([1, e]\) पर \(\ln x\) सुपरिभाषित और संतत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. रैखिक प्रथम कोटि अवकल समीकरण का मानक रूप: \(\frac{dy}{dx} + P(x)y = Q(x)\), जिसका समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है।&lt;br/&gt;2. व्यापक हल: \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF}) \, dx + C\)।&lt;br/&gt;3. खंडशः समाकलन: \(\int u \, dv = uv - \int v \, du\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए अवकल समीकरण को \(x\) से विभाजित करने पर:
+\[\frac{dy}{dx} + \frac{2}{x} y = x \ln x\]
+यहाँ \(P(x) = \frac{2}{x}\) और \(Q(x) = x \ln x\) है। समाकलन गुणक है:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2 \ln x} = x^2\]
+रैखिक समीकरण को \(x^2\) से गुणा करने पर:
+\[\frac{d}{dx}(x^2 y) = x^3 \ln x\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[x^2 y = \int x^3 \ln x \, dx\]
+\(u = \ln x\) और \(dv = x^3 \, dx\) लेकर खंडशः समाकलन करने पर (जिससे \(du = \frac{1}{x} dx\) और \(v = \frac{x^4}{4}\)):
+\[x^2 y = \frac{x^4}{4} \ln x - \int \frac{x^4}{4} \cdot \frac{1}{x} \, dx = \frac{x^4}{4} \ln x - \frac{x^4}{16} + C\]
+प्रारंभिक प्रतिबंध \(y(1) = \frac{15}{16}\) का उपयोग करने पर:
+\[1^2 \cdot \frac{15}{16} = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies \frac{15}{16} = -\frac{1}{16} + C \implies C = 1\]
+अतः विशिष्ट हल है:
+\[x^2 y(x) = \frac{x^4}{4} \ln x - \frac{x^4}{16} + 1 \implies y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} + \frac{1}{x^2}\]
+अब हम अभीष्ट निश्चित समाकल की गणना करते हैं:
+\[I = \int_{1}^{e} x y(x) \, dx = \int_{1}^{e} \left(\frac{x^3}{4} \ln x - \frac{x^3}{16} + \frac{1}{x}\right) dx\]
+प्रत्येक पद का अलग-अलग समाकलन करने पर:
+\[\int_{1}^{e} \frac{x^3}{4} \ln x \, dx = \frac{1}{4}\left[\frac{x^4}{4}\ln x - \frac{x^4}{16}\right]_{1}^{e} = \frac{1}{4}\left[\left(\frac{e^4}{4} - \frac{e^4}{16}\right) - \left(0 - \frac{1}{16}\right)\right] = \frac{1}{4}\left(\frac{3e^4 + 1}{16}\right) = \frac{3e^4 + 1}{64}\]
+\[\int_{1}^{e} \frac{x^3}{16} \, dx = \frac{1}{16}\left[\frac{x^4}{4}\right]_{1}^{e} = \frac{e^4 - 1}{64}\]
+\[\int_{1}^{e} \frac{1}{x} \, dx = \left[\ln x\right]_{1}^{e} = 1 - 0 = 1\]
+तीनों मानों को संयोजित करने पर:
+\[I = \frac{3e^4 + 1}{64} - \frac{e^4 - 1}{64} + 1 = \frac{2e^4 + 2}{64} + 1 = \frac{e^4 + 1}{32} + 1 = \frac{e^4 + 33}{32}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x^2 y = \frac{x^4}{4}\ln x - \frac{x^4}{16} + 1\) का अवकलन करने पर \(2xy + x^2 y' = x^3 \ln x\) प्राप्त होता है, जो \(x\) से भाग देने पर दिए गए अवकल समीकरण से मेल खाता है। साथ ही \(x = 1\) पर \(y(1) = \frac{15}{16}\) है। अतः निश्चित समाकल का मान \(\frac{e^4 + 33}{32}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{e^4 + 31}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{e^4 + 33}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{e^4 + 17}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3e^4 + 31}{64}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_Q02 - Unit vectors with equal pairwise angles and triple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors such that the angle between every pair of them is \(\frac{\pi}{3}\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\) तीन इकाई सदिश इस प्रकार हैं कि उनके प्रत्येक युग्म के बीच का कोण \(\frac{\pi}{3}\) है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c}\) such that \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), and the angle between any two of them is \(\theta = \frac{\pi}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The vectors \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar because the pairwise angle \(\frac{\pi}{3}\) satisfies \(3 \cdot \frac{\pi}{3} = \pi &lt; 2\pi\) and they form a regular tetrahedral corner at the origin. We take the standard Euclidean dot and cross products.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;2. Magnitude of sum: \(|\vec{a} + \vec{b} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a})\).&lt;br/&gt;3. Scalar triple product determinant:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+4. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = \frac{1}{6}|[\vec{a}\;\vec{b}\;\vec{c}]|\).&lt;br/&gt;5. Identity: \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a} = (\vec{b} - \vec{a}) \times (\vec{c} - \vec{a})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the pairwise dot products:
+\[\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = 1 \cdot 1 \cdot \cos\frac{\pi}{3} = \frac{1}{2}\]
+1. Magnitude of \(\vec{a} + \vec{b} + \vec{c}\):
+\[|\vec{a} + \vec{b} + \vec{c}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 3 + 3 = 6 \implies |\vec{a} + \vec{b} + \vec{c}| = \sqrt{6}\]
+2. Scalar triple product and volume of the tetrahedron:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix}\]
+Adding the second and third rows to the first row:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = 2 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 2 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1/2 &amp; 0 \\ 0 &amp; -1/2 &amp; 1/2 \end{vmatrix} = 2\left(\frac{1}{4}\right) = \frac{1}{2}\]
+Thus, \(|[\vec{a}\;\vec{b}\;\vec{c}]| = \frac{1}{\sqrt{2}}\), and the volume of the tetrahedron is:
+\[V = \frac{1}{6}|[\vec{a}\;\vec{b}\;\vec{c}]| = \frac{1}{6\sqrt{2}}\]
+3. Magnitude of \(\vec{v} = \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}\):
+Notice that \(\vec{v} = (\vec{b} - \vec{a}) \times (\vec{c} - \vec{a})\). Since \(|\vec{b} - \vec{a}|^2 = 1 + 1 - 2(1/2) = 1\), the triangle formed by the terminal points of \(\vec{a}, \vec{b}, \vec{c}\) is an equilateral triangle of side length \(1\). Its area is \(\frac{\sqrt{3}}{4}\), so:
+\[|\vec{v}| = 2 \times (\text{Area of triangle}) = 2 \times \frac{\sqrt{3}}{4} = \frac{\sqrt{3}}{2}\]
+4. Magnitude of \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a})\):
+Expanding the dot product gives:
+\[(\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}) = 3[\vec{a}\;\vec{b}\;\vec{c}]\]
+Taking the absolute value gives \(3|[\vec{a}\;\vec{b}\;\vec{c}]| = \frac{3}{\sqrt{2}}\), not \(\frac{3}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By symmetry, \(\vec{a} + \vec{b} + \vec{c}\) and \(\vec{v}\) are both perpendicular to \(\vec{a} - \vec{b}\) and \(\vec{b} - \vec{c}\), hence parallel, which confirms \(|\vec{u} \cdot \vec{v}| = |\vec{u}||\vec{v}| = \sqrt{6} \cdot \frac{\sqrt{3}}{2} = \frac{3\sqrt{2}}{2} = \frac{3}{\sqrt{2}}\). Therefore, the correct statements are \(|\vec{a} + \vec{b} + \vec{c}| = \sqrt{6}\) and that the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{1}{6\sqrt{2}}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें तीन इकाई सदिश \(\vec{a}, \vec{b}, \vec{c}\) इस प्रकार दिए गए हैं कि \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), तथा उनमें से किन्हीं दो सदिशों के बीच का कोण \(\theta = \frac{\pi}{3}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सदिश \(\vec{a}, \vec{b}, \vec{c}\) असमतलीय हैं क्योंकि युग्मवार कोण \(\frac{\pi}{3}\) के लिए \(3 \cdot \frac{\pi}{3} = \pi &lt; 2\pi\) है। हम मानक यूक्लिडियन अदिश और सदिश गुणनफलों का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश गुणनफल: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\)।&lt;br/&gt;2. योग का परिमाण: \(|\vec{a} + \vec{b} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a})\)।&lt;br/&gt;3. अदिश त्रिक गुणनफल सारणिक:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+4. संलग्न कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन \(V = \frac{1}{6}|[\vec{a}\;\vec{b}\;\vec{c}]|\) होता है।&lt;br/&gt;5. सर्वसमिका: \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a} = (\vec{b} - \vec{a}) \times (\vec{c} - \vec{a})\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, युग्मवार अदिश गुणनफल की गणना करते हैं:
+\[\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = 1 \cdot 1 \cdot \cos\frac{\pi}{3} = \frac{1}{2}\]
+1. \(\vec{a} + \vec{b} + \vec{c}\) का परिमाण:
+\[|\vec{a} + \vec{b} + \vec{c}|^2 = 1 + 1 + 1 + 2\left(\frac{1}{2} + \frac{1}{2} + \frac{1}{2}\right) = 3 + 3 = 6 \implies |\vec{a} + \vec{b} + \vec{c}| = \sqrt{6}\]
+2. अदिश त्रिक गुणनफल और चतुष्फलक का आयतन:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix}\]
+दूसरी और तीसरी पंक्ति को पहली पंक्ति में जोड़ने पर:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = 2 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 2 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1/2 &amp; 0 \\ 0 &amp; -1/2 &amp; 1/2 \end{vmatrix} = 2\left(\frac{1}{4}\right) = \frac{1}{2}\]
+अतः \(|[\vec{a}\;\vec{b}\;\vec{c}]| = \frac{1}{\sqrt{2}}\), और चतुष्फलक का आयतन है:
+\[V = \frac{1}{6}|[\vec{a}\;\vec{b}\;\vec{c}]| = \frac{1}{6\sqrt{2}}\]
+3. \(\vec{v} = \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}\) का परिमाण:
+ध्यान दें कि \(\vec{v} = (\vec{b} - \vec{a}) \times (\vec{c} - \vec{a})\)। चूँकि \(|\vec{b} - \vec{a}|^2 = 1 + 1 - 2(1/2) = 1\), सदिशों \(\vec{a}, \vec{b}, \vec{c}\) के अंतिम बिंदुओं से बना त्रिभुज भुजा \(1\) वाला एक समबाहु त्रिभुज है। इसका क्षेत्रफल \(\frac{\sqrt{3}}{4}\) है, इसलिए:
+\[|\vec{v}| = 2 \times (\text{त्रिभुज का क्षेत्रफल}) = 2 \times \frac{\sqrt{3}}{4} = \frac{\sqrt{3}}{2}\]
+4. \((\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a})\) का परिमाण:
+अदिश गुणनफल का विस्तार करने पर \(3[\vec{a}\;\vec{b}\;\vec{c}]\) प्राप्त होता है, जिसका निरपेक्ष मान \(\frac{3}{\sqrt{2}}\) है, न कि \(\frac{3}{2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सममिति से, \(\vec{a} + \vec{b} + \vec{c}\) और \(\vec{v}\) दोनों समांतर हैं, जिससे \(|\vec{u} \cdot \vec{v}| = \sqrt{6} \cdot \frac{\sqrt{3}}{2} = \frac{3}{\sqrt{2}}\) की पुष्टि होती है। अतः सही कथन हैं कि \(|\vec{a} + \vec{b} + \vec{c}| = \sqrt{6}\) है तथा संलग्न कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन \(\frac{1}{6\sqrt{2}}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}| = \frac{\sqrt{3}}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{a} + \vec{b} + \vec{c}| = \sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|(\vec{a} + \vec{b} + \vec{c}) \cdot (\vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a})| = \frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{1}{6\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q03 - Definite integral using symmetry and substitution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral:
+\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}} \, dx\]
+(Enter your answer truncated to two decimal places.)&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;निश्चित समाकल का मान ज्ञात कीजिए:
+\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}} \, dx\]
+(अपना उत्तर दशमलव के दो स्थानों तक संक्षिप्त करके दर्ज करें।)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral
+\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}} \, dx\]
+over the symmetric interval \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), and express the answer truncated to two decimal places.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand \(f(x) = \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}}\) is continuous on the closed interval \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) because the denominator \(1 + e^{x^3}\) is strictly positive for all real \(x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Symmetry property of definite integrals:
+\[\int_{-a}^{a} f(x) \, dx = \int_{0}^{a} \left[f(x) + f(-x)\right] dx\]
+2. Algebraic identity: \(\frac{1}{1 + e^{g(x)}} + \frac{1}{1 + e^{-g(x)}} = 1\) for any real-valued function \(g(x)\).&lt;br/&gt;3. Substitution method in definite integrals.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(f(x) = \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}}\). Replacing \(x\) by \(-x\):
+\[f(-x) = \frac{\cos(-x) \, (1 + \sin^2(-x))}{1 + e^{(-x)^3}} = \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{-x^3}} = \frac{e^{x^3} \cos x \, (1 + \sin^2 x)}{e^{x^3} + 1}\]
+Adding \(f(x)\) and \(f(-x)\):
+\[f(x) + f(-x) = \cos x \, (1 + \sin^2 x) \left(\frac{1}{1 + e^{x^3}} + \frac{e^{x^3}}{1 + e^{x^3}}\right) = \cos x \, (1 + \sin^2 x)\]
+Applying the symmetry property on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\):
+\[I = \int_{0}^{\pi/2} \cos x \, (1 + \sin^2 x) \, dx\]
+Now substitute \(u = \sin x\), so that \(du = \cos x \, dx\). When \(x = 0\), \(u = 0\); when \(x = \frac{\pi}{2}\), \(u = 1\). Thus:
+\[I = \int_{0}^{1} (1 + u^2) \, du = \left[u + \frac{u^3}{3}\right]_{0}^{1} = 1 + \frac{1}{3} = \frac{4}{3}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 \le \cos x (1 + \sin^2 x) \le 2\) on \(\left[0, \frac{\pi}{2}\right]\), the integral must satisfy \(0 &lt; I &lt; \pi\), and indeed \(\frac{4}{3} \approx 1.3333\dots\) lies well within this bound. Truncating \(\frac{4}{3} = 1.3333\dots\) to two decimal places gives \(1.33\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें सममित अंतराल \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) पर निश्चित समाकल
+\[I = \int_{-\pi/2}^{\pi/2} \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}} \, dx\]
+का मान ज्ञात करना है तथा उत्तर को दशमलव के दो स्थानों तक संक्षिप्त करके लिखना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;समाकल्य \(f(x) = \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}}\) संवृत अंतराल \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) पर संतत है क्योंकि हर \(1 + e^{x^3}\) सभी वास्तविक \(x\) के लिए पूर्णतः धनात्मक है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. निश्चित समाकल का सममिति गुणधर्म:
+\[\int_{-a}^{a} f(x) \, dx = \int_{0}^{a} \left[f(x) + f(-x)\right] dx\]
+2. बीजीय सर्वसमिका: किसी भी वास्तविक फलन \(g(x)\) के लिए \(\frac{1}{1 + e^{g(x)}} + \frac{1}{1 + e^{-g(x)}} = 1\)।&lt;br/&gt;3. निश्चित समाकल में प्रतिस्थापन विधि।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(f(x) = \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{x^3}}\) है। \(x\) को \(-x\) से प्रतिस्थापित करने पर:
+\[f(-x) = \frac{\cos(-x) \, (1 + \sin^2(-x))}{1 + e^{(-x)^3}} = \frac{\cos x \, (1 + \sin^2 x)}{1 + e^{-x^3}} = \frac{e^{x^3} \cos x \, (1 + \sin^2 x)}{e^{x^3} + 1}\]
+\(f(x)\) और \(f(-x)\) को जोड़ने पर:
+\[f(x) + f(-x) = \cos x \, (1 + \sin^2 x) \left(\frac{1}{1 + e^{x^3}} + \frac{e^{x^3}}{1 + e^{x^3}}\right) = \cos x \, (1 + \sin^2 x)\]
+\(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) पर सममिति गुणधर्म लागू करने पर:
+\[I = \int_{0}^{\pi/2} \cos x \, (1 + \sin^2 x) \, dx\]
+अब \(u = \sin x\) प्रतिस्थापित करने पर \(du = \cos x \, dx\) प्राप्त होता है। जब \(x = 0\), तब \(u = 0\); जब \(x = \frac{\pi}{2}\), तब \(u = 1\)। अतः:
+\[I = \int_{0}^{1} (1 + u^2) \, du = \left[u + \frac{u^3}{3}\right]_{0}^{1} = 1 + \frac{1}{3} = \frac{4}{3}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(\left[0, \frac{\pi}{2}\right]\) पर \(0 \le \cos x (1 + \sin^2 x) \le 2\) है, इसलिए समाकल को \(0 &lt; I &lt; \pi\) को संतुष्ट करना चाहिए, और \(\frac{4}{3} \approx 1.3333\dots\) इस सीमा के भीतर है। \(\frac{4}{3} = 1.3333\dots\) को दशमलव के दो स्थानों तक संक्षिप्त करने पर \(1.33\) प्राप्त होता है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.33</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

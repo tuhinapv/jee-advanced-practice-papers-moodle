@@ -1,0 +1,562 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q01 - Injectivity and surjectivity of composite functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\), \(B\), and \(C\) be non-empty sets, and let \(f: A \to B\) and \(g: B \to C\) be two functions. Consider the composite function \(g \circ f: A \to C\). Which of the following statements is always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h: X \to Y\) is injective (one-to-one) if \(h(x_1) = h(x_2) \implies x_1 = x_2\) for all \(x_1, x_2 \in X\). It is surjective (onto) if for every \(y \in Y\), there exists \(x \in X\) such that \(h(x) = y\). A function is bijective if it is both injective and surjective.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Suppose \(g \circ f: A \to C\) is bijective, meaning it is both injective and surjective.&lt;br/&gt;First, for injectivity of \(f\): let \(a_1, a_2 \in A\) such that \(f(a_1) = f(a_2)\). Applying \(g\) to both sides gives \(g(f(a_1)) = g(f(a_2))\), i.e., \((g \circ f)(a_1) = (g \circ f)(a_2)\). Since \(g \circ f\) is injective, it follows that \(a_1 = a_2\). Hence, \(f\) must be injective.&lt;br/&gt;Second, for surjectivity of \(g\): let \(c \in C\) be any element. Since \(g \circ f\) is surjective, there exists \(a \in A\) such that \((g \circ f)(a) = c\), which means \(g(f(a)) = c\). Setting \(b = f(a) \in B\), we have found \(b \in B\) such that \(g(b) = c\). Hence, \(g\) must be surjective.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Application to Counterexamples&lt;/strong&gt;&lt;br/&gt;If \(g \circ f\) is surjective, \(f\) need not be surjective, and if \(g \circ f\) is injective, \(g\) need not be injective. For example, take \(A = \{1\}\), \(B = \{1, 2\}\), \(C = \{1\}\), with \(f(1) = 1\) and \(g(1) = g(2) = 1\). Here \(g \circ f\) is bijective, yet \(f\) is not surjective and \(g\) is not injective. Furthermore, if \(f\) is injective and \(g\) is surjective, \(g \circ f\) need not be bijective: take \(A = \{1, 2\}\), \(B = \{1, 2, 3\}\), \(C = \{1, 2\}\), with \(f(1) = 1, f(2) = 2\) and \(g(1) = g(2) = 1, g(3) = 2\); then \((g \circ f)(1) = (g \circ f)(2) = 1\), which is neither injective nor surjective.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, whenever \(g \circ f\) is bijective, \(f\) must be injective (one-to-one) and \(g\) must be surjective (onto).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;If \(g \circ f\) is surjective, then \(f\) must be surjective.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;If \(g \circ f\) is injective, then \(g\) must be injective.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;If \(g \circ f\) is bijective, then \(f\) must be injective and \(g\) must be surjective.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;If \(f\) is injective and \(g\) is surjective, then \(g \circ f\) must be bijective.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q02 - Maximum modulus on an Apollonius circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z\) be a complex number satisfying \(\left|\dfrac{z - 3i}{z + 3i}\right| = 2\). Find the maximum possible value of \(|z - 5 - 7i|\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a complex number \(z\) satisfying \(\left|\dfrac{z - 3i}{z + 3i}\right| = 2\) with \(z \neq -3i\), and we need the maximum value of \(|z - (5 + 7i)|\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Represent \(z = x + iy\) in the Argand plane, where \(x, y \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a complex number \(w = u + iv\), \(|w|^2 = u^2 + v^2\). The maximum distance from a fixed point \(P\) to a circle with center \(C\) and radius \(R\) is \(CP + R\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Squaring the given modulus equation gives:
+      \[|z - 3i|^2 = 4|z + 3i|^2\]
+      Substituting \(z = x + iy\):
+      \[x^2 + (y - 3)^2 = 4\left(x^2 + (y + 3)^2\right)\]
+      Expanding both sides:
+      \[x^2 + y^2 - 6y + 9 = 4x^2 + 4y^2 + 24y + 36\]
+      \[3x^2 + 3y^2 + 30y + 27 = 0 \implies x^2 + y^2 + 10y + 9 = 0\]
+      Completing the square in \(y\):
+      \[x^2 + (y + 5)^2 = 25 - 9 = 16\]
+      Thus, \(z\) lies on a circle with center \(C(0, -5)\) (corresponding to \(-5i\)) and radius \(R = 4\).&lt;br/&gt;We want the maximum value of \(|z - (5 + 7i)|\), which is the maximum distance from the point \(P(5, 7)\) to a point on the circle.&lt;br/&gt;The distance \(CP\) between \(C(0, -5)\) and \(P(5, 7)\) is:
+      \[CP = \sqrt{(5 - 0)^2 + (7 - (-5))^2} = \sqrt{5^2 + 12^2} = \sqrt{25 + 144} = \sqrt{169} = 13\]
+      Therefore, the maximum value of \(|z - 5 - 7i|\) is:
+      \[CP + R = 13 + 4 = 17\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(z = -5i + 4 \cdot \frac{-5 - 12i}{13}\), the distance to \(5 + 7i\) is \(13 + 4 = 17\), and \(z \neq -3i\). The maximum possible value of \(|z - 5 - 7i|\) is \(17\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(9\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(13\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(21\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(17\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEE_ADVANCED_MATHEMATICS_Q03 - Sum of solutions of a nested trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the sum of all real solutions of the equation \(\sin(\pi \cos x) = \cos(\pi \sin x)\) in the interval \(x \in [0, 2\pi]\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the sum of all \(x \in [0, 2\pi]\) satisfying \(\sin(\pi \cos x) = \cos(\pi \sin x)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Angles are in radians, and \(x\) is restricted to the closed interval \([0, 2\pi]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use \(\sin \theta = \cos\left(\frac{\pi}{2} - \theta\right)\) and the general solution of \(\cos \alpha = \cos \beta\), which is \(\alpha = 2n\pi \pm \beta\) for \(n \in \mathbb{Z}\). Also, \(|\sin x \pm \cos x| \le \sqrt{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the equation as:
+      \[\cos\left(\frac{\pi}{2} - \pi \cos x\right) = \cos(\pi \sin x)\]
+      This yields two families of equations for \(n \in \mathbb{Z}\):
+      \[\pi \sin x = 2n\pi + \left(\frac{\pi}{2} - \pi \cos x\right) \implies \sin x + \cos x = 2n + \frac{1}{2}\]
+      or
+      \[\pi \sin x = 2n\pi - \left(\frac{\pi}{2} - \pi \cos x\right) \implies \sin x - \cos x = 2n - \frac{1}{2}\]
+      Since \(-\sqrt{2} \le \sin x \pm \cos x \le \sqrt{2}\) and \(\sqrt{2} \approx 1.414\):&lt;br/&gt;In the first case, \(2n + \frac{1}{2} \in [-\sqrt{2}, \sqrt{2}]\) is satisfied only for \(n = 0\), giving:
+      \[\sin x + \cos x = \frac{1}{2} \implies \cos\left(x - \frac{\pi}{4}\right) = \frac{1}{2\sqrt{2}}\]
+      Let \(\alpha = \cos^{-1}\left(\frac{1}{2\sqrt{2}}\right)\). Since \(0 &amp;lt; \frac{1}{2\sqrt{2}} &amp;lt; \frac{1}{\sqrt{2}} = \cos\frac{\pi}{4}\), we have \(\frac{\pi}{4} &amp;lt; \alpha &amp;lt; \frac{\pi}{2}\).
+      The solutions in \([0, 2\pi]\) are \(x_1 = \frac{\pi}{4} + \alpha \in \left(\frac{\pi}{2}, \frac{3\pi}{4}\right)\) and \(x_2 = 2\pi + \frac{\pi}{4} - \alpha \in \left(\frac{7\pi}{4}, 2\pi\right)\). Their sum is:
+      \[x_1 + x_2 = \left(\frac{\pi}{4} + \alpha\right) + \left(2\pi + \frac{\pi}{4} - \alpha\right) = \frac{5\pi}{2}\]
+      In the second case, \(2n - \frac{1}{2} \in [-\sqrt{2}, \sqrt{2}]\) is satisfied only for \(n = 0\), giving:
+      \[\sin x - \cos x = -\frac{1}{2} \implies \sin\left(x - \frac{\pi}{4}\right) = -\frac{1}{2\sqrt{2}}\]
+      Let \(\beta = \sin^{-1}\left(\frac{1}{2\sqrt{2}}\right)\). Since \(0 &amp;lt; \frac{1}{2\sqrt{2}} &amp;lt; \frac{1}{\sqrt{2}}\), we have \(0 &amp;lt; \beta &amp;lt; \frac{\pi}{4}\).
+      The solutions in \([0, 2\pi]\) are \(x_3 = \frac{\pi}{4} - \beta \in \left(0, \frac{\pi}{4}\right)\) and \(x_4 = \frac{\pi}{4} + \pi + \beta = \frac{5\pi}{4} + \beta \in \left(\frac{5\pi}{4}, \frac{3\pi}{2}\right)\). Their sum is:
+      \[x_3 + x_4 = \left(\frac{\pi}{4} - \beta\right) + \left(\frac{5\pi}{4} + \beta\right) = \frac{3\pi}{2}\]
+      Adding all four solutions gives:
+      \[x_1 + x_2 + x_3 + x_4 = \frac{5\pi}{2} + \frac{3\pi}{2} = 4\pi\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All four solutions are distinct and lie strictly inside \((0, 2\pi)\). The sum of all real solutions in \([0, 2\pi]\) is \(4\pi\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(3\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(4\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{7\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2\pi\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q04 - Properties of greatest integer and fractional part function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = [x] + \sqrt{\{x\}}\), where \([x]\) denotes the greatest integer less than or equal to \(x\), and \(\{x\} = x - [x]\) denotes the fractional part of \(x\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For every \(x \in \mathbb{R}\), we can write \(x = n + t\) uniquely where \(n = [x] \in \mathbb{Z}\) and \(t = \{x\} \in [0, 1)\). Thus, on each interval \([n, n + 1)\), \(f(x) = n + \sqrt{x - n}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Monotonicity and Continuity&lt;/strong&gt;&lt;br/&gt;On each interval \([n, n + 1)\), \(n + \sqrt{x - n}\) is continuous and strictly increasing, taking values in \([n, n + 1)\). At any integer \(n + 1\), the left-hand limit is \(\lim_{x \to (n+1)^-} f(x) = n + \sqrt{1} = n + 1\), which equals \(f(n + 1) = (n + 1) + \sqrt{0} = n + 1\). Thus \(f\) is continuous everywhere on \(\mathbb{R}\) and strictly increasing on \(\mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Bijectivity, Inverse, and Differentiability&lt;/strong&gt;&lt;br/&gt;Since \(f\) is continuous and strictly increasing with \(\lim_{x \to -\infty} f(x) = -\infty\) and \(\lim_{x \to +\infty} f(x) = +\infty\), its range is \(\mathbb{R}\), and it is one-to-one. Hence, \(f\) is a bijection from \(\mathbb{R}\) onto \(\mathbb{R}\).&lt;br/&gt;To find \(f^{-1}(y)\), let \(y = f(x) = n + \sqrt{t}\) where \(n = [x]\) and \(t = \{x\} \in [0, 1)\). Since \(\sqrt{t} \in [0, 1)\), we have \([y] = n\) and \(\{y\} = \sqrt{t}\), so \(t = \{y\}^2\). Therefore, \(x = n + t = [y] + \{y\}^2\), meaning \(f^{-1}(x) = [x] + \{x\}^2\) for all \(x \in \mathbb{R}\).&lt;br/&gt;At \(x = 0\), the right-hand derivative is \(\lim_{h \to 0^+} \frac{f(h) - f(0)}{h} = \lim_{h \to 0^+} \frac{\sqrt{h}}{h} = \lim_{h \to 0^+} \frac{1}{\sqrt{h}} = +\infty\), which does not exist finitely. Hence \(f\) is not differentiable at \(x = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements that \(f\) is strictly increasing on \(\mathbb{R}\), \(f\) is a bijection from \(\mathbb{R}\) onto \(\mathbb{R}\), and \(f^{-1}(x) = [x] + \{x\}^2\) for all \(x \in \mathbb{R}\) are correct, whereas the statement claiming differentiability at \(x = 0\) is incorrect.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is strictly increasing on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is a bijection from \(\mathbb{R}\) onto \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The inverse function is given by \(f^{-1}(x) = [x] + \{x\}^2\) for all \(x \in \mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is differentiable at \(x = 0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q05 - Properties of skew-symmetric matrices and Cayley transform</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a \(3 \times 3\) real skew-symmetric matrix, and let \(I\) be the \(3 \times 3\) identity matrix. Which of the following statements is/are always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P\) is a \(3 \times 3\) real matrix satisfying \(P^T = -P\), and \(I\) is the \(3 \times 3\) identity matrix.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Matrix transpose and determinant properties apply over \(\mathbb{R}\): \(\det(M^T) = \det(M)\) and \(\det(kM) = k^n \det(M)\) for an \(n \times n\) matrix.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A matrix \(Q\) is orthogonal if \(Q^T Q = I\). A square matrix \(M\) is invertible if and only if \(Mx = 0 \implies x = 0\) for \(x \in \mathbb{R}^3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Determinant of \(P\):
+      \[\det(P) = \det(P^T) = \det(-P) = (-1)^3 \det(P) = -\det(P) \implies 2\det(P) = 0 \implies \det(P) = 0\]
+      2. Symmetry of \(P^2\):
+      \[(P^2)^T = (P^T)^2 = (-P)^2 = P^2\]
+      Thus \(P^2\) is symmetric, not skew-symmetric (unless \(P^2 = O\)).&lt;br/&gt;3. Equality of determinants \(\det(I + P)\) and \(\det(I - P)\):
+      \[\det(I + P) = \det\left((I + P)^T\right) = \det(I + P^T) = \det(I - P)\]
+      4. Invertibility of \(I + P\) and orthogonality of \((I - P)(I + P)^{-1}\):&lt;br/&gt;Suppose \((I + P)v = 0\) for some column vector \(v \in \mathbb{R}^3\). Then \(Pv = -v\). Multiplying on the left by \(v^T\) gives \(v^T P v = -v^T v\). Since \(v^T P v\) is a scalar, \(v^T P v = (v^T P v)^T = v^T P^T v = -v^T P v\), so \(v^T P v = 0\). Hence \(v^T v = 0 \implies v = 0\). Therefore, \(I + P\) is invertible.&lt;br/&gt;Let \(Q = (I - P)(I + P)^{-1}\). Note that \((I - P)\) and \((I + P)\) commute, so \((I - P)\) and \((I + P)^{-1}\) also commute. Then:
+      \[Q^T Q = \left((I + P)^{-1}\right)^T (I - P)^T (I - P)(I + P)^{-1} = (I - P)^{-1} (I + P)(I - P)(I + P)^{-1} = (I - P)^{-1}(I - P)(I + P)(I + P)^{-1} = I\]
+      Thus \(Q\) is an orthogonal matrix.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The statements \(\det(P) = 0\), \(\det(I + P) = \det(I - P)\), and that \(I + P\) is invertible with \((I - P)(I + P)^{-1}\) being orthogonal are always true, whereas \(P^2\) is symmetric rather than skew-symmetric in general.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(P) = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(P^2\) is a skew-symmetric matrix.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(I + P) = \det(I - P)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(I + P\) is invertible and \((I - P)(I + P)^{-1}\) is an orthogonal matrix.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q06 - Variable tangent to an ellipse intersecting coordinate axes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the ellipse \(E: \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\) and a variable tangent \(L\) to \(E\) at a point \(P\) in the first quadrant. Let \(L\) intersect the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\), and let \(O\) be the origin. Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\), so \(a = 4\) and \(b = 3\). \(P\) lies on \(E\) in the first quadrant. Tangent \(L\) at \(P\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Parametrize \(P\) as \((4\cos\theta, 3\sin\theta)\) with \(\theta \in \left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\). The AM-GM inequality states \(u + v \ge 2\sqrt{uv}\) for \(u, v &amp;gt; 0\). The product of perpendicular distances from the two foci of an ellipse to any tangent equals \(b^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The equation of tangent \(L\) is:
+      \[\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} = 1\]
+      Its intercepts on the axes are \(A\left(\frac{4}{\cos\theta}, 0\right)\) and \(B\left(0, \frac{3}{\sin\theta}\right)\).&lt;br/&gt;1. Length of \(AB\):
+      \[AB^2 = \frac{16}{\cos^2\theta} + \frac{9}{\sin^2\theta} = 16(1 + \tan^2\theta) + 9(1 + \cot^2\theta) = 25 + 16\tan^2\theta + 9\cot^2\theta\]
+      By AM-GM, \(16\tan^2\theta + 9\cot^2\theta \ge 2\sqrt{16 \cdot 9} = 24\), with equality when \(\tan^2\theta = \frac{3}{4}\). Thus \(AB^2 \ge 25 + 24 = 49\), so the minimum length of \(AB\) is \(7\).&lt;br/&gt;2. Area of \(\triangle OAB\):
+      \[\text{Area}(\triangle OAB) = \frac{1}{2} \cdot \frac{4}{\cos\theta} \cdot \frac{3}{\sin\theta} = \frac{12}{\sin 2\theta}\]
+      Since \(\sin 2\theta \le 1\), the minimum area is \(12\) (attained at \(\theta = \frac{\pi}{4}\)), not \(6\).&lt;br/&gt;3. Product of perpendiculars from the foci:
+      For \(\frac{x^2}{16} + \frac{y^2}{9} = 1\), \(c = \sqrt{16 - 9} = \sqrt{7}\), so the foci are \((\pm\sqrt{7}, 0)\). The product of perpendicular distances from \((\pm c, 0)\) to \(\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} - 1 = 0\) is:
+      \[p_1 p_2 = \frac{\left|1 - \frac{c\cos\theta}{4}\right|\left|1 + \frac{c\cos\theta}{4}\right|}{\frac{\cos^2\theta}{16} + \frac{\sin^2\theta}{9}} = \frac{1 - \frac{7\cos^2\theta}{16}}{\frac{9\cos^2\theta + 16\sin^2\theta}{144}} = \frac{9(16 - 7\cos^2\theta)}{9\cos^2\theta + 16(1 - \cos^2\theta)} = \frac{9(16 - 7\cos^2\theta)}{16 - 7\cos^2\theta} = 9\]
+      4. Locus of the midpoint \(M(h, k)\) of \(AB\):
+      \(h = \frac{2}{\cos\theta}\) and \(k = \frac{3}{2\sin\theta}\), so \(\cos\theta = \frac{2}{h}\) and \(\sin\theta = \frac{3}{2k}\). Using \(\cos^2\theta + \sin^2\theta = 1\) gives \(\frac{4}{h^2} + \frac{9}{4k^2} = 1\), i.e., \(\frac{16}{x^2} + \frac{9}{y^2} = 4\), not \(\frac{4}{x^2} + \frac{9}{y^2} = 4\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The minimum length of \(AB\) is \(7\) and the product of perpendicular distances from the two foci to \(L\) is \(9\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The minimum length of the segment \(AB\) is \(7\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The minimum area of \(\triangle OAB\) is \(6\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The product of the perpendicular distances from the two foci of \(E\) to the tangent \(L\) is \(9\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The locus of the midpoint of \(AB\) is \(\dfrac{4}{x^2} + \dfrac{9}{y^2} = 4\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q07 - Continuity, differentiability, and extrema of a piecewise function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = (x^2 - 1)^2 |x^2 - 4| + x^3\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(f(x) = (x^2 - 1)^2 |x^2 - 4| + x^3\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The absolute value \(|x^2 - 4|\) changes sign at \(x = \pm 2\): it equals \(4 - x^2\) for \(|x| \le 2\), and \(x^2 - 4\) for \(|x| &amp;gt; 2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Polynomials and absolute value functions are continuous everywhere, and their products and sums are continuous. A function \(g(x)|x - a|\) is differentiable at \(x = a\) if and only if \(g(a) = 0\). By the Intermediate Value Theorem (IVT), if \(f'\) is continuous on \([a, b]\) with \(f'(a)\) and \(f'(b)\) of opposite signs, then \(f'(c) = 0\) for some \(c \in (a, b)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Continuity: \(f\) is a combination of polynomials and an absolute value function, so \(f\) is continuous everywhere on \(\mathbb{R}\).&lt;br/&gt;2. Differentiability: Near \(x = \pm 1\), \(|x^2 - 4| = 4 - x^2\), so \(f(x) = (x^2 - 1)^2(4 - x^2) + x^3\) is a polynomial and hence differentiable at \(x = 1\) and \(x = -1\). At \(x = 2\), \((x^2 - 1)^2 = (4 - 1)^2 = 9 \neq 0\), while \(|x^2 - 4|\) has a sharp corner (left derivative \(-4\), right derivative \(+4\)). Specifically, \(f'(2^-) = 9(-4) + 12 = -24\) and \(f'(2^+) = 9(4) + 12 = 48\). Similarly, at \(x = -2\), \(f'(-2^-) \neq f'(-2^+)\). Thus \(f\) is differentiable at \(x = \pm 1\) but not differentiable at \(x = \pm 2\).&lt;br/&gt;3. Local extremum at \(x = 0\): For \(x \in (-2, 2)\), \(f(x) = (x^2 - 1)^2(4 - x^2) + x^3 = (1 - 2x^2 + x^4)(4 - x^2) + x^3 = 4 - 9x^2 + x^3 + 6x^4 - x^6\). Then \(f'(x) = -18x + 3x^2 + 24x^3 - 6x^5\), so \(f'(0) = 0\), and \(f''(0) = -18 &amp;lt; 0\). Thus \(f\) attains a local maximum at \(x = 0\).&lt;br/&gt;4. Roots of \(f'(x) = 0\) in \((1, 2)\): On \((1, 2)\), \(f'\) is continuous. At \(x = 1\), \(f'(1) = -18 + 3 + 24 - 6 = 3 &amp;gt; 0\). As \(x \to 2^-\), \(f'(2^-) = -24 &amp;lt; 0\). By the IVT, there exists at least one \(c \in (1, 2)\) such that \(f'(c) = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;\(f\) is continuous everywhere on \(\mathbb{R}\), differentiable at \(x = \pm 1\) but not at \(x = \pm 2\), and attains a local maximum at \(x = 0\). However, \(f'(x) = 0\) does have a solution in \((1, 2)\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is continuous everywhere on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is differentiable at \(x = 1\) and \(x = -1\), but not differentiable at \(x = 2\) and \(x = -2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) attains a local maximum at \(x = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f'(x) = 0\) has no solution in \((1, 2)\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q08 - Sum of an infinite decreasing geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(a_1, a_2, a_3, \dots\) be a geometric progression of positive real numbers with common ratio \(r \in (0, 1)\). If \(a_1 + a_2 + a_3 = 21\) and \(a_1 a_2 a_3 = 216\), find the sum of the infinite series \(\displaystyle\sum_{n=1}^{\infty} a_n\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(a_1, a_2, a_3, \dots\) is a geometric progression with \(a_n &amp;gt; 0\), \(r \in (0, 1)\), \(a_1 + a_2 + a_3 = 21\), and \(a_1 a_2 a_3 = 216\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write the first three terms in terms of the middle term \(a_2\) and common ratio \(r\): \(a_1 = \frac{a_2}{r}\), \(a_2\), and \(a_3 = a_2 r\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For an infinite geometric progression with first term \(a_1\) and common ratio \(r\) satisfying \(|r| &amp;lt; 1\), the sum is \(S_\infty = \frac{a_1}{1 - r}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the product condition:
+      \[a_1 a_2 a_3 = \left(\frac{a_2}{r}\right) a_2 (a_2 r) = a_2^3 = 216 \implies a_2 = 6\]
+      From the sum condition:
+      \[a_1 + a_2 + a_3 = 21 \implies \frac{6}{r} + 6 + 6r = 21 \implies \frac{6}{r} + 6r = 15\]
+      Dividing by \(3\) and multiplying by \(r\):
+      \[2r^2 - 5r + 2 = 0 \implies (2r - 1)(r - 2) = 0\]
+      Since \(r \in (0, 1)\), we must have \(r = \frac{1}{2}\).
+      Then the first term is \(a_1 = \frac{a_2}{r} = \frac{6}{1/2} = 12\).
+      The sum of the infinite geometric progression is:
+      \[S_\infty = \frac{a_1}{1 - r} = \frac{12}{1 - \frac{1}{2}} = 24\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The first three terms are \(12, 6, 3\), whose sum is \(21\) and product is \(216\). The infinite sum is \(24\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>24</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q09 - Determinant involving adjoint and inverse of a 3x3 matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix such that \(A \operatorname{adj}(A) = \begin{pmatrix} 4 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 4 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 4 \end{pmatrix}\). Find the value of \(\det\left(\operatorname{adj}\left(2 A^{-1} \operatorname{adj}(A)\right)\right)\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A \operatorname{adj}(A) = 4I_3\), where \(I_3\) is the \(3 \times 3\) identity matrix.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All matrices are of order \(n = 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) invertible matrix \(M\) and scalar \(k\):&lt;br/&gt;1. \(M \operatorname{adj}(M) = \det(M) I_n\).&lt;br/&gt;2. \(\det(kM) = k^n \det(M)\).&lt;br/&gt;3. \(\det(\operatorname{adj}(M)) = (\det(M))^{n-1}\).&lt;br/&gt;4. \(\det(M^{-1}) = (\det(M))^{-1}\) and \(\det(MN) = \det(M)\det(N)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(A \operatorname{adj}(A) = 4I_3\), we immediately obtain \(\det(A) = 4\).&lt;br/&gt;Let \(M = 2 A^{-1} \operatorname{adj}(A)\). Compute \(\det(M)\):
+      \[\det(M) = 2^3 \cdot \det(A^{-1}) \cdot \det(\operatorname{adj}(A)) = 8 \cdot \frac{1}{\det(A)} \cdot (\det(A))^{3-1} = 8 \det(A) = 8 \times 4 = 32\]
+      Now compute \(\det(\operatorname{adj}(M))\):
+      \[\det(\operatorname{adj}(M)) = (\det(M))^{3-1} = 32^2 = 1024\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, since \(\operatorname{adj}(A) = \det(A) A^{-1} = 4A^{-1}\), we have \(M = 8(A^{-1})^2\), so \(\det(M) = 8^3 \cdot 4^{-2} = 512 / 16 = 32\), and \(\det(\operatorname{adj}(M)) = 32^2 = 1024\). The required value is \(1024\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1024</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q10 - Finding missing observations from mean and variance</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The mean and variance of \(8\) observations are \(9\) and \(9.25\), respectively. If six of the observations are \(6, 7, 10, 12, 12, 13\), find the absolute difference between the remaining two observations.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total number of observations \(n = 8\), mean \(\bar{x} = 9\), variance \(\sigma^2 = 9.25\). Six observations are \(6, 7, 10, 12, 12, 13\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the remaining two observations be \(x\) and \(y\). We seek \(|x - y|\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Mean \(\bar{x} = \frac{1}{n} \sum_{i=1}^n x_i\) and variance \(\sigma^2 = \frac{1}{n} \sum_{i=1}^n x_i^2 - \bar{x}^2\). Also, \((x - y)^2 = 2(x^2 + y^2) - (x + y)^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the mean:
+      \[\sum_{i=1}^8 x_i = 8 \times 9 = 72\]
+      The sum of the six given observations is \(6 + 7 + 10 + 12 + 12 + 13 = 60\). Thus:
+      \[x + y = 72 - 60 = 12\]
+      Using the variance:
+      \[\frac{1}{8} \sum_{i=1}^8 x_i^2 - 9^2 = 9.25 \implies \frac{1}{8} \sum_{i=1}^8 x_i^2 = 90.25 \implies \sum_{i=1}^8 x_i^2 = 722\]
+      The sum of squares of the six given observations is:
+      \[6^2 + 7^2 + 10^2 + 12^2 + 12^2 + 13^2 = 36 + 49 + 100 + 144 + 144 + 169 = 642\]
+      Thus:
+      \[x^2 + y^2 = 722 - 642 = 80\]
+      Now compute \((x - y)^2\):
+      \[(x - y)^2 = 2(x^2 + y^2) - (x + y)^2 = 2(80) - 12^2 = 160 - 144 = 16\]
+      Taking the square root gives \(|x - y| = 4\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Solving \(x + y = 12\) and \(|x - y| = 4\) gives \(\{x, y\} = \{4, 8\}\), for which the mean is \(9\) and variance is \(9.25\). The absolute difference is \(4\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q11 - Evaluation of an indeterminate limit using L'Hospital's rule</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the limit: \[\lim_{x \to 0} \frac{\ln(1 + 3x) - 3x + \frac{9}{2}x^2}{x - \tan^{-1} x}.\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate \(L = \lim_{x \to 0} \frac{\ln(1 + 3x) - 3x + \frac{9}{2}x^2}{x - \tan^{-1} x}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both numerator and denominator are differentiable in a punctured neighborhood of \(x = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), both the numerator and denominator evaluate to \(0\), giving the indeterminate form \(\frac{0}{0}\). Apply L'Hospital's rule: \(\lim_{x \to 0} \frac{f(x)}{g(x)} = \lim_{x \to 0} \frac{f'(x)}{g'(x)}\), provided the latter limit exists.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating the numerator and denominator with respect to \(x\):
+      \[L = \lim_{x \to 0} \frac{\frac{3}{1 + 3x} - 3 + 9x}{1 - \frac{1}{1 + x^2}}\]
+      Simplify the numerator:
+      \[\frac{3 - 3(1 + 3x) + 9x(1 + 3x)}{1 + 3x} = \frac{3 - 3 - 9x + 9x + 27x^2}{1 + 3x} = \frac{27x^2}{1 + 3x}\]
+      Simplify the denominator:
+      \[1 - \frac{1}{1 + x^2} = \frac{x^2}{1 + x^2}\]
+      Substituting both back into the limit:
+      \[L = \lim_{x \to 0} \frac{\frac{27x^2}{1 + 3x}}{\frac{x^2}{1 + x^2}} = \lim_{x \to 0} \frac{27(1 + x^2)}{1 + 3x} = \frac{27(1 + 0)}{1 + 0} = 27\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using Taylor expansions: \(\ln(1 + 3x) = 3x - \frac{9}{2}x^2 + 9x^3 - \dots\) and \(x - \tan^{-1} x = \frac{x^3}{3} - \dots\), so the ratio approaches \(\frac{9}{1/3} = 27\). The limit is \(27\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>27</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q12 - Shortest distance between two skew lines in 3D</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; Consider two lines \(L_1\) and \(L_2\) in three-dimensional space given by
+    \[L_1: \frac{x - 1}{1} = \frac{y - 2}{-1} = \frac{z - 3}{1}, \qquad L_2: \frac{x - 2}{2} = \frac{y}{1} = \frac{z + 1}{-1}.\]&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Find the shortest distance between the lines \(L_1\) and \(L_2\) (enter the value truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\) passes through \(A(1, 2, 3)\) with direction vector \(\vec{d}_1 = (1, -1, 1)\). Line \(L_2\) passes through \(B(2, 0, -1)\) with direction vector \(\vec{d}_2 = (2, 1, -1)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Cartesian coordinates in \(\mathbb{R}^3\) are used.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a} + t\vec{d}_1\) and \(\vec{r} = \vec{b} + s\vec{d}_2\) is given by:
+      \[d = \frac{|(\vec{b} - \vec{a}) \cdot (\vec{d}_1 \times \vec{d}_2)|}{|\vec{d}_1 \times \vec{d}_2|}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{AB} = \vec{b} - \vec{a} = (2 - 1, 0 - 2, -1 - 3) = (1, -2, -4)\).&lt;br/&gt;Compute the cross product \(\vec{d}_1 \times \vec{d}_2\):
+      \[\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; -1 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = (1 - 1)\hat{i} - (-1 - 2)\hat{j} + (1 - (-2))\hat{k} = (0, 3, 3)\]
+      The magnitude is \(|\vec{d}_1 \times \vec{d}_2| = \sqrt{0^2 + 3^2 + 3^2} = \sqrt{18} = 3\sqrt{2}\).&lt;br/&gt;Compute the scalar triple product:
+      \[\vec{AB} \cdot (\vec{d}_1 \times \vec{d}_2) = 1(0) + (-2)(3) + (-4)(3) = -18\]
+      Therefore, the shortest distance is:
+      \[d = \frac{|-18|}{3\sqrt{2}} = \frac{6}{\sqrt{2}} = 3\sqrt{2} \approx 4.24264\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{d}_1 \times \vec{d}_2 \neq \vec{0}\) and \(d &amp;gt; 0\), the lines are skew. Truncating \(4.24264\) to two decimal places gives \(4.24\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4.24</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q13 - Midpoint of the common perpendicular between skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; Consider two lines \(L_1\) and \(L_2\) in three-dimensional space given by
+    \[L_1: \frac{x - 1}{1} = \frac{y - 2}{-1} = \frac{z - 3}{1}, \qquad L_2: \frac{x - 2}{2} = \frac{y}{1} = \frac{z + 1}{-1}.\]&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Let \(P\) be the point on \(L_1\) and \(Q\) be the point on \(L_2\) such that the segment \(PQ\) is perpendicular to both \(L_1\) and \(L_2\). If \(M\) is the midpoint of \(PQ\) and \(O\) is the origin \((0, 0, 0)\), find the value of \(OM^2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P \in L_1\), \(Q \in L_2\), \(PQ \perp L_1\), \(PQ \perp L_2\), and \(M\) is the midpoint of \(PQ\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Parametrize \(P\) on \(L_1\) with parameter \(t \in \mathbb{R}\) and \(Q\) on \(L_2\) with parameter \(s \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Two vectors are perpendicular if their dot product is zero: \(\vec{PQ} \cdot \vec{d}_1 = 0\) and \(\vec{PQ} \cdot \vec{d}_2 = 0\). The midpoint of \(P(x_1, y_1, z_1)\) and \(Q(x_2, y_2, z_2)\) is \(M\left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}, \frac{z_1+z_2}{2}\right)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write \(P = (1 + t, 2 - t, 3 + t)\) and \(Q = (2 + 2s, s, -1 - s)\). Then:
+      \[\vec{PQ} = (1 + 2s - t,\; s + t - 2,\; -4 - s - t)\]
+      Since \(\vec{PQ} \perp \vec{d}_1 = (1, -1, 1)\):
+      \[(1 + 2s - t) - (s + t - 2) + (-4 - s - t) = 0 \implies -1 - 3t = 0 \implies t = -\frac{1}{3}\]
+      Since \(\vec{PQ} \perp \vec{d}_2 = (2, 1, -1)\):
+      \[2(1 + 2s - t) + (s + t - 2) - (-4 - s - t) = 0 \implies 4 + 6s = 0 \implies s = -\frac{2}{3}\]
+      Substituting \(t = -\frac{1}{3}\) and \(s = -\frac{2}{3}\):
+      \[P = \left(1 - \frac{1}{3},\; 2 + \frac{1}{3},\; 3 - \frac{1}{3}\right) = \left(\frac{2}{3}, \frac{7}{3}, \frac{8}{3}\right)\]
+      \[Q = \left(2 - \frac{4}{3},\; -\frac{2}{3},\; -1 + \frac{2}{3}\right) = \left(\frac{2}{3}, -\frac{2}{3}, -\frac{1}{3}\right)\]
+      The midpoint \(M\) of \(PQ\) is:
+      \[M = \left(\frac{\frac{2}{3} + \frac{2}{3}}{2},\; \frac{\frac{7}{3} - \frac{2}{3}}{2},\; \frac{\frac{8}{3} - \frac{1}{3}}{2}\right) = \left(\frac{2}{3}, \frac{5}{6}, \frac{7}{6}\right)\]
+      Therefore,
+      \[OM^2 = \left(\frac{2}{3}\right)^2 + \left(\frac{5}{6}\right)^2 + \left(\frac{7}{6}\right)^2 = \frac{4}{9} + \frac{25}{36} + \frac{49}{36} = \frac{16 + 25 + 49}{36} = \frac{90}{36} = \frac{5}{2} = 2.5\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(\vec{PQ} = (0, -3, -3)\), which has length \(3\sqrt{2}\) and is perpendicular to both \((1, -1, 1)\) and \((2, 1, -1)\). The value of \(OM^2\) is \(2.5\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q14 - Counting selections with parity and colour constraints</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; A bag contains \(5\) distinct red balls numbered \(1, 2, 3, 4, 5\) and \(4\) distinct blue balls numbered \(1, 2, 3, 4\). Three balls are drawn at random from the bag without replacement.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Find the number of ways to select the three balls such that at least one ball of each colour is selected and the sum of the numbers on the selected balls is even.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Red balls: \(\{1, 2, 3, 4, 5\}\) (\(3\) odd, \(2\) even). Blue balls: \(\{1, 2, 3, 4\}\) (\(2\) odd, \(2\) even). Total balls: \(9\) (\(5\) odd, \(4\) even). We select \(3\) balls without replacement, with at least \(1\) red, at least \(1\) blue, and an even sum of numbers.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Selections are unordered combinations of distinct balls.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The sum of three integers is even if and only if either all three are even, or two are odd and one is even. The number of combinations of \(k\) objects from \(n\) is \(\binom{n}{k}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Case 1: All \(3\) selected balls are even, with at least \(1\) red and \(1\) blue.&lt;br/&gt;- \(2\) red even and \(1\) blue even: \(\binom{2}{2}\binom{2}{1} = 1 \times 2 = 2\).&lt;br/&gt;- \(1\) red even and \(2\) blue even: \(\binom{2}{1}\binom{2}{2} = 2 \times 1 = 2\).&lt;br/&gt;Subtotal for Case 1: \(2 + 2 = 4\).&lt;br/&gt;&lt;br/&gt;Case 2: \(2\) odd balls and \(1\) even ball, with at least \(1\) red and \(1\) blue.&lt;br/&gt;First, count all ways to choose \(2\) odd and \(1\) even ball from all \(9\) balls:
+      \[\binom{5}{2}\binom{4}{1} = 10 \times 4 = 40\]
+      Now subtract the selections where all \(3\) balls have the same colour:&lt;br/&gt;- All \(3\) red (\(2\) red odd, \(1\) red even): \(\binom{3}{2}\binom{2}{1} = 3 \times 2 = 6\).&lt;br/&gt;- All \(3\) blue (\(2\) blue odd, \(1\) blue even): \(\binom{2}{2}\binom{2}{1} = 1 \times 2 = 2\).&lt;br/&gt;Subtotal for Case 2: \(40 - 6 - 2 = 32\).&lt;br/&gt;&lt;br/&gt;Total number of valid ways: \(4 + 32 = 36\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both cases are mutually exclusive and exhaustive. The number of ways is \(36\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>36</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q15 - Conditional probability of monochromatic selection given even sum</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; A bag contains \(5\) distinct red balls numbered \(1, 2, 3, 4, 5\) and \(4\) distinct blue balls numbered \(1, 2, 3, 4\). Three balls are drawn at random from the bag without replacement.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;Question:&lt;/strong&gt; Given that the sum of the numbers on the three drawn balls is even, find the conditional probability that all three drawn balls are of the same colour (enter the value truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Red balls: \(3\) odd, \(2\) even. Blue balls: \(2\) odd, \(2\) even. Total: \(5\) odd, \(4\) even. Three balls are drawn at random without replacement.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All \(\binom{9}{3} = 84\) selections are equally likely. Let \(E\) be the event that the sum of the three numbers is even, and \(F\) be the event that all three balls are of the same colour.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By definition of conditional probability, \(P(F \mid E) = \frac{P(F \cap E)}{P(E)} = \frac{n(F \cap E)}{n(E)}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find \(n(E)\), the number of ways to draw \(3\) balls with an even sum:&lt;br/&gt;- All \(3\) even: \(\binom{4}{3} = 4\).&lt;br/&gt;- \(2\) odd and \(1\) even: \(\binom{5}{2}\binom{4}{1} = 10 \times 4 = 40\).&lt;br/&gt;Thus \(n(E) = 4 + 40 = 44\).&lt;br/&gt;&lt;br/&gt;Next, find \(n(F \cap E)\), the number of ways to draw \(3\) balls of the same colour with an even sum:&lt;br/&gt;- All \(3\) red with even sum: \(3\) even red is impossible (\(\binom{2}{3} = 0\)); \(2\) odd red and \(1\) even red gives \(\binom{3}{2}\binom{2}{1} = 3 \times 2 = 6\).&lt;br/&gt;- All \(3\) blue with even sum: \(3\) even blue is impossible (\(\binom{2}{3} = 0\)); \(2\) odd blue and \(1\) even blue gives \(\binom{2}{2}\binom{2}{1} = 1 \times 2 = 2\).&lt;br/&gt;Thus \(n(F \cap E) = 6 + 2 = 8\).&lt;br/&gt;&lt;br/&gt;Therefore,
+      \[P(F \mid E) = \frac{8}{44} = \frac{2}{11} = 0.181818\dots\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(n(E) - n(F \cap E) = 44 - 8 = 36\), which matches the count of mixed-colour even-sum selections. Truncating \(0.181818\dots\) to two decimal places gives \(0.18\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.18</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

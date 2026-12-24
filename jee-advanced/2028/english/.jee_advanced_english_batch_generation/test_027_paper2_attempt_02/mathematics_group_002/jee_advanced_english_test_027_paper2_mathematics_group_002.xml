@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q01 - Definite integral of trigonometric rational function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral \[I = \int_{0}^{\pi/2} \frac{\sin(2x)}{1 + \sin^4 x + \cos^4 x}\,dx.\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{\sin(2x)}{1 + \sin^4 x + \cos^4 x}\,dx\) over the interval \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(x \in \left[0, \frac{\pi}{2}\right]\), both \(\sin x \ge 0\) and \(\cos x \ge 0\), and the denominator \(1 + \sin^4 x + \cos^4 x \ge 1 &gt; 0\), so the integrand is continuous and non-negative everywhere on \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Trigonometric identities: \(\sin^4 x + \cos^4 x = (\sin^2 x + \cos^2 x)^2 - 2\sin^2 x \cos^2 x = 1 - \frac{1}{2}\sin^2(2x)\), and \(\sin^2(2x) = 1 - \cos^2(2x)\).&lt;br/&gt;2. Standard integral: \(\int \frac{dt}{a^2 + t^2} = \frac{1}{a}\tan^{-1}\left(\frac{t}{a}\right) + C\) for \(a &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the denominator in terms of \(\sin(2x)\):
+\[1 + \sin^4 x + \cos^4 x = 1 + 1 - \frac{1}{2}\sin^2(2x) = \frac{4 - \sin^2(2x)}{2}.\]
+Substituting this into the integral gives:
+\[I = \int_{0}^{\pi/2} \frac{2\sin(2x)}{4 - \sin^2(2x)}\,dx.\]
+Using \(\sin^2(2x) = 1 - \cos^2(2x)\), the denominator becomes \(4 - (1 - \cos^2(2x)) = 3 + \cos^2(2x)\). Thus,
+\[I = \int_{0}^{\pi/2} \frac{2\sin(2x)}{3 + \cos^2(2x)}\,dx.\]
+Let \(t = \cos(2x)\). Then \(dt = -2\sin(2x)\,dx\), so \(2\sin(2x)\,dx = -dt\).&lt;br/&gt;When \(x = 0\), \(t = \cos(0) = 1\). When \(x = \frac{\pi}{2}\), \(t = \cos(\pi) = -1\).&lt;br/&gt;Changing the variable and limits of integration:
+\[I = \int_{1}^{-1} \frac{-dt}{3 + t^2} = \int_{-1}^{1} \frac{dt}{3 + t^2}.\]
+Since \(\frac{1}{3 + t^2}\) is an even function of \(t\):
+\[I = 2 \int_{0}^{1} \frac{dt}{(\sqrt{3})^2 + t^2} = \frac{2}{\sqrt{3}} \left[ \tan^{-1}\left(\frac{t}{\sqrt{3}}\right) \right]_{0}^{1} = \frac{2}{\sqrt{3}} \left( \tan^{-1}\left(\frac{1}{\sqrt{3}}\right) - \tan^{-1}(0) \right).\]
+Since \(\tan^{-1}\left(\frac{1}{\sqrt{3}}\right) = \frac{\pi}{6}\), we obtain:
+\[I = \frac{2}{\sqrt{3}} \cdot \frac{\pi}{6} = \frac{\pi}{3\sqrt{3}}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \(\left[0, \frac{\pi}{2}\right]\), \(\sin^4 x + \cos^4 x \in \left[\frac{1}{2}, 1\right]\), so the denominator lies in \(\left[\frac{3}{2}, 2\right]\). Since \(\int_{0}^{\pi/2} \sin(2x)\,dx = 1\), the integral must satisfy \(\frac{1}{2} \le I \le \frac{2}{3}\). Indeed, \(\frac{\pi}{3\sqrt{3}} \approx 0.6046\), which lies strictly within \([0.5, 0.667]\). Therefore, the value of the integral is \(\frac{\pi}{3\sqrt{3}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi}{6\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi}{3\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{2\pi}{3\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\pi}{2\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_Q02 - Vector equation involving cross product and properties</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\). If a vector \(\vec{r}\) satisfies the equation \[\vec{r} \times \vec{a} + \vec{r} = \vec{b},\] then which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two unit vectors \(\vec{a}, \vec{b} \in \mathbb{R}^3\) so that \(|\vec{a}| = |\vec{b}| = 1\), with \(\vec{a} \cdot \vec{b} = \frac{1}{2}\). The vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{a} + \vec{r} = \vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Euclidean dot product and right-handed cross product in \(\mathbb{R}^3\) are used. The scalar triple product \([\vec{r}\ \vec{a}\ \vec{b}]\) denotes \(\vec{r} \cdot (\vec{a} \times \vec{b})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \((\vec{r} \times \vec{a}) \times \vec{a} = (\vec{r} \cdot \vec{a})\vec{a} - |\vec{a}|^2 \vec{r}\).&lt;br/&gt;2. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).&lt;br/&gt;3. Orthogonality condition: two non-zero vectors are perpendicular if and only if their dot product is zero.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, take the dot product of \(\vec{r} \times \vec{a} + \vec{r} = \vec{b}\) with \(\vec{a}\):
+\[(\vec{r} \times \vec{a}) \cdot \vec{a} + \vec{r} \cdot \vec{a} = \vec{b} \cdot \vec{a} \implies \vec{r} \cdot \vec{a} = \frac{1}{2}.\]
+Next, take the cross product of \(\vec{r} \times \vec{a} + \vec{r} = \vec{b}\) with \(\vec{a}\) on the right:
+\[(\vec{r} \times \vec{a}) \times \vec{a} + \vec{r} \times \vec{a} = \vec{b} \times \vec{a}.\]
+Using the vector triple product identity with \(|\vec{a}| = 1\) and \(\vec{r} \cdot \vec{a} = \frac{1}{2}\), and substituting \(\vec{r} \times \vec{a} = \vec{b} - \vec{r}\):
+\[\frac{1}{2}\vec{a} - \vec{r} + (\vec{b} - \vec{r}) = -(\vec{a} \times \vec{b}) \implies 2\vec{r} = \frac{1}{2}\vec{a} + \vec{b} + (\vec{a} \times \vec{b}).\]
+Thus,
+\[\vec{r} = \frac{1}{4}\vec{a} + \frac{1}{2}\vec{b} + \frac{1}{2}(\vec{a} \times \vec{b}).\]
+Now evaluate each property:&lt;br/&gt;1. Magnitude of \(\vec{r}\): Since \(\vec{a} \times \vec{b}\) is perpendicular to both \(\vec{a}\) and \(\vec{b}\), and \(|\vec{a} \times \vec{b}|^2 = 1^2 \cdot 1^2 - \left(\frac{1}{2}\right)^2 = \frac{3}{4}\), we have:
+\[|\vec{r}|^2 = \left|\frac{1}{4}\vec{a} + \frac{1}{2}\vec{b}\right|^2 + \frac{1}{4}|\vec{a} \times \vec{b}|^2 = \frac{1}{16} + \frac{1}{4} + 2\left(\frac{1}{4}\right)\left(\frac{1}{2}\right)\left(\frac{1}{2}\right) + \frac{1}{4}\left(\frac{3}{4}\right) = \frac{1 + 4 + 2 + 3}{16} = \frac{10}{16} = \frac{5}{8}.\]
+Hence, \(|\vec{r}| = \frac{\sqrt{10}}{4}\).&lt;br/&gt;2. Scalar triple product \([\vec{r}\ \vec{a}\ \vec{b}]\):
+\[[\vec{r}\ \vec{a}\ \vec{b}] = \vec{r} \cdot (\vec{a} \times \vec{b}) = \frac{1}{2}|\vec{a} \times \vec{b}|^2 = \frac{1}{2}\left(\frac{3}{4}\right) = \frac{3}{8}.\]
+3. Orthogonality of \(\vec{r} - \vec{b}\) and \(\vec{r}\): From the given equation, \(\vec{r} - \vec{b} = -\vec{r} \times \vec{a}\), which is orthogonal to \(\vec{r}\) since \(\vec{r} \cdot (-\vec{r} \times \vec{a}) = 0\). Therefore, \(\vec{r} - \vec{b}\) is perpendicular to \(\vec{r}\).&lt;br/&gt;4. Angle \(\theta\) between \(\vec{r}\) and \(\vec{a}\):
+\[\cos\theta = \frac{\vec{r} \cdot \vec{a}}{|\vec{r}||\vec{a}|} = \frac{1/2}{\sqrt{10}/4} = \frac{2}{\sqrt{10}} = \sqrt{\frac{2}{5}} \neq \frac{1}{2},\]
+so the angle between \(\vec{r}\) and \(\vec{a}\) is not \(\frac{\pi}{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All three correct properties—that \(|\vec{r}| = \frac{\sqrt{10}}{4}\), that \([\vec{r}\ \vec{a}\ \vec{b}] = \frac{3}{8}\), and that \(\vec{r} - \vec{b}\) is perpendicular to \(\vec{r}\)—are verified directly from the explicit expression for \(\vec{r}\) and the defining equation, while the angle between \(\vec{r}\) and \(\vec{a}\) is \(\cos^{-1}\sqrt{\frac{2}{5}} \neq \frac{\pi}{3}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = \dfrac{\sqrt{10}}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;The scalar triple product \([\vec{r}\ \vec{a}\ \vec{b}] = \dfrac{3}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{r}\) and \(\vec{a}\) is \(\dfrac{\pi}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;The vector \(\vec{r} - \vec{b}\) is perpendicular to \(\vec{r}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q03 - Area bounded by solution of differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \[(x^2 + 1)\frac{dy}{dx} + 2xy = 4x^3\] satisfying the initial condition \(y(0) = 1\). Find the area of the region bounded by the curve \(y = y(x)\), the \(x\)-axis, and the lines \(x = 0\) and \(x = 1\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order ordinary differential equation \((x^2 + 1)\frac{dy}{dx} + 2xy = 4x^3\) with the initial condition \(y(0) = 1\). We need to find the area bounded by \(y = y(x)\), the \(x\)-axis, \(x = 0\), and \(x = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The coefficient \(x^2 + 1 \ge 1 &gt; 0\) for all \(x \in \mathbb{R}\), so the equation is well-defined everywhere. Area is a non-negative quantity given by \(\int_{0}^{1} |y(x)|\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product rule for differentiation: \(\frac{d}{dx}\big((x^2 + 1)y\big) = (x^2 + 1)\frac{dy}{dx} + 2xy\).&lt;br/&gt;2. Standard integral: \(\int \frac{dx}{x^2 + 1} = \tan^{-1} x + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Notice that the left-hand side of the differential equation is the exact derivative of \((x^2 + 1)y\):
+\[\frac{d}{dx}\big((x^2 + 1)y\big) = 4x^3.\]
+Integrating both sides with respect to \(x\):
+\[(x^2 + 1)y = \int 4x^3\,dx = x^4 + C.\]
+Using the initial condition \(y(0) = 1\):
+\[(0^2 + 1)(1) = 0^4 + C \implies C = 1.\]
+Thus, the particular solution is:
+\[y(x) = \frac{x^4 + 1}{x^2 + 1}.\]
+Since \(x^4 + 1 &gt; 0\) and \(x^2 + 1 &gt; 0\) for all \(x \in [0, 1]\), we have \(y(x) &gt; 0\) on \([0, 1]\). Therefore, the required area \(A\) is:
+\[A = \int_{0}^{1} \frac{x^4 + 1}{x^2 + 1}\,dx.\]
+Perform polynomial division on the integrand:
+\[\frac{x^4 + 1}{x^2 + 1} = \frac{(x^4 - 1) + 2}{x^2 + 1} = x^2 - 1 + \frac{2}{x^2 + 1}.\]
+Integrating term by term from \(0\) to \(1\):
+\[A = \int_{0}^{1} \left(x^2 - 1 + \frac{2}{x^2 + 1}\right)dx = \left[ \frac{x^3}{3} - x + 2\tan^{-1} x \right]_{0}^{1}.\]
+Evaluating at the limits:
+\[A = \left(\frac{1}{3} - 1 + 2\tan^{-1}(1)\right) - (0 - 0 + 2\tan^{-1}(0)) = -\frac{2}{3} + 2\left(\frac{\pi}{4}\right) = \frac{\pi}{2} - \frac{2}{3}.\]
+Using \(\pi \approx 3.14159265\):
+\[A \approx 1.5707963 - 0.6666667 = 0.9041296.\]
+Truncating to two decimal places gives \(0.90\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x \in [0, 1]\), \(y(0) = 1\), \(y(1) = 1\), and \(y'(x) = \frac{2x(x^4 + 2x^2 - 1)}{(x^2+1)^2}\) has a minimum at \(x^2 = \sqrt{2} - 1\) where \(y_{\min} = 2\sqrt{2} - 2 \approx 0.828\), so the area must lie between \(0.828\) and \(1\). The computed value \(0.9041\ldots\) satisfies this bound. Truncated to two decimal places, the final answer is \(0.90\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.90</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

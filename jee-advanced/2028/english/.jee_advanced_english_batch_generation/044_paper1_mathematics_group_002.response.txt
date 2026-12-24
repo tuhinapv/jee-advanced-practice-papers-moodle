@@ -1,0 +1,55 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Magnitude of sum of vector quadruple products</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 4\), and the angle between any two of them is \(\frac{\pi}{3}\). If&lt;/p&gt;
+\[
+\vec{d} = (\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) + (\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a}) + (\vec{c} \times \vec{a}) \times (\vec{a} \times \vec{b}),
+\]
+&lt;p&gt;then the value of \(|\vec{d}|\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\). The angle between every pair of these vectors is \(\theta = \frac{\pi}{3}\). The vector \(\vec{d}\) is defined as \(\vec{d} = (\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) + (\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a}) + (\vec{c} \times \vec{a}) \times (\vec{a} \times \vec{b})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the right-hand rule for cross products and the standard Euclidean inner product. Since all pairwise angles are \(\frac{\pi}{3}\), the vectors are linearly independent and non-coplanar, provided their Gram determinant is strictly positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).&lt;br/&gt;2. Vector triple product identity: \(\vec{p} \times (\vec{q} \times \vec{r}) = (\vec{p}\cdot\vec{r})\vec{q} - (\vec{p}\cdot\vec{q})\vec{r}\), which yields the vector quadruple product identity \((\vec{x} \times \vec{y}) \times (\vec{y} \times \vec{z}) = [\vec{x}\ \vec{y}\ \vec{z}]\,\vec{y}\).&lt;br/&gt;3. Gram determinant for the scalar triple product:&lt;br/&gt;\[
+[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.
+\]&lt;br/&gt;4. Norm of a sum of vectors: \(|\vec{a} + \vec{b} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the pairwise dot products using \(\cos\left(\frac{\pi}{3}\right) = \frac{1}{2}\):&lt;br/&gt;\[
+\vec{a}\cdot\vec{b} = (2)(3)\left(\frac{1}{2}\right) = 3, \quad \vec{b}\cdot\vec{c} = (3)(4)\left(\frac{1}{2}\right) = 6, \quad \vec{c}\cdot\vec{a} = (4)(2)\left(\frac{1}{2}\right) = 4.
+\]&lt;br/&gt;Next, simplify each term in \(\vec{d}\). Treating \(\vec{a} \times \vec{b}\) as a single vector, we have:&lt;br/&gt;\[
+(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = \bigl((\vec{a} \times \vec{b}) \cdot \vec{c}\bigr)\vec{b} - \bigl((\vec{a} \times \vec{b}) \cdot \vec{b}\bigr)\vec{c} = [\vec{a}\ \vec{b}\ \vec{c}]\,\vec{b} - 0 = [\vec{a}\ \vec{b}\ \vec{c}]\,\vec{b}.
+\]&lt;br/&gt;Similarly, using the cyclic invariance of the scalar triple product, \([\vec{b}\ \vec{c}\ \vec{a}] = [\vec{c}\ \vec{a}\ \vec{b}] = [\vec{a}\ \vec{b}\ \vec{c}]\):&lt;br/&gt;\[
+(\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a}) = [\vec{b}\ \vec{c}\ \vec{a}]\,\vec{c} = [\vec{a}\ \vec{b}\ \vec{c}]\,\vec{c},
+\]&lt;br/&gt;\[
+(\vec{c} \times \vec{a}) \times (\vec{a} \times \vec{b}) = [\vec{c}\ \vec{a}\ \vec{b}]\,\vec{a} = [\vec{a}\ \vec{b}\ \vec{c}]\,\vec{a}.
+\]&lt;br/&gt;Adding these three expressions gives:&lt;br/&gt;\[
+\vec{d} = [\vec{a}\ \vec{b}\ \vec{c}](\vec{a} + \vec{b} + \vec{c}),
+\]&lt;br/&gt;so that \(|\vec{d}| = \bigl|[\vec{a}\ \vec{b}\ \vec{c}]\bigr| \cdot |\vec{a} + \vec{b} + \vec{c}|\).&lt;br/&gt;&lt;br/&gt;Now, calculate \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the Gram determinant, noting that \(\vec{a}\cdot\vec{a} = 4\), \(\vec{b}\cdot\vec{b} = 9\), and \(\vec{c}\cdot\vec{c} = 16\):&lt;br/&gt;\[
+[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp; 3 &amp; 4 \\ 3 &amp; 9 &amp; 6 \\ 4 &amp; 6 &amp; 16 \end{vmatrix} = 4(9 \cdot 16 - 6 \cdot 6) - 3(3 \cdot 16 - 6 \cdot 4) + 4(3 \cdot 6 - 9 \cdot 4).
+\]&lt;br/&gt;Evaluating each term:&lt;br/&gt;\[
+[\vec{a}\ \vec{b}\ \vec{c}]^2 = 4(144 - 36) - 3(48 - 24) + 4(18 - 36) = 4(108) - 3(24) + 4(-18) = 432 - 72 - 72 = 288.
+\]&lt;br/&gt;Taking the positive square root gives \(\bigl|[\vec{a}\ \vec{b}\ \vec{c}]\bigr| = \sqrt{288} = 12\sqrt{2}\).&lt;br/&gt;&lt;br/&gt;Next, compute \(|\vec{a} + \vec{b} + \vec{c}|\):&lt;br/&gt;\[
+|\vec{a} + \vec{b} + \vec{c}|^2 = 4 + 9 + 16 + 2(3 + 6 + 4) = 29 + 2(13) = 55,
+\]&lt;br/&gt;which yields \(|\vec{a} + \vec{b} + \vec{c}| = \sqrt{55}\).&lt;br/&gt;&lt;br/&gt;Multiplying the two magnitudes together:&lt;br/&gt;\[
+|\vec{d}| = 12\sqrt{2} \cdot \sqrt{55} = 12\sqrt{110}.
+\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the Gram determinant \(288 &gt; 0\), the three vectors \(\vec{a}, \vec{b}, \vec{c}\) indeed form a valid non-degenerate configuration in \(\mathbb{R}^3\). Moreover, \(|\vec{d}|\) scales homogeneously to the fourth power of length, consistent with the product of a scalar triple product (cubic in length) and a vector sum (linear in length). Therefore, the magnitude of \(\vec{d}\) is \(12\sqrt{110}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(12\sqrt{165}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(24\sqrt{21}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(12\sqrt{110}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(24\sqrt{55}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,86 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Magnitude of a vector triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = 2\hat{i} + \hat{j} - 2\hat{k}\) and \(\vec{b} = \hat{i} + \hat{j} + \hat{k}\) be two vectors. Suppose \(\vec{c}\) is a vector satisfying \(\vec{c} \times \vec{b} = \vec{a} \times \vec{b}\) and \(\vec{c} \cdot \vec{a} = 0\). If \(\vec{d} = \vec{c} \times (\vec{a} \times \vec{b})\), then the magnitude \(|\vec{d}|\) is equal to&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए कि \(\vec{a} = 2\hat{i} + \hat{j} - 2\hat{k}\) और \(\vec{b} = \hat{i} + \hat{j} + \hat{k}\) दो सदिश हैं। मान लीजिए कि \(\vec{c}\) एक ऐसा सदिश है जो \(\vec{c} \times \vec{b} = \vec{a} \times \vec{b}\) और \(\vec{c} \cdot \vec{a} = 0\) को संतुष्ट करता है। यदि \(\vec{d} = \vec{c} \times (\vec{a} \times \vec{b})\) है, तो परिमाण \(|\vec{d}|\) किसके बराबर है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a} = 2\hat{i} + \hat{j} - 2\hat{k}\) and \(\vec{b} = \hat{i} + \hat{j} + \hat{k}\). A third vector \(\vec{c}\) satisfies the cross-product condition \(\vec{c} \times \vec{b} = \vec{a} \times \vec{b}\) and the orthogonality condition \(\vec{c} \cdot \vec{a} = 0\). We need to find the magnitude of \(\vec{d} = \vec{c} \times (\vec{a} \times \vec{b})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the standard right-handed Cartesian orthonormal basis \(\{\hat{i}, \hat{j}, \hat{k}\}\) in \(\mathbb{R}^3\). Since \(\vec{b} \neq \vec{0}\), two vectors having a zero cross product are collinear, meaning one is a real scalar multiple of the other.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For any two vectors \(\vec{u}\) and \(\vec{v}\) with \(\vec{v} \neq \vec{0}\), \(\vec{u} \times \vec{v} = \vec{0} \implies \vec{u} = \lambda \vec{v}\) for some scalar \(\lambda \in \mathbb{R}\).&lt;br/&gt;2. Vector triple product identity: \(\vec{p} \times (\vec{q} \times \vec{r}) = (\vec{p} \cdot \vec{r})\vec{q} - (\vec{p} \cdot \vec{q})\vec{r}\).&lt;br/&gt;3. Magnitude of a scalar multiple of a vector: \(|k\vec{a}| = |k|\,|\vec{a}|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(\vec{c} \times \vec{b} = \vec{a} \times \vec{b}\), we rearrange to get:
+\[(\vec{c} - \vec{a}) \times \vec{b} = \vec{0}\]
+Since \(\vec{b} \neq \vec{0}\), there exists a scalar \(\lambda \in \mathbb{R}\) such that:
+\[\vec{c} - \vec{a} = \lambda \vec{b} \implies \vec{c} = \vec{a} + \lambda \vec{b}\]
+Next, compute \(|\vec{a}|^2\), \(|\vec{b}|^2\), and \(\vec{a} \cdot \vec{b}\):
+\[|\vec{a}|^2 = 2^2 + 1^2 + (-2)^2 = 4 + 1 + 4 = 9 \implies |\vec{a}| = 3\]
+\[|\vec{b}|^2 = 1^2 + 1^2 + 1^2 = 3\]
+\[\vec{a} \cdot \vec{b} = (2)(1) + (1)(1) + (-2)(1) = 2 + 1 - 2 = 1\]
+Applying the condition \(\vec{c} \cdot \vec{a} = 0\):
+\[(\vec{a} + \lambda \vec{b}) \cdot \vec{a} = 0 \implies |\vec{a}|^2 + \lambda (\vec{a} \cdot \vec{b}) = 0\]
+\[9 + \lambda(1) = 0 \implies \lambda = -9\]
+Thus, \(\vec{c} = \vec{a} - 9\vec{b}\). Now compute \(\vec{c} \cdot \vec{b}\):
+\[\vec{c} \cdot \vec{b} = (\vec{a} - 9\vec{b}) \cdot \vec{b} = \vec{a} \cdot \vec{b} - 9|\vec{b}|^2 = 1 - 9(3) = -26\]
+Using the vector triple product identity for \(\vec{d} = \vec{c} \times (\vec{a} \times \vec{b})\):
+\[\vec{d} = (\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b}\]
+Since \(\vec{c} \cdot \vec{a} = 0\), this simplifies to:
+\[\vec{d} = (\vec{c} \cdot \vec{b})\vec{a} = -26\vec{a}\]
+Taking the magnitude:
+\[|\vec{d}| = |-26\vec{a}| = 26|\vec{a}| = 26 \times 3 = 78\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Let us verify directly: \(\vec{c} = (2 - 9)\hat{i} + (1 - 9)\hat{j} + (-2 - 9)\hat{k} = -7\hat{i} - 8\hat{j} - 11\hat{k}\). Then \(\vec{c} \cdot \vec{a} = (-7)(2) + (-8)(1) + (-11)(-2) = -14 - 8 + 22 = 0\), and \(\vec{c} \cdot \vec{b} = -7 - 8 - 11 = -26\). The magnitude is \(|\vec{d}| = 26 \times 3 = 78\), which is positive and dimensionally consistent. Hence, the required value of \(|\vec{d}|\) is \(78\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दो सदिश \(\vec{a} = 2\hat{i} + \hat{j} - 2\hat{k}\) और \(\vec{b} = \hat{i} + \hat{j} + \hat{k}\) दिए गए हैं। एक तीसरा सदिश \(\vec{c}\) सदिश गुणनफल शर्त \(\vec{c} \times \vec{b} = \vec{a} \times \vec{b}\) तथा लंबकोणीयता शर्त \(\vec{c} \cdot \vec{a} = 0\) को संतुष्ट करता है। हमें \(\vec{d} = \vec{c} \times (\vec{a} \times \vec{b})\) का परिमाण ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम \(\mathbb{R}^3\) में मानक दक्षिणावर्ती कार्तीय प्रसामान्य आधार \(\{\hat{i}, \hat{j}, \hat{k}\}\) में कार्य करते हैं। चूँकि \(\vec{b} \neq \vec{0}\) है, इसलिए जिन दो सदिशों का सदिश गुणनफल शून्य होता है वे संरेख होते हैं, अर्थात एक सदिश दूसरे का वास्तविक अदिश गुणज होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. किन्हीं दो सदिशों \(\vec{u}\) और \(\vec{v}\) (जहाँ \(\vec{v} \neq \vec{0}\)) के लिए, \(\vec{u} \times \vec{v} = \vec{0} \implies \vec{u} = \lambda \vec{v}\), जहाँ \(\lambda \in \mathbb{R}\) कोई अदिश है।&lt;br/&gt;2. सदिश त्रिक गुणनफल सर्वसमिका: \(\vec{p} \times (\vec{q} \times \vec{r}) = (\vec{p} \cdot \vec{r})\vec{q} - (\vec{p} \cdot \vec{q})\vec{r}\)&lt;br/&gt;3. किसी सदिश के अदिश गुणज का परिमाण: \(|k\vec{a}| = |k|\,|\vec{a}|\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(\vec{c} \times \vec{b} = \vec{a} \times \vec{b}\) को पुनर्व्यवस्थित करने पर प्राप्त होता है:
+\[(\vec{c} - \vec{a}) \times \vec{b} = \vec{0}\]
+चूँकि \(\vec{b} \neq \vec{0}\) है, अतः एक अदिश \(\lambda \in \mathbb{R}\) का अस्तित्व इस प्रकार है कि:
+\[\vec{c} - \vec{a} = \lambda \vec{b} \implies \vec{c} = \vec{a} + \lambda \vec{b}\]
+अब \(|\vec{a}|^2\), \(|\vec{b}|^2\), तथा \(\vec{a} \cdot \vec{b}\) की गणना करते हैं:
+\[|\vec{a}|^2 = 2^2 + 1^2 + (-2)^2 = 4 + 1 + 4 = 9 \implies |\vec{a}| = 3\]
+\[|\vec{b}|^2 = 1^2 + 1^2 + 1^2 = 3\]
+\[\vec{a} \cdot \vec{b} = (2)(1) + (1)(1) + (-2)(1) = 2 + 1 - 2 = 1\]
+शर्त \(\vec{c} \cdot \vec{a} = 0\) लागू करने पर:
+\[(\vec{a} + \lambda \vec{b}) \cdot \vec{a} = 0 \implies |\vec{a}|^2 + \lambda (\vec{a} \cdot \vec{b}) = 0\]
+\[9 + \lambda(1) = 0 \implies \lambda = -9\]
+अतः, \(\vec{c} = \vec{a} - 9\vec{b}\)। अब \(\vec{c} \cdot \vec{b}\) की गणना करते हैं:
+\[\vec{c} \cdot \vec{b} = (\vec{a} - 9\vec{b}) \cdot \vec{b} = \vec{a} \cdot \vec{b} - 9|\vec{b}|^2 = 1 - 9(3) = -26\]
+\(\vec{d} = \vec{c} \times (\vec{a} \times \vec{b})\) के लिए सदिश त्रिक गुणनफल सर्वसमिका का उपयोग करने पर:
+\[\vec{d} = (\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b}\]
+चूँकि \(\vec{c} \cdot \vec{a} = 0\) है, यह सरल होकर निम्न रूप ले लेता है:
+\[\vec{d} = (\vec{c} \cdot \vec{b})\vec{a} = -26\vec{a}\]
+परिमाण लेने पर:
+\[|\vec{d}| = |-26\vec{a}| = 26|\vec{a}| = 26 \times 3 = 78\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;आइए प्रत्यक्ष रूप से सत्यापन करें: \(\vec{c} = (2 - 9)\hat{i} + (1 - 9)\hat{j} + (-2 - 9)\hat{k} = -7\hat{i} - 8\hat{j} - 11\hat{k}\)। तब \(\vec{c} \cdot \vec{a} = (-7)(2) + (-8)(1) + (-11)(-2) = -14 - 8 + 22 = 0\), तथा \(\vec{c} \cdot \vec{b} = -7 - 8 - 11 = -26\)। परिमाण \(|\vec{d}| = 26 \times 3 = 78\) है, जो धनात्मक और संगत है। अतः \(|\vec{d}|\) का अभीष्ट मान \(78\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(81\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(26\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(78\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(84\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

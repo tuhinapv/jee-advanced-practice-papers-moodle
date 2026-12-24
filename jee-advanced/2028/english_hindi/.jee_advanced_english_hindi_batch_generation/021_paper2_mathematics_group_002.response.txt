@@ -1,0 +1,241 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q01 - Solution of first-order linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) satisfying the differential equation&lt;/p&gt;
+\[ \frac{dy}{dx} + y \tan x = \sec x \ln(\sec x + \tan x) \]
+&lt;p&gt;with the initial condition \(y(0) = 0\). Find the value of \(y\left(\frac{\pi}{3}\right)\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y(x)\) अंतराल \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+\[ \frac{dy}{dx} + y \tan x = \sec x \ln(\sec x + \tan x) \]
+&lt;p&gt;तथा प्रारंभिक प्रतिबंध \(y(0) = 0\) को संतुष्ट करता है। \(y\left(\frac{\pi}{3}\right)\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(\frac{dy}{dx} + y \tan x = \sec x \ln(\sec x + \tan x)\) for \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), together with the initial condition \(y(0) = 0\). We need to evaluate \(y\left(\frac{\pi}{3}\right)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the open interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\cos x &amp;gt; 0\), so \(\sec x &amp;gt; 0\) and \(\sec x + \tan x = \frac{1 + \sin x}{\cos x} &amp;gt; 0\). Hence \(\ln(\sec x + \tan x)\) is well-defined and differentiable throughout the domain.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear first-order differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is given by \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\). We also use integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(P(x) = \tan x\) and \(Q(x) = \sec x \ln(\sec x + \tan x)\). The integrating factor is:
+\[ \text{IF} = e^{\int \tan x \, dx} = e^{\ln(\sec x)} = \sec x \]
+Multiplying both sides of the differential equation by \(\sec x\) gives:
+\[ \frac{d}{dx}\left(y \sec x\right) = \sec^2 x \ln(\sec x + \tan x) \]
+Integrating both sides with respect to \(x\):
+\[ y \sec x = \int \sec^2 x \ln(\sec x + \tan x) \, dx \]
+Apply integration by parts with \(u = \ln(\sec x + \tan x)\) and \(dv = \sec^2 x \, dx\), so that \(du = \sec x \, dx\) and \(v = \tan x\):
+\[ y \sec x = \tan x \ln(\sec x + \tan x) - \int \sec x \tan x \, dx \]
+\[ y \sec x = \tan x \ln(\sec x + \tan x) - \sec x + C \]
+Using the initial condition \(y(0) = 0\) at \(x = 0\):
+\[ 0 \cdot \sec 0 = \tan 0 \ln(\sec 0 + \tan 0) - \sec 0 + C \implies 0 = 0 - 1 + C \implies C = 1 \]
+Substituting \(C = 1\) and dividing by \(\sec x\) yields:
+\[ y(x) = \sin x \ln(\sec x + \tan x) - 1 + \cos x \]
+Evaluating at \(x = \frac{\pi}{3}\):
+\[ y\left(\frac{\pi}{3}\right) = \sin\left(\frac{\pi}{3}\right)\ln\left(\sec\frac{\pi}{3} + \tan\frac{\pi}{3}\right) - 1 + \cos\left(\frac{\pi}{3}\right) \]
+\[ y\left(\frac{\pi}{3}\right) = \frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - 1 + \frac{1}{2} = \frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - \frac{1}{2} \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \sin x \ln(\sec x + \tan x) + \cos x - 1\) gives \(y'(x) = \cos x \ln(\sec x + \tan x) + \tan x - \sin x\), and adding \(y(x)\tan x\) yields \(\sec x \ln(\sec x + \tan x)\), confirming the solution. Therefore, the value of \(y\left(\frac{\pi}{3}\right)\) is \(\frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - \frac{1}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) के लिए प्रथम कोटि का अवकल समीकरण \(\frac{dy}{dx} + y \tan x = \sec x \ln(\sec x + \tan x)\) तथा प्रारंभिक प्रतिबंध \(y(0) = 0\) दिया गया है। हमें \(y\left(\frac{\pi}{3}\right)\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;विवृत अंतराल \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर \(\cos x &amp;gt; 0\) है, इसलिए \(\sec x &amp;gt; 0\) तथा \(\sec x + \tan x = \frac{1 + \sin x}{\cos x} &amp;gt; 0\) है। अतः \(\ln(\sec x + \tan x)\) पूरे प्रांत में सुपरिभाषित और अवकलनीय है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;रैखिक प्रथम कोटि अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) के लिए समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, तथा व्यापक हल \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\) से प्राप्त होता है। हम खंडशः समाकलन \(\int u\,dv = uv - \int v\,du\) का भी उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;यहाँ \(P(x) = \tan x\) तथा \(Q(x) = \sec x \ln(\sec x + \tan x)\) है। समाकलन गुणक है:
+\[ \text{IF} = e^{\int \tan x \, dx} = e^{\ln(\sec x)} = \sec x \]
+अवकल समीकरण के दोनों पक्षों को \(\sec x\) से गुणा करने पर:
+\[ \frac{d}{dx}\left(y \sec x\right) = \sec^2 x \ln(\sec x + \tan x) \]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[ y \sec x = \int \sec^2 x \ln(\sec x + \tan x) \, dx \]
+\(u = \ln(\sec x + \tan x)\) और \(dv = \sec^2 x \, dx\) मानकर खंडशः समाकलन लागू करने पर, जहाँ \(du = \sec x \, dx\) और \(v = \tan x\) है:
+\[ y \sec x = \tan x \ln(\sec x + \tan x) - \int \sec x \tan x \, dx \]
+\[ y \sec x = \tan x \ln(\sec x + \tan x) - \sec x + C \]
+\(x = 0\) पर प्रारंभिक प्रतिबंध \(y(0) = 0\) का उपयोग करने पर:
+\[ 0 \cdot \sec 0 = \tan 0 \ln(\sec 0 + \tan 0) - \sec 0 + C \implies 0 = 0 - 1 + C \implies C = 1 \]
+\(C = 1\) रखने तथा \(\sec x\) से भाग देने पर प्राप्त होता है:
+\[ y(x) = \sin x \ln(\sec x + \tan x) - 1 + \cos x \]
+\(x = \frac{\pi}{3}\) पर मान निकालने पर:
+\[ y\left(\frac{\pi}{3}\right) = \sin\left(\frac{\pi}{3}\right)\ln\left(\sec\frac{\pi}{3} + \tan\frac{\pi}{3}\right) - 1 + \cos\left(\frac{\pi}{3}\right) \]
+\[ y\left(\frac{\pi}{3}\right) = \frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - 1 + \frac{1}{2} = \frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - \frac{1}{2} \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \sin x \ln(\sec x + \tan x) + \cos x - 1\) का अवकलन करने पर \(y'(x) = \cos x \ln(\sec x + \tan x) + \tan x - \sin x\) प्राप्त होता है, और इसमें \(y(x)\tan x\) जोड़ने पर \(\sec x \ln(\sec x + \tan x)\) मिलता है, जो हल की पुष्टि करता है। अतः \(y\left(\frac{\pi}{3}\right)\) का मान \(\frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - \frac{1}{2}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - 1\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) + \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{3}}{2}\ln(2 + \sqrt{3}) - \frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q02 - Properties of a parametric definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;For any real number \(a &amp;gt; 0\), define the definite integral&lt;/p&gt;
+\[ I(a) = \int_{0}^{\pi} \frac{x \sin x}{1 + a^2 \cos^2 x} \, dx \]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;किसी भी वास्तविक संख्या \(a &amp;gt; 0\) के लिए, निश्चित समाकल&lt;/p&gt;
+\[ I(a) = \int_{0}^{\pi} \frac{x \sin x}{1 + a^2 \cos^2 x} \, dx \]
+&lt;p&gt;परिभाषित है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For \(a &amp;gt; 0\), we are given the parametric definite integral \(I(a) = \int_{0}^{\pi} \frac{x \sin x}{1 + a^2 \cos^2 x} \, dx\). We need to determine its closed-form expression in terms of \(a\) and examine its monotonicity, functional identity, specific value at \(a = \sqrt{3}\), and limiting behavior as \(a \to 0^+\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(a &amp;gt; 0\) and \(\cos^2 x \ge 0\), the denominator \(1 + a^2 \cos^2 x \ge 1 &amp;gt; 0\) for all \(x \in [0, \pi]\). Thus the integrand is continuous on \([0, \pi]\), and \(I(a)\) is well-defined and differentiable for all \(a &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the definite integral reflection property \(\int_{0}^{b} f(x)\,dx = \int_{0}^{b} f(b - x)\,dx\), standard substitution \(u = a\cos x\), the standard integral \(\int \frac{du}{1 + u^2} = \tan^{-1} u + C\), and the identity \(\tan^{-1} a + \tan^{-1}\left(\frac{1}{a}\right) = \frac{\pi}{2}\) for \(a &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Replacing \(x\) by \(\pi - x\) in \(I(a)\) gives:
+\[ I(a) = \int_{0}^{\pi} \frac{(\pi - x)\sin(\pi - x)}{1 + a^2 \cos^2(\pi - x)} \, dx = \int_{0}^{\pi} \frac{(\pi - x)\sin x}{1 + a^2 \cos^2 x} \, dx \]
+Adding this to the original integral yields:
+\[ 2I(a) = \pi \int_{0}^{\pi} \frac{\sin x}{1 + a^2 \cos^2 x} \, dx \implies I(a) = \frac{\pi}{2} \int_{0}^{\pi} \frac{\sin x}{1 + a^2 \cos^2 x} \, dx \]
+Substitute \(u = a \cos x\), so \(du = -a \sin x \, dx\). When \(x = 0\), \(u = a\); when \(x = \pi\), \(u = -a\):
+\[ I(a) = \frac{\pi}{2a} \int_{-a}^{a} \frac{du}{1 + u^2} = \frac{\pi}{2a} \left[\tan^{-1} u\right]_{-a}^{a} = \frac{\pi \tan^{-1} a}{a} \]
+Now we evaluate each property:
+1. Monotonicity: Differentiating \(I(a)\) with respect to \(a\):
+\[ I'(a) = \pi \frac{\frac{a}{1 + a^2} - \tan^{-1} a}{a^2} \]
+Define \(h(a) = \tan^{-1} a - \frac{a}{1 + a^2}\) for \(a &amp;gt; 0\). Then \(h(0) = 0\) and \(h'(a) = \frac{1}{1+a^2} - \frac{1-a^2}{(1+a^2)^2} = \frac{2a^2}{(1+a^2)^2} &amp;gt; 0\), so \(h(a) &amp;gt; 0\) for all \(a &amp;gt; 0\). Hence \(I'(a) &amp;lt; 0\), which means \(I(a)\) is strictly decreasing on \((0, \infty)\), not strictly increasing.
+2. Functional identity: For any \(a &amp;gt; 0\),
+\[ a I(a) + \frac{1}{a} I\left(\frac{1}{a}\right) = \pi \tan^{-1} a + \pi \tan^{-1}\left(\frac{1}{a}\right) = \pi \left(\frac{\pi}{2}\right) = \frac{\pi^2}{2} \]
+3. Value at \(a = \sqrt{3}\):
+\[ I(\sqrt{3}) = \frac{\pi \tan^{-1}(\sqrt{3})}{\sqrt{3}} = \frac{\pi}{\sqrt{3}} \cdot \frac{\pi}{3} = \frac{\pi^2}{3\sqrt{3}} \]
+4. Limit as \(a \to 0^+\):
+\[ \lim_{a \to 0^+} I(a) = \pi \lim_{a \to 0^+} \frac{\tan^{-1} a}{a} = \pi \cdot 1 = \pi \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a check, setting \(a = 0\) directly inside the integrand gives \(\int_{0}^{\pi} x \sin x \, dx = [-x\cos x + \sin x]_{0}^{\pi} = \pi\), which matches \(\lim_{a \to 0^+} I(a) = \pi\). Thus, the correct statements are that \(a I(a) + \frac{1}{a} I\left(\frac{1}{a}\right) = \frac{\pi^2}{2}\) for all \(a &amp;gt; 0\), and \(\lim_{a \to 0^+} I(a) = \pi\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;\(a &amp;gt; 0\) के लिए हमें प्राचलिक निश्चित समाकल \(I(a) = \int_{0}^{\pi} \frac{x \sin x}{1 + a^2 \cos^2 x} \, dx\) दिया गया है। हमें \(a\) के पदों में इसका संवृत-रूप व्यंजक ज्ञात करना है तथा इसके एकदिष्टता गुण, फलनिक सर्वसमिका, \(a = \sqrt{3}\) पर मान और \(a \to 0^+\) पर सीमांत व्यवहार की जाँच करनी है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(a &amp;gt; 0\) तथा \(\cos^2 x \ge 0\) है, सभी \(x \in [0, \pi]\) के लिए हर \(1 + a^2 \cos^2 x \ge 1 &amp;gt; 0\) है। अतः समाकल्य \([0, \pi]\) पर संतत है, और \(I(a)\) सभी \(a &amp;gt; 0\) के लिए सुपरिभाषित तथा अवकलनीय है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;हम निश्चित समाकल के परावर्तन गुणधर्म \(\int_{0}^{b} f(x)\,dx = \int_{0}^{b} f(b - x)\,dx\), प्रतिस्थापन \(u = a\cos x\), मानक समाकल \(\int \frac{du}{1 + u^2} = \tan^{-1} u + C\), तथा \(a &amp;gt; 0\) के लिए सर्वसमिका \(\tan^{-1} a + \tan^{-1}\left(\frac{1}{a}\right) = \frac{\pi}{2}\) का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;\(I(a)\) में \(x\) को \(\pi - x\) से प्रतिस्थापित करने पर:
+\[ I(a) = \int_{0}^{\pi} \frac{(\pi - x)\sin(\pi - x)}{1 + a^2 \cos^2(\pi - x)} \, dx = \int_{0}^{\pi} \frac{(\pi - x)\sin x}{1 + a^2 \cos^2 x} \, dx \]
+इसे मूल समाकल में जोड़ने पर प्राप्त होता है:
+\[ 2I(a) = \pi \int_{0}^{\pi} \frac{\sin x}{1 + a^2 \cos^2 x} \, dx \implies I(a) = \frac{\pi}{2} \int_{0}^{\pi} \frac{\sin x}{1 + a^2 \cos^2 x} \, dx \]
+\(u = a \cos x\) रखने पर \(du = -a \sin x \, dx\) होगा। जब \(x = 0\), तब \(u = a\); जब \(x = \pi\), तब \(u = -a\):
+\[ I(a) = \frac{\pi}{2a} \int_{-a}^{a} \frac{du}{1 + u^2} = \frac{\pi}{2a} \left[\tan^{-1} u\right]_{-a}^{a} = \frac{\pi \tan^{-1} a}{a} \]
+अब प्रत्येक गुणधर्म का मूल्यांकन करते हैं:
+1. एकदिष्टता: \(I(a)\) का \(a\) के सापेक्ष अवकलन करने पर:
+\[ I'(a) = \pi \frac{\frac{a}{1 + a^2} - \tan^{-1} a}{a^2} \]
+\(a &amp;gt; 0\) के लिए \(h(a) = \tan^{-1} a - \frac{a}{1 + a^2}\) परिभाषित करें। तब \(h(0) = 0\) तथा \(h'(a) = \frac{1}{1+a^2} - \frac{1-a^2}{(1+a^2)^2} = \frac{2a^2}{(1+a^2)^2} &amp;gt; 0\) है, अतः सभी \(a &amp;gt; 0\) के लिए \(h(a) &amp;gt; 0\) है। इसलिए \(I'(a) &amp;lt; 0\) है, जिसका अर्थ है कि \(I(a)\) अंतराल \((0, \infty)\) पर निरंतर ह्रासमान है, न कि निरंतर वर्धमान।
+2. फलनिक सर्वसमिका: किसी भी \(a &amp;gt; 0\) के लिए,
+\[ a I(a) + \frac{1}{a} I\left(\frac{1}{a}\right) = \pi \tan^{-1} a + \pi \tan^{-1}\left(\frac{1}{a}\right) = \pi \left(\frac{\pi}{2}\right) = \frac{\pi^2}{2} \]
+3. \(a = \sqrt{3}\) पर मान:
+\[ I(\sqrt{3}) = \frac{\pi \tan^{-1}(\sqrt{3})}{\sqrt{3}} = \frac{\pi}{\sqrt{3}} \cdot \frac{\pi}{3} = \frac{\pi^2}{3\sqrt{3}} \]
+4. \(a \to 0^+\) पर सीमा:
+\[ \lim_{a \to 0^+} I(a) = \pi \lim_{a \to 0^+} \frac{\tan^{-1} a}{a} = \pi \cdot 1 = \pi \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;जाँच के रूप में, समाकल्य में सीधे \(a = 0\) रखने पर \(\int_{0}^{\pi} x \sin x \, dx = [-x\cos x + \sin x]_{0}^{\pi} = \pi\) प्राप्त होता है, जो \(\lim_{a \to 0^+} I(a) = \pi\) से मेल खाता है। अतः सही कथन हैं कि सभी \(a &amp;gt; 0\) के लिए \(a I(a) + \frac{1}{a} I\left(\frac{1}{a}\right) = \frac{\pi^2}{2}\) है, तथा \(\lim_{a \to 0^+} I(a) = \pi\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(I(a)\) is strictly increasing on \((0, \infty)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(a\,I(a) + \frac{1}{a}\,I\left(\frac{1}{a}\right) = \frac{\pi^2}{2}\) for all \(a &amp;gt; 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(I(\sqrt{3}) = \frac{\pi^2}{6\sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\displaystyle \lim_{a \to 0^+} I(a) = \pi\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_Q03 - Magnitude of a coplanar vector using triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\). If \(\vec{c}\) is a vector satisfying \([\vec{a}\ \vec{b}\ \vec{c}] = 0\), \(\vec{c} \cdot \vec{a} = 0\), and \(\vec{c} \cdot \vec{b} = 14\), find the value of \(|\vec{c}|^2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) तथा \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\) हैं। यदि \(\vec{c}\) एक ऐसा सदिश है जो \([\vec{a}\ \vec{b}\ \vec{c}] = 0\), \(\vec{c} \cdot \vec{a} = 0\) तथा \(\vec{c} \cdot \vec{b} = 14\) को संतुष्ट करता है, तो \(|\vec{c}|^2\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\). The vector \(\vec{c}\) satisfies the scalar triple product condition \([\vec{a}\ \vec{b}\ \vec{c}] = 0\) along with the dot product conditions \(\vec{c} \cdot \vec{a} = 0\) and \(\vec{c} \cdot \vec{b} = 14\). We need to find \(|\vec{c}|^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the standard right-handed orthonormal Cartesian basis \(\{\hat{i}, \hat{j}, \hat{k}\}\). Since \(\vec{a}\) and \(\vec{b}\) are not scalar multiples of each other, they are linearly independent.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The vanishing of the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] = 0\) implies that the three vectors \(\vec{a}, \vec{b}, \vec{c}\) are coplanar. Since \(\vec{a}\) and \(\vec{b}\) are linearly independent, \(\vec{c}\) can be uniquely expressed as a linear combination \(\vec{c} = \lambda \vec{a} + \mu \vec{b}\) for real scalars \(\lambda, \mu\). Also, for \(\vec{v} = v_1\hat{i} + v_2\hat{j} + v_3\hat{k}\), \(|\vec{v}|^2 = v_1^2 + v_2^2 + v_3^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the dot products among \(\vec{a}\) and \(\vec{b}\):
+\[ |\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3 \]
+\[ |\vec{b}|^2 = 1^2 + (-1)^2 + 2^2 = 6 \]
+\[ \vec{a} \cdot \vec{b} = (1)(1) + (1)(-1) + (1)(2) = 2 \]
+Write \(\vec{c} = \lambda \vec{a} + \mu \vec{b}\). Taking the dot product with \(\vec{a}\) and \(\vec{b}\) respectively:
+\[ \vec{c} \cdot \vec{a} = \lambda |\vec{a}|^2 + \mu (\vec{a} \cdot \vec{b}) = 3\lambda + 2\mu = 0 \implies \lambda = -\frac{2}{3}\mu \]
+\[ \vec{c} \cdot \vec{b} = \lambda (\vec{a} \cdot \vec{b}) + \mu |\vec{b}|^2 = 2\lambda + 6\mu = 14 \]
+Substituting \(\lambda = -\frac{2}{3}\mu\) into the second equation:
+\[ 2\left(-\frac{2}{3}\mu\right) + 6\mu = 14 \implies \frac{14}{3}\mu = 14 \implies \mu = 3 \]
+Then \(\lambda = -\frac{2}{3}(3) = -2\). Thus:
+\[ \vec{c} = -2(\hat{i} + \hat{j} + \hat{k}) + 3(\hat{i} - \hat{j} + 2\hat{k}) = \hat{i} - 5\hat{j} + 4\hat{k} \]
+Therefore:
+\[ |\vec{c}|^2 = 1^2 + (-5)^2 + 4^2 = 1 + 25 + 16 = 42 \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the conditions with \(\vec{c} = \hat{i} - 5\hat{j} + 4\hat{k}\): \(\vec{c} \cdot \vec{a} = 1 - 5 + 4 = 0\), \(\vec{c} \cdot \vec{b} = 1 + 5 + 8 = 14\), and \(\vec{c} = -2\vec{a} + 3\vec{b}\) confirms \([\vec{a}\ \vec{b}\ \vec{c}] = 0\). Hence, the value of \(|\vec{c}|^2\) is \(42\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दो सदिश \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) तथा \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\) दिए गए हैं। सदिश \(\vec{c}\) अदिश त्रिक गुणनफल प्रतिबंध \([\vec{a}\ \vec{b}\ \vec{c}] = 0\) तथा बिंदु गुणनफल प्रतिबंधों \(\vec{c} \cdot \vec{a} = 0\) और \(\vec{c} \cdot \vec{b} = 14\) को संतुष्ट करता है। हमें \(|\vec{c}|^2\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम मानक दक्षिणहस्त लांबिक कार्तीय आधार \(\{\hat{i}, \hat{j}, \hat{k}\}\) में कार्य करते हैं। चूँकि \(\vec{a}\) और \(\vec{b}\) एक-दूसरे के अदिश गुणज नहीं हैं, वे रैखिकतः स्वतंत्र हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;अदिश त्रिक गुणनफल \([\vec{a}\ \vec{b}\ \vec{c}] = 0\) का शून्य होना यह दर्शाता है कि तीनों सदिश \(\vec{a}, \vec{b}, \vec{c}\) समतलीय हैं। चूँकि \(\vec{a}\) और \(\vec{b}\) रैखिकतः स्वतंत्र हैं, इसलिए वास्तविक अदिशों \(\lambda, \mu\) के लिए \(\vec{c}\) को अद्वितीय रूप से रैखिक संयोजन \(\vec{c} = \lambda \vec{a} + \mu \vec{b}\) के रूप में व्यक्त किया जा सकता है। साथ ही, \(\vec{v} = v_1\hat{i} + v_2\hat{j} + v_3\hat{k}\) के लिए \(|\vec{v}|^2 = v_1^2 + v_2^2 + v_3^2\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, \(\vec{a}\) और \(\vec{b}\) के बीच बिंदु गुणनफल ज्ञात करते हैं:
+\[ |\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3 \]
+\[ |\vec{b}|^2 = 1^2 + (-1)^2 + 2^2 = 6 \]
+\[ \vec{a} \cdot \vec{b} = (1)(1) + (1)(-1) + (1)(2) = 2 \]
+\(\vec{c} = \lambda \vec{a} + \mu \vec{b}\) लिखने पर, क्रमशः \(\vec{a}\) और \(\vec{b}\) के साथ बिंदु गुणनफल लेने पर:
+\[ \vec{c} \cdot \vec{a} = \lambda |\vec{a}|^2 + \mu (\vec{a} \cdot \vec{b}) = 3\lambda + 2\mu = 0 \implies \lambda = -\frac{2}{3}\mu \]
+\[ \vec{c} \cdot \vec{b} = \lambda (\vec{a} \cdot \vec{b}) + \mu |\vec{b}|^2 = 2\lambda + 6\mu = 14 \]
+दूसरे समीकरण में \(\lambda = -\frac{2}{3}\mu\) रखने पर:
+\[ 2\left(-\frac{2}{3}\mu\right) + 6\mu = 14 \implies \frac{14}{3}\mu = 14 \implies \mu = 3 \]
+तब \(\lambda = -\frac{2}{3}(3) = -2\) होगा। इस प्रकार:
+\[ \vec{c} = -2(\hat{i} + \hat{j} + \hat{k}) + 3(\hat{i} - \hat{j} + 2\hat{k}) = \hat{i} - 5\hat{j} + 4\hat{k} \]
+अतः:
+\[ |\vec{c}|^2 = 1^2 + (-5)^2 + 4^2 = 1 + 25 + 16 = 42 \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\vec{c} = \hat{i} - 5\hat{j} + 4\hat{k}\) से प्रतिबंधों की जाँच करने पर: \(\vec{c} \cdot \vec{a} = 1 - 5 + 4 = 0\), \(\vec{c} \cdot \vec{b} = 1 + 5 + 8 = 14\), तथा \(\vec{c} = -2\vec{a} + 3\vec{b}\) से \([\vec{a}\ \vec{b}\ \vec{c}] = 0\) की पुष्टि होती है। अतः \(|\vec{c}|^2\) का मान \(42\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>42</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

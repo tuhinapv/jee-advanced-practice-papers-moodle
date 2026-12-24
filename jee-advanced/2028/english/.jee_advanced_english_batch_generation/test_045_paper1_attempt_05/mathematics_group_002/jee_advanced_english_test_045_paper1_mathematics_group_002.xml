@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Area of triangle using vector triple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors such that \(|\vec{a}| = 2\), \(|\vec{b}| = 4\), and the angle between \(\vec{a}\) and \(\vec{b}\) is \(\dfrac{\pi}{3}\). Two vectors \(\vec{p}\) and \(\vec{q}\) are defined as \(\vec{p} = \vec{a} \times (\vec{a} \times \vec{b})\) and \(\vec{q} = \vec{b} \times (\vec{b} \times \vec{a})\). Find the area (in square units) of the triangle whose two adjacent sides are represented by the vectors \(\vec{p}\) and \(\vec{q}\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a}\) and \(\vec{b}\) with magnitudes \(|\vec{a}| = 2\) and \(|\vec{b}| = 4\), and the angle between them is \(\theta = \dfrac{\pi}{3}\). The vectors \(\vec{p}\) and \(\vec{q}\) are defined as \(\vec{p} = \vec{a} \times (\vec{a} \times \vec{b})\) and \(\vec{q} = \vec{b} \times (\vec{b} \times \vec{a})\). We need to determine the area of the triangle having \(\vec{p}\) and \(\vec{q}\) as two adjacent sides.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in three-dimensional Euclidean space \(\mathbb{R}^3\) with the standard right-handed orientation for the cross product, so \(\vec{b} \times \vec{a} = -(\vec{a} \times \vec{b})\) and \(\vec{a} \times \vec{a} = \vec{b} \times \vec{b} = \vec{0}\). The area of a triangle is a non-negative scalar quantity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;2. Magnitude of cross product: \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\).&lt;br/&gt;3. Vector triple product identity: \(\vec{u} \times (\vec{v} \times \vec{w}) = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{u} \cdot \vec{v})\vec{w}\).&lt;br/&gt;4. Area of a triangle with adjacent sides \(\vec{p}\) and \(\vec{q}\): \(\Delta = \dfrac{1}{2}|\vec{p} \times \vec{q}|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the dot product and the magnitude of the cross product of \(\vec{a}\) and \(\vec{b}\):
+\[\vec{a} \cdot \vec{b} = (2)(4)\cos\left(\frac{\pi}{3}\right) = 8 \times \frac{1}{2} = 4\]
+\[|\vec{a} \times \vec{b}| = (2)(4)\sin\left(\frac{\pi}{3}\right) = 8 \times \frac{\sqrt{3}}{2} = 4\sqrt{3}\]
+Next, expand \(\vec{p}\) and \(\vec{q}\) using the vector triple product identity:
+\[\vec{p} = \vec{a} \times (\vec{a} \times \vec{b}) = (\vec{a} \cdot \vec{b})\vec{a} - (\vec{a} \cdot \vec{a})\vec{b} = 4\vec{a} - |\vec{a}|^2\vec{b} = 4\vec{a} - 4\vec{b}\]
+\[\vec{q} = \vec{b} \times (\vec{b} \times \vec{a}) = (\vec{b} \cdot \vec{a})\vec{b} - (\vec{b} \cdot \vec{b})\vec{a} = 4\vec{b} - |\vec{b}|^2\vec{a} = -16\vec{a} + 4\vec{b}\]
+Now compute the cross product \(\vec{p} \times \vec{q}\):
+\[\vec{p} \times \vec{q} = (4\vec{a} - 4\vec{b}) \times (-16\vec{a} + 4\vec{b})\]
+\[= -64(\vec{a} \times \vec{a}) + 16(\vec{a} \times \vec{b}) + 64(\vec{b} \times \vec{a}) - 16(\vec{b} \times \vec{b})\]
+Using \(\vec{a} \times \vec{a} = \vec{0}\), \(\vec{b} \times \vec{b} = \vec{0}\), and \(\vec{b} \times \vec{a} = -(\vec{a} \times \vec{b})\):
+\[\vec{p} \times \vec{q} = 16(\vec{a} \times \vec{b}) - 64(\vec{a} \times \vec{b}) = -48(\vec{a} \times \vec{b})\]
+Taking the magnitude:
+\[|\vec{p} \times \vec{q}| = |-48|\,|\vec{a} \times \vec{b}| = 48 \times 4\sqrt{3} = 192\sqrt{3}\]
+Therefore, the area of the triangle with adjacent sides \(\vec{p}\) and \(\vec{q}\) is:
+\[\Delta = \frac{1}{2}|\vec{p} \times \vec{q}| = \frac{1}{2}\left(192\sqrt{3}\right) = 96\sqrt{3}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a consistency check, note that in general \([(\vec{a} \cdot \vec{b})\vec{a} - |\vec{a}|^2\vec{b}] \times [(\vec{a} \cdot \vec{b})\vec{b} - |\vec{b}|^2\vec{a}] = \left((\vec{a} \cdot \vec{b})^2 - |\vec{a}|^2|\vec{b}|^2\right)(\vec{a} \times \vec{b}) = -|\vec{a} \times \vec{b}|^2(\vec{a} \times \vec{b})\), so \(|\vec{p} \times \vec{q}| = |\vec{a} \times \vec{b}|^3 = (4\sqrt{3})^3 = 192\sqrt{3}\). Halving this gives \(\Delta = 96\sqrt{3}\) square units, which is positive and dimensionally consistent. Thus, the area of the triangle is \(96\sqrt{3}\) square units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(48\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(160\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(96\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(192\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

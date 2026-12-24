@@ -1,0 +1,128 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q01 - Area bounded by differential equation solution</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Let \(y = f(x)\) be the solution of the first-order linear differential equation \[\frac{dy}{dx} + y \tan x = \sin x \cos x, \quad x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\] satisfying the initial condition \(f(0) = 2\). Find the area (in square units) of the region bounded by the curve \(y = f(x)\), the \(x\)-axis, and the lines \(x = 0\) and \(x = \frac{\pi}{2}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;मान लीजिए \(y = f(x)\) प्रथम-कोटि रैखिक अवकल समीकरण \[\frac{dy}{dx} + y \tan x = \sin x \cos x, \quad x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\] का हल है, जो प्रारंभिक प्रतिबंध \(f(0) = 2\) को संतुष्ट करता है। वक्र \(y = f(x)\), \(x\)-अक्ष, तथा रेखाओं \(x = 0\) और \(x = \frac{\pi}{2}\) से घिरे क्षेत्र का क्षेत्रफल (वर्ग इकाई में) ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the differential equation \(\frac{dy}{dx} + y \tan x = \sin x \cos x\) for \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), with the initial condition \(f(0) = 2\). We need the area bounded by \(y = f(x)\), the \(x\)-axis, \(x = 0\), and \(x = \frac{\pi}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x \in \left[0, \frac{\pi}{2}\right)\), \(\cos x &amp;gt; 0\) and \(\sec x &amp;gt; 0\), so the integrating factor is strictly positive. Area is taken as a non-negative quantity, so we must verify the sign of \(f(x)\) on \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\). Also, \(\cos^2 x = \frac{1 + \cos 2x}{2}\) and the area under \(y = f(x) \ge 0\) from \(x = a\) to \(x = b\) is \(\int_a^b f(x)\,dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(P(x) = \tan x\) and \(Q(x) = \sin x \cos x\). The integrating factor is: \[\text{IF} = e^{\int \tan x\,dx} = e^{\ln(\sec x)} = \sec x.\] Multiplying the differential equation by \(\sec x\): \[\frac{d}{dx}(y \sec x) = \sin x \cos x \cdot \sec x = \sin x.\] Integrating both sides with respect to \(x\): \[y \sec x = \int \sin x\,dx = -\cos x + C.\] Multiplying by \(\cos x\) gives: \[y = f(x) = -\cos^2 x + C \cos x.\] Applying the initial condition \(f(0) = 2\): \[2 = -\cos^2(0) + C \cos(0) \implies 2 = -1 + C \implies C = 3.\] Thus, \(f(x) = 3\cos x - \cos^2 x\). Notice that for \(x \in \left[0, \frac{\pi}{2}\right]\), we have \(0 \le \cos x \le 1\), so \(f(x) = \cos x(3 - \cos x) \ge 0\). Hence, the required area \(A\) is: \[A = \int_0^{\pi/2} \left(3\cos x - \cos^2 x\right) dx = 3\left[\sin x\right]_0^{\pi/2} - \int_0^{\pi/2} \frac{1 + \cos 2x}{2}\,dx.\] Evaluating the integrals: \[A = 3(1 - 0) - \frac{1}{2}\left[x + \frac{\sin 2x}{2}\right]_0^{\pi/2} = 3 - \frac{1}{2}\left(\frac{\pi}{2} + 0 - 0\right) = 3 - \frac{\pi}{4}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\frac{\pi}{4} \approx 0.785 &amp;lt; 3\), the area \(3 - \frac{\pi}{4}\) is positive, which is geometrically consistent with \(f(x) \ge 0\) on \(\left[0, \frac{\pi}{2}\right]\). The required area is \(3 - \frac{\pi}{4}\) square units.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) के लिए अवकल समीकरण \(\frac{dy}{dx} + y \tan x = \sin x \cos x\) दिया गया है, साथ ही प्रारंभिक प्रतिबंध \(f(0) = 2\) है। हमें \(y = f(x)\), \(x\)-अक्ष, \(x = 0\) और \(x = \frac{\pi}{2}\) से घिरे क्षेत्र का क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(x \in \left[0, \frac{\pi}{2}\right)\) के लिए \(\cos x &amp;gt; 0\) और \(\sec x &amp;gt; 0\) है, इसलिए समाकलन गुणांक धनात्मक है। क्षेत्रफल एक ऋणेतर राशि है, अतः हमें \(\left[0, \frac{\pi}{2}\right]\) पर \(f(x)\) के चिह्न की जाँच करनी होगी।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;रैखिक अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) के लिए, समाकलन गुणांक \(\text{IF} = e^{\int P(x)\,dx}\) होता है और व्यापक हल \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\) होता है। इसके अतिरिक्त, \(\cos^2 x = \frac{1 + \cos 2x}{2}\) और \(x = a\) से \(x = b\) तक \(y = f(x) \ge 0\) के नीचे का क्षेत्रफल \(\int_a^b f(x)\,dx\) होता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;यहाँ \(P(x) = \tan x\) और \(Q(x) = \sin x \cos x\) है। समाकलन गुणांक है: \[\text{IF} = e^{\int \tan x\,dx} = e^{\ln(\sec x)} = \sec x.\] अवकल समीकरण को \(\sec x\) से गुणा करने पर: \[\frac{d}{dx}(y \sec x) = \sin x \cos x \cdot \sec x = \sin x.\] दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर: \[y \sec x = \int \sin x\,dx = -\cos x + C.\] \(\cos x\) से गुणा करने पर: \[y = f(x) = -\cos^2 x + C \cos x.\] प्रारंभिक प्रतिबंध \(f(0) = 2\) रखने पर: \[2 = -\cos^2(0) + C \cos(0) \implies 2 = -1 + C \implies C = 3.\] इस प्रकार, \(f(x) = 3\cos x - \cos^2 x\)। ध्यान दें कि \(x \in \left[0, \frac{\pi}{2}\right]\) के लिए \(0 \le \cos x \le 1\) है, इसलिए \(f(x) = \cos x(3 - \cos x) \ge 0\) है। अतः अभीष्ट क्षेत्रफल \(A\) है: \[A = \int_0^{\pi/2} \left(3\cos x - \cos^2 x\right) dx = 3\left[\sin x\right]_0^{\pi/2} - \int_0^{\pi/2} \frac{1 + \cos 2x}{2}\,dx.\] समाकलन का मान निकालने पर: \[A = 3(1 - 0) - \frac{1}{2}\left[x + \frac{\sin 2x}{2}\right]_0^{\pi/2} = 3 - \frac{1}{2}\left(\frac{\pi}{2} + 0 - 0\right) = 3 - \frac{\pi}{4}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(\frac{\pi}{4} \approx 0.785 &amp;lt; 3\) है, इसलिए क्षेत्रफल \(3 - \frac{\pi}{4}\) धनात्मक है, जो \(\left[0, \frac{\pi}{2}\right]\) पर \(f(x) \ge 0\) के अनुरूप है। अभीष्ट क्षेत्रफल \(3 - \frac{\pi}{4}\) वर्ग इकाई है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(3 + \frac{\pi}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{3}{2} - \frac{\pi}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3 - \frac{\pi}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2 - \frac{\pi}{8}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_Q02 - Triple products and geometric properties of vectors</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Let \(\vec{u}\), \(\vec{v}\), and \(\vec{w}\) be three non-coplanar vectors in \(\mathbb{R}^3\) such that \(|\vec{u}| = 1\), \(|\vec{v}| = 3\), \(|\vec{w}| = 3\), and their pairwise dot products satisfy \(\vec{u} \cdot \vec{v} = 2\), \(\vec{v} \cdot \vec{w} = 1\), and \(\vec{w} \cdot \vec{u} = 2\). Which of the following statements is/are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;मान लीजिए \(\mathbb{R}^3\) में \(\vec{u}\), \(\vec{v}\), और \(\vec{w}\) तीन असमतलीय सदिश हैं जिनके लिए \(|\vec{u}| = 1\), \(|\vec{v}| = 3\), \(|\vec{w}| = 3\) है, तथा उनके युग्मवार अदिश गुणनफल \(\vec{u} \cdot \vec{v} = 2\), \(\vec{v} \cdot \vec{w} = 1\), और \(\vec{w} \cdot \vec{u} = 2\) को संतुष्ट करते हैं। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{u}, \vec{v}, \vec{w}\) with \(|\vec{u}| = 1\), \(|\vec{v}| = 3\), \(|\vec{w}| = 3\), and dot products \(\vec{u} \cdot \vec{v} = 2\), \(\vec{v} \cdot \vec{w} = 1\), \(\vec{w} \cdot \vec{u} = 2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All magnitudes, volumes, and distances are non-negative. The scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}]\) may be positive or negative depending on orientation, so its absolute value is used for volume and distance.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Gram determinant for scalar triple product: \[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} \vec{u}\cdot\vec{u} &amp;amp; \vec{u}\cdot\vec{v} &amp;amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp;amp; \vec{v}\cdot\vec{v} &amp;amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp;amp; \vec{w}\cdot\vec{v} &amp;amp; \vec{w}\cdot\vec{w} \end{vmatrix}.\] 2. Volume of a tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(V = \frac{1}{6}|[\vec{u}\ \vec{v}\ \vec{w}]|\).&lt;br/&gt;3. Vector triple product: \((\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u}\).&lt;br/&gt;4. Distance from point \(\vec{w}\) to the plane spanned by \(\vec{u}, \vec{v}\) is \(d = \frac{|[\vec{u}\ \vec{v}\ \vec{w}]|}{|\vec{u} \times \vec{v}|}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{u}\ \vec{v}\ \vec{w}]^2\): \[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} 1 &amp;amp; 2 &amp;amp; 2 \\ 2 &amp;amp; 9 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; 9 \end{vmatrix} = 1(81 - 1) - 2(18 - 2) + 2(2 - 18) = 80 - 32 - 32 = 16.\] Thus, \(|[\vec{u}\ \vec{v}\ \vec{w}]| = 4\). The volume of the tetrahedron is: \[V = \frac{1}{6} \times 4 = \frac{2}{3}.\]&lt;br/&gt;Next, evaluate \(|(\vec{u} \times \vec{v}) \times \vec{w}|\): \[(\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u} = 2\vec{v} - \vec{u}.\] Its squared magnitude is: \[|2\vec{v} - \vec{u}|^2 = 4|\vec{v}|^2 + |\vec{u}|^2 - 4(\vec{u} \cdot \vec{v}) = 4(9) + 1 - 4(2) = 29 \implies |(\vec{u} \times \vec{v}) \times \vec{w}| = \sqrt{29}.\]&lt;br/&gt;Next, for a vector \(\vec{r}\) satisfying \(\vec{r} \times \vec{u} = \vec{v} \times \vec{u}\), we have \((\vec{r} - \vec{v}) \times \vec{u} = \vec{0}\), so \(\vec{r} = \vec{v} + \lambda \vec{u}\) for some scalar \(\lambda\). Using \(\vec{r} \cdot \vec{w} = 0\): \[(\vec{v} + \lambda \vec{u}) \cdot \vec{w} = 0 \implies 1 + 2\lambda = 0 \implies \lambda = -\frac{1}{2}.\] Therefore, \(\vec{r} = \vec{v} - \frac{1}{2}\vec{u}\), and: \[|\vec{r}|^2 = |\vec{v}|^2 + \frac{1}{4}|\vec{u}|^2 - \vec{u} \cdot \vec{v} = 9 + \frac{1}{4} - 2 = \frac{29}{4} \implies |\vec{r}| = \frac{\sqrt{29}}{2}.\]&lt;br/&gt;Finally, \(|\vec{u} \times \vec{v}| = \sqrt{|\vec{u}|^2 |\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2} = \sqrt{1(9) - 4} = \sqrt{5}\), so the shortest distance from the point with position vector \(\vec{w}\) to the plane containing \(\vec{u}\) and \(\vec{v}\) is: \[d = \frac{4}{\sqrt{5}}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram matrix has positive leading principal minors \(1\), \(5\), and \(16\), confirming the existence of the vectors. Therefore, the volume of the tetrahedron is \(\frac{2}{3}\) and \(|\vec{r}| = \frac{\sqrt{29}}{2}\) are correct statements, whereas \(|(\vec{u} \times \vec{v}) \times \vec{w}| = \sqrt{29}\) (not \(\sqrt{31}\)) and the shortest distance is \(\frac{4}{\sqrt{5}}\) (not \(\frac{4}{\sqrt{7}}\)).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें तीन असमतलीय सदिश \(\vec{u}, \vec{v}, \vec{w}\) दिए गए हैं जिनके लिए \(|\vec{u}| = 1\), \(|\vec{v}| = 3\), \(|\vec{w}| = 3\) है, तथा अदिश गुणनफल \(\vec{u} \cdot \vec{v} = 2\), \(\vec{v} \cdot \vec{w} = 1\), \(\vec{w} \cdot \vec{u} = 2\) हैं।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी परिमाण, आयतन और दूरियाँ ऋणेतर हैं। अदिश त्रिक गुणनफल \([\vec{u}\ \vec{v}\ \vec{w}]\) अभिविन्यास के आधार पर धनात्मक या ऋणात्मक हो सकता है, इसलिए आयतन और दूरी के लिए इसके निरपेक्ष मान का उपयोग किया जाता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक: \[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} \vec{u}\cdot\vec{u} &amp;amp; \vec{u}\cdot\vec{v} &amp;amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp;amp; \vec{v}\cdot\vec{v} &amp;amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp;amp; \vec{w}\cdot\vec{v} &amp;amp; \vec{w}\cdot\vec{w} \end{vmatrix}.\] 2. सह-आदिम कोरों \(\vec{u}, \vec{v}, \vec{w}\) वाले चतुष्फलक का आयतन \(V = \frac{1}{6}|[\vec{u}\ \vec{v}\ \vec{w}]|\) होता है।&lt;br/&gt;3. सदिश त्रिक गुणनफल: \((\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u}\)।&lt;br/&gt;4. बिंदु \(\vec{w}\) से \(\vec{u}, \vec{v}\) द्वारा निर्मित समतल की दूरी \(d = \frac{|[\vec{u}\ \vec{v}\ \vec{w}]|}{|\vec{u} \times \vec{v}|}\) होती है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले \([\vec{u}\ \vec{v}\ \vec{w}]^2\) की गणना करते हैं: \[[\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} 1 &amp;amp; 2 &amp;amp; 2 \\ 2 &amp;amp; 9 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; 9 \end{vmatrix} = 1(81 - 1) - 2(18 - 2) + 2(2 - 18) = 80 - 32 - 32 = 16.\] अतः \(|[\vec{u}\ \vec{v}\ \vec{w}]| = 4\) है। चतुष्फलक का आयतन है: \[V = \frac{1}{6} \times 4 = \frac{2}{3}.\]&lt;br/&gt;अगला, \(|(\vec{u} \times \vec{v}) \times \vec{w}|\) का मान ज्ञात करते हैं: \[(\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u} = 2\vec{v} - \vec{u}.\] इसके परिमाण का वर्ग है: \[|2\vec{v} - \vec{u}|^2 = 4|\vec{v}|^2 + |\vec{u}|^2 - 4(\vec{u} \cdot \vec{v}) = 4(9) + 1 - 4(2) = 29 \implies |(\vec{u} \times \vec{v}) \times \vec{w}| = \sqrt{29}.\]&lt;br/&gt;अगला, यदि कोई सदिश \(\vec{r}\) प्रतिबंध \(\vec{r} \times \vec{u} = \vec{v} \times \vec{u}\) को संतुष्ट करता है, तो \((\vec{r} - \vec{v}) \times \vec{u} = \vec{0}\), जिससे किसी अदिश \(\lambda\) के लिए \(\vec{r} = \vec{v} + \lambda \vec{u}\) प्राप्त होता है। \(\vec{r} \cdot \vec{w} = 0\) का उपयोग करने पर: \[(\vec{v} + \lambda \vec{u}) \cdot \vec{w} = 0 \implies 1 + 2\lambda = 0 \implies \lambda = -\frac{1}{2}.\] अतः \(\vec{r} = \vec{v} - \frac{1}{2}\vec{u}\), और: \[|\vec{r}|^2 = |\vec{v}|^2 + \frac{1}{4}|\vec{u}|^2 - \vec{u} \cdot \vec{v} = 9 + \frac{1}{4} - 2 = \frac{29}{4} \implies |\vec{r}| = \frac{\sqrt{29}}{2}.\]&lt;br/&gt;अंत में, \(|\vec{u} \times \vec{v}| = \sqrt{|\vec{u}|^2 |\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2} = \sqrt{1(9) - 4} = \sqrt{5}\), इसलिए स्थिति सदिश \(\vec{w}\) वाले बिंदु से \(\vec{u}\) और \(\vec{v}\) को समाहित करने वाले समतल की न्यूनतम दूरी है: \[d = \frac{4}{\sqrt{5}}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;ग्राम आव्यूह के अग्रणी मुख्य उपसारणिक \(1\), \(5\), और \(16\) सभी धनात्मक हैं, जो सदिशों के अस्तित्व की पुष्टि करते हैं। अतः चतुष्फलक का आयतन \(\frac{2}{3}\) है तथा \(|\vec{r}| = \frac{\sqrt{29}}{2}\) है—ये दोनों कथन सही हैं, जबकि \(|(\vec{u} \times \vec{v}) \times \vec{w}| = \sqrt{29}\) (न कि \(\sqrt{31}\)) और न्यूनतम दूरी \(\frac{4}{\sqrt{5}}\) (न कि \(\frac{4}{\sqrt{7}}\)) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The volume of the tetrahedron formed by the vectors \(\vec{u}\), \(\vec{v}\), and \(\vec{w}\) as coterminous edges is \(\frac{2}{3}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The magnitude of the vector \((\vec{u} \times \vec{v}) \times \vec{w}\) is \(\sqrt{31}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;If a vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{u} = \vec{v} \times \vec{u}\) and \(\vec{r} \cdot \vec{w} = 0\), then \(|\vec{r}| = \frac{\sqrt{29}}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The shortest distance from the point with position vector \(\vec{w}\) to the plane containing \(\vec{u}\) and \(\vec{v}\) (passing through the origin) is \(\frac{4}{\sqrt{7}}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_Q03 - Definite integral involving inverse tangent</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;Evaluate the definite integral \[I = \int_{0}^{1} \frac{x \tan^{-1} x}{(1 + x^2)^{3/2}}\,dx.\] Enter your answer truncated to two decimal places.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;निश्चित समाकलन \[I = \int_{0}^{1} \frac{x \tan^{-1} x}{(1 + x^2)^{3/2}}\,dx\] का मान ज्ञात कीजिए। अपना उत्तर दो दशमलव स्थानों तक पूर्णांकित (truncated) करके दर्ज कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the definite integral \(I = \int_{0}^{1} \frac{x \tan^{-1} x}{(1 + x^2)^{3/2}}\,dx\) and truncate the numerical result to two decimal places.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(x \in [0, 1]\), \(\tan^{-1} x \in \left[0, \frac{\pi}{4}\right]\), and the integrand is continuous and non-negative, so \(I &amp;gt; 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Trigonometric substitution \(x = \tan\theta\) with \(dx = \sec^2\theta\,d\theta\) and \(1 + \tan^2\theta = \sec^2\theta\). Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(x = \tan\theta\), so \(\theta = \tan^{-1} x\) and \(dx = \sec^2\theta\,d\theta\). As \(x\) varies from \(0\) to \(1\), \(\theta\) varies from \(0\) to \(\frac{\pi}{4}\). Also, \((1 + x^2)^{3/2} = (\sec^2\theta)^{3/2} = \sec^3\theta\) since \(\sec\theta &amp;gt; 0\) on \(\left[0, \frac{\pi}{4}\right]\). Thus: \[I = \int_{0}^{\pi/4} \frac{\theta \tan\theta}{\sec^3\theta} \cdot \sec^2\theta\,d\theta = \int_{0}^{\pi/4} \theta \frac{\tan\theta}{\sec\theta}\,d\theta = \int_{0}^{\pi/4} \theta \sin\theta\,d\theta.\] Applying integration by parts with \(u = \theta\) and \(dv = \sin\theta\,d\theta\) (so \(du = d\theta\) and \(v = -\cos\theta\)): \[I = \left[-\theta\cos\theta\right]_{0}^{\pi/4} + \int_{0}^{\pi/4} \cos\theta\,d\theta = -\frac{\pi}{4}\cos\frac{\pi}{4} + \left[\sin\theta\right]_{0}^{\pi/4}.\] Substituting \(\cos\frac{\pi}{4} = \sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}\): \[I = -\frac{\pi}{4\sqrt{2}} + \frac{1}{\sqrt{2}} = \frac{4 - \pi}{4\sqrt{2}}.\] Using \(\pi \approx 3.14159265\) and \(\sqrt{2} \approx 1.41421356\): \[I \approx \frac{4 - 3.14159265}{4 \times 1.41421356} = \frac{0.85840735}{5.65685425} \approx 0.151746.\] Truncating to two decimal places gives \(0.15\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([0, 1]\), \(\tan^{-1} x \le x\), so \(0 \le I \le \int_0^1 \frac{x^2}{(1+x^2)^{3/2}}\,dx &amp;lt; \frac{1}{3}\), and \(0.15\) lies well within this bound. The final truncated numerical answer is \(0.15\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें निश्चित समाकलन \(I = \int_{0}^{1} \frac{x \tan^{-1} x}{(1 + x^2)^{3/2}}\,dx\) का मान ज्ञात करना है और संख्यात्मक परिणाम को दो दशमलव स्थानों तक ट्रंकेट (truncated) करना है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;अंतराल \(x \in [0, 1]\) पर \(\tan^{-1} x \in \left[0, \frac{\pi}{4}\right]\) है, और समाकल्य संतत तथा ऋणेतर है, इसलिए \(I &amp;gt; 0\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;त्रिकोणमितीय प्रतिस्थापन \(x = \tan\theta\), जहाँ \(dx = \sec^2\theta\,d\theta\) और \(1 + \tan^2\theta = \sec^2\theta\)। खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(x = \tan\theta\) रखने पर \(\theta = \tan^{-1} x\) और \(dx = \sec^2\theta\,d\theta\) प्राप्त होता है। जब \(x\), \(0\) से \(1\) तक बदलता है, तो \(\theta\), \(0\) से \(\frac{\pi}{4}\) तक बदलता है। साथ ही, \(\left[0, \frac{\pi}{4}\right]\) पर \(\sec\theta &amp;gt; 0\) होने के कारण \((1 + x^2)^{3/2} = (\sec^2\theta)^{3/2} = \sec^3\theta\) है। अतः: \[I = \int_{0}^{\pi/4} \frac{\theta \tan\theta}{\sec^3\theta} \cdot \sec^2\theta\,d\theta = \int_{0}^{\pi/4} \theta \frac{\tan\theta}{\sec\theta}\,d\theta = \int_{0}^{\pi/4} \theta \sin\theta\,d\theta.\] \(u = \theta\) और \(dv = \sin\theta\,d\theta\) (जिससे \(du = d\theta\) और \(v = -\cos\theta\)) लेकर खंडशः समाकलन करने पर: \[I = \left[-\theta\cos\theta\right]_{0}^{\pi/4} + \int_{0}^{\pi/4} \cos\theta\,d\theta = -\frac{\pi}{4}\cos\frac{\pi}{4} + \left[\sin\theta\right]_{0}^{\pi/4}.\] \(\cos\frac{\pi}{4} = \sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}\) रखने पर: \[I = -\frac{\pi}{4\sqrt{2}} + \frac{1}{\sqrt{2}} = \frac{4 - \pi}{4\sqrt{2}}.\] \(\pi \approx 3.14159265\) और \(\sqrt{2} \approx 1.41421356\) का उपयोग करने पर: \[I \approx \frac{4 - 3.14159265}{4 \times 1.41421356} = \frac{0.85840735}{5.65685425} \approx 0.151746.\] दो दशमलव स्थानों तक ट्रंकेट करने पर \(0.15\) प्राप्त होता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\([0, 1]\) पर \(\tan^{-1} x \le x\) है, इसलिए \(0 \le I \le \int_0^1 \frac{x^2}{(1+x^2)^{3/2}}\,dx &amp;lt; \frac{1}{3}\) है, और \(0.15\) इस सीमा के भीतर है। अंतिम ट्रंकेटेड संख्यात्मक उत्तर \(0.15\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.15</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Area bounded by differential equation solution curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x, \quad x &amp;gt; 0,\]
+&lt;p&gt;with the initial condition \(y(1) = -\dfrac{1}{16}\). What is the area (in square units) of the region bounded by the curve \(y = y(x)\), the \(x\)-axis, and the lines \(x = 1\) and \(x = e\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x\frac{dy}{dx} + 2y = x^2 \ln x\) for \(x &amp;gt; 0\), together with the initial condition \(y(1) = -\dfrac{1}{16}\). We need the area bounded by \(y = y(x)\), the \(x\)-axis (\(y = 0\)), \(x = 1\), and \(x = e\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Because \(x &amp;gt; 0\), dividing the differential equation by \(x\) is valid everywhere on the domain. Area bounded by a curve \(y = y(x)\) and the \(x\)-axis over \([1, e]\) is given by \(\displaystyle \int_{1}^{e} |y(x)|\,dx\), so we must identify any root of \(y(x) = 0\) inside \((1, e)\) and split the integral where \(y(x)\) changes sign.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear first-order differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\mu(x) = e^{\int P(x)\,dx}\), and the general solution satisfies \(\mu(x)y = \int \mu(x)Q(x)\,dx + C\). Integration by parts states \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the differential equation by \(x\) gives the standard linear form:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]
+The integrating factor is
+\[\mu(x) = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+Multiplying through by \(x^2\) yields
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]
+Integrating both sides by parts with \(u = \ln x\) and \(dv = x^3\,dx\):
+\[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot \frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+Substituting \(x = 1\) and \(y(1) = -\dfrac{1}{16}\):
+\[1^2\left(-\frac{1}{16}\right) = 0 - \frac{1}{16} + C \implies C = 0.\]
+Hence, the particular solution is
+\[y(x) = \frac{x^2}{16}(4\ln x - 1).\]
+Setting \(y(x) = 0\) gives \(4\ln x - 1 = 0 \implies x = e^{1/4} \in (1, e)\). For \(x \in [1, e^{1/4})\), \(4\ln x - 1 &amp;lt; 0\) so \(y(x) &amp;lt; 0\); for \(x \in (e^{1/4}, e]\), \(4\ln x - 1 &amp;gt; 0\) so \(y(x) &amp;gt; 0\).&lt;br/&gt;
+Now compute an antiderivative \(F(x)\) of \(y(x)\):
+\[F(x) = \int \frac{x^2}{16}(4\ln x - 1)\,dx = \frac{1}{16}\left[4\left(\frac{x^3}{3}\ln x - \frac{x^3}{9}\right) - \frac{x^3}{3}\right] = \frac{x^3}{144}(12\ln x - 7).\]
+Evaluating \(F(x)\) at the boundary points:
+\[F(1) = -\frac{7}{144}, \quad F(e^{1/4}) = \frac{e^{3/4}}{144}(3 - 7) = -\frac{4e^{3/4}}{144} = -\frac{e^{3/4}}{36}, \quad F(e) = \frac{5e^3}{144}.\]
+The required area \(A\) is:
+\[A = -\int_{1}^{e^{1/4}} y(x)\,dx + \int_{e^{1/4}}^{e} y(x)\,dx = \big(F(1) - F(e^{1/4})\big) + \big(F(e) - F(e^{1/4})\big) = F(e) + F(1) - 2F(e^{1/4}).\]
+Substituting the values gives
+\[A = \frac{5e^3}{144} - \frac{7}{144} + \frac{2e^{3/4}}{36} = \frac{5e^3 + 8e^{3/4} - 7}{144}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(F(x)\) gives \(\frac{3x^2}{144}(12\ln x - 7) + \frac{x^3}{144}\cdot\frac{12}{x} = \frac{x^2}{16}(4\ln x - 1) = y(x)\), confirming the antiderivative. Also, \(F(1) - F(e^{1/4}) = \frac{4e^{3/4} - 7}{144} &amp;gt; 0\) since \(4e^{3/4} &amp;gt; 4(2.11) &amp;gt; 7\), and \(F(e) - F(e^{1/4}) &amp;gt; 0\), so both area contributions are positive. Thus, the bounded area is \(\dfrac{5e^3 + 8e^{3/4} - 7}{144}\) square units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 + 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 - 8e^{3/4} - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 + 8e^{3/4} - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^3 + 4e^{3/4} - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector equation involving cross and dot products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}\) and \(\vec{v}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{u}| = 2\), \(|\vec{v}| = 3\), and \(\vec{u} \cdot \vec{v} = 3\). If a vector \(\vec{r}\) satisfies the equation&lt;/p&gt;
+\[\vec{r} \times \vec{u} + \vec{r} = \vec{v},\]
+&lt;p&gt;then which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{u}, \vec{v} \in \mathbb{R}^3\) with magnitudes \(|\vec{u}| = 2\), \(|\vec{v}| = 3\), and dot product \(\vec{u} \cdot \vec{v} = 3\). The vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{u} + \vec{r} = \vec{v}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the right-hand rule for the cross product \(\times\) and the standard scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] = \vec{a} \cdot (\vec{b} \times \vec{c})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Orthogonality of cross product: \((\vec{r} \times \vec{u}) \cdot \vec{u} = 0\) and \((\vec{r} \times \vec{u}) \cdot \vec{r} = 0\).&lt;br/&gt;
+2. Vector triple product identity: \((\vec{r} \times \vec{u}) \times \vec{u} = (\vec{r} \cdot \vec{u})\vec{u} - (\vec{u} \cdot \vec{u})\vec{r}\).&lt;br/&gt;
+3. Lagrange's identity: \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2|\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, take the dot product of \(\vec{r} \times \vec{u} + \vec{r} = \vec{v}\) with \(\vec{u}\):
+\[(\vec{r} \times \vec{u}) \cdot \vec{u} + \vec{r} \cdot \vec{u} = \vec{v} \cdot \vec{u} \implies \vec{r} \cdot \vec{u} = 3.\]
+Next, take the cross product of the given equation with \(\vec{u}\) on the right:
+\[(\vec{r} \times \vec{u}) \times \vec{u} + \vec{r} \times \vec{u} = \vec{v} \times \vec{u}.\]
+Using the vector triple product identity and substituting \(\vec{r} \cdot \vec{u} = 3\), \(|\vec{u}|^2 = 4\), and \(\vec{r} \times \vec{u} = \vec{v} - \vec{r}\):
+\[3\vec{u} - 4\vec{r} + (\vec{v} - \vec{r}) = -(\vec{u} \times \vec{v}) \implies 5\vec{r} = 3\vec{u} + \vec{v} + \vec{u} \times \vec{v}.\]
+Thus,
+\[\vec{r} = \frac{1}{5}\left(3\vec{u} + \vec{v} + \vec{u} \times \vec{v}\right).\]
+Now evaluate the required quantities:&lt;br/&gt;
+1. Magnitude of \(\vec{r}\): By Lagrange's identity,
+\[|\vec{u} \times \vec{v}|^2 = (2)^2(3)^2 - (3)^2 = 36 - 9 = 27.\]
+Since \(\vec{u} \times \vec{v}\) is orthogonal to both \(\vec{u}\) and \(\vec{v}\),
+\[25|\vec{r}|^2 = |3\vec{u} + \vec{v}|^2 + |\vec{u} \times \vec{v}|^2 = \left(9|\vec{u}|^2 + |\vec{v}|^2 + 6(\vec{u}\cdot\vec{v})\right) + 27 = (36 + 9 + 18) + 27 = 90.\]
+Hence \(|\vec{r}|^2 = \dfrac{90}{25} = \dfrac{18}{5}\), so \(|\vec{r}| = \dfrac{3\sqrt{10}}{5}\).&lt;br/&gt;
+2. Dot product \(\vec{r} \cdot \vec{v}\): Taking the dot product of \(\vec{r} \times \vec{u} + \vec{r} = \vec{v}\) with \(\vec{r}\) gives \(0 + |\vec{r}|^2 = \vec{r} \cdot \vec{v}\), so \(\vec{r} \cdot \vec{v} = \dfrac{18}{5}\) (not \(\dfrac{27}{5}\)).&lt;br/&gt;
+3. Angle \(\theta\) between \(\vec{r}\) and \(\vec{u}\):
+\[\cos\theta = \frac{\vec{r} \cdot \vec{u}}{|\vec{r}||\vec{u}|} = \frac{3}{\left(\frac{3\sqrt{10}}{5}\right)(2)} = \frac{5}{2\sqrt{10}} = \frac{\sqrt{10}}{4},\]
+so \(\theta = \cos^{-1}\!\left(\dfrac{\sqrt{10}}{4}\right)\) (not \(\cos^{-1}\!\left(\dfrac{\sqrt{5}}{4}\right)\)).&lt;br/&gt;
+4. Scalar triple product \([\vec{r}\ \vec{u}\ \vec{v}]\):
+\[[\vec{r}\ \vec{u}\ \vec{v}] = \vec{r} \cdot (\vec{u} \times \vec{v}) = \frac{1}{5}\left(3\vec{u} + \vec{v} + \vec{u} \times \vec{v}\right) \cdot (\vec{u} \times \vec{v}) = \frac{1}{5}|\vec{u} \times \vec{v}|^2 = \frac{27}{5}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(\vec{r} = \frac{1}{5}(3\vec{u} + \vec{v} + \vec{u} \times \vec{v})\) back into \(\vec{r} \times \vec{u} + \vec{r}\) gives \(\frac{1}{5}(-\vec{u} \times \vec{v} + 4\vec{v} - 3\vec{u} + 3\vec{u} + \vec{v} + \vec{u} \times \vec{v}) = \vec{v}\), verifying the solution. Therefore, the correct statements are \(|\vec{r}| = \dfrac{3\sqrt{10}}{5}\) and \([\vec{r}\ \vec{u}\ \vec{v}] = \dfrac{27}{5}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = \dfrac{3\sqrt{10}}{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{r} \cdot \vec{v} = \dfrac{27}{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{r}\) and \(\vec{u}\) is \(\cos^{-1}\!\left(\dfrac{\sqrt{5}}{4}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The scalar triple product \([\vec{r}\ \vec{u}\ \vec{v}] = \dfrac{27}{5}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Definite integral using Leibniz differentiation rule</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: (0, \infty) \to \mathbb{R}\) be a differentiable function satisfying&lt;/p&gt;
+\[\int_{1}^{x} t\,f(t)\,dt = x^2 f(x) - x^3 + 1\]
+&lt;p&gt;for all \(x &amp;gt; 0\). Find the value of the definite integral&lt;/p&gt;
+\[I = \int_{1}^{2} \frac{x\,f(x)}{x + 1}\,dx.\]
+&lt;p&gt;(Enter your answer truncated to at most two decimal places.)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f: (0, \infty) \to \mathbb{R}\) satisfying the integral equation \(\displaystyle \int_{1}^{x} t\,f(t)\,dt = x^2 f(x) - x^3 + 1\) for all \(x &amp;gt; 0\). We need to evaluate \(I = \displaystyle \int_{1}^{2} \frac{x\,f(x)}{x + 1}\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is differentiable on \((0, \infty)\), the integrand \(t\,f(t)\) is continuous on \((0, \infty)\), allowing us to apply the Fundamental Theorem of Calculus (Leibniz differentiation rule). Also, \(x &amp;gt; 0\) throughout the domain and \(x + 1 \neq 0\) on \([1, 2]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Fundamental Theorem of Calculus: \(\dfrac{d}{dx}\left(\displaystyle \int_{a}^{x} g(t)\,dt\right) = g(x)\).&lt;br/&gt;
+2. Product rule for differentiation: \(\dfrac{d}{dx}\big(x^2 f(x)\big) = 2x f(x) + x^2 f'(x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, substitute \(x = 1\) into the given integral equation to determine \(f(1)\):
+\[0 = 1^2 f(1) - 1^3 + 1 \implies f(1) = 0.\]
+Next, differentiate both sides of the given equation with respect to \(x\):
+\[x\,f(x) = 2x\,f(x) + x^2 f'(x) - 3x^2.\]
+Rearranging terms gives:
+\[x^2 f'(x) + x\,f(x) = 3x^2.\]
+Since \(x &amp;gt; 0\), divide both sides by \(x\):
+\[x\,f'(x) + f(x) = 3x \implies \frac{d}{dx}\big(x\,f(x)\big) = 3x.\]
+Integrating both sides with respect to \(x\):
+\[x\,f(x) = \frac{3}{2}x^2 + C.\]
+Using \(f(1) = 0\) at \(x = 1\):
+\[1 \cdot 0 = \frac{3}{2}(1)^2 + C \implies C = -\frac{3}{2}.\]
+Therefore,
+\[x\,f(x) = \frac{3}{2}(x^2 - 1).\]
+Now substitute \(x\,f(x) = \dfrac{3}{2}(x^2 - 1)\) into the target integral \(I\):
+\[I = \int_{1}^{2} \frac{\frac{3}{2}(x^2 - 1)}{x + 1}\,dx = \frac{3}{2}\int_{1}^{2} \frac{(x - 1)(x + 1)}{x + 1}\,dx = \frac{3}{2}\int_{1}^{2} (x - 1)\,dx.\]
+Evaluating the integral:
+\[I = \frac{3}{2}\left[\frac{(x - 1)^2}{2}\right]_{1}^{2} = \frac{3}{2}\left(\frac{(2 - 1)^2}{2} - 0\right) = \frac{3}{4} = 0.75.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;To verify \(f(x) = \frac{3}{2}\left(x - \frac{1}{x}\right)\), compute \(\int_{1}^{x} t f(t)\,dt = \frac{3}{2}\int_{1}^{x}(t^2 - 1)\,dt = \frac{x^3}{2} - \frac{3x}{2} + 1\), which equals \(x^2 f(x) - x^3 + 1 = \frac{3}{2}x^3 - \frac{3}{2}x - x^3 + 1\). Thus the function is exact, and the final answer is \(0.75\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

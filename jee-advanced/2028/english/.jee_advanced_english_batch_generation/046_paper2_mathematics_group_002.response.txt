@@ -1,0 +1,172 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_SINGLECORRECTOPTION_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral with trigonometric substitution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;The value of the definite integral \[I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^{4} x + \cos^{4} x}\,dx\] is equal to:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{\sin^{4} x + \cos^{4} x}\,dx\) over the interval \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the open interval \(\left(0, \frac{\pi}{2}\right)\), both \(\sin x &gt; 0\) and \(\cos x &gt; 0\), so the denominator \(\sin^{4} x + \cos^{4} x &gt; 0\) throughout \(\left[0, \frac{\pi}{2}\right]\). The integrand is continuous on \(\left[0, \frac{\pi}{2}\right]\), ensuring the definite integral exists and is finite. When substituting \(u = \tan^{2} x\), the upper limit \(x \to \frac{\pi}{2}^{-}\) corresponds to \(u \to \infty\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Reflection property of definite integrals: \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\).&lt;br/&gt;2. Trigonometric identities: \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\), \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\), and \(\frac{d}{dx}(\tan x) = \sec^{2} x\).&lt;br/&gt;3. Standard integral: \(\int \frac{du}{1 + u^{2}} = \tan^{-1} u + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the reflection property with \(a = \frac{\pi}{2}\):
+\[I = \int_{0}^{\pi/2} \frac{\left(\frac{\pi}{2} - x\right)\sin\left(\frac{\pi}{2} - x\right)\cos\left(\frac{\pi}{2} - x\right)}{\sin^{4}\left(\frac{\pi}{2} - x\right) + \cos^{4}\left(\frac{\pi}{2} - x\right)}\,dx = \int_{0}^{\pi/2} \frac{\left(\frac{\pi}{2} - x\right)\cos x \sin x}{\cos^{4} x + \sin^{4} x}\,dx.\]
+Adding this expression to the original integral \(I\) gives:
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\sin x \cos x}{\sin^{4} x + \cos^{4} x}\,dx.\]
+Dividing both the numerator and the denominator of the integrand by \(\cos^{4} x\) (valid for \(x \in \left[0, \frac{\pi}{2}\right)\)):
+\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\tan x \sec^{2} x}{\tan^{4} x + 1}\,dx.\]
+Let \(u = \tan^{2} x\). Differentiating gives \(du = 2 \tan x \sec^{2} x\,dx\), so \(\tan x \sec^{2} x\,dx = \frac{1}{2}\,du\). As \(x\) varies from \(0\) to \(\frac{\pi}{2}^{-}\), \(u\) varies from \(0\) to \(\infty\). Substituting gives:
+\[2I = \frac{\pi}{2} \cdot \frac{1}{2} \int_{0}^{\infty} \frac{du}{u^{2} + 1} = \frac{\pi}{4} \left[ \tan^{-1} u \right]_{0}^{\infty}.\]
+Evaluating the limits:
+\[2I = \frac{\pi}{4}\left(\frac{\pi}{2} - 0\right) = \frac{\pi^{2}}{8}.\]
+Dividing by \(2\) yields:
+\[I = \frac{\pi^{2}}{16}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is non-negative on \(\left[0, \frac{\pi}{2}\right]\), the integral must be positive. Moreover, \(\sin^{4} x + \cos^{4} x \ge \frac{1}{2}\) on \(\left[0, \frac{\pi}{2}\right]\), so \(I \le \int_{0}^{\pi/2} x \sin(2x)\,dx = \frac{\pi}{4} \approx 0.785\). Here \(\frac{\pi^{2}}{16} \approx 0.617\), which satisfies this bound. Thus, the exact value of the definite integral is \(\frac{\pi^{2}}{16}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^{2}}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^{2}}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^{2}}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^{2}}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_ONEORMORETHANONECORRECTOPTION_VECTORS_MULTIPLECORRECT_Q02 - Vector equation with cross product and tetrahedron</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors in \(\mathbb{R}^{3}\) such that \(\vec{a} \cdot \vec{b} = \frac{1}{2}\). Suppose \(\vec{c}\) is a vector in \(\mathbb{R}^{3}\) satisfying the equation \[\vec{c} \times \vec{a} = \vec{b} - \vec{c}.\] Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two unit vectors \(\vec{a}, \vec{b} \in \mathbb{R}^{3}\), so \(|\vec{a}| = 1\) and \(|\vec{b}| = 1\), with dot product \(\vec{a} \cdot \vec{b} = \frac{1}{2}\). The vector \(\vec{c} \in \mathbb{R}^{3}\) satisfies \(\vec{c} \times \vec{a} = \vec{b} - \vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed vector cross product conventions in \(\mathbb{R}^{3}\) apply. Since \(|\vec{a}| = |\vec{b}| = 1\) and \(\vec{a} \cdot \vec{b} = \frac{1}{2}\), the angle \(\theta\) between \(\vec{a}\) and \(\vec{b}\) satisfies \(\cos\theta = \frac{1}{2}\), so \(\vec{a}\) and \(\vec{b}\) are non-collinear.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Orthogonality of cross product: \((\vec{c} \times \vec{a}) \cdot \vec{a} = 0\).&lt;br/&gt;2. Vector triple product identity: \((\vec{c} \times \vec{a}) \times \vec{a} = (\vec{c} \cdot \vec{a})\vec{a} - (\vec{a} \cdot \vec{a})\vec{c}\).&lt;br/&gt;3. Scalar triple product: \([\vec{a}\;\vec{b}\;\vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c}\).&lt;br/&gt;4. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \frac{1}{6}\left|[\vec{a}\;\vec{b}\;\vec{c}]\right|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, take the dot product of both sides of \(\vec{c} \times \vec{a} = \vec{b} - \vec{c}\) with \(\vec{a}\):
+\[(\vec{c} \times \vec{a}) \cdot \vec{a} = \vec{b} \cdot \vec{a} - \vec{c} \cdot \vec{a} \implies 0 = \frac{1}{2} - \vec{c} \cdot \vec{a} \implies \vec{c} \cdot \vec{a} = \frac{1}{2}.\]
+Next, take the cross product of both sides with \(\vec{a}\) on the right:
+\[(\vec{c} \times \vec{a}) \times \vec{a} = (\vec{b} - \vec{c}) \times \vec{a}.\]
+Expanding the left-hand side using the vector triple product identity and \(|\vec{a}|^{2} = 1\):
+\[(\vec{c} \cdot \vec{a})\vec{a} - (\vec{a} \cdot \vec{a})\vec{c} = \frac{1}{2}\vec{a} - \vec{c}.\]
+On the right-hand side, substitute \(\vec{c} \times \vec{a} = \vec{b} - \vec{c}\):
+\[\vec{b} \times \vec{a} - \vec{c} \times \vec{a} = -\vec{a} \times \vec{b} - (\vec{b} - \vec{c}) = -\vec{a} \times \vec{b} - \vec{b} + \vec{c}.\]
+Equating both sides:
+\[\frac{1}{2}\vec{a} - \vec{c} = -\vec{a} \times \vec{b} - \vec{b} + \vec{c} \implies 2\vec{c} = \frac{1}{2}\vec{a} + \vec{b} + \vec{a} \times \vec{b}.\]
+Hence,
+\[\vec{c} = \frac{1}{4}\vec{a} + \frac{1}{2}\vec{b} + \frac{1}{2}(\vec{a} \times \vec{b}).\]
+Now compute each quantity:&lt;br/&gt;
+1. Dot product \(\vec{b} \cdot \vec{c}\):
+\[\vec{b} \cdot \vec{c} = \frac{1}{4}(\vec{b} \cdot \vec{a}) + \frac{1}{2}(\vec{b} \cdot \vec{b}) + \frac{1}{2}\vec{b} \cdot (\vec{a} \times \vec{b}) = \frac{1}{4}\left(\frac{1}{2}\right) + \frac{1}{2}(1) + 0 = \frac{1}{8} + \frac{1}{2} = \frac{5}{8}.\]
+Thus \(\vec{b} \cdot \vec{c} = \frac{5}{8}\), not \(\frac{3}{4}\).&lt;br/&gt;
+2. Squared magnitude \(|\vec{c}|^{2}\): Since \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\), and \(|\vec{a} \times \vec{b}|^{2} = |\vec{a}|^{2}|\vec{b}|^{2} - (\vec{a} \cdot \vec{b})^{2} = 1 - \frac{1}{4} = \frac{3}{4}\):
+\[|\vec{c}|^{2} = \left|\frac{1}{4}\vec{a} + \frac{1}{2}\vec{b}\right|^{2} + \frac{1}{4}|\vec{a} \times \vec{b}|^{2} = \left(\frac{1}{16} + \frac{1}{4} + 2 \cdot \frac{1}{4} \cdot \frac{1}{2} \cdot \frac{1}{2}\right) + \frac{1}{4}\left(\frac{3}{4}\right) = \frac{1 + 4 + 2 + 3}{16} = \frac{10}{16} = \frac{5}{8}.\]
+3. Scalar triple product \([\vec{a}\;\vec{b}\;\vec{c}]\):
+\[[\vec{a}\;\vec{b}\;\vec{c}] = (\vec{a} \times \vec{b}) \cdot \left(\frac{1}{4}\vec{a} + \frac{1}{2}\vec{b} + \frac{1}{2}(\vec{a} \times \vec{b})\right) = \frac{1}{2}|\vec{a} \times \vec{b}|^{2} = \frac{1}{2}\left(\frac{3}{4}\right) = \frac{3}{8}.\]
+Thus \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{8}\), not \(\frac{3}{4}\).&lt;br/&gt;
+4. Volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\):
+\[V = \frac{1}{6}\left|[\vec{a}\;\vec{b}\;\vec{c}]\right| = \frac{1}{6} \cdot \frac{3}{8} = \frac{1}{16}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can independently verify \(|\vec{c}|^{2}\) and \(\vec{b} \cdot \vec{c}\) from \(|\vec{c} \times \vec{a}|^{2} = |\vec{b} - \vec{c}|^{2}\), which gives \(|\vec{c}|^{2} - (\vec{c}\cdot\vec{a})^{2} = |\vec{b}|^{2} + |\vec{c}|^{2} - 2\vec{b}\cdot\vec{c} \implies -\frac{1}{4} = 1 - 2\vec{b}\cdot\vec{c} \implies \vec{b}\cdot\vec{c} = \frac{5}{8}\). Therefore, the correct statements are that \(|\vec{c}|^{2} = \frac{5}{8}\) and the volume of the tetrahedron with coterminous edges \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) is \(\frac{1}{16}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{b} \cdot \vec{c} = \frac{3}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{c}|^{2} = \frac{5}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The scalar triple product \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) is \(\frac{1}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_NUMERICALVALUE_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Definite integral of continuous functional equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a continuous function satisfying \[f(x) = 6x^{2} + \int_{0}^{1} (2x - t) f(t)\,dt\] for all \(x \in \mathbb{R}\). Find the value of \(\int_{0}^{2} f(x)\,dx\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(f: \mathbb{R} \to \mathbb{R}\) is continuous and satisfies the integral equation
+\[f(x) = 6x^{2} + \int_{0}^{1} (2x - t) f(t)\,dt \quad \text{for all } x \in \mathbb{R}.\]
+We need to find the numerical value of \(\int_{0}^{2} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is continuous on \([0, 1]\), both \(f(t)\) and \(t f(t)\) are integrable on \([0, 1]\). Thus, the definite integrals \(\int_{0}^{1} f(t)\,dt\) and \(\int_{0}^{1} t f(t)\,dt\) are well-defined real constants independent of \(x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Linearity of definite integration: \(\int_{0}^{1} (2x - t) f(t)\,dt = 2x \int_{0}^{1} f(t)\,dt - \int_{0}^{1} t f(t)\,dt\).&lt;br/&gt;2. Fundamental Theorem of Calculus / power rule for integration: \(\int_{a}^{b} x^{n}\,dx = \left[\frac{x^{n+1}}{n+1}\right]_{a}^{b}\) for \(n \ge 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Define the two constants:
+\[A = \int_{0}^{1} f(t)\,dt \quad \text{and} \quad B = \int_{0}^{1} t f(t)\,dt.\]
+Rewriting the given equation using linearity:
+\[f(x) = 6x^{2} + 2Ax - B.\]
+Substitute this expression for \(f(t)\) into the definitions of \(A\) and \(B\):&lt;br/&gt;
+For \(A\):
+\[A = \int_{0}^{1} \left(6t^{2} + 2At - B\right)dt = \left[2t^{3} + At^{2} - Bt\right]_{0}^{1} = 2 + A - B.\]
+Cancelling \(A\) from both sides yields \(B = 2\).&lt;br/&gt;
+For \(B\):
+\[B = \int_{0}^{1} t\left(6t^{2} + 2At - B\right)dt = \int_{0}^{1} \left(6t^{3} + 2At^{2} - Bt\right)dt = \left[\frac{3}{2}t^{4} + \frac{2A}{3}t^{3} - \frac{B}{2}t^{2}\right]_{0}^{1} = \frac{3}{2} + \frac{2A}{3} - \frac{B}{2}.\]
+Substituting \(B = 2\):
+\[2 = \frac{3}{2} + \frac{2A}{3} - 1 \implies 2 = \frac{1}{2} + \frac{2A}{3} \implies \frac{2A}{3} = \frac{3}{2} \implies A = \frac{9}{4}.\]
+Hence, the function is:
+\[f(x) = 6x^{2} + \frac{9}{2}x - 2.\]
+Now evaluate the required definite integral:
+\[\int_{0}^{2} f(x)\,dx = \int_{0}^{2} \left(6x^{2} + \frac{9}{2}x - 2\right)dx = \left[2x^{3} + \frac{9}{4}x^{2} - 2x\right]_{0}^{2} = 2(8) + \frac{9}{4}(4) - 2(2) = 16 + 9 - 4 = 21.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(f(t) = 6t^{2} + \frac{9}{2}t - 2\) directly: \(\int_{0}^{1} f(t)\,dt = 2 + \frac{9}{4} - 2 = \frac{9}{4} = A\), and \(\int_{0}^{1} t f(t)\,dt = \frac{3}{2} + \frac{3}{2} - 1 = 2 = B\), confirming the solution. Therefore, the value of \(\int_{0}^{2} f(x)\,dx\) is \(21\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>21</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

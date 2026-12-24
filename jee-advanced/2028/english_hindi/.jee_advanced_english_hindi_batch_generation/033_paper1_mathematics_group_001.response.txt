@@ -1,0 +1,1002 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q01 - Equivalence relation on power set via symmetric difference</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(X\) be a non-empty set and \(\mathcal{P}(X)\) denote its power set. Define a relation \(R\) on \(\mathcal{P}(X)\) by&lt;/p&gt;
+\[A \, R \, B \iff A \Delta B \text{ is a finite set},\]
+&lt;p&gt;where \(A \Delta B = (A \setminus B) \cup (B \setminus A)\) denotes the symmetric difference of sets \(A\) and \(B\). Which one of the following statements is true regarding \(R\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(X\) एक अरिक्त समुच्चय है और \(\mathcal{P}(X)\) इसके घात समुच्चय को निरूपित करता है। \(\mathcal{P}(X)\) पर एक संबंध \(R\) इस प्रकार परिभाषित है कि&lt;/p&gt;
+\[A \, R \, B \iff A \Delta B \text{ एक परिमित समुच्चय है},\]
+&lt;p&gt;जहाँ \(A \Delta B = (A \setminus B) \cup (B \setminus A)\) समुच्चयों \(A\) और \(B\) के सममित अंतर को निरूपित करता है। \(R\) के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A binary relation \(R\) on a set \(\mathcal{P}(X)\) is an equivalence relation if and only if it is reflexive, symmetric, and transitive. We test each of these three properties for the relation defined by finiteness of the symmetric difference \(A \Delta B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Reflexivity and Symmetry&lt;/strong&gt;&lt;br/&gt;For any subset \(A \in \mathcal{P}(X)\), the symmetric difference of \(A\) with itself is \(A \Delta A = (A \setminus A) \cup (A \setminus A) = \emptyset\). Since the empty set has zero elements, it is finite; hence \(A \, R \, A\) holds for all \(A \in \mathcal{P}(X)\), making \(R\) reflexive. Next, for any \(A, B \in \mathcal{P}(X)\), \(A \Delta B = (A \setminus B) \cup (B \setminus A) = B \Delta A\). Thus, if \(A \Delta B\) is finite, then \(B \Delta A\) is also finite, so \(R\) is symmetric.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application to Transitivity&lt;/strong&gt;&lt;br/&gt;Suppose \(A \, R \, B\) and \(B \, R \, C\), meaning both \(A \Delta B\) and \(B \Delta C\) are finite sets. Using the associativity of symmetric difference and the identity \(B \Delta B = \emptyset\), we have \(A \Delta C = (A \Delta B) \Delta (B \Delta C)\). By definition of symmetric difference, for any two sets \(U\) and \(V\), \(U \Delta V \subseteq U \cup V\). Therefore, \(A \Delta C \subseteq (A \Delta B) \cup (B \Delta C)\). Since the union of two finite sets is finite, and every subset of a finite set is finite, \(A \Delta C\) must be finite. This holds regardless of whether \(X\) is finite or infinite, proving that \(R\) is transitive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Because \(R\) is reflexive, symmetric, and transitive on \(\mathcal{P}(X)\) without any restriction on the cardinality of \(X\), \(R\) is an equivalence relation on \(\mathcal{P}(X)\) for every non-empty set \(X\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: अवधारणात्मक सिद्धांत&lt;/strong&gt;&lt;br/&gt;समुच्चय \(\mathcal{P}(X)\) पर एक द्विआधारी संबंध \(R\) तुल्यता संबंध होता है यदि और केवल यदि वह स्वतुल्य, सममित और संक्रामक हो। हम सममित अंतर \(A \Delta B\) की परिमितता द्वारा परिभाषित संबंध के लिए इन तीनों गुणों की जाँच करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: स्वतुल्यता और सममितता का मूल्यांकन&lt;/strong&gt;&lt;br/&gt;किसी भी उपसमुच्चय \(A \in \mathcal{P}(X)\) के लिए, \(A \Delta A = (A \setminus A) \cup (A \setminus A) = \emptyset\) होता है। चूँकि रिक्त समुच्चय में शून्य अवयव होते हैं, यह परिमित है; अतः सभी \(A \in \mathcal{P}(X)\) के लिए \(A \, R \, A\) सत्य है, जिससे \(R\) स्वतुल्य है। आगे, किसी भी \(A, B \in \mathcal{P}(X)\) के लिए, \(A \Delta B = B \Delta A\) होता है। इसलिए यदि \(A \Delta B\) परिमित है, तो \(B \Delta A\) भी परिमित है, अतः \(R\) सममित है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संक्रामकता पर अनुप्रयोग&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(A \, R \, B\) और \(B \, R \, C\), अर्थात \(A \Delta B\) और \(B \Delta C\) दोनों परिमित समुच्चय हैं। सममित अंतर के साहचर्य गुण और \(B \Delta B = \emptyset\) के उपयोग से, \(A \Delta C = (A \Delta B) \Delta (B \Delta C)\) प्राप्त होता है। चूँकि किन्हीं दो समुच्चयों \(U\) और \(V\) के लिए \(U \Delta V \subseteq U \cup V\) होता है, इसलिए \(A \Delta C \subseteq (A \Delta B) \cup (B \Delta C)\) है। दो परिमित समुच्चयों का संघ परिमित होता है और परिमित समुच्चय का प्रत्येक उपसमुच्चय परिमित होता है, अतः \(A \Delta C\) भी परिमित है। यह \(X\) के परिमित या अपरिमित होने पर निर्भर नहीं करता, जिससे \(R\) संक्रामक सिद्ध होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;चूँकि \(R\), \(\mathcal{P}(X)\) पर \(X\) की गणनीयता पर बिना किसी प्रतिबंध के स्वतुल्य, सममित और संक्रामक है, इसलिए प्रत्येक अरिक्त समुच्चय \(X\) के लिए \(R\), \(\mathcal{P}(X)\) पर एक तुल्यता संबंध है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is reflexive and symmetric, but not transitive when \(X\) is infinite.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(\mathcal{P}(X)\) for every non-empty set \(X\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(\mathcal{P}(X)\) if and only if \(X\) is a finite set.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is symmetric and transitive, but not reflexive.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q02 - Functional equation and properties of mapping</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) be a function satisfying&lt;/p&gt;
+\[f(x) + f\left(\frac{1}{1-x}\right) = \frac{1 - 2x}{x(1 - x)}\]
+&lt;p&gt;for all \(x \in \mathbb{R} \setminus \{0, 1\}\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(f: \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) एक ऐसा फलन है जो सभी \(x \in \mathbb{R} \setminus \{0, 1\}\) के लिए समीकरण&lt;/p&gt;
+\[f(x) + f\left(\frac{1}{1-x}\right) = \frac{1 - 2x}{x(1 - x)}\]
+&lt;p&gt;को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a function \(f: \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) satisfying \(f(x) + f\left(\frac{1}{1-x}\right) = \frac{1 - 2x}{x(1 - x)}\) for all \(x \neq 0, 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(T(x) = \frac{1}{1-x}\) for \(x \in \mathbb{R} \setminus \{0, 1\}\). Note that \(T\) maps \(\mathbb{R} \setminus \{0, 1\}\) bijectively onto itself.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We apply the cyclic substitution method by iterating \(T(x)\) until we return to \(x\), obtaining a linear system of three equations in \(f(x)\), \(f(T(x))\), and \(f(T(T(x)))\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Computing the iterates: \(T(T(x)) = \frac{1}{1 - \frac{1}{1-x}} = \frac{1-x}{-x} = \frac{x-1}{x}\), and \(T(T(T(x))) = \frac{1}{1 - \frac{x-1}{x}} = x\). Notice that \(\frac{1-2x}{x(1-x)} = \frac{1}{x} - \frac{1}{1-x}\). Thus, we have three equations:&lt;br/&gt;
+(i) \(f(x) + f\left(\frac{1}{1-x}\right) = \frac{1}{x} - \frac{1}{1-x}\)&lt;br/&gt;
+(ii) Replacing \(x\) by \(\frac{1}{1-x}\): \(f\left(\frac{1}{1-x}\right) + f\left(\frac{x-1}{x}\right) = (1-x) - \frac{x}{x-1}\)? Wait: let us substitute carefully into \(\frac{1}{t} - \frac{1}{1-t}\) with \(t = \frac{1}{1-x}\): \(\frac{1}{t} = 1-x\) and \(\frac{1}{1-t} = \frac{1}{1 - \frac{1}{1-x}} = \frac{1-x}{-x} = 1 - \frac{1}{x}\). Subtracting gives \((1-x) - \left(1 - \frac{1}{x}\right) = \frac{1}{x} - x\).&lt;br/&gt;
+(iii) Replacing \(x\) by \(\frac{x-1}{x}\): with \(u = \frac{x-1}{x}\), \(\frac{1}{u} = \frac{x}{x-1}\) and \(\frac{1}{1-u} = x\), so \(f\left(\frac{x-1}{x}\right) + f(x) = \frac{x}{x-1} - x\).&lt;br/&gt;
+Computing (i) \(-\) (ii) \(+\) (iii) gives:&lt;br/&gt;
+\[2f(x) = \left(\frac{1}{x} - \frac{1}{1-x}\right) - \left(\frac{1}{x} - x\right) + \left(\frac{x}{x-1} - x\right) = \frac{1}{x-1} + \frac{x}{x-1} = \frac{x+1}{x-1}.\]
+Hence, \(f(x) = \frac{x+1}{2(x-1)} = \frac{1}{2} + \frac{1}{x-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;1. Since \(f'(x) = -\frac{1}{(x-1)^2} \neq 0\) and \(f(x_1) = f(x_2) \implies \frac{1}{x_1-1} = \frac{1}{x_2-1} \implies x_1 = x_2\), \(f\) is one-to-one.&lt;br/&gt;
+2. Solving \(y = \frac{1}{2} + \frac{1}{x-1}\) gives \(x = 1 + \frac{1}{y - 1/2}\). The domain excludes \(x = 1\) (corresponding to \(y = \frac{1}{2}\)) and \(x = 0\) (corresponding to \(y = -\frac{1}{2}\)). Thus the range of \(f\) is \(\mathbb{R} \setminus \left\{-\frac{1}{2}, \frac{1}{2}\right\}\).&lt;br/&gt;
+3. For \(x \in \mathbb{R} \setminus \{0, 1, 2\}\), \(f(x) + f(2-x) = \left(\frac{1}{2} + \frac{1}{x-1}\right) + \left(\frac{1}{2} + \frac{1}{1-x}\right) = 1\).&lt;br/&gt;
+4. Computing \(f(f(x))\) gives \(\frac{\frac{x+1}{2(x-1)} + 1}{2\left(\frac{x+1}{2(x-1)} - 1\right)} = \frac{3x - 1}{2(3 - x)} \neq x\), so \(f(f(x)) = x\) does not hold identically.&lt;br/&gt;
+Therefore, \(f\) is one-to-one, its range is \(\mathbb{R} \setminus \left\{-\frac{1}{2}, \frac{1}{2}\right\}\), and \(f(x) + f(2-x) = 1\) holds for all \(x \in \mathbb{R} \setminus \{0, 1, 2\}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक फलन \(f: \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) दिया गया है जो सभी \(x \neq 0, 1\) के लिए \(f(x) + f\left(\frac{1}{1-x}\right) = \frac{1 - 2x}{x(1 - x)}\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(T(x) = \frac{1}{1-x}\), जहाँ \(x \in \mathbb{R} \setminus \{0, 1\}\)। ध्यान दें कि \(T\), \(\mathbb{R} \setminus \{0, 1\}\) से स्वयं पर एक एकैकी आच्छादक फलन है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;हम चक्रीय प्रतिस्थापन विधि का उपयोग करते हैं और \(T(x)\) को तब तक पुनरावृत्त करते हैं जब तक हमें पुनः \(x\) प्राप्त न हो जाए, जिससे \(f(x)\), \(f(T(x))\), और \(f(T(T(x)))\) में तीन रैखिक समीकरणों का निकाय बनता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;पुनरावृत्ति करने पर: \(T(T(x)) = \frac{x-1}{x}\) और \(T(T(T(x))) = x\)। चूँकि \(\frac{1-2x}{x(1-x)} = \frac{1}{x} - \frac{1}{1-x}\), हमें तीन समीकरण प्राप्त होते हैं:&lt;br/&gt;
+(i) \(f(x) + f\left(\frac{1}{1-x}\right) = \frac{1}{x} - \frac{1}{1-x}\)&lt;br/&gt;
+(ii) \(x\) को \(\frac{1}{1-x}\) से प्रतिस्थापित करने पर: \(f\left(\frac{1}{1-x}\right) + f\left(\frac{x-1}{x}\right) = \frac{1}{x} - x\)&lt;br/&gt;
+(iii) \(x\) को \(\frac{x-1}{x}\) से प्रतिस्थापित करने पर: \(f\left(\frac{x-1}{x}\right) + f(x) = \frac{x}{x-1} - x\)&lt;br/&gt;
+अब (i) \(-\) (ii) \(+\) (iii) करने पर:&lt;br/&gt;
+\[2f(x) = \left(\frac{1}{x} - \frac{1}{1-x}\right) - \left(\frac{1}{x} - x\right) + \left(\frac{x}{x-1} - x\right) = \frac{x+1}{x-1}.\]
+अतः \(f(x) = \frac{x+1}{2(x-1)} = \frac{1}{2} + \frac{1}{x-1}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;1. चूँकि \(f(x_1) = f(x_2) \implies x_1 = x_2\), इसलिए \(f\) एकैकी (one-to-one) है।&lt;br/&gt;
+2. \(y = \frac{1}{2} + \frac{1}{x-1}\) से \(x = 1 + \frac{1}{y - 1/2}\) प्राप्त होता है। प्रांत में \(x \neq 1\) (अर्थात \(y \neq \frac{1}{2}\)) और \(x \neq 0\) (अर्थात \(y \neq -\frac{1}{2}\)) वर्जित हैं, अतः परिसर \(\mathbb{R} \setminus \left\{-\frac{1}{2}, \frac{1}{2}\right\}\) है।&lt;br/&gt;
+3. सभी \(x \in \mathbb{R} \setminus \{0, 1, 2\}\) के लिए \(f(x) + f(2-x) = \left(\frac{1}{2} + \frac{1}{x-1}\right) + \left(\frac{1}{2} + \frac{1}{1-x}\right) = 1\) सत्य है।&lt;br/&gt;
+4. \(f(f(x)) = \frac{3x - 1}{2(3 - x)} \neq x\), इसलिए \(f(f(x)) = x\) सर्वसमिका नहीं है।&lt;br/&gt;
+अतः \(f\) एकैकी है, इसका परिसर \(\mathbb{R} \setminus \left\{-\frac{1}{2}, \frac{1}{2}\right\}\) है, तथा सभी \(x \in \mathbb{R} \setminus \{0, 1, 2\}\) के लिए \(f(x) + f(2-x) = 1\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is a one-to-one function on \(\mathbb{R} \setminus \{0, 1\}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The range of \(f\) is \(\mathbb{R} \setminus \left\{-\frac{1}{2}, \frac{1}{2}\right\}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f(x) + f(2 - x) = 1\) for all \(x \in \mathbb{R} \setminus \{0, 1, 2\}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f(f(x)) = x\) for all \(x \in \mathbb{R} \setminus \{0, 1, 2\}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="multichoice">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q03 - Minimum distance between complex number loci</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1\) and \(z_2\) be two complex numbers satisfying \(|z_1 - (5 + i)| = 2\) and \(\arg(z_2 - 1) = \frac{\pi}{4}\) (with \(z_2 \neq 1\)), where \(\arg(w)\) denotes the principal argument of \(w\). The minimum possible value of \(|z_1 - z_2|\) is&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(z_1\) और \(z_2\) दो सम्मिश्र संख्याएँ हैं जो \(|z_1 - (5 + i)| = 2\) और \(\arg(z_2 - 1) = \frac{\pi}{4}\) (जहाँ \(z_2 \neq 1\)) को संतुष्ट करती हैं, जहाँ \(\arg(w)\), \(w\) के मुख्य कोणांक को निरूपित करता है। \(|z_1 - z_2|\) का न्यूनतम संभव मान है&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The complex number \(z_1\) satisfies \(|z_1 - (5 + i)| = 2\), and \(z_2\) satisfies \(\arg(z_2 - 1) = \frac{\pi}{4}\) with \(z_2 \neq 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Identify the Argand plane with the Cartesian plane \(\mathbb{R}^2\), associating \(z = x + iy\) with \((x, y)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The equation \(|z_1 - z_0| = r\) represents a circle centered at \(z_0\) with radius \(r\). The equation \(\arg(z_2 - 1) = \frac{\pi}{4}\) represents an open ray starting at \((1, 0)\) making an angle \(\frac{\pi}{4}\) with the positive real axis. The minimum distance between a circle and a ray (when disjoint) is the perpendicular distance from the center to the ray minus the radius, provided the foot of the perpendicular lies on the ray.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The circle has center \(C(5, 1)\) and radius \(r = 2\). The ray lies on the line through \((1, 0)\) with slope \(\tan\frac{\pi}{4} = 1\), whose equation is \(x - y - 1 = 0\) with \(x &gt; 1\).&lt;br/&gt;
+The perpendicular distance from \(C(5, 1)\) to the line \(x - y - 1 = 0\) is&lt;br/&gt;
+\[d = \frac{|5 - 1 - 1|}{\sqrt{1^2 + (-1)^2}} = \frac{3}{\sqrt{2}}.\]
+The foot of the perpendicular \((x_p, y_p)\) from \((5, 1)\) onto \(x - y - 1 = 0\) satisfies&lt;br/&gt;
+\[\frac{x_p - 5}{1} = \frac{y_p - 1}{-1} = -\frac{5 - 1 - 1}{1^2 + (-1)^2} = -\frac{3}{2},\]
+which gives \(x_p = \frac{7}{2} &gt; 1\) and \(y_p = \frac{5}{2}\). Since \(x_p &gt; 1\), the foot of the perpendicular lies on the ray.&lt;br/&gt;
+Since \(d = \frac{3}{\sqrt{2}} \approx 2.121 &gt; 2 = r\), the circle and the ray do not intersect. Therefore, the minimum distance between a point on the circle and a point on the ray is&lt;br/&gt;
+\[|z_1 - z_2|_{\min} = d - r = \frac{3}{\sqrt{2}} - 2 = \frac{3\sqrt{2} - 4}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the sign, \(3\sqrt{2} \approx 4.242 &gt; 4\), so \(\frac{3\sqrt{2} - 4}{2} &gt; 0\). Thus, the minimum possible value of \(|z_1 - z_2|\) is \(\frac{3\sqrt{2} - 4}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;सम्मिश्र संख्या \(z_1\), \(|z_1 - (5 + i)| = 2\) को संतुष्ट करती है, और \(z_2\), \(\arg(z_2 - 1) = \frac{\pi}{4}\) (जहाँ \(z_2 \neq 1\)) को संतुष्ट करती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;आर्गैंड तल को कार्तीय तल \(\mathbb{R}^2\) के रूप में लेते हुए, \(z = x + iy\) को बिंदु \((x, y)\) से निरूपित करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;समीकरण \(|z_1 - z_0| = r\) केंद्र \(z_0\) और त्रिज्या \(r\) वाले वृत्त को निरूपित करता है। समीकरण \(\arg(z_2 - 1) = \frac{\pi}{4}\) बिंदु \((1, 0)\) से प्रारंभ होकर धनात्मक वास्तविक अक्ष के साथ \(\frac{\pi}{4}\) कोण बनाने वाली खुली किरण को निरूपित करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;वृत्त का केंद्र \(C(5, 1)\) और त्रिज्या \(r = 2\) है। किरण बिंदु \((1, 0)\) से जाने वाली प्रवणता \(1\) वाली रेखा \(x - y - 1 = 0\) पर स्थित है, जहाँ \(x &gt; 1\) है।&lt;br/&gt;
+केंद्र \(C(5, 1)\) से रेखा \(x - y - 1 = 0\) की लंबवत दूरी:&lt;br/&gt;
+\[d = \frac{|5 - 1 - 1|}{\sqrt{1^2 + (-1)^2}} = \frac{3}{\sqrt{2}}.\]
+\((5, 1)\) से रेखा पर डाले गए लंब का पाद \((x_p, y_p)\) निम्न प्रकार प्राप्त होता है:&lt;br/&gt;
+\[\frac{x_p - 5}{1} = \frac{y_p - 1}{-1} = -\frac{3}{2} \implies x_p = \frac{7}{2} &gt; 1, \quad y_p = \frac{5}{2}.\]
+चूँकि \(x_p &gt; 1\), लंब का पाद किरण पर स्थित है। साथ ही \(d = \frac{3}{\sqrt{2}} &gt; 2 = r\), अतः वृत्त और किरण प्रतिच्छेद नहीं करते। इसलिए न्यूनतम दूरी:&lt;br/&gt;
+\[|z_1 - z_2|_{\min} = \frac{3}{\sqrt{2}} - 2 = \frac{3\sqrt{2} - 4}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(3\sqrt{2} \approx 4.242 &gt; 4\), मान धनात्मक है। अतः \(|z_1 - z_2|\) का न्यूनतम संभव मान \(\frac{3\sqrt{2} - 4}{2}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{5\sqrt{2} - 4}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{3\sqrt{2} - 2}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{3\sqrt{2} - 4}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(0\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q04 - Trinomial expansion coefficients and weighted sums</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the polynomial expansion \((1 + x + x^2)^n = \sum_{r=0}^{2n} a_r x^r\), where \(n \ge 2\) is an even integer. Which of the following statements is/are true?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;बहुपद प्रसार \((1 + x + x^2)^n = \sum_{r=0}^{2n} a_r x^r\) पर विचार कीजिए, जहाँ \(n \ge 2\) एक सम पूर्णांक है। निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Let \(P(x) = (1 + x + x^2)^n = \sum_{r=0}^{2n} a_r x^r\), where \(n \ge 2\) is an even integer.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The identity holds for all \(x \in \mathbb{R}\), and for \(x \neq 0\) we may substitute \(1/x\) and differentiate term by term.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use polynomial symmetry \(x^{2n} P(1/x) = P(x)\), evaluation at \(x = \pm 1\), and term-by-term differentiation \(P'(x) = \sum_{r=1}^{2n} r a_r x^{r-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. For \(x \neq 0\),&lt;br/&gt;
+\[x^{2n} P\left(\frac{1}{x}\right) = x^{2n} \left(1 + \frac{1}{x} + \frac{1}{x^2}\right)^n = (x^2 + x + 1)^n = P(x).\]
+Comparing the coefficient of \(x^r\) on both sides yields \(a_{2n - r} = a_r\) for all \(0 \le r \le 2n\).&lt;br/&gt;
+2. Substituting \(x = -1\) into \(P(x)\) gives&lt;br/&gt;
+\[\sum_{r=0}^{2n} (-1)^r a_r = (1 - 1 + 1)^n = 1^n = 1.\]
+3. Substituting \(x = 1\) gives \(\sum_{r=0}^{2n} a_r = (1 + 1 + 1)^n = 3^n\). Adding the expansions at \(x = 1\) and \(x = -1\) and dividing by \(2\) cancels the odd-indexed terms:&lt;br/&gt;
+\[\sum_{r=0}^{n} a_{2r} = \frac{P(1) + P(-1)}{2} = \frac{3^n + 1}{2}.\]
+4. Differentiating \(P(x)\) with respect to \(x\) gives&lt;br/&gt;
+\[P'(x) = n(1 + x + x^2)^{n-1}(1 + 2x) = \sum_{r=1}^{2n} r a_r x^{r-1}.\]
+Setting \(x = 1\) yields&lt;br/&gt;
+\[\sum_{r=0}^{2n} r a_r = n(3)^{n-1}(3) = n \cdot 3^n,\]
+which is not equal to \(n \cdot 3^{n-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing for \(n = 2\): \((1 + x + x^2)^2 = 1 + 2x + 3x^2 + 2x^3 + x^4\). Here \(a_r = a_{4-r}\), \(\sum (-1)^r a_r = 1 - 2 + 3 - 2 + 1 = 1\), \(\sum a_{2r} = 1 + 3 + 1 = 5 = \frac{3^2 + 1}{2}\), and \(\sum r a_r = 2 + 6 + 6 + 4 = 18 = 2 \cdot 3^2 \neq 2 \cdot 3^1\). Thus the first three properties hold, while the weighted sum is \(n \cdot 3^n\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(P(x) = (1 + x + x^2)^n = \sum_{r=0}^{2n} a_r x^r\), जहाँ \(n \ge 2\) एक सम पूर्णांक है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;यह सर्वसमिका सभी \(x \in \mathbb{R}\) के लिए मान्य है, और \(x \neq 0\) के लिए हम \(1/x\) प्रतिस्थापित कर सकते हैं तथा पद-दर-पद अवकलन कर सकते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;हम बहुपद सममितता \(x^{2n} P(1/x) = P(x)\), \(x = \pm 1\) पर मान, तथा अवकलन \(P'(x) = \sum_{r=1}^{2n} r a_r x^{r-1}\) का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;1. \(x \neq 0\) के लिए, \(x^{2n} P\left(\frac{1}{x}\right) = (x^2 + x + 1)^n = P(x)\)। दोनों पक्षों में \(x^r\) के गुणांक की तुलना करने पर सभी \(0 \le r \le 2n\) के लिए \(a_{2n - r} = a_r\) प्राप्त होता है।&lt;br/&gt;
+2. \(x = -1\) रखने पर \(\sum_{r=0}^{2n} (-1)^r a_r = (1 - 1 + 1)^n = 1\) प्राप्त होता है।&lt;br/&gt;
+3. \(x = 1\) रखने पर \(\sum_{r=0}^{2n} a_r = 3^n\) प्राप्त होता है। दोनों को जोड़कर \(2\) से भाग देने पर:&lt;br/&gt;
+\[\sum_{r=0}^{n} a_{2r} = \frac{P(1) + P(-1)}{2} = \frac{3^n + 1}{2}.\]
+4. \(P(x)\) का \(x\) के सापेक्ष अवकलन करने पर \(P'(x) = n(1 + x + x^2)^{n-1}(1 + 2x)\)। \(x = 1\) रखने पर \(\sum_{r=0}^{2n} r a_r = n \cdot 3^{n-1} \cdot 3 = n \cdot 3^n\) प्राप्त होता है, जो \(n \cdot 3^{n-1}\) के बराबर नहीं है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(n = 2\) के लिए जाँच करने पर सभी परिणाम पुष्ट होते हैं। अतः \(a_r = a_{2n-r}\), \(\sum_{r=0}^{2n} (-1)^r a_r = 1\), तथा \(\sum_{r=0}^{n} a_{2r} = \frac{3^n + 1}{2}\) सत्य हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(a_r = a_{2n - r}\) for all \(0 \le r \le 2n\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\sum_{r=0}^{2n} (-1)^r a_r = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\sum_{r=0}^{n} a_{2r} = \frac{3^n + 1}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\sum_{r=0}^{2n} r a_r = n \cdot 3^{n-1}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q05 - Integer lattice points satisfying logarithmic and norm bounds</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the total number of ordered pairs \((x, y)\) of integers satisfying both of the following conditions:&lt;/p&gt;
+\[\log_2(x^2 + y^2) \le 4 \quad \text{and} \quad |x| + |y| \ge 4.\]
+&lt;hr/&gt;
+&lt;p&gt;पूर्णांकों के उन क्रमित युग्मों \((x, y)\) की कुल संख्या ज्ञात कीजिए जो निम्नलिखित दोनों शर्तों को संतुष्ट करते हैं:&lt;/p&gt;
+\[\log_2(x^2 + y^2) \le 4 \quad \text{और} \quad |x| + |y| \ge 4.\]
+</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We seek all pairs \((x, y) \in \mathbb{Z} \times \mathbb{Z}\) satisfying \(\log_2(x^2 + y^2) \le 4\) and \(|x| + |y| \ge 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(\log_2(x^2 + y^2)\) to be defined, we must have \(x^2 + y^2 &gt; 0\), which is automatically satisfied since \(|x| + |y| \ge 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since the base \(2 &gt; 1\), the logarithmic inequality is equivalent to \(1 \le x^2 + y^2 \le 2^4 = 16\). We partition the integer solutions by the value of \(|x|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(x^2 + y^2 \le 16\), we have \(|x| \le 4\). We count valid pairs for each possible value of \(|x| \in \{0, 1, 2, 3, 4\}\):&lt;br/&gt;
+- When \(|x| = 4\): \(x = \pm 4\) (2 choices). Then \(y^2 \le 0 \implies y = 0\) (1 choice), and \(|x| + |y| = 4 \ge 4\). Count \(= 2 \times 1 = 2\).&lt;br/&gt;
+- When \(|x| = 3\): \(x = \pm 3\) (2 choices). Then \(y^2 \le 7 \implies |y| \le 2\), while \(|y| \ge 4 - 3 = 1\). So \(|y| \in \{1, 2\}\), giving \(y \in \{\pm 1, \pm 2\}\) (4 choices). Count \(= 2 \times 4 = 8\).&lt;br/&gt;
+- When \(|x| = 2\): \(x = \pm 2\) (2 choices). Then \(y^2 \le 12 \implies |y| \le 3\), while \(|y| \ge 4 - 2 = 2\). So \(|y| \in \{2, 3\}\), giving \(y \in \{\pm 2, \pm 3\}\) (4 choices). Count \(= 2 \times 4 = 8\).&lt;br/&gt;
+- When \(|x| = 1\): \(x = \pm 1\) (2 choices). Then \(y^2 \le 15 \implies |y| \le 3\), while \(|y| \ge 4 - 1 = 3\). So \(|y| = 3\), giving \(y \in \{\pm 3\}\) (2 choices). Count \(= 2 \times 2 = 4\).&lt;br/&gt;
+- When \(x = 0\): \(y^2 \le 16 \implies |y| \le 4\), while \(|y| \ge 4\). So \(y \in \{\pm 4\}\) (2 choices). Count \(= 1 \times 2 = 2\).&lt;br/&gt;
+Summing all cases gives \(2 + 8 + 8 + 4 + 2 = 24\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By four-fold symmetry across the axes, the count in the open first quadrant (\(x &gt; 0, y &gt; 0\)) is \((3,1), (3,2), (2,2), (2,3), (1,3)\), which is 5 points, giving \(4 \times 5 = 20\) points, plus the 4 axial points \((\pm 4, 0), (0, \pm 4)\), totaling \(24\). The final answer is \(24\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें उन सभी पूर्णांक युग्मों \((x, y) \in \mathbb{Z} \times \mathbb{Z}\) की संख्या ज्ञात करनी है जो \(\log_2(x^2 + y^2) \le 4\) और \(|x| + |y| \ge 4\) को संतुष्ट करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(\log_2(x^2 + y^2)\) के परिभाषित होने के लिए \(x^2 + y^2 &gt; 0\) आवश्यक है, जो \(|x| + |y| \ge 4\) के कारण स्वतः संतुष्ट होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;आधार \(2 &gt; 1\) होने के कारण लघुगणकीय असमिका \(1 \le x^2 + y^2 \le 16\) के समतुल्य है। हम \(|x|\) के मानों के आधार पर स्थितियों का विभाजन करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;\(x^2 + y^2 \le 16\) से \(|x| \le 4\) प्राप्त होता है:&lt;br/&gt;
+- जब \(|x| = 4\): \(x = \pm 4\), \(y = 0 \implies 2\) युग्म।&lt;br/&gt;
+- जब \(|x| = 3\): \(x = \pm 3\), \(1 \le |y| \le 2 \implies 2 \times 4 = 8\) युग्म।&lt;br/&gt;
+- जब \(|x| = 2\): \(x = \pm 2\), \(2 \le |y| \le 3 \implies 2 \times 4 = 8\) युग्म।&lt;br/&gt;
+- जब \(|x| = 1\): \(x = \pm 1\), \(|y| = 3 \implies 2 \times 2 = 4\) युग्म।&lt;br/&gt;
+- जब \(x = 0\): \(y = \pm 4 \implies 2\) युग्म।&lt;br/&gt;
+कुल योग \(= 2 + 8 + 8 + 4 + 2 = 24\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;प्रथम चतुर्थांश में 5 बिंदु \((3,1), (3,2), (2,2), (2,3), (1,3)\) हैं, अतः सममिति से \(4 \times 5 = 20\) और अक्षों पर \(4\) बिंदु \((\pm 4, 0), (0, \pm 4)\) हैं, कुल \(24\)। अंतिम उत्तर \(24\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>24</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q06 - Determinant of nested adjoint and scalar matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix such that \(\det(A) = 2\). If \(B = 2\,\operatorname{adj}(3A^{-1})\), then the value of \(\det(B)\) is&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(A\) एक \(3 \times 3\) वास्तविक आव्यूह है जिसके लिए \(\det(A) = 2\) है। यदि \(B = 2\,\operatorname{adj}(3A^{-1})\) है, तो \(\det(B)\) का मान है&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a \(3 \times 3\) real matrix \(A\) with \(\det(A) = 2\), and \(B = 2\,\operatorname{adj}(3A^{-1})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\det(A) = 2 \neq 0\), the matrix \(A\) is invertible, and all matrices considered have order \(n = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any \(n \times n\) invertible matrix \(M\) and scalar \(k\):&lt;br/&gt;
+1. \(\det(kM) = k^n \det(M)\)&lt;br/&gt;
+2. \(\det(M^{-1}) = \frac{1}{\det(M)}\)&lt;br/&gt;
+3. \(\det(\operatorname{adj}(M)) = (\det(M))^{n-1}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Here \(n = 3\). First, compute \(\det(3A^{-1})\):&lt;br/&gt;
+\[\det(3A^{-1}) = 3^3 \det(A^{-1}) = 27 \cdot \frac{1}{\det(A)} = \frac{27}{2}.\]
+Next, compute \(\det(\operatorname{adj}(3A^{-1}))\):&lt;br/&gt;
+\[\det(\operatorname{adj}(3A^{-1})) = \left(\det(3A^{-1})\right)^{3-1} = \left(\frac{27}{2}\right)^2 = \frac{729}{4}.\]
+Finally, compute \(\det(B)\):&lt;br/&gt;
+\[\det(B) = \det\left(2\,\operatorname{adj}(3A^{-1})\right) = 2^3 \det\left(\operatorname{adj}(3A^{-1})\right) = 8 \cdot \frac{729}{4} = 2 \cdot 729 = 1458.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying powers: \(2^3 \cdot 3^6 / 2^2 = 2^1 \cdot 729 = 1458\). Thus, the value of \(\det(B)\) is \(1458\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक \(3 \times 3\) वास्तविक आव्यूह \(A\) दिया गया है जहाँ \(\det(A) = 2\) है, और \(B = 2\,\operatorname{adj}(3A^{-1})\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(\det(A) = 2 \neq 0\), आव्यूह \(A\) व्युत्क्रमणीय है और सभी आव्यूहों की कोटि \(n = 3\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;किसी \(n \times n\) व्युत्क्रमणीय आव्यूह \(M\) और अदिश \(k\) के लिए:&lt;br/&gt;
+1. \(\det(kM) = k^n \det(M)\)&lt;br/&gt;
+2. \(\det(M^{-1}) = \frac{1}{\det(M)}\)&lt;br/&gt;
+3. \(\det(\operatorname{adj}(M)) = (\det(M))^{n-1}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;यहाँ \(n = 3\) है। सबसे पहले \(\det(3A^{-1})\) ज्ञात करते हैं:&lt;br/&gt;
+\[\det(3A^{-1}) = 3^3 \det(A^{-1}) = 27 \cdot \frac{1}{2} = \frac{27}{2}.\]
+अब \(\det(\operatorname{adj}(3A^{-1}))\) ज्ञात करते हैं:&lt;br/&gt;
+\[\det(\operatorname{adj}(3A^{-1})) = \left(\frac{27}{2}\right)^{3-1} = \frac{729}{4}.\]
+अंततः \(\det(B)\) ज्ञात करते हैं:&lt;br/&gt;
+\[\det(B) = 2^3 \det\left(\operatorname{adj}(3A^{-1})\right) = 8 \cdot \frac{729}{4} = 1458.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;घातों की जाँच करने पर: \(2^3 \cdot 3^6 / 2^2 = 2 \cdot 729 = 1458\)। अतः \(\det(B)\) का मान \(1458\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(1458\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(729\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2916\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(486\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q07 - Matrix properties and linear systems matching</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each entry in List-I with its correct numerical value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; Let \(A = \begin{pmatrix} 1 &amp;amp; 2 \\ 3 &amp;amp; 4 \end{pmatrix}\). If \(A^2 - 5A + kI = O\), where \(I\) is the \(2 \times 2\) identity matrix, then the value of \(k\) is&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(-2\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; The real value of \(\alpha\) for which the system \(x + 2y + z = 1\), \(2x + \alpha y + 2z = 2\), \(3x + 6y + (\alpha - 1)z = 3\) has infinitely many solutions is&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(0\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; If \(P\) is a \(3 \times 3\) real skew-symmetric matrix and \(B = (I + P)(I - P)^{-1}\), then \(\det(B)\) is&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(1\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; Let \(M\) be a \(3 \times 3\) real matrix such that \(M^3 = O\) and \(M^2 \neq O\). Then \(\operatorname{tr}(I + M + M^2)\) is&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(3\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(4\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;सूची-I की प्रत्येक प्रविष्टि को सूची-II के उसके सही संख्यात्मक मान से सुमेलित कीजिए।&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;सूची-I&lt;/th&gt;
+      &lt;th&gt;सूची-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; मान लीजिए \(A = \begin{pmatrix} 1 &amp;amp; 2 \\ 3 &amp;amp; 4 \end{pmatrix}\) है। यदि \(A^2 - 5A + kI = O\), जहाँ \(I\), \(2 \times 2\) तत्समक आव्यूह है, तो \(k\) का मान है&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(-2\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; \(\alpha\) का वह वास्तविक मान जिसके लिए निकाय \(x + 2y + z = 1\), \(2x + \alpha y + 2z = 2\), \(3x + 6y + (\alpha - 1)z = 3\) के अनंत हल हैं, है&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(0\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; यदि \(P\) एक \(3 \times 3\) वास्तविक विषम-सममित आव्यूह है और \(B = (I + P)(I - P)^{-1}\) है, तो \(\det(B)\) है&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(1\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; मान लीजिए \(M\) एक \(3 \times 3\) वास्तविक आव्यूह है जिसके लिए \(M^3 = O\) और \(M^2 \neq O\) है। तब \(\operatorname{tr}(I + M + M^2)\) है&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(3\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(4\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have four matrix and linear system problems: finding \(k\) in \(A^2 - 5A + kI = O\), finding \(\alpha\) for infinitely many solutions of a \(3 \times 3\) system, finding \(\det(B)\) for the Cayley transform \(B = (I + P)(I - P)^{-1}\) of a skew-symmetric matrix \(P\), and finding \(\operatorname{tr}(I + M + M^2)\) for a nilpotent matrix \(M\) with \(M^3 = O\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Note that for any real skew-symmetric matrix \(P\), \(I - P\) is invertible because \(\det(I - P) &gt; 0\) (the non-zero eigenvalues of \(P\) are purely imaginary, so \(1\) is not an eigenvalue of \(P\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the Cayley-Hamilton theorem for \(2 \times 2\) matrices, determinant vanishing for non-unique solutions of linear systems, transpose properties of determinants \(\det(X^T) = \det(X)\), and linearity of trace together with the fact that a nilpotent matrix has zero trace.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;- For \(A = \begin{pmatrix} 1 &amp;amp; 2 \\ 3 &amp;amp; 4 \end{pmatrix}\): \(\operatorname{tr}(A) = 1 + 4 = 5\) and \(\det(A) = 4 - 6 = -2\). By the Cayley-Hamilton theorem, \(A^2 - \operatorname{tr}(A)A + \det(A)I = O\), so \(A^2 - 5A - 2I = O\), giving \(k = -2\).&lt;br/&gt;
+- For the linear system: the determinant of the coefficient matrix is&lt;br/&gt;
+\[\Delta = \begin{vmatrix} 1 &amp;amp; 2 &amp;amp; 1 \\ 2 &amp;amp; \alpha &amp;amp; 2 \\ 3 &amp;amp; 6 &amp;amp; \alpha - 1 \end{vmatrix} = 1(\alpha^2 - \alpha - 12) - 2(2\alpha - 2 - 6) + 1(12 - 3\alpha) = \alpha^2 - 8\alpha + 16 = (\alpha - 4)^2.\]
+Thus \(\Delta = 0 \iff \alpha = 4\). At \(\alpha = 4\), all three equations are scalar multiples of \(x + 2y + z = 1\), yielding infinitely many solutions. Hence \(\alpha = 4\).&lt;br/&gt;
+- For \(B = (I + P)(I - P)^{-1}\) with \(P^T = -P\):&lt;br/&gt;
+\[\det(B) = \frac{\det(I + P)}{\det(I - P)} = \frac{\det((I + P)^T)}{\det(I - P)} = \frac{\det(I + P^T)}{\det(I - P)} = \frac{\det(I - P)}{\det(I - P)} = 1.\]
+- For \(M^3 = O\): all eigenvalues of \(M\) are \(0\), and hence all eigenvalues of \(M^2\) are also \(0\). Therefore \(\operatorname{tr}(M) = 0\) and \(\operatorname{tr}(M^2) = 0\). By linearity of the trace, \(\operatorname{tr}(I + M + M^2) = \operatorname{tr}(I) + \operatorname{tr}(M) + \operatorname{tr}(M^2) = 3 + 0 + 0 = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four respective values are \(-2\), \(4\), \(1\), and \(3\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमारे पास आव्यूह और रैखिक निकाय की चार समस्याएँ हैं: \(A^2 - 5A + kI = O\) में \(k\) ज्ञात करना, \(3 \times 3\) निकाय के अनंत हलों के लिए \(\alpha\) ज्ञात करना, विषम-सममित आव्यूह \(P\) के लिए \(\det((I+P)(I-P)^{-1})\) ज्ञात करना, तथा \(M^3 = O\) के लिए \(\operatorname{tr}(I + M + M^2)\) ज्ञात करना।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;किसी वास्तविक विषम-सममित आव्यूह \(P\) के लिए \(I - P\) सदैव व्युत्क्रमणीय होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;हम \(2 \times 2\) आव्यूह के लिए केली-हैमिल्टन प्रमेय, सारणिक के गुणधर्म \(\det(X^T) = \det(X)\), तथा शून्यंभावी आव्यूह के अनुरेख (trace) के शून्य होने के गुण का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;- \(A = \begin{pmatrix} 1 &amp;amp; 2 \\ 3 &amp;amp; 4 \end{pmatrix}\) के लिए: \(\operatorname{tr}(A) = 5\) और \(\det(A) = -2\)। केली-हैमिल्टन प्रमेय से \(A^2 - 5A - 2I = O\), अतः \(k = -2\)।&lt;br/&gt;
+- रैखिक निकाय के लिए गुणांक आव्यूह का सारणिक \(\Delta = (\alpha - 4)^2\) है। \(\Delta = 0 \implies \alpha = 4\)। \(\alpha = 4\) पर तीनों समीकरण \(x + 2y + z = 1\) के गुणज हैं, अतः अनंत हल हैं। इसलिए \(\alpha = 4\)।&lt;br/&gt;
+- \(P^T = -P\) के लिए: \(\det(B) = \frac{\det(I + P)}{\det(I - P)} = \frac{\det((I + P)^T)}{\det(I - P)} = \frac{\det(I - P)}{\det(I - P)} = 1\)।&lt;br/&gt;
+- चूँकि \(M^3 = O\), \(M\) और \(M^2\) के सभी आइगेन मान \(0\) हैं, अतः \(\operatorname{tr}(M) = 0\) और \(\operatorname{tr}(M^2) = 0\)। इसलिए \(\operatorname{tr}(I + M + M^2) = 3 + 0 + 0 = 3\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चारों संगत मान क्रमशः \(-2\), \(4\), \(1\), और \(3\) हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 1, Q \(\to\) 4, R \(\to\) 3, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 5, R \(\to\) 3, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 1, Q \(\to\) 5, R \(\to\) 2, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 1, Q \(\to\) 5, R \(\to\) 3, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q08 - Conditional probability using Bayes theorem with die and urns</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Three urns \(U_1\), \(U_2\), and \(U_3\) contain coloured balls as follows: \(U_1\) has \(4\) red and \(6\) black balls; \(U_2\) has \(5\) red and \(5\) black balls; \(U_3\) has \(8\) red and \(2\) black balls. A fair six-sided die is rolled. If the outcome is \(1\) or \(2\), a ball is drawn at random from \(U_1\); if the outcome is \(3\), \(4\), or \(5\), a ball is drawn at random from \(U_2\); and if the outcome is \(6\), a ball is drawn at random from \(U_3\). Given that the drawn ball is red, find the probability that it was drawn from \(U_2\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;तीन कलशों \(U_1\), \(U_2\), और \(U_3\) में रंगीन गेंदें इस प्रकार हैं: \(U_1\) में \(4\) लाल और \(6\) काली गेंदें; \(U_2\) में \(5\) लाल और \(5\) काली गेंदें; \(U_3\) में \(8\) लाल और \(2\) काली गेंदें हैं। एक निष्पक्ष छह-फलकीय पासा फेंका जाता है। यदि परिणाम \(1\) या \(2\) आता है, तो \(U_1\) से यादृच्छया एक गेंद निकाली जाती है; यदि परिणाम \(3\), \(4\), या \(5\) आता है, तो \(U_2\) से एक गेंद निकाली जाती है; और यदि परिणाम \(6\) आता है, तो \(U_3\) से एक गेंद निकाली जाती है। यह दिया गया है कि निकाली गई गेंद लाल है, तो इसके \(U_2\) से निकाले जाने की प्रायिकता ज्ञात कीजिए। (अपना उत्तर दशमलव के दो स्थानों तक संक्षिप्त कर दर्ज करें।)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Urn \(U_1\) contains \(4\) red and \(6\) black balls (\(10\) total). Urn \(U_2\) contains \(5\) red and \(5\) black balls (\(10\) total). Urn \(U_3\) contains \(8\) red and \(2\) black balls (\(10\) total). A fair die selects \(U_1\) on \(\{1, 2\}\), \(U_2\) on \(\{3, 4, 5\}\), and \(U_3\) on \(\{6\}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(E_1, E_2, E_3\) denote the events of selecting \(U_1, U_2, U_3\) respectively, and let \(R\) denote the event of drawing a red ball.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Law of Total Probability and Bayes' Theorem:&lt;br/&gt;
+\[P(E_2 \mid R) = \frac{P(E_2)P(R \mid E_2)}{P(E_1)P(R \mid E_1) + P(E_2)P(R \mid E_2) + P(E_3)P(R \mid E_3)}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The prior probabilities are:&lt;br/&gt;
+\[P(E_1) = \frac{2}{6} = \frac{1}{3}, \quad P(E_2) = \frac{3}{6} = \frac{1}{2}, \quad P(E_3) = \frac{1}{6}.\]
+The conditional probabilities of drawing a red ball are:&lt;br/&gt;
+\[P(R \mid E_1) = \frac{4}{10}, \quad P(R \mid E_2) = \frac{5}{10}, \quad P(R \mid E_3) = \frac{8}{10}.\]
+Computing \(P(R)\):&lt;br/&gt;
+\[P(R) = \frac{2}{6} \cdot \frac{4}{10} + \frac{3}{6} \cdot \frac{5}{10} + \frac{1}{6} \cdot \frac{8}{10} = \frac{8 + 15 + 8}{60} = \frac{31}{60}.\]
+Therefore, by Bayes' Theorem:&lt;br/&gt;
+\[P(E_2 \mid R) = \frac{\frac{15}{60}}{\frac{31}{60}} = \frac{15}{31} \approx 0.48387\dots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 &lt; \frac{15}{31} &lt; 1\), the probability is valid. Truncated to two decimal places, the required probability is \(0.48\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;कलश \(U_1\) में \(4\) लाल और \(6\) काली गेंदें (\(10\) कुल), \(U_2\) में \(5\) लाल और \(5\) काली गेंदें (\(10\) कुल), तथा \(U_3\) में \(8\) लाल और \(2\) काली गेंदें (\(10\) कुल) हैं। पासे पर \(\{1, 2\}\) आने पर \(U_1\), \(\{3, 4, 5\}\) आने पर \(U_2\), और \(\{6\}\) आने पर \(U_3\) चुना जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(E_1, E_2, E_3\) क्रमशः \(U_1, U_2, U_3\) के चयन की घटनाएँ हैं, तथा \(R\) लाल गेंद निकलने की घटना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;संपूर्ण प्रायिकता नियम और बेज़ प्रमेय से:&lt;br/&gt;
+\[P(E_2 \mid R) = \frac{P(E_2)P(R \mid E_2)}{P(E_1)P(R \mid E_1) + P(E_2)P(R \mid E_2) + P(E_3)P(R \mid E_3)}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;प्रारंभिक प्रायिकताएँ:&lt;br/&gt;
+\[P(E_1) = \frac{2}{6}, \quad P(E_2) = \frac{3}{6}, \quad P(E_3) = \frac{1}{6}.\]
+सप्रतिबंध प्रायिकताएँ:&lt;br/&gt;
+\[P(R \mid E_1) = \frac{4}{10}, \quad P(R \mid E_2) = \frac{5}{10}, \quad P(R \mid E_3) = \frac{8}{10}.\]
+अतः:&lt;br/&gt;
+\[P(R) = \frac{2}{6} \cdot \frac{4}{10} + \frac{3}{6} \cdot \frac{5}{10} + \frac{1}{6} \cdot \frac{8}{10} = \frac{8 + 15 + 8}{60} = \frac{31}{60}.\]
+बेज़ प्रमेय से:&lt;br/&gt;
+\[P(E_2 \mid R) = \frac{15/60}{31/60} = \frac{15}{31} \approx 0.48387\dots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;दशमलव के दो स्थानों तक संक्षिप्त करने पर अंतिम उत्तर \(0.48\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.48</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q09 - Statistics and random variable variance matching</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each statistical or probabilistic quantity in List-I with its exact value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; Variance of the first \(7\) natural numbers \(\{1, 2, 3, 4, 5, 6, 7\}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(2\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; Mean deviation about the median for the data \(\{1, 5, 7, 11\}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(3\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; Let \(X\) be a random variable with \(P(X = 0) = \frac{1}{4}\), \(P(X = 1) = \frac{1}{2}\), and \(P(X = 2) = \frac{1}{4}\). Then \(10\,\operatorname{Var}(X)\) equals&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(4\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; Let \(A\) and \(B\) be two events with \(P(A) = 0.4\), \(P(B) = 0.5\), and \(P(A \mid B) = 0.4\). Then \(10\,P(A \cup B)\) equals&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(7\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;सूची-I में दी गई प्रत्येक सांख्यिकीय या प्रायिकतात्मक राशि को सूची-II में उसके सटीक मान से सुमेलित कीजिए।&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;सूची-I&lt;/th&gt;
+      &lt;th&gt;सूची-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; प्रथम \(7\) प्राकृत संख्याओं \(\{1, 2, 3, 4, 5, 6, 7\}\) का प्रसरण&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(2\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; आँकड़ों \(\{1, 5, 7, 11\}\) के लिए माध्यिका के सापेक्ष माध्य विचलन&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(3\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; मान लीजिए \(X\) एक यादृच्छिक चर है जहाँ \(P(X = 0) = \frac{1}{4}\), \(P(X = 1) = \frac{1}{2}\), और \(P(X = 2) = \frac{1}{4}\) है। तब \(10\,\operatorname{Var}(X)\) का मान है&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(4\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; मान लीजिए \(A\) और \(B\) दो घटनाएँ हैं जहाँ \(P(A) = 0.4\), \(P(B) = 0.5\), और \(P(A \mid B) = 0.4\) है। तब \(10\,P(A \cup B)\) का मान है&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(7\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to compute: (i) the variance of \(\{1, 2, 3, 4, 5, 6, 7\}\), (ii) the mean deviation about the median for \(\{1, 5, 7, 11\}\), (iii) \(10\,\operatorname{Var}(X)\) for the given discrete distribution, and (iv) \(10\,P(A \cup B)\) given \(P(A) = 0.4\), \(P(B) = 0.5\), \(P(A \mid B) = 0.4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All variances are population variances (dividing by \(n\)), and mean deviation is taken with absolute deviations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;- Variance of first \(n\) natural numbers: \(\sigma^2 = \frac{n^2 - 1}{12}\).&lt;br/&gt;
+- Mean deviation about median \(M\): \(\operatorname{MD}(M) = \frac{1}{n}\sum_{i=1}^n |x_i - M|\).&lt;br/&gt;
+- Random variable variance: \(\operatorname{Var}(X) = E[X^2] - (E[X])^2\).&lt;br/&gt;
+- Addition rule: \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\), with \(P(A \cap B) = P(A \mid B)P(B)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;- For \(\{1, 2, 3, 4, 5, 6, 7\}\), \(n = 7\), so the variance is \(\frac{7^2 - 1}{12} = \frac{48}{12} = 4\).&lt;br/&gt;
+- For \(\{1, 5, 7, 11\}\), the median is \(M = \frac{5 + 7}{2} = 6\). The mean deviation about \(M\) is&lt;br/&gt;
+\[\frac{|1 - 6| + |5 - 6| + |7 - 6| + |11 - 6|}{4} = \frac{5 + 1 + 1 + 5}{4} = \frac{12}{4} = 3.\]
+- For the random variable \(X\): \(E[X] = 0 \cdot \frac{1}{4} + 1 \cdot \frac{1}{2} + 2 \cdot \frac{1}{4} = 1\), and \(E[X^2] = 0^2 \cdot \frac{1}{4} + 1^2 \cdot \frac{1}{2} + 2^2 \cdot \frac{1}{4} = \frac{3}{2}\). Thus \(\operatorname{Var}(X) = \frac{3}{2} - 1^2 = \frac{1}{2}\), so \(10\,\operatorname{Var}(X) = 5\).&lt;br/&gt;
+- For events \(A\) and \(B\): \(P(A \cap B) = P(A \mid B)P(B) = 0.4 \times 0.5 = 0.2\). Hence \(P(A \cup B) = 0.4 + 0.5 - 0.2 = 0.7\), so \(10\,P(A \cup B) = 7\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four computed values are \(4\), \(3\), \(5\), and \(7\), respectively.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें चार राशियों की गणना करनी है: \(\{1, 2, 3, 4, 5, 6, 7\}\) का प्रसरण, \(\{1, 5, 7, 11\}\) का माध्यिका के सापेक्ष माध्य विचलन, \(10\,\operatorname{Var}(X)\), तथा \(10\,P(A \cup B)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी प्रसरण समष्टि प्रसरण हैं और माध्य विचलन निरपेक्ष विचलनों का औसत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;- प्रथम \(n\) प्राकृत संख्याओं का प्रसरण: \(\frac{n^2 - 1}{12}\)।&lt;br/&gt;
+- माध्यिका \(M\) के सापेक्ष माध्य विचलन: \(\frac{1}{n}\sum |x_i - M|\)।&lt;br/&gt;
+- \(\operatorname{Var}(X) = E[X^2] - (E[X])^2\)।&lt;br/&gt;
+- \(P(A \cup B) = P(A) + P(B) - P(A \mid B)P(B)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;- \(\{1, \dots, 7\}\) के लिए \(n = 7\), अतः प्रसरण \(= \frac{49 - 1}{12} = 4\)।&lt;br/&gt;
+- \(\{1, 5, 7, 11\}\) की माध्यिका \(M = \frac{5 + 7}{2} = 6\) है। माध्य विचलन \(= \frac{5 + 1 + 1 + 5}{4} = 3\)।&lt;br/&gt;
+- \(E[X] = 1\) और \(E[X^2] = \frac{1}{2} + 1 = \frac{3}{2}\), अतः \(\operatorname{Var}(X) = \frac{1}{2}\) और \(10\,\operatorname{Var}(X) = 5\)।&lt;br/&gt;
+- \(P(A \cap B) = 0.4 \times 0.5 = 0.2\), अतः \(P(A \cup B) = 0.4 + 0.5 - 0.2 = 0.7\) और \(10\,P(A \cup B) = 7\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चारों संगत मान क्रमशः \(4\), \(3\), \(5\), और \(7\) हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 1, R \(\to\) 4, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 2, R \(\to\) 4, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 4, Q \(\to\) 2, R \(\to\) 3, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 2, R \(\to\) 5, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch005-trigonometry] JEEADVANCED_MATHEMATICS_Q10 - Inverse trigonometric equation with infinite geometric series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the equation for \(x \in (-\sqrt{2}, \sqrt{2})\):&lt;/p&gt;
+\[\sin^{-1}\left(x^2 - \frac{x^4}{2} + \frac{x^6}{4} - \frac{x^8}{8} + \cdots\right) + \cos^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \cdots\right) = \frac{\pi}{2},\]
+&lt;p&gt;where \(\sin^{-1}\) and \(\cos^{-1}\) denote the principal inverse trigonometric functions. Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;\(x \in (-\sqrt{2}, \sqrt{2})\) के लिए निम्नलिखित समीकरण पर विचार कीजिए:&lt;/p&gt;
+\[\sin^{-1}\left(x^2 - \frac{x^4}{2} + \frac{x^6}{4} - \frac{x^8}{8} + \cdots\right) + \cos^{-1}\left(x - \frac{x^2}{2} + \frac{x^3}{4} - \frac{x^4}{8} + \cdots\right) = \frac{\pi}{2},\]
+&lt;p&gt;जहाँ \(\sin^{-1}\) और \(\cos^{-1}\) मुख्य प्रतिलोम त्रिकोणमितीय फलनों को निरूपित करते हैं। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(x \in (-\sqrt{2}, \sqrt{2})\) and the equation \(\sin^{-1}(S_1) + \cos^{-1}(S_2) = \frac{\pi}{2}\), where \(S_1 = x^2 - \frac{x^4}{2} + \frac{x^6}{4} - \cdots\) and \(S_2 = x - \frac{x^2}{2} + \frac{x^3}{4} - \cdots\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The principal ranges are \(\sin^{-1}: [-1, 1] \to [-\frac{\pi}{2}, \frac{\pi}{2}]\) and \(\cos^{-1}: [-1, 1] \to [0, \pi]\). Both series must converge and lie in \([-1, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For an infinite geometric series with first term \(a\) and common ratio \(r\) satisfying \(|r| &lt; 1\), the sum is \(\frac{a}{1 - r}\). Furthermore, \(\sin^{-1} A + \cos^{-1} B = \frac{\pi}{2}\) with \(A, B \in [-1, 1]\) holds if and only if \(A = B\) (since \(\sin^{-1} A + \cos^{-1} A = \frac{\pi}{2}\) and \(\cos^{-1}\) is strictly decreasing).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(x \in (-\sqrt{2}, \sqrt{2})\), the common ratio of \(S_1\) is \(r_1 = -\frac{x^2}{2}\), which satisfies \(|r_1| &lt; 1\), and the common ratio of \(S_2\) is \(r_2 = -\frac{x}{2}\), which satisfies \(|r_2| &lt; \frac{\sqrt{2}}{2} &lt; 1\). Thus both series converge:&lt;br/&gt;
+\[S_1 = \frac{x^2}{1 + \frac{x^2}{2}} = \frac{2x^2}{2 + x^2}, \qquad S_2 = \frac{x}{1 + \frac{x}{2}} = \frac{2x}{2 + x}.\]
+Equating \(S_1 = S_2\) gives:&lt;br/&gt;
+\[\frac{2x^2}{2 + x^2} = \frac{2x}{2 + x} \implies x^2(2 + x) = x(2 + x^2) \implies 2x^2 + x^3 = 2x + x^3 \implies 2x(x - 1) = 0.\]
+Thus the candidates are \(x = 0\) and \(x = 1\). Both lie in \((-\sqrt{2}, \sqrt{2})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking domain validity in \([-1, 1]\):&lt;br/&gt;
+- At \(x = 0\): \(S_1 = 0 \in [-1, 1]\) and \(S_2 = 0 \in [-1, 1]\), giving \(\sin^{-1}(0) + \cos^{-1}(0) = \frac{\pi}{2}\). Valid.&lt;br/&gt;
+- At \(x = 1\): \(S_1 = \frac{2}{3} \in [-1, 1]\) and \(S_2 = \frac{2}{3} \in [-1, 1]\), giving \(\sin^{-1}(2/3) + \cos^{-1}(2/3) = \frac{\pi}{2}\). Valid.&lt;br/&gt;
+Hence there are exactly \(2\) real solutions (\(x = 0\) and \(x = 1\)), their sum is \(0 + 1 = 1\), neither is negative, and for every solution we have \(\left|\frac{2x}{2+x}\right| &lt; 1\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in (-\sqrt{2}, \sqrt{2})\) तथा समीकरण \(\sin^{-1}(S_1) + \cos^{-1}(S_2) = \frac{\pi}{2}\) दिया गया है, जहाँ \(S_1 = x^2 - \frac{x^4}{2} + \cdots\) और \(S_2 = x - \frac{x^2}{2} + \cdots\) हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मुख्य मानों के लिए दोनों श्रेणियों का अभिसारी होना और उनका मान \([-1, 1]\) में होना आवश्यक है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(|r| &lt; 1\) के लिए अनंत गुणोत्तर श्रेणी का योग \(\frac{a}{1 - r}\) होता है। साथ ही, \(A, B \in [-1, 1]\) के लिए \(\sin^{-1} A + \cos^{-1} B = \frac{\pi}{2} \iff A = B\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;\(x \in (-\sqrt{2}, \sqrt{2})\) के लिए दोनों सार्वानुपात \(|-x^2/2| &lt; 1\) और \(|-x/2| &lt; 1\) को संतुष्ट करते हैं, अतः:&lt;br/&gt;
+\[S_1 = \frac{2x^2}{2 + x^2}, \qquad S_2 = \frac{2x}{2 + x}.\]
+\(S_1 = S_2\) रखने पर:&lt;br/&gt;
+\[\frac{2x^2}{2 + x^2} = \frac{2x}{2 + x} \implies 2x^2 + x^3 = 2x + x^3 \implies 2x(x - 1) = 0.\]
+अतः \(x = 0\) और \(x = 1\) संभावित हल हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x = 0\) पर \(S_1 = S_2 = 0 \in [-1, 1]\) और \(x = 1\) पर \(S_1 = S_2 = \frac{2}{3} \in [-1, 1]\)। अतः समीकरण के ठीक \(2\) वास्तविक हल हैं, सभी हलों का योग \(1\) है, और प्रत्येक हल के लिए \(\left|\frac{2x}{2+x}\right| &lt; 1\) है। कोई ऋणात्मक हल नहीं है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The equation has exactly \(2\) real solutions in \((-\sqrt{2}, \sqrt{2})\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The sum of all real solutions in \((-\sqrt{2}, \sqrt{2})\) is \(1\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;There exists at least one negative solution in \((-\sqrt{2}, 0)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Every solution \(x\) satisfies \(\left|\frac{2x}{2+x}\right| &amp;lt; 1\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q11 - Shortest distance between two skew lines in space</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the shortest distance between the two skew lines in three-dimensional space given by&lt;/p&gt;
+\[L_1: \frac{x - 1}{1} = \frac{y - 2}{2} = \frac{z - 3}{2} \quad \text{and} \quad L_2: \frac{x - 2}{2} = \frac{y - 1}{1} = \frac{z - 4}{-2}.\]
+&lt;p&gt;(Enter your answer truncated to two decimal places.)&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;त्रिविमीय समष्टि में दी गई दो विषमतलीय रेखाओं&lt;/p&gt;
+\[L_1: \frac{x - 1}{1} = \frac{y - 2}{2} = \frac{z - 3}{2} \quad \text{और} \quad L_2: \frac{x - 2}{2} = \frac{y - 1}{1} = \frac{z - 4}{-2}\]
+&lt;p&gt;के बीच की न्यूनतम दूरी ज्ञात कीजिए। (अपना उत्तर दशमलव के दो स्थानों तक संक्षिप्त कर दर्ज करें।)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\) passes through \(A_1(1, 2, 3)\) with direction vector \(\vec{b}_1 = \hat{i} + 2\hat{j} + 2\hat{k}\). Line \(L_2\) passes through \(A_2(2, 1, 4)\) with direction vector \(\vec{b}_2 = 2\hat{i} + \hat{j} - 2\hat{k}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using standard Cartesian coordinates in \(\mathbb{R}^3\) with the right-handed orthonormal basis \(\{\hat{i}, \hat{j}, \hat{k}\}\), distance is non-negative.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_1 + t\vec{b}_1\) and \(\vec{r} = \vec{a}_2 + s\vec{b}_2\) is given by&lt;br/&gt;
+\[d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{a}_2 - \vec{a}_1\):&lt;br/&gt;
+\[\vec{a}_2 - \vec{a}_1 = (2 - 1)\hat{i} + (1 - 2)\hat{j} + (4 - 3)\hat{k} = \hat{i} - \hat{j} + \hat{k}.\]
+Next, compute \(\vec{b}_1 \times \vec{b}_2\):&lt;br/&gt;
+\[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; 2 &amp;amp; 2 \\ 2 &amp;amp; 1 &amp;amp; -2 \end{vmatrix} = (-4 - 2)\hat{i} - (-2 - 4)\hat{j} + (1 - 4)\hat{k} = -6\hat{i} + 6\hat{j} - 3\hat{k}.\]
+Its magnitude is:&lt;br/&gt;
+\[|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-6)^2 + 6^2 + (-3)^2} = \sqrt{36 + 36 + 9} = \sqrt{81} = 9.\]
+Now compute the scalar triple product:&lt;br/&gt;
+\[(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = (1)(-6) + (-1)(6) + (1)(-3) = -6 - 6 - 3 = -15.\]
+Thus, the shortest distance is:&lt;br/&gt;
+\[d = \frac{|-15|}{9} = \frac{15}{9} = \frac{5}{3} = 1.6666\dots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b}_1 \times \vec{b}_2 \neq \vec{0}\) and \(d \neq 0\), the lines are indeed skew. Truncating \(1.6666\dots\) to two decimal places gives \(1.66\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;रेखा \(L_1\) बिंदु \(A_1(1, 2, 3)\) से गुजरती है और इसका दिक्-सदिश \(\vec{b}_1 = \hat{i} + 2\hat{j} + 2\hat{k}\) है। रेखा \(L_2\) बिंदु \(A_2(2, 1, 4)\) से गुजरती है और इसका दिक्-सदिश \(\vec{b}_2 = 2\hat{i} + \hat{j} - 2\hat{k}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(\mathbb{R}^3\) में मानक कार्तीय निर्देशांक का उपयोग करते हुए दूरी सदैव ऋणेतर होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;दो विषमतलीय रेखाओं के बीच की न्यूनतम दूरी:&lt;br/&gt;
+\[d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;\(\vec{a}_2 - \vec{a}_1 = \hat{i} - \hat{j} + \hat{k}\)।&lt;br/&gt;
+तथा \(\vec{b}_1 \times \vec{b}_2 = -6\hat{i} + 6\hat{j} - 3\hat{k}\), जिसका परिमाण \(|\vec{b}_1 \times \vec{b}_2| = \sqrt{36 + 36 + 9} = 9\) है।&lt;br/&gt;
+अदिश त्रिक गुणनफल \((\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = -6 - 6 - 3 = -15\)।&lt;br/&gt;
+अतः न्यूनतम दूरी \(d = \frac{|-15|}{9} = \frac{5}{3} = 1.6666\dots\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;दशमलव के दो स्थानों तक संक्षिप्त करने पर अंतिम उत्तर \(1.66\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.66</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q12 - Conic sections, circles, and lines geometric parameters</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each geometric parameter in List-I with its exact numerical value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; Eccentricity of the hyperbola \(9x^2 - 16y^2 = 144\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(1.25\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; Perpendicular distance between the parallel lines \(3x + 4y - 5 = 0\) and \(6x + 8y + 15 = 0\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(2.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; Radius of the circle \(x^2 + y^2 - 6x + 8y - 11 = 0\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(4.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; Length of the latus rectum of the parabola \(y^2 = 12x\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(6\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(12\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;सूची-I में दिए गए प्रत्येक ज्यामितीय प्राचल को सूची-II में उसके सटीक संख्यात्मक मान से सुमेलित कीजिए।&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;सूची-I&lt;/th&gt;
+      &lt;th&gt;सूची-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; अतिपरवलय \(9x^2 - 16y^2 = 144\) की उत्केंद्रता&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(1.25\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; समांतर रेखाओं \(3x + 4y - 5 = 0\) और \(6x + 8y + 15 = 0\) के बीच की लंबवत दूरी&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(2.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; वृत्त \(x^2 + y^2 - 6x + 8y - 11 = 0\) की त्रिज्या&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(4.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; परवलय \(y^2 = 12x\) के नाभिलंब की लंबाई&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(6\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(12\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We evaluate four geometric quantities: eccentricity of \(9x^2 - 16y^2 = 144\), distance between \(3x + 4y - 5 = 0\) and \(6x + 8y + 15 = 0\), radius of \(x^2 + y^2 - 6x + 8y - 11 = 0\), and latus rectum length of \(y^2 = 12x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All equations are in standard Cartesian coordinates \((x, y)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;- Standard hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\): \(e = \sqrt{1 + \frac{b^2}{a^2}}\).&lt;br/&gt;
+- Distance between \(Ax + By + C_1 = 0\) and \(Ax + By + C_2 = 0\): \(\frac{|C_1 - C_2|}{\sqrt{A^2 + B^2}}\).&lt;br/&gt;
+- Circle \(x^2 + y^2 + 2gx + 2fy + c = 0\): \(r = \sqrt{g^2 + f^2 - c}\).&lt;br/&gt;
+- Parabola \(y^2 = 4ax\): latus rectum length \(= 4a\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;- Dividing \(9x^2 - 16y^2 = 144\) by \(144\) gives \(\frac{x^2}{16} - \frac{y^2}{9} = 1\). Here \(a^2 = 16\) and \(b^2 = 9\), so \(e = \sqrt{1 + \frac{9}{16}} = \frac{5}{4} = 1.25\).&lt;br/&gt;
+- Rewriting \(6x + 8y + 15 = 0\) as \(3x + 4y + \frac{15}{2} = 0\), the distance to \(3x + 4y - 5 = 0\) is&lt;br/&gt;
+\[\frac{\left|-5 - \frac{15}{2}\right|}{\sqrt{3^2 + 4^2}} = \frac{25/2}{5} = \frac{5}{2} = 2.5.\]
+- For \(x^2 + y^2 - 6x + 8y - 11 = 0\), we have \(g = -3\), \(f = 4\), \(c = -11\), so \(r = \sqrt{(-3)^2 + 4^2 - (-11)} = \sqrt{9 + 16 + 11} = \sqrt{36} = 6\).&lt;br/&gt;
+- For \(y^2 = 12x\), comparing with \(y^2 = 4ax\) gives \(4a = 12\), which is the length of the latus rectum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four computed values are \(1.25\), \(2.5\), \(6\), and \(12\), respectively.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें चार ज्यामितीय मान ज्ञात करने हैं: अतिपरवलय की उत्केंद्रता, समांतर रेखाओं के बीच की दूरी, वृत्त की त्रिज्या, तथा परवलय के नाभिलंब की लंबाई।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी समीकरण मानक कार्तीय निर्देशांक \((x, y)\) में हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;- अतिपरवलय \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) के लिए \(e = \sqrt{1 + \frac{b^2}{a^2}}\)।&lt;br/&gt;
+- समांतर रेखाओं के बीच दूरी \(\frac{|C_1 - C_2|}{\sqrt{A^2 + B^2}}\)।&lt;br/&gt;
+- वृत्त की त्रिज्या \(\sqrt{g^2 + f^2 - c}\) तथा परवलय \(y^2 = 4ax\) का नाभिलंब \(4a\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;- \(9x^2 - 16y^2 = 144 \implies \frac{x^2}{16} - \frac{y^2}{9} = 1\), अतः \(e = \sqrt{1 + \frac{9}{16}} = \frac{5}{4} = 1.25\)।&lt;br/&gt;
+- \(3x + 4y - 5 = 0\) और \(3x + 4y + \frac{15}{2} = 0\) के बीच दूरी \(= \frac{|-5 - 7.5|}{5} = \frac{12.5}{5} = 2.5\)।&lt;br/&gt;
+- वृत्त के लिए \(r = \sqrt{(-3)^2 + 4^2 + 11} = \sqrt{36} = 6\)।&lt;br/&gt;
+- परवलय \(y^2 = 12x\) में \(4a = 12\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चारों संगत मान क्रमशः \(1.25\), \(2.5\), \(6\), और \(12\) हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 1, Q \(\to\) 2, R \(\to\) 4, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 1, Q \(\to\) 3, R \(\to\) 4, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 1, R \(\to\) 4, S \(\to\) 5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 1, Q \(\to\) 2, R \(\to\) 5, S \(\to\) 4&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q13 - Differentiability and local extrema of piecewise absolute value function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = |x^2 - 4| + |x - 2|\). Which of the following statements is/are true?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(f: \mathbb{R} \to \mathbb{R}\), \(f(x) = |x^2 - 4| + |x - 2|\) द्वारा परिभाषित है। निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = |x^2 - 4| + |x - 2|\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The critical points where the expressions inside the absolute value signs change sign are \(x = -2\) and \(x = 2\). We analyze \(f(x)\) on the three intervals \((-\infty, -2)\), \([-2, 2)\), and \([2, \infty)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function is differentiable at \(x_0\) if and only if it is continuous at \(x_0\) and its left-hand derivative equals its right-hand derivative. Local extrema occur at stationary points (\(f'(x) = 0\)) or at points of non-differentiability where the sign of \(f'(x)\) changes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Writing \(f(x)\) in piecewise form:&lt;br/&gt;
+- For \(x &lt; -2\): \(f(x) = (x^2 - 4) - (x - 2) = x^2 - x - 2\), so \(f'(x) = 2x - 1 &lt; -5 &lt; 0\).&lt;br/&gt;
+- For \(-2 \le x &lt; 2\): \(f(x) = (4 - x^2) + (2 - x) = -x^2 - x + 6\), so \(f'(x) = -2x - 1\).&lt;br/&gt;
+- For \(x \ge 2\): \(f(x) = (x^2 - 4) + (x - 2) = x^2 + x - 6\), so \(f'(x) = 2x + 1 \ge 5 &gt; 0\).&lt;br/&gt;
+Checking differentiability:&lt;br/&gt;
+- At \(x = -2\): \(\text{LHD} = 2(-2) - 1 = -5\), while \(\text{RHD} = -2(-2) - 1 = 3\). Since \(\text{LHD} \neq \text{RHD}\), \(f\) is not differentiable at \(x = -2\). Since \(f'(x)\) changes from negative to positive across \(x = -2\), \(f\) has a local minimum at \(x = -2\) with \(f(-2) = 4\).&lt;br/&gt;
+- At \(x = 2\): \(\text{LHD} = -2(2) - 1 = -5\), while \(\text{RHD} = 2(2) + 1 = 5\). Thus \(f\) is not differentiable at \(x = 2\). Since \(f'(x)\) changes from negative to positive across \(x = 2\), \(f\) has a local minimum at \(x = 2\) with \(f(2) = 0\). Because \(f(x) \ge 0\) for all \(x\), \(f(2) = 0\) is the global minimum.&lt;br/&gt;
+- On \((-2, 2)\): \(f'(x) = -2x - 1 = 0 \implies x = -\frac{1}{2}\). Here \(f''\left(-\frac{1}{2}\right) = -2 &lt; 0\), so \(f\) has a local maximum at \(x = -\frac{1}{2}\) with \(f\left(-\frac{1}{2}\right) = -\frac{1}{4} + \frac{1}{2} + 6 = \frac{25}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(f\) is continuous everywhere but not differentiable at exactly two points (\(x = -2\) and \(x = 2\)); it attains a local maximum at \(x = -\frac{1}{2}\) with value \(\frac{25}{4}\); and its global minimum value is \(0\) at \(x = 2\). The claim that \(f\) is differentiable at \(x = -2\) is false.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें सभी \(x \in \mathbb{R}\) के लिए \(f(x) = |x^2 - 4| + |x - 2|\) दिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मापांक के अंदर के व्यंजकों के चिह्न बदलने के बिंदु \(x = -2\) और \(x = 2\) हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;कोई फलन \(x_0\) पर अवकलनीय होता है यदि और केवल यदि वह संतत हो तथा बायाँ अवकलज और दायाँ अवकलज बराबर हों।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;खंडशः रूप में:&lt;br/&gt;
+- \(x &lt; -2\) के लिए: \(f(x) = x^2 - x - 2\), \(f'(x) = 2x - 1 &lt; 0\)।&lt;br/&gt;
+- \(-2 \le x &lt; 2\) के लिए: \(f(x) = -x^2 - x + 6\), \(f'(x) = -2x - 1\)।&lt;br/&gt;
+- \(x \ge 2\) के लिए: \(f(x) = x^2 + x - 6\), \(f'(x) = 2x + 1 &gt; 0\)।&lt;br/&gt;
+अवकलनीयता की जाँच:&lt;br/&gt;
+- \(x = -2\) पर: बायाँ अवकलज \(= -5\), दायाँ अवकलज \(= 3\), अतः \(f\), \(x = -2\) पर अवकलनीय नहीं है और यहाँ स्थानीय निम्निष्ठ है।&lt;br/&gt;
+- \(x = 2\) पर: बायाँ अवकलज \(= -5\), दायाँ अवकलज \(= 5\), अतः \(f\), \(x = 2\) पर अवकलनीय नहीं है और यहाँ सार्वत्रिक निम्निष्ठ मान \(f(2) = 0\) है।&lt;br/&gt;
+- \(x = -\frac{1}{2}\) पर \(f'(x) = 0\) और \(f''(x) = -2 &lt; 0\), अतः यहाँ स्थानीय उच्चिष्ठ मान \(\frac{25}{4}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अतः \(f\) ठीक दो बिंदुओं पर अवकलनीय नहीं है, \(x = -\frac{1}{2}\) पर स्थानीय उच्चिष्ठ \(\frac{25}{4}\) है, और सार्वत्रिक निम्निष्ठ मान \(0\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is continuous on \(\mathbb{R}\) and not differentiable at exactly two points.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) attains a local maximum at \(x = -\frac{1}{2}\) with local maximum value \(\frac{25}{4}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The global minimum value of \(f\) on \(\mathbb{R}\) is \(0\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is differentiable at \(x = -2\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="multichoice">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q14 - Evaluation of standard and exponential limits matching</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Match each limit in List-I with its exact value in List-II.&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;List-I&lt;/th&gt;
+      &lt;th&gt;List-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; \(\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(0.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; \(\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(1\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; \(\lim_{x \to \infty} \left(1 + \frac{2}{x}\right)^{3x}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(2\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; \(\lim_{x \to 0} \frac{\tan x - \sin x}{x^3}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(4.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(e^6\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr/&gt;
+&lt;p&gt;सूची-I में दी गई प्रत्येक सीमा को सूची-II में उसके सटीक मान से सुमेलित कीजिए।&lt;/p&gt;
+&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;सूची-I&lt;/th&gt;
+      &lt;th&gt;सूची-II&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(P)&lt;/strong&gt; \(\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(1)&lt;/strong&gt; \(0.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(Q)&lt;/strong&gt; \(\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(2)&lt;/strong&gt; \(1\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(R)&lt;/strong&gt; \(\lim_{x \to \infty} \left(1 + \frac{2}{x}\right)^{3x}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(3)&lt;/strong&gt; \(2\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;strong&gt;(S)&lt;/strong&gt; \(\lim_{x \to 0} \frac{\tan x - \sin x}{x^3}\)&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(4)&lt;/strong&gt; \(4.5\)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;strong&gt;(5)&lt;/strong&gt; \(e^6\)&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate four limits: \(\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2}\), \(\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2}\), \(\lim_{x \to \infty} \left(1 + \frac{2}{x}\right)^{3x}\), and \(\lim_{x \to 0} \frac{\tan x - \sin x}{x^3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All angles are in radians, and \(e\) denotes Euler's number.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use standard trigonometric limits \(\lim_{u \to 0} \frac{\sin u}{u} = 1\), L'Hospital's rule for \(\frac{0}{0}\) indeterminate forms, and the exponential limit \(\lim_{x \to \infty} (1 + f(x))^{g(x)} = e^{\lim_{x \to \infty} f(x)g(x)}\) when \(f(x) \to 0\) and \(g(x) \to \infty\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;- For \(\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2}\): using \(1 - \cos(2x) = 2\sin^2 x\), we obtain&lt;br/&gt;
+\[\lim_{x \to 0} 2 \left(\frac{\sin x}{x}\right)^2 = 2 \cdot 1^2 = 2.\]
+- For \(\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2}\): applying L'Hospital's rule twice (or using the Maclaurin series \(e^{3x} = 1 + 3x + \frac{9x^2}{2} + \cdots\)),&lt;br/&gt;
+\[\lim_{x \to 0} \frac{3e^{3x} - 3}{2x} = \lim_{x \to 0} \frac{9e^{3x}}{2} = \frac{9}{2} = 4.5.\]
+- For \(\lim_{x \to \infty} \left(1 + \frac{2}{x}\right)^{3x}\): this is of the \(1^\infty\) form, so it equals&lt;br/&gt;
+\[\exp\left(\lim_{x \to \infty} \frac{2}{x} \cdot 3x\right) = e^6.\]
+- For \(\lim_{x \to 0} \frac{\tan x - \sin x}{x^3}\): factoring \(\tan x\) or writing \(\tan x - \sin x = \sin x \left(\frac{1 - \cos x}{\cos x}\right)\), we get&lt;br/&gt;
+\[\lim_{x \to 0} \left(\frac{\sin x}{x}\right) \cdot \left(\frac{1 - \cos x}{x^2}\right) \cdot \frac{1}{\cos x} = 1 \cdot \frac{1}{2} \cdot 1 = \frac{1}{2} = 0.5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The four limit values are \(2\), \(4.5\), \(e^6\), and \(0.5\), respectively.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें चार सीमाओं \(\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2}\), \(\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2}\), \(\lim_{x \to \infty} \left(1 + \frac{2}{x}\right)^{3x}\), और \(\lim_{x \to 0} \frac{\tan x - \sin x}{x^3}\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी कोण रेडियन में हैं और \(e\) प्राकृतिक लघुगणक का आधार है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;हम मानक त्रिकोणमितीय सीमा \(\lim_{u \to 0} \frac{\sin u}{u} = 1\), ल'हॉस्पिटल नियम, तथा \(1^\infty\) रूप की घातांकीय सीमा का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;- \(\lim_{x \to 0} \frac{1 - \cos(2x)}{x^2} = \lim_{x \to 0} 2\left(\frac{\sin x}{x}\right)^2 = 2\)।&lt;br/&gt;
+- ल'हॉस्पिटल नियम दो बार लगाने पर \(\lim_{x \to 0} \frac{e^{3x} - 1 - 3x}{x^2} = \lim_{x \to 0} \frac{9e^{3x}}{2} = \frac{9}{2} = 4.5\)।&lt;br/&gt;
+- \(\lim_{x \to \infty} \left(1 + \frac{2}{x}\right)^{3x} = e^{\lim_{x \to \infty} \frac{2}{x} \cdot 3x} = e^6\)।&lt;br/&gt;
+- \(\lim_{x \to 0} \frac{\tan x - \sin x}{x^3} = \lim_{x \to 0} \frac{\sin x}{x} \cdot \frac{1 - \cos x}{x^2} \cdot \frac{1}{\cos x} = 1 \cdot \frac{1}{2} \cdot 1 = 0.5\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चारों सीमाओं के मान क्रमशः \(2\), \(4.5\), \(e^6\), और \(0.5\) हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 4, R \(\to\) 5, S \(\to\) 2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 2, Q \(\to\) 4, R \(\to\) 5, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 4, R \(\to\) 5, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P \(\to\) 3, Q \(\to\) 5, R \(\to\) 4, S \(\to\) 1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q15 - Definite integral evaluation using symmetry property</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Evaluate the definite integral&lt;/p&gt;
+\[I = \int_{0}^{\pi/2} \frac{\sin^2 x}{\sin x + \cos x}\,dx.\]
+&lt;p&gt;(Use \(\ln(\sqrt{2} + 1) \approx 0.8814\) and \(\sqrt{2} \approx 1.4142\), and enter your answer truncated to two decimal places.)&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;निश्चित समाकलन&lt;/p&gt;
+\[I = \int_{0}^{\pi/2} \frac{\sin^2 x}{\sin x + \cos x}\,dx\]
+&lt;p&gt;का मान ज्ञात कीजिए। (\(\ln(\sqrt{2} + 1) \approx 0.8814\) और \(\sqrt{2} \approx 1.4142\) का उपयोग कीजिए तथा अपना उत्तर दशमलव के दो स्थानों तक संक्षिप्त कर दर्ज करें।)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate \(I = \int_{0}^{\pi/2} \frac{\sin^2 x}{\sin x + \cos x}\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On \(\left[0, \frac{\pi}{2}\right]\), \(\sin x \ge 0\) and \(\cos x \ge 0\) with \(\sin x + \cos x \ge 1 &gt; 0\), so the integrand is continuous and non-negative.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We apply the King's property \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\) and the standard integral \(\int \csc u\,du = \ln\left|\tan\frac{u}{2}\right| + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Replacing \(x\) by \(\frac{\pi}{2} - x\):&lt;br/&gt;
+\[I = \int_{0}^{\pi/2} \frac{\sin^2\left(\frac{\pi}{2} - x\right)}{\sin\left(\frac{\pi}{2} - x\right) + \cos\left(\frac{\pi}{2} - x\right)}\,dx = \int_{0}^{\pi/2} \frac{\cos^2 x}{\cos x + \sin x}\,dx.\]
+Adding the two expressions for \(I\):&lt;br/&gt;
+\[2I = \int_{0}^{\pi/2} \frac{\sin^2 x + \cos^2 x}{\sin x + \cos x}\,dx = \int_{0}^{\pi/2} \frac{1}{\sin x + \cos x}\,dx.\]
+Using \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\):&lt;br/&gt;
+\[2I = \frac{1}{\sqrt{2}} \int_{0}^{\pi/2} \csc\left(x + \frac{\pi}{4}\right)\,dx = \frac{1}{\sqrt{2}} \left[\ln\left|\tan\left(\frac{x}{2} + \frac{\pi}{8}\right)\right|\right]_{0}^{\pi/2}.\]
+Evaluating at the limits:&lt;br/&gt;
+\[2I = \frac{1}{\sqrt{2}} \left(\ln\tan\frac{3\pi}{8} - \ln\tan\frac{\pi}{8}\right) = \frac{1}{\sqrt{2}} \ln\left(\frac{\sqrt{2} + 1}{\sqrt{2} - 1}\right) = \frac{1}{\sqrt{2}} \ln\left((\sqrt{2} + 1)^2\right) = \sqrt{2}\ln(\sqrt{2} + 1).\]
+Dividing by \(2\) gives:&lt;br/&gt;
+\[I = \frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1) \approx \frac{0.8814}{1.4142} \approx 0.6232\dots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \(\left[0, \frac{\pi}{2}\right]\), the integrand is bounded between \(0\) and \(1\), so \(0 &lt; I &lt; \frac{\pi}{2} \approx 1.57\), which is consistent with \(0.6232\). Truncated to two decimal places, the answer is \(0.62\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(I = \int_{0}^{\pi/2} \frac{\sin^2 x}{\sin x + \cos x}\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;अंतराल \(\left[0, \frac{\pi}{2}\right]\) पर \(\sin x + \cos x \ge 1 &gt; 0\), अतः समाकल्य संतत और ऋणेतर है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;हम गुणधर्म \(\int_{0}^{a} f(x)\,dx = \int_{0}^{a} f(a - x)\,dx\) और सूत्र \(\int \csc u\,du = \ln\left|\tan\frac{u}{2}\right| + C\) का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण कार्य&lt;/strong&gt;&lt;br/&gt;\(x\) को \(\frac{\pi}{2} - x\) से प्रतिस्थापित करने पर \(I = \int_{0}^{\pi/2} \frac{\cos^2 x}{\sin x + \cos x}\,dx\) प्राप्त होता है। दोनों को जोड़ने पर:&lt;br/&gt;
+\[2I = \int_{0}^{\pi/2} \frac{1}{\sin x + \cos x}\,dx = \frac{1}{\sqrt{2}} \int_{0}^{\pi/2} \csc\left(x + \frac{\pi}{4}\right)\,dx.\]
+समाकलन करने पर:&lt;br/&gt;
+\[2I = \frac{1}{\sqrt{2}} \ln\left(\frac{\tan\frac{3\pi}{8}}{\tan\frac{\pi}{8}}\right) = \frac{1}{\sqrt{2}} \ln\left((\sqrt{2} + 1)^2\right) = \sqrt{2}\ln(\sqrt{2} + 1).\]
+अतः \(I = \frac{1}{\sqrt{2}}\ln(\sqrt{2} + 1) \approx \frac{0.8814}{1.4142} \approx 0.6232\dots\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;दशमलव के दो स्थानों तक संक्षिप्त करने पर अंतिम उत्तर \(0.62\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.62</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] Volume of tetrahedron using scalar triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), and \(\vec{c} \cdot \vec{a} = 2\). If a vector \(\vec{r}\) satisfies \[\vec{r} \times \vec{b} = \vec{c} \times \vec{b} \quad \text{and} \quad \vec{r} \cdot \vec{a} = 0,\] then the volume of the tetrahedron whose coterminous edges are \(\vec{r}\), \(\vec{a}\), and \(\vec{c}\) is&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\), and pairwise dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), and \(\vec{c} \cdot \vec{a} = 2\). A vector \(\vec{r}\) satisfies the two conditions \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\). We need to find the volume of the tetrahedron formed by the coterminous edges \(\vec{r}, \vec{a}, \vec{c}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Volume is a non-negative scalar quantity, so the absolute value of the scalar triple product is used. Since \(\vec{b} \neq \vec{0}\), the vanishing of a cross product with \(\vec{b}\) implies collinearity with \(\vec{b}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. If \(\vec{u} \times \vec{b} = \vec{0}\) for \(\vec{b} \neq \vec{0}\), then \(\vec{u} = \lambda \vec{b}\) for some scalar \(\lambda \in \mathbb{R}\).&lt;br/&gt;2. The volume \(V\) of a tetrahedron with coterminous edges \(\vec{r}, \vec{a}, \vec{c}\) is given by \[V = \frac{1}{6}\left|[\vec{r}\ \vec{a}\ \vec{c}]\right|.\]3. The square of the scalar triple product of \(\vec{a}, \vec{b}, \vec{c}\) is given by the Gram determinant: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\), we obtain \[(\vec{r} - \vec{c}) \times \vec{b} = \vec{0}.\] Since \(\vec{b} \neq \vec{0}\), there exists a scalar \(\lambda \in \mathbb{R}\) such that \[\vec{r} - \vec{c} = \lambda \vec{b} \implies \vec{r} = \vec{c} + \lambda \vec{b}.\] Taking the dot product with \(\vec{a}\) and using \(\vec{r} \cdot \vec{a} = 0\): \[\vec{r} \cdot \vec{a} = \vec{c} \cdot \vec{a} + \lambda (\vec{b} \cdot \vec{a}) = 0 \implies 2 + \lambda(1) = 0 \implies \lambda = -2.\] Hence, \(\vec{r} = \vec{c} - 2\vec{b}\).&lt;br/&gt;Now, compute the scalar triple product \([\vec{r}\ \vec{a}\ \vec{c}]\): \[[\vec{r}\ \vec{a}\ \vec{c}] = [\vec{c} - 2\vec{b}\ \vec{a}\ \vec{c}] = [\vec{c}\ \vec{a}\ \vec{c}] - 2[\vec{b}\ \vec{a}\ \vec{c}].\] Since \([\vec{c}\ \vec{a}\ \vec{c}] = 0\) and \([\vec{b}\ \vec{a}\ \vec{c}] = -[\vec{a}\ \vec{b}\ \vec{c}]\), we get \[[\vec{r}\ \vec{a}\ \vec{c}] = 2[\vec{a}\ \vec{b}\ \vec{c}].\] Next, we evaluate \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the given magnitudes and dot products: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1 &amp; 2 \\ 1 &amp; 4 &amp; 3 \\ 2 &amp; 3 &amp; 9 \end{vmatrix} = 1(36 - 9) - 1(9 - 6) + 2(3 - 8) = 27 - 3 - 10 = 14.\] Thus, \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \sqrt{14}\). Substituting this into the volume formula gives \[V = \frac{1}{6}\left|2[\vec{a}\ \vec{b}\ \vec{c}]\right| = \frac{1}{3}\sqrt{14} = \frac{\sqrt{14}}{3}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram matrix has positive leading principal minors (\(1 &gt; 0\), \(4 - 1 = 3 &gt; 0\), and \(14 &gt; 0\)), confirming that the given vectors exist as a non-coplanar triad in \(\mathbb{R}^3\), and the resulting volume is strictly positive. Therefore, the volume of the tetrahedron is \(\frac{\sqrt{14}}{3}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{14}}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\sqrt{14}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{2\sqrt{14}}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\sqrt{14}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

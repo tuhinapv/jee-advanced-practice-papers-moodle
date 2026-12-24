@@ -1,0 +1,172 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Area bounded by homogeneous differential equation curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;A curve \(y = y(x)\) passes through the point \((1, 0)\) and satisfies the differential equation&lt;/p&gt;
+\[ (x^2 + y^2)\,dx - 2xy\,dy = 0, \quad x &gt; 0. \]
+&lt;p&gt;What is the area of the region in the first quadrant bounded by this curve, the \(x\)-axis, and the line \(x = 2\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The curve \(y = y(x)\) passes through \((1, 0)\) and satisfies the first-order differential equation \((x^2 + y^2)\,dx - 2xy\,dy = 0\) for \(x &gt; 0\). We need the area of the region in the first quadrant bounded by this curve, the \(x\)-axis (\(y = 0\)), and the vertical line \(x = 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the required region lies in the first quadrant, we take \(x &gt; 0\) and \(y \ge 0\). For a continuous non-negative curve \(y = f(x)\) above the \(x\)-axis from \(x = a\) to \(x = b\), the bounded area is given by \(\int_{a}^{b} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The given differential equation is homogeneous of degree \(2\), so we use the substitution \(y = vx\), which gives \(\frac{dy}{dx} = v + x\frac{dv}{dx}\). For the subsequent definite integral, we use the standard antiderivative:&lt;/p&gt;
+\[ \int \sqrt{u^2 - a^2}\,du = \frac{u}{2}\sqrt{u^2 - a^2} - \frac{a^2}{2}\ln\left|u + \sqrt{u^2 - a^2}\right| + C. \]
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewriting the differential equation gives:&lt;/p&gt;
+\[ \frac{dy}{dx} = \frac{x^2 + y^2}{2xy}. \]
+&lt;p&gt;Substituting \(y = vx\) and \(\frac{dy}{dx} = v + x\frac{dv}{dx}\):&lt;/p&gt;
+\[ v + x\frac{dv}{dx} = \frac{1 + v^2}{2v} \implies x\frac{dv}{dx} = \frac{1 + v^2}{2v} - v = \frac{1 - v^2}{2v}. \]
+&lt;p&gt;Separating variables and integrating:&lt;/p&gt;
+\[ \int \frac{2v}{1 - v^2}\,dv = \int \frac{dx}{x} \implies -\ln|1 - v^2| = \ln|x| + C_1 \implies x\left(1 - \frac{y^2}{x^2}\right) = k, \]
+&lt;p&gt;where \(k\) is a non-zero constant, giving \(x^2 - y^2 = kx\). Since the curve passes through \((1, 0)\), we have \(1^2 - 0^2 = k(1)\), so \(k = 1\). Thus the curve is \(x^2 - y^2 = x\), or in the first quadrant for \(x \ge 1\):&lt;/p&gt;
+\[ y = \sqrt{x^2 - x} = \sqrt{\left(x - \frac{1}{2}\right)^2 - \left(\frac{1}{2}\right)^2}. \]
+&lt;p&gt;The curve intersects the \(x\)-axis in the region \(x &gt; 0\) at \(x = 1\). Therefore, the required area \(A\) is:&lt;/p&gt;
+\[ A = \int_{1}^{2} \sqrt{\left(x - \frac{1}{2}\right)^2 - \left(\frac{1}{2}\right)^2}\,dx. \]
+&lt;p&gt;Let \(u = x - \frac{1}{2}\), so \(du = dx\). As \(x\) goes from \(1\) to \(2\), \(u\) goes from \(\frac{1}{2}\) to \(\frac{3}{2}\). With \(a = \frac{1}{2}\):&lt;/p&gt;
+\[ A = \left[ \frac{u}{2}\sqrt{u^2 - \frac{1}{4}} - \frac{1}{8}\ln\left|u + \sqrt{u^2 - \frac{1}{4}}\right| \right]_{1/2}^{3/2}. \]
+&lt;p&gt;Evaluating at the upper limit \(u = \frac{3}{2}\), where \(\sqrt{\frac{9}{4} - \frac{1}{4}} = \sqrt{2}\), and at the lower limit \(u = \frac{1}{2}\), where \(\sqrt{\frac{1}{4} - \frac{1}{4}} = 0\):&lt;/p&gt;
+\[ A = \left( \frac{3}{4}\sqrt{2} - \frac{1}{8}\ln\left(\frac{3}{2} + \sqrt{2}\right) \right) - \left( 0 - \frac{1}{8}\ln\left(\frac{1}{2}\right) \right) = \frac{3\sqrt{2}}{4} - \frac{1}{8}\ln\left(3 + 2\sqrt{2}\right). \]
+&lt;p&gt;Recognizing that \(3 + 2\sqrt{2} = (1 + \sqrt{2})^2\), we simplify \(\ln(3 + 2\sqrt{2}) = 2\ln(1 + \sqrt{2})\), which yields:&lt;/p&gt;
+\[ A = \frac{3\sqrt{2}}{4} - \frac{1}{4}\ln(1 + \sqrt{2}). \]
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([1, 2]\), \(\sqrt{x^2 - x}\) increases from \(0\) to \(\sqrt{2}\), so the area must be positive and less than the rectangle of width \(1\) and height \(\sqrt{2} \approx 1.414\). Numerically, \(\frac{3\sqrt{2}}{4} - \frac{1}{4}\ln(1 + \sqrt{2}) \approx 1.061 - 0.220 = 0.841\), which satisfies \(0 &lt; A &lt; 1.414\). Hence, the required area is \(\frac{3\sqrt{2}}{4} - \frac{1}{4}\ln(1 + \sqrt{2})\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3\sqrt{2}}{2} - \dfrac{1}{2}\ln(1 + \sqrt{2})\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3\sqrt{2}}{4} + \dfrac{1}{4}\ln(1 + \sqrt{2})\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{3\sqrt{2}}{4} - \dfrac{1}{4}\ln(1 + \sqrt{2})\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3\sqrt{2}}{4} - \dfrac{1}{8}\ln(1 + \sqrt{2})\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Properties of three non-coplanar vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and&lt;/p&gt;
+\[ \vec{a} \cdot \vec{b} = 1, \quad \vec{b} \cdot \vec{c} = 2, \quad \vec{c} \cdot \vec{a} = 0. \]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and pairwise dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), \(\vec{c} \cdot \vec{a} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors are taken in standard Euclidean space \(\mathbb{R}^3\) with the right-handed cross product. The volume of a parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is the absolute value of the scalar triple product \(|[\vec{a}\;\vec{b}\;\vec{c}]|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;2. Gram determinant for scalar triple product: \([\vec{a}\;\vec{b}\;\vec{c}]^2 = \det \begin{pmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;3. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\).&lt;br/&gt;4. Shortest distance from a point with position vector \(\vec{c}\) to the plane containing \(\vec{a}\) and \(\vec{b}\) through the origin is \(\frac{|[\vec{a}\;\vec{b}\;\vec{c}]|}{|\vec{a} \times \vec{b}|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, evaluate the vector triple product:&lt;/p&gt;
+\[ (\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = (0)\vec{b} - 2\vec{a} = -2\vec{a}. \]
+&lt;p&gt;Taking the magnitude gives \(|(\vec{a} \times \vec{b}) \times \vec{c}| = 2|\vec{a}| = 2(1) = 2\).&lt;/p&gt;
+&lt;p&gt;Second, compute the volume of the parallelepiped using the Gram determinant:&lt;/p&gt;
+\[ [\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} 1 &amp; 1 &amp; 0 \\ 1 &amp; 4 &amp; 2 \\ 0 &amp; 2 &amp; 9 \end{vmatrix} = 1(36 - 4) - 1(9 - 0) + 0 = 32 - 9 = 23. \]
+&lt;p&gt;Thus, the volume of the parallelepiped is \(|[\vec{a}\;\vec{b}\;\vec{c}]| = \sqrt{23}\).&lt;/p&gt;
+&lt;p&gt;Third, for the vector equation \(\vec{v} \times \vec{b} = \vec{c} \times \vec{b}\), we have \((\vec{v} - \vec{c}) \times \vec{b} = \vec{0}\), so \(\vec{v} = \vec{c} + \lambda \vec{b}\) for some scalar \(\lambda \in \mathbb{R}\). Applying the condition \(\vec{v} \cdot \vec{a} = 2\):&lt;/p&gt;
+\[ (\vec{c} + \lambda\vec{b}) \cdot \vec{a} = 2 \implies 0 + \lambda(1) = 2 \implies \lambda = 2. \]
+&lt;p&gt;Hence \(\vec{v} = \vec{c} + 2\vec{b}\), and its squared magnitude is:&lt;/p&gt;
+\[ |\vec{v}|^2 = |\vec{c}|^2 + 4|\vec{b}|^2 + 4(\vec{b}\cdot\vec{c}) = 9 + 4(4) + 4(2) = 33 \implies |\vec{v}| = \sqrt{33}. \]
+&lt;p&gt;Fourth, the magnitude of \(\vec{a} \times \vec{b}\) is \(|\vec{a} \times \vec{b}| = \sqrt{1^2 \cdot 2^2 - 1^2} = \sqrt{3}\). Therefore, the shortest distance from the point with position vector \(\vec{c}\) to the plane containing \(\vec{a}\) and \(\vec{b}\) through the origin is:&lt;/p&gt;
+\[ d = \frac{|[\vec{a}\;\vec{b}\;\vec{c}]|}{|\vec{a} \times \vec{b}|} = \frac{\sqrt{23}}{\sqrt{3}} = \sqrt{\frac{23}{3}}. \]
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the Gram determinant is strictly positive (\(23 &gt; 0\)), the vectors \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar and well-defined in \(\mathbb{R}^3\). Therefore, the correct statements are that \(|(\vec{a} \times \vec{b}) \times \vec{c}| = 2\) and that the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{23}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;If \(\vec{v}\) is a vector satisfying \(\vec{v} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{v} \cdot \vec{a} = 2\), then \(|\vec{v}| = \sqrt{29}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|(\vec{a} \times \vec{b}) \times \vec{c}| = 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The shortest distance from the point with position vector \(\vec{c}\) to the plane containing \(\vec{a}\) and \(\vec{b}\) (passing through the origin) is \(\dfrac{\sqrt{23}}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped whose coterminous edges are \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{23}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by integral equation curve and tangent</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : [0, \infty) \to \mathbb{R}\) be a twice-differentiable function satisfying&lt;/p&gt;
+\[ \int_{0}^{x} t f(x - t)\,dt = \int_{0}^{x} f(t)\,dt + \frac{x^3}{6} \quad \text{for all } x \ge 0. \]
+&lt;p&gt;Find the area of the region bounded by the curve \(y = f(x)\), the tangent to the curve \(y = f(x)\) at \(x = 1\), and the \(y\)-axis. Enter your answer truncated to two decimal places.&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a twice-differentiable function \(f : [0, \infty) \to \mathbb{R}\) satisfying the integral equation \(\int_{0}^{x} t f(x - t)\,dt = \int_{0}^{x} f(t)\,dt + \frac{x^3}{6}\) for all \(x \ge 0\). We need to find the area bounded by \(y = f(x)\), the tangent line to \(y = f(x)\) at \(x = 1\), and the \(y\)-axis (\(x = 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is twice-differentiable on \([0, \infty)\), we can apply the Fundamental Theorem of Calculus and Leibniz's rule for differentiation under the integral sign. To compute the area between two curves \(y = T(x)\) and \(y = f(x)\) on \([0, 1]\), we determine which curve lies above the other using convexity/concavity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. King's/substitution property for definite integrals: \(\int_{0}^{x} t f(x - t)\,dt = \int_{0}^{x} (x - u) f(u)\,du\).&lt;br/&gt;2. Linear first-order differential equation: \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(e^{\int P(x)\,dx}\).&lt;br/&gt;3. Equation of the tangent at \(x = x_0\): \(y - f(x_0) = f'(x_0)(x - x_0)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using the substitution \(u = x - t\) in the left-hand side integral:&lt;/p&gt;
+\[ \int_{0}^{x} t f(x - t)\,dt = \int_{0}^{x} (x - u) f(u)\,du = x \int_{0}^{x} f(u)\,du - \int_{0}^{x} u f(u)\,du. \]
+&lt;p&gt;Substituting this into the given equation gives:&lt;/p&gt;
+\[ x \int_{0}^{x} f(u)\,du - \int_{0}^{x} u f(u)\,du = \int_{0}^{x} f(t)\,dt + \frac{x^3}{6}. \]
+&lt;p&gt;Differentiating both sides with respect to \(x\):&lt;/p&gt;
+\[ \int_{0}^{x} f(u)\,du + x f(x) - x f(x) = f(x) + \frac{x^2}{2} \implies \int_{0}^{x} f(u)\,du = f(x) + \frac{x^2}{2}. \]
+&lt;p&gt;Setting \(x = 0\) in this identity yields \(0 = f(0) + 0\), so \(f(0) = 0\). Differentiating once more with respect to \(x\):&lt;/p&gt;
+\[ f(x) = f'(x) + x \implies f'(x) - f(x) = -x. \]
+&lt;p&gt;This is a linear first-order differential equation with integrating factor \(e^{\int -1\,dx} = e^{-x}\). Multiplying through by \(e^{-x}\):&lt;/p&gt;
+\[ \frac{d}{dx}\left(e^{-x} f(x)\right) = -x e^{-x}. \]
+&lt;p&gt;Integrating both sides using integration by parts:&lt;/p&gt;
+\[ e^{-x} f(x) = \int -x e^{-x}\,dx = x e^{-x} + e^{-x} + C. \]
+&lt;p&gt;Using \(f(0) = 0\), we get \(0 = 0 + 1 + C \implies C = -1\). Therefore:&lt;/p&gt;
+\[ f(x) = x + 1 - e^x. \]
+&lt;p&gt;Now we find the tangent to \(y = f(x)\) at \(x = 1\). We have \(f(1) = 2 - e\) and \(f'(x) = 1 - e^x\), so \(f'(1) = 1 - e\). The tangent line \(T(x)\) is:&lt;/p&gt;
+\[ y - (2 - e) = (1 - e)(x - 1) \implies T(x) = (1 - e)x + 1. \]
+&lt;p&gt;Since \(f''(x) = -e^x &lt; 0\) for all \(x \in [0, 1]\), the curve \(y = f(x)\) is strictly concave downward, so the tangent line lies above the curve for all \(x \in [0, 1)\). Thus, the required area \(A\) is:&lt;/p&gt;
+\[ A = \int_{0}^{1} \big(T(x) - f(x)\big)\,dx = \int_{0}^{1} \big((1 - e)x + 1 - (x + 1 - e^x)\big)\,dx = \int_{0}^{1} \left(e^x - ex\right)\,dx. \]
+&lt;p&gt;Evaluating the integral:&lt;/p&gt;
+\[ A = \left[ e^x - \frac{e x^2}{2} \right]_{0}^{1} = \left(e - \frac{e}{2}\right) - (1 - 0) = \frac{e}{2} - 1. \]
+&lt;p&gt;Using \(e \approx 2.71828\), we get \(A \approx 1.35914 - 1 = 0.35914\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Truncated to two decimal places, \(0.35914\) is \(0.35\). Checking signs: \(T(0) = 1 &gt; f(0) = 0\), and at \(x = 1\), \(T(1) = f(1) = 2 - e\), so the region is well-defined and the area is positive and less than \(\frac{1}{2}(1)(1) = 0.5\). Thus, the answer is \(0.35\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.35</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

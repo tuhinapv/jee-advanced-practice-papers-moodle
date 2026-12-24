@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Solution of linear first order differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation
+\[x \frac{dy}{dx} + 2y = x^2 \ln x, \quad x &gt; 0\]
+with the initial condition \(y(1) = \frac{1}{16}\). Find the value of \(y(e)\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(y(x)\), अंतराल \((0, \infty)\) पर एक अवकलनीय फलन है जो अवकल समीकरण
+\[x \frac{dy}{dx} + 2y = x^2 \ln x, \quad x &gt; 0\]
+तथा प्रारंभिक प्रतिबंध \(y(1) = \frac{1}{16}\) को संतुष्ट करता है। \(y(e)\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x \frac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), with the initial condition \(y(1) = \frac{1}{16}\). We need to determine \(y(e)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\), \(\ln x\) is well-defined and real-valued, and we may divide both sides of the differential equation by \(x\) without losing any solutions or introducing singularities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A linear first-order differential equation in standard form \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by
+\[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C.\]
+We also use integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given equation by \(x &gt; 0\):
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+Here \(P(x) = \frac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\]
+Multiplying the standard form by \(x^2\) gives:
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x\]
+Integrating both sides with respect to \(x\):
+\[x^2 y(x) = \int x^3 \ln x\,dx\]
+Applying integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\) (so \(du = \frac{1}{x}\,dx\) and \(v = \frac{x^4}{4}\)):
+\[\int x^3 \ln x\,dx = \frac{x^4 \ln x}{4} - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + C\]
+Thus,
+\[x^2 y(x) = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + C\]
+Using \(y(1) = \frac{1}{16}\) and \(\ln 1 = 0\):
+\[1^2 \cdot \frac{1}{16} = 0 - \frac{1}{16} + C \implies C = \frac{1}{16} + \frac{1}{16} = \frac{1}{8}\]
+Substituting \(x = e\) (using \(\ln e = 1\)):
+\[e^2 y(e) = \frac{e^4 (1)}{4} - \frac{e^4}{16} + \frac{1}{8} = \frac{3e^4}{16} + \frac{2}{16} = \frac{3e^4 + 2}{16}\]
+Dividing by \(e^2\) yields:
+\[y(e) = \frac{3e^4 + 2}{16e^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{x^2 \ln x}{4} - \frac{x^2}{16} + \frac{1}{8x^2}\) gives \(y'(x) = \frac{x \ln x}{2} + \frac{x}{4} - \frac{x}{8} - \frac{1}{4x^3}\), so \(xy'(x) + 2y(x) = x^2 \ln x\), and \(y(1) = -\frac{1}{16} + \frac{1}{8} = \frac{1}{16}\). Both the differential equation and the initial condition are satisfied. Therefore, the value of \(y(e)\) is \(\frac{3e^4 + 2}{16e^2}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें \(x \in (0, \infty)\) के लिए प्रथम कोटि का अवकल समीकरण \(x \frac{dy}{dx} + 2y = x^2 \ln x\) तथा प्रारंभिक प्रतिबंध \(y(1) = \frac{1}{16}\) दिया गया है। हमें \(y(e)\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &gt; 0\) है, \(\ln x\) सुपरिभाषित और वास्तविक मान वाला है, तथा हम किसी भी हल को खोए बिना या असंगति उत्पन्न किए बिना अवकल समीकरण के दोनों पक्षों को \(x\) से विभाजित कर सकते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;मानक रूप \(\frac{dy}{dx} + P(x)y = Q(x)\) के रैखिक प्रथम कोटि के अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका व्यापक हल
+\[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\]
+द्वारा दिया जाता है। हम खंडशः समाकलन \(\int u\,dv = uv - \int v\,du\) का भी उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;दिए गए समीकरण को \(x &gt; 0\) से विभाजित करने पर:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+यहाँ \(P(x) = \frac{2}{x}\) और \(Q(x) = x \ln x\) है। समाकलन गुणक है:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\]
+मानक रूप को \(x^2\) से गुणा करने पर प्राप्त होता है:
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[x^2 y(x) = \int x^3 \ln x\,dx\]
+\(u = \ln x\) तथा \(dv = x^3\,dx\) लेकर खंडशः समाकलन लागू करने पर (जिससे \(du = \frac{1}{x}\,dx\) और \(v = \frac{x^4}{4}\) प्राप्त होते हैं):
+\[\int x^3 \ln x\,dx = \frac{x^4 \ln x}{4} - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + C\]
+इस प्रकार,
+\[x^2 y(x) = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + C\]
+\(y(1) = \frac{1}{16}\) तथा \(\ln 1 = 0\) का उपयोग करने पर:
+\[1^2 \cdot \frac{1}{16} = 0 - \frac{1}{16} + C \implies C = \frac{1}{16} + \frac{1}{16} = \frac{1}{8}\]
+\(x = e\) रखने पर (\(\ln e = 1\) का उपयोग करते हुए):
+\[e^2 y(e) = \frac{e^4 (1)}{4} - \frac{e^4}{16} + \frac{1}{8} = \frac{3e^4}{16} + \frac{2}{16} = \frac{3e^4 + 2}{16}\]
+\(e^2\) से विभाजित करने पर प्राप्त होता है:
+\[y(e) = \frac{3e^4 + 2}{16e^2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \frac{x^2 \ln x}{4} - \frac{x^2}{16} + \frac{1}{8x^2}\) का अवकलन करने पर \(y'(x) = \frac{x \ln x}{2} + \frac{x}{4} - \frac{x}{8} - \frac{1}{4x^3}\) प्राप्त होता है, जिससे \(xy'(x) + 2y(x) = x^2 \ln x\) और \(y(1) = -\frac{1}{16} + \frac{1}{8} = \frac{1}{16}\) संतुष्ट होते हैं। अतः \(y(e)\) का मान \(\frac{3e^4 + 2}{16e^2}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3e^2}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{3e^4 + 2}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5e^4 - 2}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3e^4 - 2}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q02 - Magnitude and triple products of given vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}\) and \(\vec{v}\) be two unit vectors such that the angle between them is \(\frac{\pi}{3}\). Let \(\vec{w} = \vec{u} \times \vec{v}\) and \(\vec{p} = \vec{u} + 2\vec{v} - 2\vec{w}\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{u}\) और \(\vec{v}\) दो मात्रक सदिश इस प्रकार हैं कि उनके बीच का कोण \(\frac{\pi}{3}\) है। मान लीजिए \(\vec{w} = \vec{u} \times \vec{v}\) तथा \(\vec{p} = \vec{u} + 2\vec{v} - 2\vec{w}\) है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{u}\) and \(\vec{v}\) with \(|\vec{u}| = |\vec{v}| = 1\), the angle between \(\vec{u}\) and \(\vec{v}\) is \(\theta = \frac{\pi}{3}\), \(\vec{w} = \vec{u} \times \vec{v}\), and \(\vec{p} = \vec{u} + 2\vec{v} - 2\vec{w}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The scalar triple product is defined as \([\vec{u}\ \vec{v}\ \vec{p}] = (\vec{u} \times \vec{v}) \cdot \vec{p}\). The vector \(\vec{w} = \vec{u} \times \vec{v}\) is orthogonal to both \(\vec{u}\) and \(\vec{v}\), so \(\vec{w} \cdot \vec{u} = 0\) and \(\vec{w} \cdot \vec{v} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).&lt;br/&gt;2. Magnitude of cross product: \(|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\sin\theta\).&lt;br/&gt;3. Volume of a tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{p}\): \(V = \frac{1}{6}\left|[\vec{u}\ \vec{v}\ \vec{p}]\right|\).&lt;br/&gt;4. Vector triple product identity: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the basic products:
+\[\vec{u} \cdot \vec{v} = (1)(1)\cos\frac{\pi}{3} = \frac{1}{2}\]
+\[|\vec{w}| = |\vec{u} \times \vec{v}| = (1)(1)\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}, \quad \text{so } |\vec{w}|^2 = \frac{3}{4}\]
+Now evaluate \(|\vec{p}|\):
+\[|\vec{p}|^2 = (\vec{u} + 2\vec{v} - 2\vec{w}) \cdot (\vec{u} + 2\vec{v} - 2\vec{w})\]
+Since \(\vec{w} \cdot \vec{u} = 0\) and \(\vec{w} \cdot \vec{v} = 0\):
+\[|\vec{p}|^2 = |\vec{u}|^2 + 4|\vec{v}|^2 + 4(\vec{u} \cdot \vec{v}) + 4|\vec{w}|^2 = 1 + 4 + 4\left(\frac{1}{2}\right) + 4\left(\frac{3}{4}\right) = 1 + 4 + 2 + 3 = 10\]
+Hence, \(|\vec{p}| = \sqrt{10}\).&lt;br/&gt;Next, evaluate the scalar triple product \([\vec{u}\ \vec{v}\ \vec{p}]\):
+\[[\vec{u}\ \vec{v}\ \vec{p}] = (\vec{u} \times \vec{v}) \cdot \vec{p} = \vec{w} \cdot (\vec{u} + 2\vec{v} - 2\vec{w}) = 0 + 0 - 2|\vec{w}|^2 = -2\left(\frac{3}{4}\right) = -\frac{3}{2}\]
+Therefore, the statement that \([\vec{u}\ \vec{v}\ \vec{p}] = \frac{3}{2}\) is false because the sign is negative.&lt;br/&gt;The volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{p}\) is:
+\[V = \frac{1}{6}\left|-\frac{3}{2}\right| = \frac{1}{4}\text{ cubic units}\]
+Finally, compute \(\vec{p} \times \vec{w}\):
+\[\vec{p} \times \vec{w} = (\vec{u} + 2\vec{v} - 2\vec{w}) \times (\vec{u} \times \vec{v}) = \vec{u} \times (\vec{u} \times \vec{v}) + 2\vec{v} \times (\vec{u} \times \vec{v}) - \vec{0}\]
+Using the vector triple product identity:
+\[\vec{u} \times (\vec{u} \times \vec{v}) = (\vec{u} \cdot \vec{v})\vec{u} - (\vec{u} \cdot \vec{u})\vec{v} = \frac{1}{2}\vec{u} - \vec{v}\]
+\[2\vec{v} \times (\vec{u} \times \vec{v}) = 2\left[(\vec{v} \cdot \vec{v})\vec{u} - (\vec{v} \cdot \vec{u})\vec{v}\right] = 2\left[\vec{u} - \frac{1}{2}\vec{v}\right] = 2\vec{u} - \vec{v}\]
+Adding these gives:
+\[\vec{p} \times \vec{w} = \left(\frac{1}{2} + 2\right)\vec{u} - 2\vec{v} = \frac{5}{2}\vec{u} - 2\vec{v}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(\vec{p} \cdot \vec{w} = -\frac{3}{2}\) and \(|\vec{p}|^2 |\vec{w}|^2 - (\vec{p}\cdot\vec{w})^2 = 10 \cdot \frac{3}{4} - \frac{9}{4} = \frac{21}{4}\), while \(\left|\frac{5}{2}\vec{u} - 2\vec{v}\right|^2 = \frac{25}{4} + 4 - 2\left(\frac{5}{2}\right)(2)\left(\frac{1}{2}\right) = \frac{21}{4}\), which confirms the cross product calculation. Thus, the correct statements are that \(|\vec{p}| = \sqrt{10}\) and the volume of the tetrahedron with coterminous edges \(\vec{u}\), \(\vec{v}\), and \(\vec{p}\) is \(\frac{1}{4}\) cubic units.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें मात्रक सदिश \(\vec{u}\) और \(\vec{v}\) दिए गए हैं जहाँ \(|\vec{u}| = |\vec{v}| = 1\), \(\vec{u}\) और \(\vec{v}\) के बीच का कोण \(\theta = \frac{\pi}{3}\), \(\vec{w} = \vec{u} \times \vec{v}\), तथा \(\vec{p} = \vec{u} + 2\vec{v} - 2\vec{w}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;अदिश त्रिक गुणन को \([\vec{u}\ \vec{v}\ \vec{p}] = (\vec{u} \times \vec{v}) \cdot \vec{p}\) से परिभाषित किया जाता है। सदिश \(\vec{w} = \vec{u} \times \vec{v}\) दोनों सदिशों \(\vec{u}\) और \(\vec{v}\) के लंबवत है, अतः \(\vec{w} \cdot \vec{u} = 0\) तथा \(\vec{w} \cdot \vec{v} = 0\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश गुणनफल: \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\)&lt;br/&gt;2. सदिश गुणनफल का परिमाण: \(|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\sin\theta\)&lt;br/&gt;3. संलग्न भुजाओं \(\vec{u}, \vec{v}, \vec{p}\) वाले चतुष्फलक का आयतन: \(V = \frac{1}{6}\left|[\vec{u}\ \vec{v}\ \vec{p}]\right|\)&lt;br/&gt;4. सदिश त्रिक गुणन सर्वसमिका: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;सबसे पहले मूल गुणनफलों की गणना करते हैं:
+\[\vec{u} \cdot \vec{v} = (1)(1)\cos\frac{\pi}{3} = \frac{1}{2}\]
+\[|\vec{w}| = |\vec{u} \times \vec{v}| = (1)(1)\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}, \quad \text{अतः } |\vec{w}|^2 = \frac{3}{4}\]
+अब \(|\vec{p}|\) का मान ज्ञात करते हैं:
+\[|\vec{p}|^2 = (\vec{u} + 2\vec{v} - 2\vec{w}) \cdot (\vec{u} + 2\vec{v} - 2\vec{w})\]
+चूँकि \(\vec{w} \cdot \vec{u} = 0\) और \(\vec{w} \cdot \vec{v} = 0\):
+\[|\vec{p}|^2 = |\vec{u}|^2 + 4|\vec{v}|^2 + 4(\vec{u} \cdot \vec{v}) + 4|\vec{w}|^2 = 1 + 4 + 4\left(\frac{1}{2}\right) + 4\left(\frac{3}{4}\right) = 1 + 4 + 2 + 3 = 10\]
+अतः \(|\vec{p}| = \sqrt{10}\) है।&lt;br/&gt;अगले चरण में अदिश त्रिक गुणन \([\vec{u}\ \vec{v}\ \vec{p}]\) की गणना करते हैं:
+\[[\vec{u}\ \vec{v}\ \vec{p}] = (\vec{u} \times \vec{v}) \cdot \vec{p} = \vec{w} \cdot (\vec{u} + 2\vec{v} - 2\vec{w}) = 0 + 0 - 2|\vec{w}|^2 = -2\left(\frac{3}{4}\right) = -\frac{3}{2}\]
+इसलिए \([\vec{u}\ \vec{v}\ \vec{p}] = \frac{3}{2}\) वाला कथन गलत है क्योंकि इसका चिह्न ऋणात्मक है।&lt;br/&gt;संलग्न भुजाओं \(\vec{u}, \vec{v}, \vec{p}\) वाले चतुष्फलक का आयतन है:
+\[V = \frac{1}{6}\left|-\frac{3}{2}\right| = \frac{1}{4}\text{ घन इकाई}\]
+अंत में \(\vec{p} \times \vec{w}\) की गणना करते हैं:
+\[\vec{p} \times \vec{w} = (\vec{u} + 2\vec{v} - 2\vec{w}) \times (\vec{u} \times \vec{v}) = \vec{u} \times (\vec{u} \times \vec{v}) + 2\vec{v} \times (\vec{u} \times \vec{v}) - \vec{0}\]
+सदिश त्रिक गुणन सर्वसमिका का उपयोग करने पर:
+\[\vec{u} \times (\vec{u} \times \vec{v}) = (\vec{u} \cdot \vec{v})\vec{u} - (\vec{u} \cdot \vec{u})\vec{v} = \frac{1}{2}\vec{u} - \vec{v}\]
+\[2\vec{v} \times (\vec{u} \times \vec{v}) = 2\left[(\vec{v} \cdot \vec{v})\vec{u} - (\vec{v} \cdot \vec{u})\vec{v}\right] = 2\left[\vec{u} - \frac{1}{2}\vec{v}\right] = 2\vec{u} - \vec{v}\]
+दोनों को जोड़ने पर प्राप्त होता है:
+\[\vec{p} \times \vec{w} = \left(\frac{1}{2} + 2\right)\vec{u} - 2\vec{v} = \frac{5}{2}\vec{u} - 2\vec{v}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;जाँच करने पर \(\vec{p} \cdot \vec{w} = -\frac{3}{2}\) तथा \(|\vec{p}|^2 |\vec{w}|^2 - (\vec{p}\cdot\vec{w})^2 = 10 \cdot \frac{3}{4} - \frac{9}{4} = \frac{21}{4}\), जबकि \(\left|\frac{5}{2}\vec{u} - 2\vec{v}\right|^2 = \frac{25}{4} + 4 - 2\left(\frac{5}{2}\right)(2)\left(\frac{1}{2}\right) = \frac{21}{4}\) है, जो सदिश गुणनफल की पुष्टि करता है। अतः सही कथन हैं कि \(|\vec{p}| = \sqrt{10}\) तथा संलग्न भुजाओं \(\vec{u}\), \(\vec{v}\), और \(\vec{p}\) वाले चतुष्फलक का आयतन \(\frac{1}{4}\) घन इकाई है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{p}| = \sqrt{10}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\([\vec{u}\ \vec{v}\ \vec{p}] = \frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{u}\), \(\vec{v}\), and \(\vec{p}\) is \(\frac{1}{4}\) cubic units.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{p} \times \vec{w} = \frac{3}{2}\vec{u} - 2\vec{v}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Definite integral using reciprocal substitution and arctangent</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the value of
+\[\frac{32}{\pi^2} \int_{\frac{\sqrt{5}-1}{2}}^{\frac{\sqrt{5}+1}{2}} \frac{x^2 + 1}{x^4 - x^2 + 1} \tan^{-1}(x)\,dx.\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;\[\frac{32}{\pi^2} \int_{\frac{\sqrt{5}-1}{2}}^{\frac{\sqrt{5}+1}{2}} \frac{x^2 + 1}{x^4 - x^2 + 1} \tan^{-1}(x)\,dx\]
+का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Let
+\[I = \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1} \tan^{-1}(x)\,dx\]
+where \(a = \frac{\sqrt{5}-1}{2}\) and \(b = \frac{\sqrt{5}+1}{2}\). We are required to find the value of \(\frac{32}{\pi^2} I\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \([a, b]\), \(x &gt; 0\) since \(a = \frac{\sqrt{5}-1}{2} &gt; 0\). Also, \(x^4 - x^2 + 1 = (x^2 - \frac{1}{2})^2 + \frac{3}{4} &gt; 0\) for all real \(x\), so the integrand is continuous on \([a, b]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For \(x &gt; 0\), \(\tan^{-1}(x) + \tan^{-1}\left(\frac{1}{x}\right) = \frac{\pi}{2}\).&lt;br/&gt;2. Reciprocal substitution \(x = \frac{1}{t}\) with \(dx = -\frac{1}{t^2}\,dt\).&lt;br/&gt;3. Standard integral: \(\int \frac{du}{u^2 + 1} = \tan^{-1}(u) + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, observe that the limits satisfy:
+\[ab = \left(\frac{\sqrt{5}-1}{2}\right)\left(\frac{\sqrt{5}+1}{2}\right) = \frac{5 - 1}{4} = 1 \implies a = \frac{1}{b} \text{ and } b = \frac{1}{a}\]
+Substitute \(x = \frac{1}{t}\), so \(dx = -\frac{1}{t^2}\,dt\). When \(x = a\), \(t = b\); when \(x = b\), \(t = a\). Thus:
+\[I = \int_{b}^{a} \frac{\frac{1}{t^2} + 1}{\frac{1}{t^4} - \frac{1}{t^2} + 1} \tan^{-1}\left(\frac{1}{t}\right) \left(-\frac{dt}{t^2}\right) = \int_{a}^{b} \frac{t^2(t^2 + 1)}{t^4 - t^2 + 1} \tan^{-1}\left(\frac{1}{t}\right) \frac{dt}{t^2}\]
+Simplifying and replacing the dummy variable \(t\) by \(x\):
+\[I = \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1} \tan^{-1}\left(\frac{1}{x}\right) dx\]
+Adding the original expression for \(I\) and this transformed expression:
+\[2I = \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1} \left(\tan^{-1}(x) + \tan^{-1}\left(\frac{1}{x}\right)\right) dx\]
+Using \(\tan^{-1}(x) + \tan^{-1}\left(\frac{1}{x}\right) = \frac{\pi}{2}\) for \(x &gt; 0\):
+\[2I = \frac{\pi}{2} \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1}\,dx\]
+Divide numerator and denominator inside the integral by \(x^2\):
+\[2I = \frac{\pi}{2} \int_{a}^{b} \frac{1 + \frac{1}{x^2}}{x^2 - 1 + \frac{1}{x^2}}\,dx = \frac{\pi}{2} \int_{a}^{b} \frac{1 + \frac{1}{x^2}}{\left(x - \frac{1}{x}\right)^2 + 1}\,dx\]
+Let \(u = x - \frac{1}{x}\), so \(du = \left(1 + \frac{1}{x^2}\right) dx\).&lt;br/&gt;At \(x = a = \frac{1}{b}\): \(u = a - \frac{1}{a} = a - b = \frac{\sqrt{5}-1}{2} - \frac{\sqrt{5}+1}{2} = -1\).&lt;br/&gt;At \(x = b = \frac{1}{a}\): \(u = b - \frac{1}{b} = b - a = 1\).&lt;br/&gt;Therefore:
+\[2I = \frac{\pi}{2} \int_{-1}^{1} \frac{du}{u^2 + 1} = \frac{\pi}{2} \left[\tan^{-1}(u)\right]_{-1}^{1} = \frac{\pi}{2} \left(\frac{\pi}{4} - \left(-\frac{\pi}{4}\right)\right) = \frac{\pi}{2} \cdot \frac{\pi}{2} = \frac{\pi^2}{4}\]
+Hence, \(I = \frac{\pi^2}{8}\). Multiplying by \(\frac{32}{\pi^2}\):
+\[\frac{32}{\pi^2} I = \frac{32}{\pi^2} \cdot \frac{\pi^2}{8} = 4\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([a, b]\), the integrand is positive, \(b - a = 1\), and \(\frac{\pi^2}{8} \approx 1.2337\) is consistent with the average value of the integrand on an interval of length \(1\). Thus, the exact value is \(4\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;मान लीजिए
+\[I = \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1} \tan^{-1}(x)\,dx\]
+जहाँ \(a = \frac{\sqrt{5}-1}{2}\) और \(b = \frac{\sqrt{5}+1}{2}\) है। हमें \(\frac{32}{\pi^2} I\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;अंतराल \([a, b]\) पर \(x &gt; 0\) है क्योंकि \(a = \frac{\sqrt{5}-1}{2} &gt; 0\) है। साथ ही, सभी वास्तविक \(x\) के लिए \(x^4 - x^2 + 1 = (x^2 - \frac{1}{2})^2 + \frac{3}{4} &gt; 0\) है, अतः समाकल्य \([a, b]\) पर संतत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. \(x &gt; 0\) के लिए, \(\tan^{-1}(x) + \tan^{-1}\left(\frac{1}{x}\right) = \frac{\pi}{2}\)।&lt;br/&gt;2. व्युत्क्रम प्रतिस्थापन \(x = \frac{1}{t}\) जिसमें \(dx = -\frac{1}{t^2}\,dt\)।&lt;br/&gt;3. मानक समाकल: \(\int \frac{du}{u^2 + 1} = \tan^{-1}(u) + C\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;सबसे पहले, ध्यान दें कि सीमाएँ निम्नलिखित संबंध को संतुष्ट करती हैं:
+\[ab = \left(\frac{\sqrt{5}-1}{2}\right)\left(\frac{\sqrt{5}+1}{2}\right) = \frac{5 - 1}{4} = 1 \implies a = \frac{1}{b} \text{ तथा } b = \frac{1}{a}\]
+\(x = \frac{1}{t}\) प्रतिस्थापित करने पर \(dx = -\frac{1}{t^2}\,dt\) प्राप्त होता है। जब \(x = a\), तब \(t = b\); जब \(x = b\), तब \(t = a\)। इस प्रकार:
+\[I = \int_{b}^{a} \frac{\frac{1}{t^2} + 1}{\frac{1}{t^4} - \frac{1}{t^2} + 1} \tan^{-1}\left(\frac{1}{t}\right) \left(-\frac{dt}{t^2}\right) = \int_{a}^{b} \frac{t^2(t^2 + 1)}{t^4 - t^2 + 1} \tan^{-1}\left(\frac{1}{t}\right) \frac{dt}{t^2}\]
+सरल करने तथा मूक चर \(t\) को \(x\) से बदलने पर:
+\[I = \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1} \tan^{-1}\left(\frac{1}{x}\right) dx\]
+\(I\) के मूल व्यंजक और इस रूपांतरित व्यंजक को जोड़ने पर:
+\[2I = \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1} \left(\tan^{-1}(x) + \tan^{-1}\left(\frac{1}{x}\right)\right) dx\]
+\(x &gt; 0\) के लिए \(\tan^{-1}(x) + \tan^{-1}\left(\frac{1}{x}\right) = \frac{\pi}{2}\) का उपयोग करने पर:
+\[2I = \frac{\pi}{2} \int_{a}^{b} \frac{x^2 + 1}{x^4 - x^2 + 1}\,dx\]
+समाकल के भीतर अंश और हर को \(x^2\) से विभाजित करने पर:
+\[2I = \frac{\pi}{2} \int_{a}^{b} \frac{1 + \frac{1}{x^2}}{x^2 - 1 + \frac{1}{x^2}}\,dx = \frac{\pi}{2} \int_{a}^{b} \frac{1 + \frac{1}{x^2}}{\left(x - \frac{1}{x}\right)^2 + 1}\,dx\]
+मान लीजिए \(u = x - \frac{1}{x}\), जिससे \(du = \left(1 + \frac{1}{x^2}\right) dx\)।&lt;br/&gt;\(x = a = \frac{1}{b}\) पर: \(u = a - \frac{1}{a} = a - b = \frac{\sqrt{5}-1}{2} - \frac{\sqrt{5}+1}{2} = -1\)।&lt;br/&gt;\(x = b = \frac{1}{a}\) पर: \(u = b - \frac{1}{b} = b - a = 1\)।&lt;br/&gt;अतः:
+\[2I = \frac{\pi}{2} \int_{-1}^{1} \frac{du}{u^2 + 1} = \frac{\pi}{2} \left[\tan^{-1}(u)\right]_{-1}^{1} = \frac{\pi}{2} \left(\frac{\pi}{4} - \left(-\frac{\pi}{4}\right)\right) = \frac{\pi}{2} \cdot \frac{\pi}{2} = \frac{\pi^2}{4}\]
+इसलिए, \(I = \frac{\pi^2}{8}\) है। \(\frac{32}{\pi^2}\) से गुणा करने पर:
+\[\frac{32}{\pi^2} I = \frac{32}{\pi^2} \cdot \frac{\pi^2}{8} = 4\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\([a, b]\) पर समाकल्य धनात्मक है, \(b - a = 1\) है, तथा \(\frac{\pi^2}{8} \approx 1.2337\) लंबाई \(1\) के अंतराल पर समाकल्य के औसत मान के अनुरूप है। अतः सटीक मान \(4\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,82 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Volume of tetrahedron from vector equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\) be two vectors in \(\mathbb{R}^3\). If \(\vec{c}\) is a vector satisfying \(\vec{a} \times (\vec{c} \times \vec{b}) = 2(\vec{a} \times \vec{b})\) and \(\vec{c} \cdot \vec{b} = 6\), then what is the volume (in cubic units) of the tetrahedron whose coterminous edges are \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\mathbb{R}^3\) में दो सदिश \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) और \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\) हैं। यदि \(\vec{c}\) एक ऐसा सदिश है जो \(\vec{a} \times (\vec{c} \times \vec{b}) = 2(\vec{a} \times \vec{b})\) और \(\vec{c} \cdot \vec{b} = 6\) को संतुष्ट करता है, तो उस चतुष्फलक का आयतन (घन इकाई में) क्या है जिसकी सह-प्रारंभिक भुजाएँ \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\) in \(\mathbb{R}^3\). A third vector \(\vec{c}\) satisfies the vector equation \(\vec{a} \times (\vec{c} \times \vec{b}) = 2(\vec{a} \times \vec{b})\) and the scalar condition \(\vec{c} \cdot \vec{b} = 6\). We need to find the volume \(V\) of the tetrahedron with coterminous edges \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard right-handed Cartesian orthonormal basis \(\{\hat{i}, \hat{j}, \hat{k}\}\) in \(\mathbb{R}^3\). The volume of a tetrahedron is a non-negative scalar quantity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \(\vec{a} \times (\vec{c} \times \vec{b}) = (\vec{a} \cdot \vec{b})\vec{c} - (\vec{a} \cdot \vec{c})\vec{b}\).&lt;br/&gt;2. Scalar triple product: \([\vec{a}\ \vec{b}\ \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c}\).&lt;br/&gt;3. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{c}]\right|\).&lt;br/&gt;4. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the squared magnitudes and dot product of \(\vec{a}\) and \(\vec{b}\):
+\[|\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3, \quad |\vec{b}|^2 = 2^2 + (-1)^2 + 1^2 = 6,\]
+\[\vec{a} \cdot \vec{b} = (1)(2) + (1)(-1) + (1)(1) = 2 - 1 + 1 = 2.\]
+Expanding the given vector triple product equation \(\vec{a} \times (\vec{c} \times \vec{b}) = 2(\vec{a} \times \vec{b})\):
+\[(\vec{a} \cdot \vec{b})\vec{c} - (\vec{a} \cdot \vec{c})\vec{b} = 2(\vec{a} \times \vec{b}).\]
+Substituting \(\vec{a} \cdot \vec{b} = 2\):
+\[2\vec{c} - (\vec{a} \cdot \vec{c})\vec{b} = 2(\vec{a} \times \vec{b}) \implies \vec{c} = \frac{\vec{a} \cdot \vec{c}}{2}\vec{b} + (\vec{a} \times \vec{b}).\]
+To find \(\vec{a} \cdot \vec{c}\), take the dot product of both sides with \(\vec{b}\) (noting that \((\vec{a} \times \vec{b}) \cdot \vec{b} = 0\)):
+\[\vec{c} \cdot \vec{b} = \frac{\vec{a} \cdot \vec{c}}{2}|\vec{b}|^2 + 0 \implies 6 = \frac{\vec{a} \cdot \vec{c}}{2}(6) \implies \vec{a} \cdot \vec{c} = 2.\]
+Hence,
+\[\vec{c} = \vec{b} + (\vec{a} \times \vec{b}).\]
+Now compute the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}]\):
+\[[\vec{a}\ \vec{b}\ \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c} = (\vec{a} \times \vec{b}) \cdot \left(\vec{b} + \vec{a} \times \vec{b}\right) = 0 + |\vec{a} \times \vec{b}|^2.\]
+Using Lagrange's identity:
+\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = (3)(6) - (2)^2 = 18 - 4 = 14.\]
+Therefore, the volume of the tetrahedron is:
+\[V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \frac{14}{6} = \frac{7}{3}\text{ cubic units}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a component check, \(\vec{a} \times \vec{b} = \begin{vmatrix}\hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 1 &amp; 1 \\ 2 &amp; -1 &amp; 1\end{vmatrix} = 2\hat{i} + \hat{j} - 3\hat{k}\), so \(\vec{c} = \vec{b} + (\vec{a} \times \vec{b}) = 4\hat{i} - 2\hat{k}\). Then \(\vec{c} \cdot \vec{b} = 8 + 0 - 2 = 6\) and \([\vec{a}\ \vec{b}\ \vec{c}] = (2\hat{i} + \hat{j} - 3\hat{k}) \cdot (4\hat{i} - 2\hat{k}) = 8 + 6 = 14\), confirming \(V = \frac{7}{3}\) cubic units. Thus, the volume of the tetrahedron is \(\frac{7}{3}\) cubic units.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}^3\) में दो सदिश \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) और \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\) दिए गए हैं। एक तीसरा सदिश \(\vec{c}\) सदिश समीकरण \(\vec{a} \times (\vec{c} \times \vec{b}) = 2(\vec{a} \times \vec{b})\) और अदिश शर्त \(\vec{c} \cdot \vec{b} = 6\) को संतुष्ट करता है। हमें सह-प्रारंभिक भुजाओं \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) वाले चतुष्फलक का आयतन \(V\) ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम \(\mathbb{R}^3\) में मानक दक्षिणावर्ती कार्तीय प्रसामान्य लांबिक आधार \(\{\hat{i}, \hat{j}, \hat{k}\}\) का उपयोग करते हैं। चतुष्फलक का आयतन एक ऋणेतर अदिश राशि है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणन सर्वसमिका: \(\vec{a} \times (\vec{c} \times \vec{b}) = (\vec{a} \cdot \vec{b})\vec{c} - (\vec{a} \cdot \vec{c})\vec{b}\)।&lt;br/&gt;2. अदिश त्रिक गुणन: \([\vec{a}\ \vec{b}\ \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c}\)।&lt;br/&gt;3. सह-प्रारंभिक भुजाओं \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन: \(V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{c}]\right|\)।&lt;br/&gt;4. लग्रांज की सर्वसमिका: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \(\vec{a}\) और \(\vec{b}\) के परिमाणों के वर्ग और बिंदु गुणनफल ज्ञात करते हैं:
+\[|\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3, \quad |\vec{b}|^2 = 2^2 + (-1)^2 + 1^2 = 6,\]
+\[\vec{a} \cdot \vec{b} = (1)(2) + (1)(-1) + (1)(1) = 2 - 1 + 1 = 2.\]
+दिए गए सदिश त्रिक गुणन समीकरण \(\vec{a} \times (\vec{c} \times \vec{b}) = 2(\vec{a} \times \vec{b})\) का विस्तार करने पर:
+\[(\vec{a} \cdot \vec{b})\vec{c} - (\vec{a} \cdot \vec{c})\vec{b} = 2(\vec{a} \times \vec{b}).\]
+\(\vec{a} \cdot \vec{b} = 2\) प्रतिस्थापित करने पर:
+\[2\vec{c} - (\vec{a} \cdot \vec{c})\vec{b} = 2(\vec{a} \times \vec{b}) \implies \vec{c} = \frac{\vec{a} \cdot \vec{c}}{2}\vec{b} + (\vec{a} \times \vec{b}).\]
+\(\vec{a} \cdot \vec{c}\) ज्ञात करने के लिए, दोनों पक्षों का \(\vec{b}\) के साथ बिंदु गुणनफल लेते हैं (यह ध्यान रखते हुए कि \((\vec{a} \times \vec{b}) \cdot \vec{b} = 0\)):
+\[\vec{c} \cdot \vec{b} = \frac{\vec{a} \cdot \vec{c}}{2}|\vec{b}|^2 + 0 \implies 6 = \frac{\vec{a} \cdot \vec{c}}{2}(6) \implies \vec{a} \cdot \vec{c} = 2.\]
+अतः,
+\[\vec{c} = \vec{b} + (\vec{a} \times \vec{b}).\]
+अब अदिश त्रिक गुणन \([\vec{a}\ \vec{b}\ \vec{c}]\) की गणना करते हैं:
+\[[\vec{a}\ \vec{b}\ \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c} = (\vec{a} \times \vec{b}) \cdot \left(\vec{b} + \vec{a} \times \vec{b}\right) = 0 + |\vec{a} \times \vec{b}|^2.\]
+लग्रांज की सर्वसमिका का उपयोग करने पर:
+\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = (3)(6) - (2)^2 = 18 - 4 = 14.\]
+इसलिए, चतुष्फलक का आयतन है:
+\[V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \frac{14}{6} = \frac{7}{3}\text{ घन इकाई}।\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;घटकों द्वारा जाँच करने पर, \(\vec{a} \times \vec{b} = \begin{vmatrix}\hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 1 &amp; 1 \\ 2 &amp; -1 &amp; 1\end{vmatrix} = 2\hat{i} + \hat{j} - 3\hat{k}\), जिससे \(\vec{c} = \vec{b} + (\vec{a} \times \vec{b}) = 4\hat{i} - 2\hat{k}\) प्राप्त होता है। तब \(\vec{c} \cdot \vec{b} = 8 + 0 - 2 = 6\) और \([\vec{a}\ \vec{b}\ \vec{c}] = (2\hat{i} + \hat{j} - 3\hat{k}) \cdot (4\hat{i} - 2\hat{k}) = 8 + 6 = 14\), जो \(V = \frac{7}{3}\) घन इकाई की पुष्टि करता है। अतः चतुष्फलक का आयतन \(\frac{7}{3}\) घन इकाई है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{14}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(7\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{7}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(14\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Solution of a linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation \[x\frac{dy}{dx} + 2y = x^2 \ln x, \quad x &amp;gt; 0,\] with the initial condition \(y(1) = \dfrac{1}{4}\). What is the value of \(y(e)\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x\frac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), along with the initial condition \(y(1) = \frac{1}{4}\). We need to determine \(y(e)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 0\), we can divide the equation by \(x\) without losing solutions or encountering division by zero, and \(\ln x\) is real-valued and differentiable on \((0, \infty)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation in standard form \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by \[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C.\] Integration by parts states that \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given equation by \(x\) yields \[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\] Here \(P(x) = \frac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is \[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\] Multiplying the standard form by \(x^2\) gives \[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\] Integrating both sides with respect to \(x\) using integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\) (so \(du = \frac{1}{x}\,dx\) and \(v = \frac{x^4}{4}\)): \[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\] Applying the initial condition \(y(1) = \frac{1}{4}\): \[1^2 \cdot \frac{1}{4} = \frac{1^4}{4}\ln 1 - \frac{1^4}{16} + C \implies \frac{1}{4} = -\frac{1}{16} + C \implies C = \frac{5}{16}.\] Thus, the particular solution is \[x^2 y(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16} + \frac{5}{16}.\] Substituting \(x = e\) (where \(\ln e = 1\)): \[e^2 y(e) = \frac{e^4}{4}(1) - \frac{e^4}{16} + \frac{5}{16} = \frac{3e^4 + 5}{16}.\] Dividing by \(e^2\), we obtain \[y(e) = \frac{3e^4 + 5}{16e^2}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} + \frac{5}{16x^2}\) gives \(y'(x) = \frac{x}{2}\ln x + \frac{x}{4} - \frac{x}{8} - \frac{5}{8x^3}\), so \(x y'(x) + 2y(x) = \left(\frac{x^2}{2}\ln x + \frac{x^2}{8} - \frac{5}{8x^2}\right) + \left(\frac{x^2}{2}\ln x - \frac{x^2}{8} + \frac{5}{8x^2}\right) = x^2\ln x\), and \(y(1) = -\frac{1}{16} + \frac{5}{16} = \frac{1}{4}\). Hence, the value of \(y(e)\) is \(\dfrac{3e^4 + 5}{16e^2}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^4 + 3}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^4 + 3}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^4 + 5}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^4 - 5}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Scalar triple product and vector identities</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \dfrac{1}{3}\) and \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Define the vector \(\vec{d} = \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), pairwise dot products \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{3}\), and \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). We also have \(\vec{d} = \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\), the ordered triad \((\vec{a}, \vec{b}, \vec{c})\) is right-handed and non-coplanar in \(\mathbb{R}^3\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The square of the scalar triple product is the determinant of the Gram matrix: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\] The vector triple product satisfies \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\). The volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]\) using the Gram determinant: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; \frac{1}{3} &amp;amp; \frac{1}{3} \\ \frac{1}{3} &amp;amp; 1 &amp;amp; \frac{1}{3} \\ \frac{1}{3} &amp;amp; \frac{1}{3} &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{9}\right) - \frac{1}{3}\left(\frac{1}{3} - \frac{1}{9}\right) + \frac{1}{3}\left(\frac{1}{9} - \frac{1}{3}\right) = \frac{8}{9} - \frac{2}{27} - \frac{2}{27} = \frac{20}{27}.\] Since \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\), \[[\vec{a}\ \vec{b}\ \vec{c}] = \sqrt{\frac{20}{27}} = \frac{2\sqrt{5}}{3\sqrt{3}} = \frac{2\sqrt{15}}{9}.\] Second, evaluate the volume of the tetrahedron: \[V_{\text{tet}} = \frac{1}{6}[\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{6} \cdot \frac{2\sqrt{15}}{9} = \frac{\sqrt{15}}{27} \neq \frac{\sqrt{15}}{9}.\] Third, evaluate \(\vec{a} \times (\vec{b} \times \vec{c})\): \[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c} = \frac{1}{3}(\vec{b} - \vec{c}).\] Its magnitude is \[|\vec{a} \times (\vec{b} \times \vec{c})| = \frac{1}{3}\sqrt{|\vec{b}|^2 + |\vec{c}|^2 - 2\vec{b}\cdot\vec{c}} = \frac{1}{3}\sqrt{1 + 1 - \frac{2}{3}} = \frac{1}{3}\sqrt{\frac{4}{3}} = \frac{2\sqrt{3}}{9} \neq \frac{4\sqrt{3}}{9}.\] Fourth, analyze \(\vec{d} = \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a}\). Since \(\{\vec{a}, \vec{b}, \vec{c}\}\) is a basis for \(\mathbb{R}^3\), notice that \[\vec{d} \cdot \vec{a} = [\vec{a}\ \vec{b}\ \vec{c}], \quad \vec{d} \cdot \vec{b} = [\vec{a}\ \vec{b}\ \vec{c}], \quad \vec{d} \cdot \vec{c} = [\vec{a}\ \vec{b}\ \vec{c}].\] Meanwhile, for \(\vec{s} = \vec{a} + \vec{b} + \vec{c}\), we have \[\vec{s} \cdot \vec{a} = 1 + \frac{1}{3} + \frac{1}{3} = \frac{5}{3},\] and by symmetry \(\vec{s} \cdot \vec{b} = \vec{s} \cdot \vec{c} = \frac{5}{3}\). Because \(\vec{d}\) and \(\frac{3}{5}[\vec{a}\ \vec{b}\ \vec{c}]\vec{s}\) have identical dot products with each of the three linearly independent basis vectors \(\vec{a}, \vec{b}, \vec{c}\), it follows that \[\vec{d} = \frac{3}{5}[\vec{a}\ \vec{b}\ \vec{c}](\vec{a} + \vec{b} + \vec{c}),\] so \(\vec{d}\) is parallel to \(\vec{a} + \vec{b} + \vec{c}\). Moreover, \[|\vec{a} + \vec{b} + \vec{c}| = \sqrt{1 + 1 + 1 + 2\left(\frac{1}{3} + \frac{1}{3} + \frac{1}{3}\right)} = \sqrt{5},\] which gives \[|\vec{d}| = \frac{3}{5} \cdot \frac{2\sqrt{15}}{9} \cdot \sqrt{5} = \frac{2\sqrt{75}}{15} = \frac{10\sqrt{3}}{15} = \frac{2\sqrt{3}}{3}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can also verify \(|\vec{d}|^2\) using \(\vec{d}\cdot\vec{s} = 3[\vec{a}\ \vec{b}\ \vec{c}] = \frac{2\sqrt{15}}{3}\); since \(\vec{d}\) is parallel to \(\vec{s}\) with positive scalar multiple, \(|\vec{d}| = \frac{\vec{d}\cdot\vec{s}}{|\vec{s}|} = \frac{2\sqrt{15}/3}{\sqrt{5}} = \frac{2\sqrt{3}}{3}\). Therefore, the correct statements are that \([\vec{a}\ \vec{b}\ \vec{c}] = \dfrac{2\sqrt{15}}{9}\) and that \(\vec{d}\) is parallel to \(\vec{a} + \vec{b} + \vec{c}\) with \(|\vec{d}| = \dfrac{2\sqrt{3}}{3}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}]\) equals \(\dfrac{2\sqrt{15}}{9}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of \(\vec{a} \times (\vec{b} \times \vec{c})\) is \(\dfrac{4\sqrt{3}}{9}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron whose coterminous edges are \(\vec{a}, \vec{b}, \vec{c}\) is \(\dfrac{\sqrt{15}}{9}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The vector \(\vec{d}\) is parallel to \(\vec{a} + \vec{b} + \vec{c}\) and has magnitude \(|\vec{d}| = \dfrac{2\sqrt{3}}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by piecewise quadratic and linear curves</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area of the bounded region enclosed by the curves \(y = |x^2 - 4x + 3|\) and \(y = 5 - |x - 2|\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the area of the finite region bounded between the two curves \(y_1 = |x^2 - 4x + 3|\) and \(y_2 = 5 - |x - 2|\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Observe that \(x^2 - 4x + 3 = (x - 2)^2 - 1\). Introducing the shifted variable \(t = x - 2\) (so \(dt = dx\)), the two curves become \(y_1 = |t^2 - 1|\) and \(y_2 = 5 - |t|\). Both functions are even in \(t\), meaning the enclosed region is symmetric about the line \(t = 0\) (i.e., \(x = 2\)).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(y_2(t) \ge y_1(t)\) on an interval \([-a, a]\) where the curves intersect at \(t = \pm a\), and both functions are even, then the enclosed area is \[A = 2 \int_{0}^{a} \bigl(y_2(t) - y_1(t)\bigr)\,dt.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Consider \(t \ge 0\):
+        &lt;br/&gt;1. For \(0 \le t \le 1\), we have \(t^2 - 1 \le 0\), so \(y_1 = 1 - t^2 \le 1\), while \(y_2 = 5 - t \ge 4\). Hence \(y_2 &amp;gt; y_1\) on \([0, 1]\) with no intersection.
+        &lt;br/&gt;2. For \(t \ge 1\), we have \(t^2 - 1 \ge 0\), so \(y_1 = t^2 - 1\) and \(y_2 = 5 - t\). Setting \(y_1 = y_2\) gives \[t^2 - 1 = 5 - t \implies t^2 + t - 6 = 0 \implies (t + 3)(t - 2) = 0.\] Since \(t \ge 1\), the unique point of intersection for \(t \ge 0\) is \(t = 2\) (corresponding to \(x = 4\), and by symmetry \(t = -2\) corresponds to \(x = 0\)). On \([1, 2]\), \(y_2(t) - y_1(t) = 6 - t - t^2 \ge 0\).
+        &lt;br/&gt;Therefore, the total enclosed area is \[A = 2 \left[ \int_{0}^{1} \bigl((5 - t) - (1 - t^2)\bigr)\,dt + \int_{1}^{2} \bigl((5 - t) - (t^2 - 1)\bigr)\,dt \right]\] \[= 2 \left[ \int_{0}^{1} (4 - t + t^2)\,dt + \int_{1}^{2} (6 - t - t^2)\,dt \right].\] Computing each integral separately: \[\int_{0}^{1} (4 - t + t^2)\,dt = \left[4t - \frac{t^2}{2} + \frac{t^3}{3}\right]_{0}^{1} = 4 - \frac{1}{2} + \frac{1}{3} = \frac{23}{6},\] \[\int_{1}^{2} (6 - t - t^2)\,dt = \left[6t - \frac{t^2}{2} - \frac{t^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{13}{6}.\] Adding the two parts and multiplying by \(2\): \[A = 2 \left(\frac{23}{6} + \frac{13}{6}\right) = 2 \cdot \frac{36}{6} = 12.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\) and \(x = 4\), both curves give \(y = 3\). Over \([0, 4]\), the upper boundary \(y = 5 - |x - 2|\) forms a triangle with base \(4\) (above \(y = 3\)) and height \(2\), giving area above \(y = 3\) equal to \(\frac{1}{2}(4)(2) = 4\), plus the rectangle \([0, 4] \times [0, 3]\) of area \(12\), totaling \(16\) above the \(x\)-axis. Subtracting the area under \(y = |x^2 - 4x + 3|\) on \([0, 4]\) (which is \(2\int_0^1 (1 - t^2)\,dt + 2\int_1^2 (t^2 - 1)\,dt = \frac{4}{3} + \frac{8}{3} = 4\)) yields \(16 - 4 = 12\). Thus, the bounded area is \(12\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

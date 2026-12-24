@@ -1,0 +1,201 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Solution of first order linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x, \quad x &amp;gt; 0,\]
+&lt;p&gt;with the initial condition \(y(1) = -\dfrac{1}{16}\). What is the value of \(y(e)\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y = y(x)\), \((0, \infty)\) पर एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+\[x\frac{dy}{dx} + 2y = x^2 \ln x, \quad x &amp;gt; 0\]
+&lt;p&gt;को प्रारंभिक प्रतिबंध \(y(1) = -\dfrac{1}{16}\) के साथ संतुष्ट करता है। \(y(e)\) का मान क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x\dfrac{dy}{dx} + 2y = x^2 \ln x\) for \(x &amp;gt; 0\), along with the initial condition \(y(1) = -\dfrac{1}{16}\). We need to determine \(y(e)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 0\), we can divide the entire differential equation by \(x\) without dividing by zero, and \(\ln x\) is real-valued and continuous on \((0, \infty)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation in standard form \(\dfrac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is \(y \cdot (\text{IF}) = \int Q(x)\cdot(\text{IF})\,dx + C\). Integration by parts states \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given equation by \(x\) gives the standard linear form:
+\[\frac{dy}{dx} + \frac{2}{x}y = x\ln x.\]
+Here \(P(x) = \dfrac{2}{x}\) and \(Q(x) = x\ln x\). The integrating factor is:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+Multiplying the standard form by \(x^2\) yields:
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]
+Integrating both sides with respect to \(x\):
+\[x^2 y = \int x^3 \ln x\,dx.\]
+Applying integration by parts with \(u = \ln x\) (\(du = \dfrac{1}{x}\,dx\)) and \(dv = x^3\,dx\) (\(v = \dfrac{x^4}{4}\)):
+\[\int x^3 \ln x\,dx = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+Thus,
+\[x^2 y(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+Substituting \(x = 1\) and \(y(1) = -\dfrac{1}{16}\):
+\[1^2 \left(-\frac{1}{16}\right) = \frac{1}{4}(0) - \frac{1}{16} + C \implies C = 0.\]
+Hence, for all \(x &amp;gt; 0\),
+\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} = \frac{x^2}{16}\left(4\ln x - 1\right).\]
+Evaluating at \(x = e\) (using \(\ln e = 1\)):
+\[y(e) = \frac{e^2}{16}\left(4(1) - 1\right) = \frac{3e^2}{16}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \dfrac{x^2}{4}\ln x - \dfrac{x^2}{16}\) gives \(y'(x) = \dfrac{x}{2}\ln x + \dfrac{x}{4} - \dfrac{x}{8} = \dfrac{x}{2}\ln x + \dfrac{x}{8}\), so \(x y'(x) + 2y(x) = x^2\ln x\), confirming the solution. Therefore, the value of \(y(e)\) is \(\dfrac{3e^2}{16}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें \(x &amp;gt; 0\) के लिए प्रथम कोटि का अवकल समीकरण \(x\dfrac{dy}{dx} + 2y = x^2 \ln x\) तथा प्रारंभिक प्रतिबंध \(y(1) = -\dfrac{1}{16}\) दिया गया है। हमें \(y(e)\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &amp;gt; 0\) है, हम पूरे अवकल समीकरण को \(x\) से विभाजित कर सकते हैं (शून्य से विभाजन नहीं होगा), तथा \((0, \infty)\) पर \(\ln x\) वास्तविक और संतत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;मानक रूप \(\dfrac{dy}{dx} + P(x)y = Q(x)\) के प्रथम कोटि रैखिक अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, तथा इसका व्यापक हल \(y \cdot (\text{IF}) = \int Q(x)\cdot(\text{IF})\,dx + C\) होता है। खंडशः समाकलन का सूत्र \(\int u\,dv = uv - \int v\,du\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए समीकरण को \(x\) से विभाजित करने पर मानक रैखिक रूप प्राप्त होता है:
+\[\frac{dy}{dx} + \frac{2}{x}y = x\ln x.\]
+यहाँ \(P(x) = \dfrac{2}{x}\) और \(Q(x) = x\ln x\) है। समाकलन गुणक है:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+मानक रूप को \(x^2\) से गुणा करने पर प्राप्त होता है:
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[x^2 y = \int x^3 \ln x\,dx.\]
+\(u = \ln x\) (\(du = \dfrac{1}{x}\,dx\)) और \(dv = x^3\,dx\) (\(v = \dfrac{x^4}{4}\)) लेकर खंडशः समाकलन करने पर:
+\[\int x^3 \ln x\,dx = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+अतः,
+\[x^2 y(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+\(x = 1\) और \(y(1) = -\dfrac{1}{16}\) रखने पर:
+\[1^2 \left(-\frac{1}{16}\right) = \frac{1}{4}(0) - \frac{1}{16} + C \implies C = 0.\]
+इसलिए सभी \(x &amp;gt; 0\) के लिए,
+\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} = \frac{x^2}{16}\left(4\ln x - 1\right).\]
+\(x = e\) पर मान रखने पर (\(\ln e = 1\) का उपयोग करते हुए):
+\[y(e) = \frac{e^2}{16}\left(4(1) - 1\right) = \frac{3e^2}{16}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \dfrac{x^2}{4}\ln x - \dfrac{x^2}{16}\) का अवकलन करने पर \(y'(x) = \dfrac{x}{2}\ln x + \dfrac{x}{4} - \dfrac{x}{8} = \dfrac{x}{2}\ln x + \dfrac{x}{8}\) प्राप्त होता है, जिससे \(x y'(x) + 2y(x) = x^2\ln x\) की पुष्टि होती है। अतः \(y(e)\) का मान \(\dfrac{3e^2}{16}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{e^2}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{3e^2}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{5e^2}{16}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{e^2}{4}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Properties of vector triple product and parallelepiped</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\). Suppose \(\vec{a} \cdot \vec{c} = 3\), \(\vec{b} \cdot \vec{c} = 4\), and the vector \(\vec{a} \times (\vec{b} \times \vec{c})\) is perpendicular to \(\vec{b}\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\), \(\mathbb{R}^3\) में तीन सदिश हैं इस प्रकार कि \(|\vec{a}| = 2\), \(|\vec{b}| = 2\), तथा \(|\vec{c}| = 3\)। मान लीजिए \(\vec{a} \cdot \vec{c} = 3\), \(\vec{b} \cdot \vec{c} = 4\), तथा सदिश \(\vec{a} \times (\vec{b} \times \vec{c})\), सदिश \(\vec{b}\) के लंबवत है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 2\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{c} = 3\), \(\vec{b} \cdot \vec{c} = 4\), and \(\left(\vec{a} \times (\vec{b} \times \vec{c})\right) \cdot \vec{b} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in \(\mathbb{R}^3\) with the standard Euclidean dot and cross products. Volume and projection magnitudes are taken as non-negative quantities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\).&lt;br/&gt;2. Gram determinant for scalar triple product: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det \begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;3. Magnitude of cross product: \(|\vec{b} \times \vec{c}|^2 = |\vec{b}|^2|\vec{c}|^2 - (\vec{b}\cdot\vec{c})^2\).&lt;br/&gt;4. Magnitude of projection of \(\vec{a}\) onto \(\vec{b} \times \vec{c}\) is \(\dfrac{|[\vec{a}\ \vec{b}\ \vec{c}]|}{|\vec{b} \times \vec{c}|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, expand the vector triple product:
+\[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 3\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}.\]
+Since this vector is perpendicular to \(\vec{b}\):
+\[\left(3\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\right) \cdot \vec{b} = 0 \implies 3|\vec{b}|^2 - (\vec{a} \cdot \vec{b})(\vec{c} \cdot \vec{b}) = 0.\]
+Substituting \(|\vec{b}|^2 = 4\) and \(\vec{b} \cdot \vec{c} = 4\):
+\[3(4) - 4(\vec{a} \cdot \vec{b}) = 0 \implies \vec{a} \cdot \vec{b} = 3.\]
+Now let us evaluate each geometric quantity:
+&lt;br/&gt;• For the angle \(\theta\) between \(\vec{a}\) and \(\vec{b}\): \(\cos\theta = \dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|} = \dfrac{3}{2\cdot 2} = \dfrac{3}{4} \neq \dfrac{1}{2}\), so the angle is not \(\dfrac{\pi}{3}\).
+&lt;br/&gt;• For \(|\vec{a} \times (\vec{b} \times \vec{c})|\): since \(\vec{a}\cdot\vec{b} = 3\), we have \(\vec{a} \times (\vec{b} \times \vec{c}) = 3(\vec{b} - \vec{c})\). Now,
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b}\cdot\vec{c}) = 4 + 9 - 2(4) = 5 \implies |\vec{b} - \vec{c}| = \sqrt{5}.\]
+Therefore, \(|\vec{a} \times (\vec{b} \times \vec{c})| = 3\sqrt{5}\).
+&lt;br/&gt;• For the volume \(V = |[\vec{a}\ \vec{b}\ \vec{c}]|\) of the parallelepiped:
+\[V^2 = \det \begin{pmatrix} 4 &amp;amp; 3 &amp;amp; 3 \\ 3 &amp;amp; 4 &amp;amp; 4 \\ 3 &amp;amp; 4 &amp;amp; 9 \end{pmatrix} = 4(36 - 16) - 3(27 - 12) + 3(12 - 12) = 80 - 45 = 35.\]
+Thus, the volume is \(V = \sqrt{35}\).
+&lt;br/&gt;• For the projection of \(\vec{a}\) onto \(\vec{b} \times \vec{c}\):
+\[|\vec{b} \times \vec{c}| = \sqrt{|\vec{b}|^2|\vec{c}|^2 - (\vec{b}\cdot\vec{c})^2} = \sqrt{4(9) - 16} = \sqrt{20} = 2\sqrt{5}.\]
+Hence the magnitude of the projection is \(\dfrac{\sqrt{35}}{2\sqrt{5}} = \dfrac{\sqrt{7}}{2} \neq \sqrt{7}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since all leading principal minors of the Gram matrix (\(4\), \(7\), and \(35\)) are strictly positive, such non-coplanar vectors exist in \(\mathbb{R}^3\). The correct statements are that \(|\vec{a} \times (\vec{b} \times \vec{c})| = 3\sqrt{5}\) and that the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{35}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें \(|\vec{a}| = 2\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{c} = 3\), \(\vec{b} \cdot \vec{c} = 4\), तथा \(\left(\vec{a} \times (\vec{b} \times \vec{c})\right) \cdot \vec{b} = 0\) दिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी सदिश \(\mathbb{R}^3\) में मानक यूक्लिडियन अदिश तथा सदिश गुणनफल के साथ स्थित हैं। आयतन और प्रक्षेप के परिमाण अऋणात्मक लिए गए हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणनफल: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\)।&lt;br/&gt;2. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det \begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}\)।&lt;br/&gt;3. सदिश गुणनफल का परिमाण: \(|\vec{b} \times \vec{c}|^2 = |\vec{b}|^2|\vec{c}|^2 - (\vec{b}\cdot\vec{c})^2\)।&lt;br/&gt;4. \(\vec{b} \times \vec{c}\) पर \(\vec{a}\) के प्रक्षेप का परिमाण \(\dfrac{|[\vec{a}\ \vec{b}\ \vec{c}]|}{|\vec{b} \times \vec{c}|}\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, सदिश त्रिक गुणनफल का प्रसार करने पर:
+\[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 3\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}.\]
+चूँकि यह सदिश \(\vec{b}\) के लंबवत है:
+\[\left(3\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\right) \cdot \vec{b} = 0 \implies 3|\vec{b}|^2 - (\vec{a} \cdot \vec{b})(\vec{c} \cdot \vec{b}) = 0.\]
+\(|\vec{b}|^2 = 4\) और \(\vec{b} \cdot \vec{c} = 4\) रखने पर:
+\[3(4) - 4(\vec{a} \cdot \vec{b}) = 0 \implies \vec{a} \cdot \vec{b} = 3.\]
+अब प्रत्येक ज्यामितीय राशि का मान निकालते हैं:
+&lt;br/&gt;• \(\vec{a}\) और \(\vec{b}\) के बीच कोण \(\theta\) के लिए: \(\cos\theta = \dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|} = \dfrac{3}{2\cdot 2} = \dfrac{3}{4} \neq \dfrac{1}{2}\), अतः कोण \(\dfrac{\pi}{3}\) नहीं है।
+&lt;br/&gt;• \(|\vec{a} \times (\vec{b} \times \vec{c})|\) के लिए: चूँकि \(\vec{a}\cdot\vec{b} = 3\), इसलिए \(\vec{a} \times (\vec{b} \times \vec{c}) = 3(\vec{b} - \vec{c})\)। अब,
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b}\cdot\vec{c}) = 4 + 9 - 2(4) = 5 \implies |\vec{b} - \vec{c}| = \sqrt{5}.\]
+अतः \(|\vec{a} \times (\vec{b} \times \vec{c})| = 3\sqrt{5}\) है।
+&lt;br/&gt;• समांतरषटफलक के आयतन \(V = |[\vec{a}\ \vec{b}\ \vec{c}]|\) के लिए:
+\[V^2 = \det \begin{pmatrix} 4 &amp;amp; 3 &amp;amp; 3 \\ 3 &amp;amp; 4 &amp;amp; 4 \\ 3 &amp;amp; 4 &amp;amp; 9 \end{pmatrix} = 4(36 - 16) - 3(27 - 12) + 3(12 - 12) = 80 - 45 = 35.\]
+अतः आयतन \(V = \sqrt{35}\) है।
+&lt;br/&gt;• \(\vec{b} \times \vec{c}\) पर \(\vec{a}\) के प्रक्षेप के लिए:
+\[|\vec{b} \times \vec{c}| = \sqrt{|\vec{b}|^2|\vec{c}|^2 - (\vec{b}\cdot\vec{c})^2} = \sqrt{4(9) - 16} = \sqrt{20} = 2\sqrt{5}.\]
+अतः प्रक्षेप का परिमाण \(\dfrac{\sqrt{35}}{2\sqrt{5}} = \dfrac{\sqrt{7}}{2} \neq \sqrt{7}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि ग्राम आव्यूह के सभी अग्रणी मुख्य उपसारणिक (\(4\), \(7\), और \(35\)) पूर्णतः धनात्मक हैं, \(\mathbb{R}^3\) में ऐसे असमतलीय सदिश विद्यमान हैं। सही कथन ये हैं कि \(|\vec{a} \times (\vec{b} \times \vec{c})| = 3\sqrt{5}\) तथा सह-आदिम कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले समांतरषटफलक का आयतन \(\sqrt{35}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(|\vec{a} \times (\vec{b} \times \vec{c})| = 3\sqrt{5}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The angle between \(\vec{a}\) and \(\vec{b}\) is \(\dfrac{\pi}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{35}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The magnitude of the projection of \(\vec{a}\) onto \(\vec{b} \times \vec{c}\) is \(\sqrt{7}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by parabola and modulus curve</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be the area (in square units) of the bounded region enclosed by the curves \(y = x^2 - 4x + 5\) and \(y = 7 - |x - 2|\). Find the value of \(3A\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(A\), वक्रों \(y = x^2 - 4x + 5\) और \(y = 7 - |x - 2|\) से घिरे परिबद्ध क्षेत्र का क्षेत्रफल (वर्ग इकाइयों में) है। \(3A\) का मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two curves in the \(xy\)-plane: \(y = x^2 - 4x + 5\) and \(y = 7 - |x - 2|\). Their enclosed area is denoted by \(A\), and we need to find \(3A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is non-negative and equals \(\int_{a}^{b} \left(y_{\text{upper}}(x) - y_{\text{lower}}(x)\right) dx\), where \([a, b]\) is the interval between the points of intersection.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Completing the square gives \(x^2 - 4x + 5 = (x - 2)^2 + 1\). By shifting the coordinate origin to \(x = 2\) via the substitution \(u = x - 2\) (\(du = dx\)), both curves become even functions of \(u\): \(y = u^2 + 1\) and \(y = 7 - |u|\). For an even integrand \(g(u)\), \(\int_{-L}^{L} g(u)\,du = 2\int_{0}^{L} g(u)\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(u = x - 2\). The two curves are \(y = u^2 + 1\) and \(y = 7 - |u|\). To find the points of intersection, set them equal:
+\[u^2 + 1 = 7 - |u| \implies |u|^2 + |u| - 6 = 0 \implies (|u| + 3)(|u| - 2) = 0.\]
+Since \(|u| \ge 0\), we obtain \(|u| = 2\), which gives \(u = -2\) and \(u = 2\) (corresponding to \(x = 0\) and \(x = 4\)).
+On the interval \([-2, 2]\), we have \(7 - |u| \ge u^2 + 1\) (for instance, at \(u = 0\), \(7 &amp;gt; 1\)).
+Therefore, the enclosed area \(A\) is:
+\[A = \int_{-2}^{2} \left((7 - |u|) - (u^2 + 1)\right) du = 2\int_{0}^{2} \left(6 - u - u^2\right) du.\]
+Evaluating the integral:
+\[A = 2\left[6u - \frac{u^2}{2} - \frac{u^3}{3}\right]_{0}^{2} = 2\left(12 - \frac{4}{2} - \frac{8}{3}\right) = 2\left(10 - \frac{8}{3}\right) = 2\left(\frac{22}{3}\right) = \frac{44}{3}.\]
+Multiplying by \(3\):
+\[3A = 3 \times \frac{44}{3} = 44.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), both curves give \(y = 5\); at \(x = 4\), both curves give \(y = 5\); at \(x = 2\), the parabola reaches its minimum \(y = 1\) and the modulus curve reaches its maximum \(y = 7\). Thus the area is strictly positive and less than the bounding rectangle of width \(4\) and height \(6\) (area \(24\)), and indeed \(\dfrac{44}{3} \approx 14.67 &amp;lt; 24\). The final value of \(3A\) is \(44\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और प्रतिबंध&lt;/strong&gt;&lt;br/&gt;हमें \(xy\)-समतल में दो वक्र \(y = x^2 - 4x + 5\) और \(y = 7 - |x - 2|\) दिए गए हैं। इनके द्वारा घिरे क्षेत्र का क्षेत्रफल \(A\) है, तथा हमें \(3A\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;क्षेत्रफल अऋणात्मक होता है और \(\int_{a}^{b} \left(y_{\text{ऊपरी}}(x) - y_{\text{निचला}}(x)\right) dx\) के बराबर होता है, जहाँ \([a, b]\) प्रतिच्छेदन बिंदुओं के बीच का अंतराल है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;पूर्ण वर्ग बनाने पर \(x^2 - 4x + 5 = (x - 2)^2 + 1\) प्राप्त होता है। प्रतिस्थापन \(u = x - 2\) (\(du = dx\)) द्वारा मूल बिंदु को \(x = 2\) पर स्थानांतरित करने पर दोनों वक्र \(u\) के सम फलन बन जाते हैं: \(y = u^2 + 1\) और \(y = 7 - |u|\)। सम समाकल्य \(g(u)\) के लिए \(\int_{-L}^{L} g(u)\,du = 2\int_{0}^{L} g(u)\,du\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(u = x - 2\)। दोनों वक्र \(y = u^2 + 1\) और \(y = 7 - |u|\) हैं। प्रतिच्छेदन बिंदु ज्ञात करने के लिए दोनों को बराबर रखने पर:
+\[u^2 + 1 = 7 - |u| \implies |u|^2 + |u| - 6 = 0 \implies (|u| + 3)(|u| - 2) = 0.\]
+चूँकि \(|u| \ge 0\) है, हमें \(|u| = 2\) प्राप्त होता है, जिससे \(u = -2\) और \(u = 2\) (अर्थात् \(x = 0\) और \(x = 4\)) मिलते हैं।
+अंतराल \([-2, 2]\) पर \(7 - |u| \ge u^2 + 1\) है (उदाहरण के लिए \(u = 0\) पर \(7 &amp;gt; 1\) है)।
+अतः परिबद्ध क्षेत्रफल \(A\) है:
+\[A = \int_{-2}^{2} \left((7 - |u|) - (u^2 + 1)\right) du = 2\int_{0}^{2} \left(6 - u - u^2\right) du.\]
+समाकलन का मान निकालने पर:
+\[A = 2\left[6u - \frac{u^2}{2} - \frac{u^3}{3}\right]_{0}^{2} = 2\left(12 - \frac{4}{2} - \frac{8}{3}\right) = 2\left(10 - \frac{8}{3}\right) = 2\left(\frac{22}{3}\right) = \frac{44}{3}.\]
+\(3\) से गुणा करने पर:
+\[3A = 3 \times \frac{44}{3} = 44.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x = 0\) पर दोनों वक्र \(y = 5\) देते हैं; \(x = 4\) पर दोनों वक्र \(y = 5\) देते हैं; \(x = 2\) पर परवलय का न्यूनतम मान \(y = 1\) और मापांक वक्र का अधिकतम मान \(y = 7\) है। अतः क्षेत्रफल धनात्मक है तथा चौड़ाई \(4\) और ऊँचाई \(6\) वाले आयत के क्षेत्रफल (\(24\)) से कम है, और वास्तव में \(\dfrac{44}{3} \approx 14.67 &amp;lt; 24\) है। \(3A\) का अंतिम मान \(44\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>44</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

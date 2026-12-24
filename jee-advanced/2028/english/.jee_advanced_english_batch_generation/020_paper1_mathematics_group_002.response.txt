@@ -1,0 +1,52 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Volume of parallelepiped from vector equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = -\hat{i} + 5\hat{j} + 3\hat{k}\) be two vectors in \(\mathbb{R}^3\). Suppose a vector \(\vec{x}\) satisfies the vector equation&lt;/p&gt;
+\[\vec{x} + (\vec{x} \times \vec{a}) = \vec{b}\]
+&lt;p&gt;What is the volume of the parallelepiped whose coterminous edges are represented by the vectors \(\vec{a}\), \(\vec{b}\), and \(\vec{x}\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = -\hat{i} + 5\hat{j} + 3\hat{k}\) in \(\mathbb{R}^3\), and a vector \(\vec{x}\) satisfying \(\vec{x} + (\vec{x} \times \vec{a}) = \vec{b}\). We need to find the volume \(V\) of the parallelepiped formed by the coterminous edges \(\vec{a}\), \(\vec{b}\), and \(\vec{x}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard right-handed Cartesian orthonormal basis \(\{\hat{i}, \hat{j}, \hat{k}\}\). Volume is a non-negative geometric quantity, so it is given by the absolute value of the scalar triple product of the three edge vectors.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \((\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u}\).&lt;br/&gt;2. Orthogonality of cross product: \((\vec{x} \times \vec{a}) \cdot \vec{a} = 0\).&lt;br/&gt;3. Volume of a parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{x}\): \(V = |[\vec{a}\ \vec{b}\ \vec{x}]| = |\vec{x} \cdot (\vec{a} \times \vec{b})|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(|\vec{a}|^2\), \(\vec{a} \cdot \vec{b}\), and \(\vec{a} \times \vec{b}\):&lt;br/&gt;
+\[|\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3\]
+\[\vec{a} \cdot \vec{b} = (1)(-1) + (1)(5) + (1)(3) = -1 + 5 + 3 = 7\]
+\[\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 1 &amp; 1 \\ -1 &amp; 5 &amp; 3 \end{vmatrix} = (3 - 5)\hat{i} - (3 - (-1))\hat{j} + (5 - (-1))\hat{k} = -2\hat{i} - 4\hat{j} + 6\hat{k}\]
+Next, take the dot product of \(\vec{x} + (\vec{x} \times \vec{a}) = \vec{b}\) with \(\vec{a}\):&lt;br/&gt;
+\[\vec{x} \cdot \vec{a} + (\vec{x} \times \vec{a}) \cdot \vec{a} = \vec{b} \cdot \vec{a} \implies \vec{x} \cdot \vec{a} = 7\]
+Now, take the cross product of \(\vec{x} + (\vec{x} \times \vec{a}) = \vec{b}\) with \(\vec{a}\) on the right:&lt;br/&gt;
+\[(\vec{x} \times \vec{a}) + (\vec{x} \times \vec{a}) \times \vec{a} = \vec{b} \times \vec{a}\]
+Using the vector triple product identity, \((\vec{x} \times \vec{a}) \times \vec{a} = (\vec{x} \cdot \vec{a})\vec{a} - |\vec{a}|^2 \vec{x} = 7\vec{a} - 3\vec{x}\). Also, from the given equation, \(\vec{x} \times \vec{a} = \vec{b} - \vec{x}\), and \(\vec{b} \times \vec{a} = -(\vec{a} \times \vec{b})\). Substituting these into the equation gives:&lt;br/&gt;
+\[(\vec{b} - \vec{x}) + (7\vec{a} - 3\vec{x}) = -(\vec{a} \times \vec{b})\]
+\[4\vec{x} = \vec{b} + 7\vec{a} + (\vec{a} \times \vec{b})\]
+Substituting the component forms:&lt;br/&gt;
+\[4\vec{x} = (-\hat{i} + 5\hat{j} + 3\hat{k}) + (7\hat{i} + 7\hat{j} + 7\hat{k}) + (-2\hat{i} - 4\hat{j} + 6\hat{k}) = 4\hat{i} + 8\hat{j} + 16\hat{k}\]
+Dividing by \(4\), we obtain:&lt;br/&gt;
+\[\vec{x} = \hat{i} + 2\hat{j} + 4\hat{k}\]
+Finally, compute the volume \(V\) of the parallelepiped:&lt;br/&gt;
+\[V = |\vec{x} \cdot (\vec{a} \times \vec{b})| = |(1)(-2) + (2)(-4) + (4)(6)| = |-2 - 8 + 24| = 14\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verify \(\vec{x} + (\vec{x} \times \vec{a}) = \vec{b}\) with \(\vec{x} = \hat{i} + 2\hat{j} + 4\hat{k}\):&lt;br/&gt;
+\(\vec{x} \times \vec{a} = (2 - 4)\hat{i} - (1 - 4)\hat{j} + (1 - 2)\hat{k} = -2\hat{i} + 3\hat{j} - \hat{k}\), so \(\vec{x} + (\vec{x} \times \vec{a}) = -\hat{i} + 5\hat{j} + 3\hat{k} = \vec{b}\).&lt;br/&gt;
+Also, using \(V = |\vec{b} \cdot (\vec{x} \times \vec{a})| = |\vec{b} \cdot (\vec{b} - \vec{x})| = ||\vec{b}|^2 - \vec{b} \cdot \vec{x}| = |(1 + 25 + 9) - (-1 + 10 + 12)| = |35 - 21| = 14\).&lt;br/&gt;
+The volume of the parallelepiped is \(14\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(7\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(21\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(14\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(28\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

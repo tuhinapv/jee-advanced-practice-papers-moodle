@@ -1,0 +1,66 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Magnitude of vector from dot products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 4\), \(\vec{a} \cdot \vec{b} = 3\), \(\vec{b} \cdot \vec{c} = 6\), and \(\vec{c} \cdot \vec{a} = 2\). If \(\vec{r}\) is a vector in \(\mathbb{R}^3\) satisfying \(\vec{r} \cdot \vec{a} = 6\), \(\vec{r} \cdot \vec{b} = 9\), and \(\vec{r} \cdot \vec{c} = 0\), then the value of \(|\vec{r}|\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\), and pairwise dot products \(\vec{a} \cdot \vec{b} = 3\), \(\vec{b} \cdot \vec{c} = 6\), and \(\vec{c} \cdot \vec{a} = 2\). A vector \(\vec{r} \in \mathbb{R}^3\) satisfies \(\vec{r} \cdot \vec{a} = 6\), \(\vec{r} \cdot \vec{b} = 9\), and \(\vec{r} \cdot \vec{c} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the usual dot product and cross product. To express \(\vec{r}\) uniquely in terms of \(\vec{a}, \vec{b}, \vec{c}\) (or their reciprocal system), we first verify that \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent (non-coplanar) by checking that the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The square of the scalar triple product is given by the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. Any vector \(\vec{r} \in \mathbb{R}^3\) can be expressed in the reciprocal basis of non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c}\) as:
+\[\vec{r} = \frac{(\vec{r}\cdot\vec{a})(\vec{b}\times\vec{c}) + (\vec{r}\cdot\vec{b})(\vec{c}\times\vec{a}) + (\vec{r}\cdot\vec{c})(\vec{a}\times\vec{b})}{[\vec{a}\ \vec{b}\ \vec{c}]}.\]
+3. Lagrange's identity for the magnitude of a cross product:
+\[|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2 |\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the Gram determinant using \(|\vec{a}|^2 = 4\), \(|\vec{b}|^2 = 9\), and \(|\vec{c}|^2 = 16\):
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp; 3 &amp; 2 \\ 3 &amp; 9 &amp; 6 \\ 2 &amp; 6 &amp; 16 \end{vmatrix} = 4(9 \cdot 16 - 6 \cdot 6) - 3(3 \cdot 16 - 6 \cdot 2) + 2(3 \cdot 6 - 9 \cdot 2)\]
+\[= 4(144 - 36) - 3(48 - 12) + 2(18 - 18) = 4(108) - 3(36) + 0 = 432 - 108 = 324.\]
+Since \([\vec{a}\ \vec{b}\ \vec{c}]^2 = 324 \neq 0\), the vectors \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar.
+
+Next, substitute \(\vec{r} \cdot \vec{a} = 6\), \(\vec{r} \cdot \vec{b} = 9\), and \(\vec{r} \cdot \vec{c} = 0\) into the reciprocal basis expansion:
+\[\vec{r} = \frac{6(\vec{b} \times \vec{c}) + 9(\vec{c} \times \vec{a}) + 0(\vec{a} \times \vec{b})}{[\vec{a}\ \vec{b}\ \vec{c}]} = \frac{3(2\vec{b} - 3\vec{a}) \times \vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]}.\]
+Taking the squared magnitude of \(\vec{r}\):
+\[|\vec{r}|^2 = \frac{9|(2\vec{b} - 3\vec{a}) \times \vec{c}|^2}{[\vec{a}\ \vec{b}\ \vec{c}]^2} = \frac{9}{324}|(2\vec{b} - 3\vec{a}) \times \vec{c}|^2 = \frac{1}{36}|(2\vec{b} - 3\vec{a}) \times \vec{c}|^2.\]
+Let \(\vec{u} = 2\vec{b} - 3\vec{a}\). We compute \(|\vec{u}|^2\) and \(\vec{u} \cdot \vec{c}\):
+\[|\vec{u}|^2 = |2\vec{b} - 3\vec{a}|^2 = 4|\vec{b}|^2 + 9|\vec{a}|^2 - 12(\vec{a} \cdot \vec{b}) = 4(9) + 9(4) - 12(3) = 36 + 36 - 36 = 36,\]
+\[\vec{u} \cdot \vec{c} = (2\vec{b} - 3\vec{a}) \cdot \vec{c} = 2(\vec{b} \cdot \vec{c}) - 3(\vec{a} \cdot \vec{c}) = 2(6) - 3(2) = 12 - 6 = 6.\]
+Using Lagrange's identity with \(|\vec{c}|^2 = 16\):
+\[|\vec{u} \times \vec{c}|^2 = |\vec{u}|^2|\vec{c}|^2 - (\vec{u} \cdot \vec{c})^2 = 36 \times 16 - 6^2 = 576 - 36 = 540.\]
+Therefore,
+\[|\vec{r}|^2 = \frac{540}{36} = 15 \implies |\vec{r}| = \sqrt{15}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a direct check, notice that \(\vec{r} = \vec{a} + \vec{b} - \frac{1}{2}\vec{c}\) satisfies all three dot-product conditions:
+\[\vec{r}\cdot\vec{a} = 4 + 3 - 1 = 6, \quad \vec{r}\cdot\vec{b} = 3 + 9 - 3 = 9, \quad \vec{r}\cdot\vec{c} = 2 + 6 - 8 = 0.\]
+Its squared magnitude is \(|\vec{a} + \vec{b} - \frac{1}{2}\vec{c}|^2 = 4 + 9 + 4 + 2(3 - 3 - 1) = 17 - 2 = 15\), confirming \(|\vec{r}| = \sqrt{15}\). The magnitude \(|\vec{r}|\) is \(\sqrt{15}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{17}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{15}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(3\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

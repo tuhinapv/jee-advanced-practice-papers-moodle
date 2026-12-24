@@ -1,0 +1,51 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Magnitude of vector satisfying cross and dot product conditions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\). Suppose \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), and \(\vec{c} \cdot \vec{a} = 2\). If a vector \(\vec{r}\) satisfies the equations \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\), then the magnitude \(|\vec{r}|\) is equal to:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\) तीन सदिश इस प्रकार हैं कि \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), तथा \(|\vec{c}| = 3\) है। मान लीजिए \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), और \(\vec{c} \cdot \vec{a} = 2\) है। यदि एक सदिश \(\vec{r}\) समीकरणों \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) तथा \(\vec{r} \cdot \vec{a} = 0\) को संतुष्ट करता है, तो परिमाण \(|\vec{r}|\) किसके बराबर है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c}\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\). Their pairwise dot products are \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), and \(\vec{c} \cdot \vec{a} = 2\). The unknown vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in three-dimensional Euclidean space \(\mathbb{R}^3\) with standard dot and cross product conventions. Since \(|\vec{b}| = 2 \neq 0\), \(\vec{b}\) is a non-zero vector. Two vectors have a zero cross product if and only if they are collinear.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Distributivity of the cross product: \(\vec{u} \times \vec{b} - \vec{v} \times \vec{b} = (\vec{u} - \vec{v}) \times \vec{b}\).&lt;br/&gt;2. Collinearity condition: For \(\vec{b} \neq \vec{0}\), \(\vec{w} \times \vec{b} = \vec{0} \iff \vec{w} = \lambda \vec{b}\) for some scalar \(\lambda \in \mathbb{R}\).&lt;br/&gt;3. Magnitude squared of a linear combination: \(|\vec{c} + \lambda \vec{b}|^2 = |\vec{c}|^2 + 2\lambda(\vec{b} \cdot \vec{c}) + \lambda^2 |\vec{b}|^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewrite the given cross product equation:&lt;br/&gt;\[\vec{r} \times \vec{b} - \vec{c} \times \vec{b} = \vec{0} \implies (\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\]&lt;br/&gt;Since \(\vec{b} \neq \vec{0}\), there exists a real scalar \(\lambda\) such that:&lt;br/&gt;\[\vec{r} - \vec{c} = \lambda \vec{b} \implies \vec{r} = \vec{c} + \lambda \vec{b}\]&lt;br/&gt;Now apply the condition \(\vec{r} \cdot \vec{a} = 0\):&lt;br/&gt;\[(\vec{c} + \lambda \vec{b}) \cdot \vec{a} = 0 \implies \vec{c} \cdot \vec{a} + \lambda(\vec{b} \cdot \vec{a}) = 0\]&lt;br/&gt;Substitute \(\vec{c} \cdot \vec{a} = 2\) and \(\vec{b} \cdot \vec{a} = \vec{a} \cdot \vec{b} = 1\):&lt;br/&gt;\[2 + \lambda(1) = 0 \implies \lambda = -2\]&lt;br/&gt;Thus, \(\vec{r} = \vec{c} - 2\vec{b}\). Computing the square of its magnitude:&lt;br/&gt;\[|\vec{r}|^2 = |\vec{c} - 2\vec{b}|^2 = |\vec{c}|^2 - 4(\vec{b} \cdot \vec{c}) + 4|\vec{b}|^2\]&lt;br/&gt;\[|\vec{r}|^2 = 3^2 - 4(2) + 4(2^2) = 9 - 8 + 16 = 17\]&lt;br/&gt;Taking the positive square root gives \(|\vec{r}| = \sqrt{17}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verify the conditions for \(\vec{r} = \vec{c} - 2\vec{b}\): \(\vec{r} \cdot \vec{a} = \vec{c} \cdot \vec{a} - 2(\vec{b} \cdot \vec{a}) = 2 - 2(1) = 0\), and \(\vec{r} \times \vec{b} = (\vec{c} - 2\vec{b}) \times \vec{b} = \vec{c} \times \vec{b} - \vec{0} = \vec{c} \times \vec{b}\). Both conditions hold, and \(|\vec{r}| &gt; 0\). Therefore, the required magnitude \(|\vec{r}|\) is \(\sqrt{17}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें तीन सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जिनके परिमाण \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), तथा \(|\vec{c}| = 3\) हैं। उनके युग्मवार अदिश गुणनफल \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 2\), और \(\vec{c} \cdot \vec{a} = 2\) हैं। अज्ञात सदिश \(\vec{r}\) समीकरणों \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) तथा \(\vec{r} \cdot \vec{a} = 0\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी सदिश मानक अदिश और सदिश गुणनफल परिपाटियों के साथ त्रि-विमीय यूक्लिडियन समष्टि \(\mathbb{R}^3\) में स्थित हैं। चूँकि \(|\vec{b}| = 2 \neq 0\), अतः \(\vec{b}\) एक अशून्य सदिश है। दो सदिशों का सदिश गुणनफल शून्य होता है यदि और केवल यदि वे संरेख हों।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश गुणनफल का वितरण नियम: \(\vec{u} \times \vec{b} - \vec{v} \times \vec{b} = (\vec{u} - \vec{v}) \times \vec{b}\)।&lt;br/&gt;2. संरेखता की शर्त: \(\vec{b} \neq \vec{0}\) के लिए, \(\vec{w} \times \vec{b} = \vec{0} \iff \vec{w} = \lambda \vec{b}\), जहाँ \(\lambda \in \mathbb{R}\) कोई अदिश है।&lt;br/&gt;3. रैखिक संचय के परिमाण का वर्ग: \(|\vec{c} + \lambda \vec{b}|^2 = |\vec{c}|^2 + 2\lambda(\vec{b} \cdot \vec{c}) + \lambda^2 |\vec{b}|^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए सदिश गुणनफल समीकरण को पुनः लिखने पर:&lt;br/&gt;\[\vec{r} \times \vec{b} - \vec{c} \times \vec{b} = \vec{0} \implies (\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\]&lt;br/&gt;चूँकि \(\vec{b} \neq \vec{0}\), इसलिए एक वास्तविक अदिश \(\lambda\) का अस्तित्व इस प्रकार है कि:&lt;br/&gt;\[\vec{r} - \vec{c} = \lambda \vec{b} \implies \vec{r} = \vec{c} + \lambda \vec{b}\]&lt;br/&gt;अब शर्त \(\vec{r} \cdot \vec{a} = 0\) का उपयोग करने पर:&lt;br/&gt;\[(\vec{c} + \lambda \vec{b}) \cdot \vec{a} = 0 \implies \vec{c} \cdot \vec{a} + \lambda(\vec{b} \cdot \vec{a}) = 0\]&lt;br/&gt;\(\vec{c} \cdot \vec{a} = 2\) तथा \(\vec{b} \cdot \vec{a} = \vec{a} \cdot \vec{b} = 1\) रखने पर:&lt;br/&gt;\[2 + \lambda(1) = 0 \implies \lambda = -2\]&lt;br/&gt;अतः, \(\vec{r} = \vec{c} - 2\vec{b}\)। इसके परिमाण का वर्ग ज्ञात करने पर:&lt;br/&gt;\[|\vec{r}|^2 = |\vec{c} - 2\vec{b}|^2 = |\vec{c}|^2 - 4(\vec{b} \cdot \vec{c}) + 4|\vec{b}|^2\]&lt;br/&gt;\[|\vec{r}|^2 = 3^2 - 4(2) + 4(2^2) = 9 - 8 + 16 = 17\]&lt;br/&gt;धनात्मक वर्गमूल लेने पर \(|\vec{r}| = \sqrt{17}\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\vec{r} = \vec{c} - 2\vec{b}\) के लिए दोनों शर्तों की जाँच करें: \(\vec{r} \cdot \vec{a} = \vec{c} \cdot \vec{a} - 2(\vec{b} \cdot \vec{a}) = 2 - 2(1) = 0\), तथा \(\vec{r} \times \vec{b} = (\vec{c} - 2\vec{b}) \times \vec{b} = \vec{c} \times \vec{b} - \vec{0} = \vec{c} \times \vec{b}\)। दोनों शर्तें संतुष्ट होती हैं, और \(|\vec{r}| &gt; 0\) है। अतः अभीष्ट परिमाण \(|\vec{r}|\) का मान \(\sqrt{17}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{21}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\sqrt{17}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{33}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

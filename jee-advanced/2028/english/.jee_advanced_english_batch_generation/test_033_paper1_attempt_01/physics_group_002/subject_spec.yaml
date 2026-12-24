@@ -1,0 +1,82 @@
+schema_version: '1.0'
+exam_name: JEE Advanced
+paper_title: Paper 1 - Physics - Group 2
+duration_minutes: 180
+difficulty_mix: easy:0,medium:0.53,hard:0.47
+chapter_generation:
+  enabled: true
+  max_questions_per_request: 15
+total_marks: 3.0
+paper_instructions:
+- Follow the marking scheme for each question type.
+- Numerical answers must follow the configured two-decimal-place truncation rule.
+- Matching-list questions must contain List-I with four entries and List-II with five
+  entries, followed by four candidate combinations with exactly one correct option.
+instruction_profile:
+  exam:
+    name: JEE Advanced
+    paper_name: Paper 1 - Physics
+    duration_minutes: 180
+    total_marks: 3.0
+  global_instructions:
+  - Follow the section-specific question counts and marking rules below.
+  - For multiple-correct questions, one or more options may be correct; implement
+    the stated partial-credit and negative-marking rules.
+  - Numerical answers must be entered as values truncated to at most two decimal places.
+  - Each matching-list set is one single-correct MCQ with four List-I entries and
+    five List-II entries.
+  - Generate exactly 1 questions for Physics using only the chapter quotas specified
+    in the user request.
+  generation_policy:
+    question_count_mode: exact
+    require_standalone_questions: true
+    require_solution: true
+    randomize_options: true
+    vary_correct_option_position: true
+    allow_question_type_substitution: false
+  calibration:
+    style:
+    - conceptually rigorous
+    - multi-step reasoning
+    - syllabus-bound
+    calculation_level: high
+    avoid:
+    - trivial recall
+    - ambiguous wording
+    - out-of-syllabus concepts
+  sections:
+  - id: physics_single_correct
+    name: Single Correct Option
+    subject: Physics
+    question_count: 1
+    question_types:
+    - type: diagram-image
+      count: 1
+    scoring:
+      mode: single-choice
+      correct: 3
+      incorrect: -1
+      unanswered: 0
+sections:
+- id: physics_single_correct
+  name: Single Correct Option
+  subject: Physics
+  question_count: 1
+  question_types:
+  - type: diagram-image
+    count: 1
+  scoring:
+    mode: single-choice
+    correct: 3
+    incorrect: -1
+    unanswered: 0
+subjects:
+- name: Physics
+  total_questions: 1
+  syllabus_file: group_syllabus.md
+question_types:
+  mode: exact
+  types:
+  - type: diagram-image
+    count: 1
+total_questions: 1

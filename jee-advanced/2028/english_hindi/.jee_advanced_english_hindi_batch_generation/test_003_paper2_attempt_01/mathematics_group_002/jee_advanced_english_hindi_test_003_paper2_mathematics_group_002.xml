@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Area bounded by circle and modulus curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the region \(R = \left\{(x, y) \in \mathbb{R}^2 : |x - 1| \le y \le \sqrt{5 - x^2}\right\}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;क्षेत्र \(R = \left\{(x, y) \in \mathbb{R}^2 : |x - 1| \le y \le \sqrt{5 - x^2}\right\}\) का क्षेत्रफल (वर्ग इकाइयों में) ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) is defined by the inequalities \(|x - 1| \le y \le \sqrt{5 - x^2}\), where the lower boundary is \(y_1(x) = |x - 1|\) and the upper boundary is the upper semicircle \(y_2(x) = \sqrt{5 - x^2}\) of the circle \(x^2 + y^2 = 5\) with radius \(\sqrt{5}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is taken as a non-negative scalar quantity obtained by integrating the vertical height \((y_{\text{upper}} - y_{\text{lower}})\) with respect to \(x\) over the interval where \(y_1(x) \le y_2(x)\). The principal square root \(\sqrt{5 - x^2} \ge 0\) is defined on \([-\sqrt{5}, \sqrt{5}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard integral: \(\displaystyle \int \sqrt{a^2 - x^2}\,dx = \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right) + C\).&lt;br/&gt;2. Inverse trigonometric identity: \(\sin^{-1}(u) + \cos^{-1}(u) = \frac{\pi}{2}\) for \(u \in [-1, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the points of intersection by setting \(|x - 1| = \sqrt{5 - x^2}\). Squaring both sides gives \((x - 1)^2 = 5 - x^2\), which simplifies to \(2x^2 - 2x - 4 = 0\), or \(x^2 - x - 2 = 0\). Factoring yields \((x - 2)(x + 1) = 0\), so \(x = -1\) and \(x = 2\). Both values satisfy \(|x - 1| \ge 0\) and lie within \([-\sqrt{5}, \sqrt{5}]\). At \(x = 0\), \(|0 - 1| = 1 &amp;lt; \sqrt{5}\), confirming that \(|x - 1| \le \sqrt{5 - x^2}\) holds on \([-1, 2]\).&lt;br/&gt;Thus, the required area is:&lt;br/&gt;\[A = \int_{-1}^{2} \left(\sqrt{5 - x^2} - |x - 1|\right) dx = \int_{-1}^{2} \sqrt{5 - x^2}\,dx - \int_{-1}^{2} |x - 1|\,dx\]&lt;br/&gt;Evaluating the first integral with \(a = \sqrt{5}\):&lt;br/&gt;\[I_1 = \left[\frac{x}{2}\sqrt{5 - x^2} + \frac{5}{2}\sin^{-1}\left(\frac{x}{\sqrt{5}}\right)\right]_{-1}^{2}\]&lt;br/&gt;\[I_1 = \left(1\cdot\sqrt{1} + \frac{5}{2}\sin^{-1}\left(\frac{2}{\sqrt{5}}\right)\right) - \left(-\frac{1}{2}\cdot\sqrt{4} + \frac{5}{2}\sin^{-1}\left(-\frac{1}{\sqrt{5}}\right)\right)\]\[I_1 = 2 + \frac{5}{2}\left(\sin^{-1}\left(\frac{2}{\sqrt{5}}\right) + \sin^{-1}\left(\frac{1}{\sqrt{5}}\right)\right)\]&lt;br/&gt;Since \(\left(\frac{2}{\sqrt{5}}\right)^2 + \left(\frac{1}{\sqrt{5}}\right)^2 = 1\), we have \(\sin^{-1}\left(\frac{2}{\sqrt{5}}\right) = \cos^{-1}\left(\frac{1}{\sqrt{5}}\right)\), so the sum of the two inverse sines equals \(\frac{\pi}{2}\). Hence:&lt;br/&gt;\[I_1 = 2 + \frac{5}{2}\cdot\frac{\pi}{2} = 2 + \frac{5\pi}{4}\]&lt;br/&gt;Evaluating the second integral by splitting at \(x = 1\):&lt;br/&gt;\[I_2 = \int_{-1}^{1} (1 - x)\,dx + \int_{1}^{2} (x - 1)\,dx = \left[x - \frac{x^2}{2}\right]_{-1}^{1} + \left[\frac{x^2}{2} - x\right]_{1}^{2} = \left(\frac{1}{2} - \left(-\frac{3}{2}\right)\right) + \left(0 - \left(-\frac{1}{2}\right)\right) = 2 + \frac{1}{2} = \frac{5}{2}\]&lt;br/&gt;Subtracting \(I_2\) from \(I_1\):&lt;br/&gt;\[A = 2 + \frac{5\pi}{4} - \frac{5}{2} = \frac{5\pi}{4} - \frac{1}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Geometrically, the intersection points \(P(-1, 2)\) and \(Q(2, 1)\) on \(x^2 + y^2 = 5\) satisfy \(\overrightarrow{OP} \cdot \overrightarrow{OQ} = (-1)(2) + (2)(1) = 0\), forming a right-angled circular sector of area \(\frac{1}{4}\pi(\sqrt{5})^2 = \frac{5\pi}{4}\). Adding the two right triangles under \(OP\) and \(OQ\) gives \(I_1 = \frac{5\pi}{4} + 2\), and subtracting the triangular area under \(|x-1|\) leaves \(\frac{5\pi}{4} - \frac{1}{2} \approx 3.43 &amp;gt; 0\). The area of the region \(R\) is \(\frac{5\pi}{4} - \frac{1}{2}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;क्षेत्र \(R\) असमिकाओं \(|x - 1| \le y \le \sqrt{5 - x^2}\) द्वारा परिभाषित है, जहाँ निचली सीमा \(y_1(x) = |x - 1|\) है और ऊपरी सीमा त्रिज्या \(\sqrt{5}\) वाले वृत्त \(x^2 + y^2 = 5\) का ऊपरी अर्धवृत्त \(y_2(x) = \sqrt{5 - x^2}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;क्षेत्रफल को एक ऋणेतर अदिश राशि के रूप में लिया जाता है, जिसे उस अंतराल पर जहाँ \(y_1(x) \le y_2(x)\) है, ऊर्ध्वाधर ऊँचाई \((y_{\text{ऊपरी}} - y_{\text{निचली}})\) का \(x\) के सापेक्ष समाकलन करके प्राप्त किया जाता है। मुख्य वर्गमूल \(\sqrt{5 - x^2} \ge 0\) अंतराल \([-\sqrt{5}, \sqrt{5}]\) पर परिभाषित है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. मानक समाकल: \(\displaystyle \int \sqrt{a^2 - x^2}\,dx = \frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\left(\frac{x}{a}\right) + C\)।&lt;br/&gt;2. प्रतिलोम त्रिकोणमितीय सर्वसमिका: \(u \in [-1, 1]\) के लिए \(\sin^{-1}(u) + \cos^{-1}(u) = \frac{\pi}{2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, प्रतिच्छेदन बिंदु ज्ञात करने के लिए \(|x - 1| = \sqrt{5 - x^2}\) रखते हैं। दोनों पक्षों का वर्ग करने पर \((x - 1)^2 = 5 - x^2\) प्राप्त होता है, जो सरल होकर \(2x^2 - 2x - 4 = 0\) या \(x^2 - x - 2 = 0\) बनता है। गुणनखंड करने पर \((x - 2)(x + 1) = 0\), अतः \(x = -1\) और \(x = 2\) प्राप्त होते हैं। दोनों मान \(|x - 1| \ge 0\) को संतुष्ट करते हैं और \([-\sqrt{5}, \sqrt{5}]\) में स्थित हैं। \(x = 0\) पर \(|0 - 1| = 1 &amp;lt; \sqrt{5}\) है, जो पुष्टि करता है कि अंतराल \([-1, 2]\) पर \(|x - 1| \le \sqrt{5 - x^2}\) सत्य है।&lt;br/&gt;अतः अभीष्ट क्षेत्रफल है:&lt;br/&gt;\[A = \int_{-1}^{2} \left(\sqrt{5 - x^2} - |x - 1|\right) dx = \int_{-1}^{2} \sqrt{5 - x^2}\,dx - \int_{-1}^{2} |x - 1|\,dx\]&lt;br/&gt;\(a = \sqrt{5}\) के साथ पहले समाकल का मान ज्ञात करने पर:&lt;br/&gt;\[I_1 = \left[\frac{x}{2}\sqrt{5 - x^2} + \frac{5}{2}\sin^{-1}\left(\frac{x}{\sqrt{5}}\right)\right]_{-1}^{2}\]&lt;br/&gt;\[I_1 = \left(1\cdot\sqrt{1} + \frac{5}{2}\sin^{-1}\left(\frac{2}{\sqrt{5}}\right)\right) - \left(-\frac{1}{2}\cdot\sqrt{4} + \frac{5}{2}\sin^{-1}\left(-\frac{1}{\sqrt{5}}\right)\right)\]\[I_1 = 2 + \frac{5}{2}\left(\sin^{-1}\left(\frac{2}{\sqrt{5}}\right) + \sin^{-1}\left(\frac{1}{\sqrt{5}}\right)\right)\]&lt;br/&gt;चूँकि \(\left(\frac{2}{\sqrt{5}}\right)^2 + \left(\frac{1}{\sqrt{5}}\right)^2 = 1\), इसलिए \(\sin^{-1}\left(\frac{2}{\sqrt{5}}\right) = \cos^{-1}\left(\frac{1}{\sqrt{5}}\right)\) है, अतः दोनों प्रतिलोम ज्या पदों का योग \(\frac{\pi}{2}\) के बराबर है। इसलिए:&lt;br/&gt;\[I_1 = 2 + \frac{5}{2}\cdot\frac{\pi}{2} = 2 + \frac{5\pi}{4}\]&lt;br/&gt;\(x = 1\) पर विभाजित करके दूसरे समाकल का मान ज्ञात करने पर:&lt;br/&gt;\[I_2 = \int_{-1}^{1} (1 - x)\,dx + \int_{1}^{2} (x - 1)\,dx = \left[x - \frac{x^2}{2}\right]_{-1}^{1} + \left[\frac{x^2}{2} - x\right]_{1}^{2} = \left(\frac{1}{2} - \left(-\frac{3}{2}\right)\right) + \left(0 - \left(-\frac{1}{2}\right)\right) = 2 + \frac{1}{2} = \frac{5}{2}\]&lt;br/&gt;\(I_1\) में से \(I_2\) घटाने पर:&lt;br/&gt;\[A = 2 + \frac{5\pi}{4} - \frac{5}{2} = \frac{5\pi}{4} - \frac{1}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;ज्यामितीय रूप से, \(x^2 + y^2 = 5\) पर प्रतिच्छेदन बिंदु \(P(-1, 2)\) और \(Q(2, 1)\) संबंध \(\overrightarrow{OP} \cdot \overrightarrow{OQ} = (-1)(2) + (2)(1) = 0\) को संतुष्ट करते हैं, जिससे \(\frac{1}{4}\pi(\sqrt{5})^2 = \frac{5\pi}{4}\) क्षेत्रफल वाला एक समकोण वृत्तीय त्रिज्यखंड बनता है। \(OP\) और \(OQ\) के नीचे स्थित दो समकोण त्रिभुजों को जोड़ने पर \(I_1 = \frac{5\pi}{4} + 2\) प्राप्त होता है, और \(|x-1|\) के नीचे के त्रिभुजाकार क्षेत्रफल को घटाने पर \(\frac{5\pi}{4} - \frac{1}{2} \approx 3.43 &amp;gt; 0\) बचता है। क्षेत्र \(R\) का क्षेत्रफल \(\frac{5\pi}{4} - \frac{1}{2}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5\pi}{4} + \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5\pi}{2} - \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{5\pi}{4} - \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5\pi}{4} - \frac{5}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector equation with non-coplanar unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) forming a right-handed system (i.e., \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\)) such that the angle between any two of them is \(\frac{\pi}{3}\). If \(\vec{r}\) is a vector satisfying the equation \(\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{c} = \vec{b} \times \vec{c}\), then which of the following relations is/are true?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\) समष्टि \(\mathbb{R}^3\) में तीन एकांक सदिश हैं जो एक दक्षिणावर्त निकाय (अर्थात् \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\)) बनाते हैं तथा जिनमें से किन्हीं भी दो के बीच का कोण \(\frac{\pi}{3}\) है। यदि सदिश \(\vec{r}\) समीकरण \(\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{c} = \vec{b} \times \vec{c}\) को संतुष्ट करता है, तो निम्नलिखित में से कौन-सा/से संबंध सत्य है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), pairwise angles \(\frac{\pi}{3}\) (so \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\)), and \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). The vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{c} = \vec{b} \times \vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard three-dimensional Euclidean inner product and right-handed cross product conventions apply. Since \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\), the positive square root is taken when evaluating the scalar triple product from its Gram determinant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Scalar triple product via Gram determinant:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]&lt;br/&gt;2. Vector triple product identity: \(\vec{u} \times (\vec{v} \times \vec{w}) = (\vec{u}\cdot\vec{w})\vec{v} - (\vec{u}\cdot\vec{v})\vec{w}\).&lt;br/&gt;3. Lagrange's identity for dot product of cross products: \((\vec{u}\times\vec{v})\cdot(\vec{w}\times\vec{z}) = (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{z}) - (\vec{u}\cdot\vec{z})(\vec{v}\cdot\vec{w})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]\):&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]&lt;br/&gt;Since \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\), we get \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}}\).&lt;br/&gt;&lt;br/&gt;Next, take the dot product of \(\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{c} = \vec{b} \times \vec{c}\) with \(\vec{a}\). Since \((\vec{r}\times\vec{a})\cdot\vec{a} = 0\):&lt;br/&gt;\[(\vec{r}\cdot\vec{b})(\vec{c}\cdot\vec{a}) = (\vec{b}\times\vec{c})\cdot\vec{a} \implies \frac{1}{2}(\vec{r}\cdot\vec{b}) = [\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}} \implies \vec{r}\cdot\vec{b} = \sqrt{2}\]&lt;br/&gt;Substitute \(\vec{r}\cdot\vec{b} = \sqrt{2}\) back into the original equation:&lt;br/&gt;\[\vec{r} \times \vec{a} = \vec{b} \times \vec{c} - \sqrt{2}\vec{c}\]&lt;br/&gt;Let \(\vec{d} = \vec{b} \times \vec{c} - \sqrt{2}\vec{c}\). Taking the squared magnitude of \(\vec{r} \times \vec{a} = \vec{d}\) and noting \((\vec{b} \times \vec{c})\cdot\vec{c} = 0\):&lt;br/&gt;\[|\vec{r} \times \vec{a}|^2 = |\vec{b} \times \vec{c}|^2 + 2|\vec{c}|^2 - 2\sqrt{2}(\vec{b}\times\vec{c})\cdot\vec{c} = \sin^2\left(\frac{\pi}{3}\right) + 2(1) - 0 = \frac{3}{4} + 2 = \frac{11}{4}\]&lt;br/&gt;Therefore, \(|\vec{r} \times \vec{a}| = \frac{\sqrt{11}}{2}\).&lt;br/&gt;&lt;br/&gt;Now, evaluate \([\vec{r}\ \vec{a}\ \vec{b}] = (\vec{r} \times \vec{a}) \cdot \vec{b}\):&lt;br/&gt;\[[\vec{r}\ \vec{a}\ \vec{b}] = (\vec{b} \times \vec{c} - \sqrt{2}\vec{c}) \cdot \vec{b} = 0 - \sqrt{2}(\vec{c}\cdot\vec{b}) = -\sqrt{2}\left(\frac{1}{2}\right) = -\frac{1}{\sqrt{2}}\]&lt;br/&gt;Finally, to find \(\vec{r}\cdot\vec{a}\), take the cross product of \(\vec{r} \times \vec{a} = \vec{d}\) with \(\vec{a}\) from the left:&lt;br/&gt;\[\vec{a} \times (\vec{r} \times \vec{a}) = \vec{a} \times \vec{d} \implies (\vec{a}\cdot\vec{a})\vec{r} - (\vec{a}\cdot\vec{r})\vec{a} = \vec{a} \times \vec{d}\]&lt;br/&gt;Since \(|\vec{a}| = 1\), we have \(\vec{r} = (\vec{r}\cdot\vec{a})\vec{a} + \vec{a} \times \vec{d}\). Taking the dot product with \(\vec{b}\):&lt;br/&gt;\[\vec{r}\cdot\vec{b} = (\vec{r}\cdot\vec{a})(\vec{a}\cdot\vec{b}) + (\vec{a} \times \vec{d})\cdot\vec{b} = \frac{1}{2}(\vec{r}\cdot\vec{a}) - \vec{d}\cdot(\vec{a} \times \vec{b})\]&lt;br/&gt;Using Lagrange's identity:&lt;br/&gt;\[\vec{d}\cdot(\vec{a}\times\vec{b}) = (\vec{b}\times\vec{c})\cdot(\vec{a}\times\vec{b}) - \sqrt{2}[\vec{a}\ \vec{b}\ \vec{c}] = \left((\vec{b}\cdot\vec{a})(\vec{c}\cdot\vec{b}) - (\vec{b}\cdot\vec{b})(\vec{c}\cdot\vec{a})\right) - \sqrt{2}\left(\frac{1}{\sqrt{2}}\right) = \left(\frac{1}{4} - \frac{1}{2}\right) - 1 = -\frac{5}{4}\]&lt;br/&gt;Substituting \(\vec{r}\cdot\vec{b} = \sqrt{2}\) and \(\vec{d}\cdot(\vec{a}\times\vec{b}) = -\frac{5}{4}\):&lt;br/&gt;\[\sqrt{2} = \frac{1}{2}(\vec{r}\cdot\vec{a}) + \frac{5}{4} \implies \vec{r}\cdot\vec{a} = 2\sqrt{2} - \frac{5}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We verify \(\vec{d}\cdot\vec{a} = [\vec{a}\ \vec{b}\ \vec{c}] - \sqrt{2}(\vec{c}\cdot\vec{a}) = \frac{1}{\sqrt{2}} - \frac{\sqrt{2}}{2} = 0\), confirming consistency of \(\vec{r}\times\vec{a} = \vec{d}\). Thus, the true relations are \(\vec{r} \cdot \vec{b} = \sqrt{2}\), \(|\vec{r} \times \vec{a}| = \frac{\sqrt{11}}{2}\), and \([\vec{r}\ \vec{a}\ \vec{b}] = -\frac{1}{\sqrt{2}}\), whereas \(\vec{r}\cdot\vec{a} = 2\sqrt{2} - \frac{5}{2}\) (not \(2\sqrt{2} - \frac{3}{2}\)).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें समष्टि \(\mathbb{R}^3\) में तीन एकांक सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जिनके लिए \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), किन्हीं दो के बीच का कोण \(\frac{\pi}{3}\) (अर्थात् \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\)), तथा \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है। सदिश \(\vec{r}\) समीकरण \(\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{c} = \vec{b} \times \vec{c}\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मानक त्रिविमीय यूक्लिडीय अदिश गुणनफल और दक्षिणावर्त सदिश गुणनफल परिपाटियाँ लागू होती हैं। चूँकि \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है, अतः ग्राम सारणिक से अदिश त्रिक गुणनफल का मान निकालते समय धनात्मक वर्गमूल लिया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. ग्राम सारणिक द्वारा अदिश त्रिक गुणनफल:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]&lt;br/&gt;2. सदिश त्रिक गुणनफल सर्वसमिका: \(\vec{u} \times (\vec{v} \times \vec{w}) = (\vec{u}\cdot\vec{w})\vec{v} - (\vec{u}\cdot\vec{v})\vec{w}\)।&lt;br/&gt;3. सदिश गुणनफलों के अदिश गुणनफल हेतु लाग्रांज की सर्वसमिका: \((\vec{u}\times\vec{v})\cdot(\vec{w}\times\vec{z}) = (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{z}) - (\vec{u}\cdot\vec{z})(\vec{v}\cdot\vec{w})\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, \([\vec{a}\ \vec{b}\ \vec{c}]\) की गणना करते हैं:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]&lt;br/&gt;चूँकि \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) है, अतः \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}}\) प्राप्त होता है।&lt;br/&gt;&lt;br/&gt;अब, \(\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{c} = \vec{b} \times \vec{c}\) का \(\vec{a}\) के साथ अदिश गुणनफल लेते हैं। चूँकि \((\vec{r}\times\vec{a})\cdot\vec{a} = 0\) है:&lt;br/&gt;\[(\vec{r}\cdot\vec{b})(\vec{c}\cdot\vec{a}) = (\vec{b}\times\vec{c})\cdot\vec{a} \implies \frac{1}{2}(\vec{r}\cdot\vec{b}) = [\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}} \implies \vec{r}\cdot\vec{b} = \sqrt{2}\]&lt;br/&gt;मूल समीकरण में \(\vec{r}\cdot\vec{b} = \sqrt{2}\) प्रतिस्थापित करने पर:&lt;br/&gt;\[\vec{r} \times \vec{a} = \vec{b} \times \vec{c} - \sqrt{2}\vec{c}\]&lt;br/&gt;मान लीजिए \(\vec{d} = \vec{b} \times \vec{c} - \sqrt{2}\vec{c}\) है। \(\vec{r} \times \vec{a} = \vec{d}\) के परिमाण का वर्ग लेने पर तथा \((\vec{b} \times \vec{c})\cdot\vec{c} = 0\) का उपयोग करने पर:&lt;br/&gt;\[|\vec{r} \times \vec{a}|^2 = |\vec{b} \times \vec{c}|^2 + 2|\vec{c}|^2 - 2\sqrt{2}(\vec{b}\times\vec{c})\cdot\vec{c} = \sin^2\left(\frac{\pi}{3}\right) + 2(1) - 0 = \frac{3}{4} + 2 = \frac{11}{4}\]&lt;br/&gt;अतः, \(|\vec{r} \times \vec{a}| = \frac{\sqrt{11}}{2}\) है।&lt;br/&gt;&lt;br/&gt;अब, \([\vec{r}\ \vec{a}\ \vec{b}] = (\vec{r} \times \vec{a}) \cdot \vec{b}\) का मान ज्ञात करते हैं:&lt;br/&gt;\[[\vec{r}\ \vec{a}\ \vec{b}] = (\vec{b} \times \vec{c} - \sqrt{2}\vec{c}) \cdot \vec{b} = 0 - \sqrt{2}(\vec{c}\cdot\vec{b}) = -\sqrt{2}\left(\frac{1}{2}\right) = -\frac{1}{\sqrt{2}}\]&lt;br/&gt;अंत में, \(\vec{r}\cdot\vec{a}\) ज्ञात करने के लिए \(\vec{r} \times \vec{a} = \vec{d}\) का बाईं ओर से \(\vec{a}\) के साथ सदिश गुणनफल लेते हैं:&lt;br/&gt;\[\vec{a} \times (\vec{r} \times \vec{a}) = \vec{a} \times \vec{d} \implies (\vec{a}\cdot\vec{a})\vec{r} - (\vec{a}\cdot\vec{r})\vec{a} = \vec{a} \times \vec{d}\]&lt;br/&gt;चूँकि \(|\vec{a}| = 1\), इसलिए \(\vec{r} = (\vec{r}\cdot\vec{a})\vec{a} + \vec{a} \times \vec{d}\) है। \(\vec{b}\) के साथ अदिश गुणनफल लेने पर:&lt;br/&gt;\[\vec{r}\cdot\vec{b} = (\vec{r}\cdot\vec{a})(\vec{a}\cdot\vec{b}) + (\vec{a} \times \vec{d})\cdot\vec{b} = \frac{1}{2}(\vec{r}\cdot\vec{a}) - \vec{d}\cdot(\vec{a} \times \vec{b})\]&lt;br/&gt;लाग्रांज की सर्वसमिका से:&lt;br/&gt;\[\vec{d}\cdot(\vec{a}\times\vec{b}) = (\vec{b}\times\vec{c})\cdot(\vec{a}\times\vec{b}) - \sqrt{2}[\vec{a}\ \vec{b}\ \vec{c}] = \left((\vec{b}\cdot\vec{a})(\vec{c}\cdot\vec{b}) - (\vec{b}\cdot\vec{b})(\vec{c}\cdot\vec{a})\right) - \sqrt{2}\left(\frac{1}{\sqrt{2}}\right) = \left(\frac{1}{4} - \frac{1}{2}\right) - 1 = -\frac{5}{4}\]&lt;br/&gt;\(\vec{r}\cdot\vec{b} = \sqrt{2}\) तथा \(\vec{d}\cdot(\vec{a}\times\vec{b}) = -\frac{5}{4}\) रखने पर:&lt;br/&gt;\[\sqrt{2} = \frac{1}{2}(\vec{r}\cdot\vec{a}) + \frac{5}{4} \implies \vec{r}\cdot\vec{a} = 2\sqrt{2} - \frac{5}{2}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;हम जाँच करते हैं कि \(\vec{d}\cdot\vec{a} = [\vec{a}\ \vec{b}\ \vec{c}] - \sqrt{2}(\vec{c}\cdot\vec{a}) = \frac{1}{\sqrt{2}} - \frac{\sqrt{2}}{2} = 0\), जो \(\vec{r}\times\vec{a} = \vec{d}\) की संगतता की पुष्टि करता है। अतः सत्य संबंध \(\vec{r} \cdot \vec{b} = \sqrt{2}\), \(|\vec{r} \times \vec{a}| = \frac{\sqrt{11}}{2}\), तथा \([\vec{r}\ \vec{a}\ \vec{b}] = -\frac{1}{\sqrt{2}}\) हैं, जबकि \(\vec{r}\cdot\vec{a} = 2\sqrt{2} - \frac{5}{2}\) है (न कि \(2\sqrt{2} - \frac{3}{2}\))।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(\vec{r} \cdot \vec{b} = \sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(|\vec{r} \times \vec{a}| = \frac{\sqrt{11}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{r} \cdot \vec{a} = 2\sqrt{2} - \frac{3}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\([\vec{r}\ \vec{a}\ \vec{b}] = -\frac{1}{\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Limit of sum via definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(L = \displaystyle \lim_{n \to \infty} \sum_{k=1}^{3n} \frac{n}{n^2 + 3kn + 2k^2}\). Find the value of \(e^L\) (truncated to two decimal places).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(L = \displaystyle \lim_{n \to \infty} \sum_{k=1}^{3n} \frac{n}{n^2 + 3kn + 2k^2}\) है। \(e^L\) का मान (दशमलव के दो स्थानों तक संक्षिप्त) ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the limit of a finite sum:&lt;br/&gt;\[L = \lim_{n \to \infty} \sum_{k=1}^{3n} \frac{n}{n^2 + 3kn + 2k^2}\]&lt;br/&gt;Here \(n\) is a positive integer tending to \(\infty\), and the summation index \(k\) runs from \(1\) to \(3n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand obtained in the limit is continuous and strictly positive on the closed interval \([0, 3]\), so the Riemann sum converges to the corresponding definite integral.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Definite integral as the limit of a sum:&lt;br/&gt;\[\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{pn} f\left(\frac{k}{n}\right) = \int_{0}^{p} f(x)\,dx\]&lt;br/&gt;2. Method of partial fractions and standard integral \(\int \frac{dx}{ax + b} = \frac{1}{a}\ln|ax + b| + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide both the numerator and the denominator of each term in the sum by \(n^2\):&lt;br/&gt;\[L = \lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{3n} \frac{1}{1 + 3\left(\frac{k}{n}\right) + 2\left(\frac{k}{n}\right)^2}\]&lt;br/&gt;Replacing \(\frac{k}{n}\) by \(x\), \(\frac{1}{n}\) by \(dx\), and noting that the upper limit \(\frac{3n}{n} = 3\) and lower limit \(\lim_{n\to\infty}\frac{1}{n} = 0\), we obtain:&lt;br/&gt;\[L = \int_{0}^{3} \frac{1}{1 + 3x + 2x^2}\,dx = \int_{0}^{3} \frac{1}{(1 + x)(1 + 2x)}\,dx\]&lt;br/&gt;Decompose the integrand into partial fractions:&lt;br/&gt;\[\frac{1}{(1 + x)(1 + 2x)} = \frac{2}{1 + 2x} - \frac{1}{1 + x}\]&lt;br/&gt;Integrating term by term from \(x = 0\) to \(x = 3\):&lt;br/&gt;\[L = \int_{0}^{3} \left(\frac{2}{1 + 2x} - \frac{1}{1 + x}\right)dx = \Big[\ln(1 + 2x) - \ln(1 + x)\Big]_{0}^{3} = \left[\ln\left(\frac{1 + 2x}{1 + x}\right)\right]_{0}^{3}\]&lt;br/&gt;Evaluating at the limits:&lt;br/&gt;\[L = \ln\left(\frac{1 + 6}{1 + 3}\right) - \ln\left(\frac{1 + 0}{1 + 0}\right) = \ln\left(\frac{7}{4}\right) - \ln(1) = \ln\left(\frac{7}{4}\right)\]&lt;br/&gt;Therefore:&lt;br/&gt;\[e^L = e^{\ln(7/4)} = \frac{7}{4} = 1.75\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x \in [0, 3]\), the integrand \(\frac{1}{(1 + x)(1 + 2x)}\) lies between \(\frac{1}{28}\) and \(1\), so \(L \in \left(\frac{3}{28}, 3\right)\). Indeed, \(\ln(1.75) \approx 0.56\) lies within this bound, and \(e^L = 1.75\) is exact to two decimal places. The final answer is \(1.75\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक परिमित योग की सीमा दी गई है:&lt;br/&gt;\[L = \lim_{n \to \infty} \sum_{k=1}^{3n} \frac{n}{n^2 + 3kn + 2k^2}\]&lt;br/&gt;यहाँ \(n\) एक धनात्मक पूर्णांक है जो \(\infty\) की ओर अग्रसर है, तथा योग सूचकांक \(k\) का मान \(1\) से \(3n\) तक है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सीमा में प्राप्त समाकल्य संवृत अंतराल \([0, 3]\) पर संतत और पूर्णतः धनात्मक है, अतः रीमान योग संगत निश्चित समाकल की ओर अभिसरित होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. योग की सीमा के रूप में निश्चित समाकल:&lt;br/&gt;\[\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{pn} f\left(\frac{k}{n}\right) = \int_{0}^{p} f(x)\,dx\]&lt;br/&gt;2. आंशिक भिन्नों की विधि तथा मानक समाकल \(\int \frac{dx}{ax + b} = \frac{1}{a}\ln|ax + b| + C\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;योग के प्रत्येक पद के अंश और हर दोनों को \(n^2\) से विभाजित करने पर:&lt;br/&gt;\[L = \lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{3n} \frac{1}{1 + 3\left(\frac{k}{n}\right) + 2\left(\frac{k}{n}\right)^2}\]&lt;br/&gt;\(\frac{k}{n}\) को \(x\) से, \(\frac{1}{n}\) को \(dx\) से प्रतिस्थापित करने पर, तथा ऊपरी सीमा \(\frac{3n}{n} = 3\) और निचली सीमा \(\lim_{n\to\infty}\frac{1}{n} = 0\) लेने पर हमें प्राप्त होता है:&lt;br/&gt;\[L = \int_{0}^{3} \frac{1}{1 + 3x + 2x^2}\,dx = \int_{0}^{3} \frac{1}{(1 + x)(1 + 2x)}\,dx\]&lt;br/&gt;समाकल्य को आंशिक भिन्नों में वियोजित करने पर:&lt;br/&gt;\[\frac{1}{(1 + x)(1 + 2x)} = \frac{2}{1 + 2x} - \frac{1}{1 + x}\]&lt;br/&gt;\(x = 0\) से \(x = 3\) तक पद-दर-पद समाकलन करने पर:&lt;br/&gt;\[L = \int_{0}^{3} \left(\frac{2}{1 + 2x} - \frac{1}{1 + x}\right)dx = \Big[\ln(1 + 2x) - \ln(1 + x)\Big]_{0}^{3} = \left[\ln\left(\frac{1 + 2x}{1 + x}\right)\right]_{0}^{3}\]&lt;br/&gt;सीमाओं पर मान रखने पर:&lt;br/&gt;\[L = \ln\left(\frac{1 + 6}{1 + 3}\right) - \ln\left(\frac{1 + 0}{1 + 0}\right) = \ln\left(\frac{7}{4}\right) - \ln(1) = \ln\left(\frac{7}{4}\right)\]&lt;br/&gt;अतः:&lt;br/&gt;\[e^L = e^{\ln(7/4)} = \frac{7}{4} = 1.75\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x \in [0, 3]\) के लिए, समाकल्य \(\frac{1}{(1 + x)(1 + 2x)}\) का मान \(\frac{1}{28}\) और \(1\) के बीच है, अतः \(L \in \left(\frac{3}{28}, 3\right)\) होना चाहिए। वास्तव में, \(\ln(1.75) \approx 0.56\) इस सीमा के भीतर है, और \(e^L = 1.75\) दशमलव के दो स्थानों तक सटीक है। अंतिम उत्तर \(1.75\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

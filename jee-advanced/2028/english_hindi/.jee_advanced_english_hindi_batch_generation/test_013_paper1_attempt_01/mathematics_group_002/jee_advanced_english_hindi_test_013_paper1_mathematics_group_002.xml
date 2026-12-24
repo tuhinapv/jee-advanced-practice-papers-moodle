@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Volume of tetrahedron from vector equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\), and \(\vec{c} = \hat{i} + 2\hat{j} - 2\hat{k}\). If a vector \(\vec{r}\) satisfies the equations \(\vec{r} \times \vec{a} = \vec{b} \times \vec{a}\) and \(\vec{r} \cdot \vec{c} = 1\), then what is the volume (in cubic units) of the tetrahedron whose coterminous edges are represented by the vectors \(\vec{r}\), \(\vec{b}\), and \(\vec{c}\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\), तथा \(\vec{c} = \hat{i} + 2\hat{j} - 2\hat{k}\) हैं। यदि एक सदिश \(\vec{r}\) समीकरणों \(\vec{r} \times \vec{a} = \vec{b} \times \vec{a}\) और \(\vec{r} \cdot \vec{c} = 1\) को संतुष्ट करता है, तो उस चतुष्फलक का आयतन (घन इकाई में) क्या है जिसकी सह-प्रारंभिक (coterminous) भुजाएँ सदिशों \(\vec{r}\), \(\vec{b}\), और \(\vec{c}\) द्वारा निरूपित हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors in three-dimensional space: \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\), and \(\vec{c} = \hat{i} + 2\hat{j} - 2\hat{k}\). The unknown vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{a} = \vec{b} \times \vec{a}\) and \(\vec{r} \cdot \vec{c} = 1\). We need to find the volume of the tetrahedron with coterminous edges \(\vec{r}\), \(\vec{b}\), and \(\vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard right-handed Cartesian coordinate system with orthonormal basis vectors \(\hat{i}, \hat{j}, \hat{k}\). Volume is a non-negative scalar quantity, so we take the absolute value of the scalar triple product.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For any two vectors \(\vec{u}\) and \(\vec{v}\) with \(\vec{v} \neq \vec{0}\), if \(\vec{u} \times \vec{v} = \vec{0}\), then \(\vec{u} = \lambda \vec{v}\) for some scalar \(\lambda \in \mathbb{R}\).&lt;br/&gt;2. The volume \(V\) of a tetrahedron whose coterminous edges are \(\vec{r}\), \(\vec{b}\), and \(\vec{c}\) is given by \[V = \frac{1}{6} \left| [\vec{r}\ \vec{b}\ \vec{c}] \right| = \frac{1}{6} \left| \vec{r} \cdot (\vec{b} \times \vec{c}) \right|.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the first condition, \(\vec{r} \times \vec{a} = \vec{b} \times \vec{a}\), we rearrange to get:
+\[(\vec{r} - \vec{b}) \times \vec{a} = \vec{0}.\]
+Since \(\vec{a} \neq \vec{0}\), \(\vec{r} - \vec{b}\) must be parallel to \(\vec{a}\). Therefore, there exists a scalar \(\lambda \in \mathbb{R}\) such that:
+\[\vec{r} = \vec{b} + \lambda \vec{a}.\]
+Now, taking the dot product of both sides with \(\vec{c}\) and using \(\vec{r} \cdot \vec{c} = 1\):
+\[\vec{b} \cdot \vec{c} + \lambda (\vec{a} \cdot \vec{c}) = 1.\]
+Computing the dot products:
+\[\vec{b} \cdot \vec{c} = (2)(1) + (-1)(2) + (1)(-2) = 2 - 2 - 2 = -2,\]
+\[\vec{a} \cdot \vec{c} = (1)(1) + (1)(2) + (1)(-2) = 1 + 2 - 2 = 1.\]
+Substituting these values into the equation:
+\[-2 + \lambda(1) = 1 \implies \lambda = 3.\]
+Hence, \(\vec{r} = \vec{b} + 3\vec{a} = (2\hat{i} - \hat{j} + \hat{k}) + 3(\hat{i} + \hat{j} + \hat{k}) = 5\hat{i} + 2\hat{j} + 4\hat{k}\).&lt;br/&gt;
+Next, we compute the scalar triple product \([\vec{r}\ \vec{b}\ \vec{c}]\):
+\[[\vec{r}\ \vec{b}\ \vec{c}] = [\vec{b} + 3\vec{a}\ \vec{b}\ \vec{c}] = [\vec{b}\ \vec{b}\ \vec{c}] + 3[\vec{a}\ \vec{b}\ \vec{c}] = 0 + 3[\vec{a}\ \vec{b}\ \vec{c}].\]
+Evaluating \([\vec{a}\ \vec{b}\ \vec{c}]\) using its determinant form:
+\[[\vec{a}\ \vec{b}\ \vec{c}] = \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; -1 &amp; 1 \\ 1 &amp; 2 &amp; -2 \end{vmatrix} = 1(2 - 2) - 1(-4 - 1) + 1(4 + 1) = 0 + 5 + 5 = 10.\]
+Therefore, \([\vec{r}\ \vec{b}\ \vec{c}] = 3 \times 10 = 30\).&lt;br/&gt;
+Finally, the volume of the tetrahedron is:
+\[V = \frac{1}{6} |30| = 5 \text{ cubic units}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(\vec{r} = 5\hat{i} + 2\hat{j} + 4\hat{k}\): \(\vec{r} \cdot \vec{c} = 5(1) + 2(2) + 4(-2) = 5 + 4 - 8 = 1\), and \(\vec{r} \times \vec{a} = (2 - 4)\hat{i} - (5 - 4)\hat{j} + (5 - 2)\hat{k} = -2\hat{i} - \hat{j} + 3\hat{k}\), which equals \(\vec{b} \times \vec{a} = (-1 - 1)\hat{i} - (2 - 1)\hat{j} + (2 + 1)\hat{k} = -2\hat{i} - \hat{j} + 3\hat{k}\). The volume is positive and equal to \(5\) cubic units.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें त्रिविमीय आकाश में तीन सदिश दिए गए हैं: \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = 2\hat{i} - \hat{j} + \hat{k}\), और \(\vec{c} = \hat{i} + 2\hat{j} - 2\hat{k}\)। अज्ञात सदिश \(\vec{r}\) समीकरणों \(\vec{r} \times \vec{a} = \vec{b} \times \vec{a}\) और \(\vec{r} \cdot \vec{c} = 1\) को संतुष्ट करता है। हमें सह-प्रारंभिक भुजाओं \(\vec{r}\), \(\vec{b}\), और \(\vec{c}\) वाले चतुष्फलक का आयतन ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम मानक दक्षिणावर्त कार्तीय निर्देशांक प्रणाली का उपयोग करते हैं जिसमें प्रसामान्य लांबिक आधार सदिश \(\hat{i}, \hat{j}, \hat{k}\) हैं। आयतन एक अऋणात्मक अदिश राशि है, इसलिए हम अदिश त्रिक गुणनफल का निरपेक्ष मान लेते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. किन्हीं दो सदिशों \(\vec{u}\) और \(\vec{v}\) (जहाँ \(\vec{v} \neq \vec{0}\)) के लिए, यदि \(\vec{u} \times \vec{v} = \vec{0}\), तो किसी अदिश \(\lambda \in \mathbb{R}\) के लिए \(\vec{u} = \lambda \vec{v}\) होता है।&lt;br/&gt;2. सह-प्रारंभिक भुजाओं \(\vec{r}\), \(\vec{b}\), और \(\vec{c}\) वाले चतुष्फलक का आयतन \(V\) निम्न सूत्र से दिया जाता है: \[V = \frac{1}{6} \left| [\vec{r}\ \vec{b}\ \vec{c}] \right| = \frac{1}{6} \left| \vec{r} \cdot (\vec{b} \times \vec{c}) \right|.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;पहली शर्त \(\vec{r} \times \vec{a} = \vec{b} \times \vec{a}\) को व्यवस्थित करने पर:
+\[(\vec{r} - \vec{b}) \times \vec{a} = \vec{0}.\]
+चूँकि \(\vec{a} \neq \vec{0}\), इसलिए \(\vec{r} - \vec{b}\) सदिश \(\vec{a}\) के समांतर होना चाहिए। अतः, एक अदिश \(\lambda \in \mathbb{R}\) का अस्तित्व इस प्रकार होगा कि:
+\[\vec{r} = \vec{b} + \lambda \vec{a}.\]
+अब, दोनों पक्षों का \(\vec{c}\) के साथ अदिश गुणनफल लेने तथा \(\vec{r} \cdot \vec{c} = 1\) का उपयोग करने पर:
+\[\vec{b} \cdot \vec{c} + \lambda (\vec{a} \cdot \vec{c}) = 1.\]
+अदिश गुणनफल की गणना करने पर:
+\[\vec{b} \cdot \vec{c} = (2)(1) + (-1)(2) + (1)(-2) = 2 - 2 - 2 = -2,\]
+\[\vec{a} \cdot \vec{c} = (1)(1) + (1)(2) + (1)(-2) = 1 + 2 - 2 = 1.\]
+इन मानों को समीकरण में रखने पर:
+\[-2 + \lambda(1) = 1 \implies \lambda = 3.\]
+अतः, \(\vec{r} = \vec{b} + 3\vec{a} = (2\hat{i} - \hat{j} + \hat{k}) + 3(\hat{i} + \hat{j} + \hat{k}) = 5\hat{i} + 2\hat{j} + 4\hat{k}\)।&lt;br/&gt;
+इसके बाद, हम अदिश त्रिक गुणनफल \([\vec{r}\ \vec{b}\ \vec{c}]\) की गणना करते हैं:
+\[[\vec{r}\ \vec{b}\ \vec{c}] = [\vec{b} + 3\vec{a}\ \vec{b}\ \vec{c}] = [\vec{b}\ \vec{b}\ \vec{c}] + 3[\vec{a}\ \vec{b}\ \vec{c}] = 0 + 3[\vec{a}\ \vec{b}\ \vec{c}].\]
+सारणिक रूप का उपयोग करके \([\vec{a}\ \vec{b}\ \vec{c}]\) का मान निकालने पर:
+\[[\vec{a}\ \vec{b}\ \vec{c}] = \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; -1 &amp; 1 \\ 1 &amp; 2 &amp; -2 \end{vmatrix} = 1(2 - 2) - 1(-4 - 1) + 1(4 + 1) = 0 + 5 + 5 = 10.\]
+इसलिए, \([\vec{r}\ \vec{b}\ \vec{c}] = 3 \times 10 = 30\)।&lt;br/&gt;
+अंततः, चतुष्फलक का आयतन है:
+\[V = \frac{1}{6} |30| = 5 \text{ घन इकाई}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\vec{r} = 5\hat{i} + 2\hat{j} + 4\hat{k}\) की जाँच करने पर: \(\vec{r} \cdot \vec{c} = 5(1) + 2(2) + 4(-2) = 5 + 4 - 8 = 1\), और \(\vec{r} \times \vec{a} = (2 - 4)\hat{i} - (5 - 4)\hat{j} + (5 - 2)\hat{k} = -2\hat{i} - \hat{j} + 3\hat{k}\), जो कि \(\vec{b} \times \vec{a} = (-1 - 1)\hat{i} - (2 - 1)\hat{j} + (2 + 1)\hat{k} = -2\hat{i} - \hat{j} + 3\hat{k}\) के बराबर है। आयतन धनात्मक है और इसका मान \(5\) घन इकाई है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(10\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(15\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(5\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(30\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

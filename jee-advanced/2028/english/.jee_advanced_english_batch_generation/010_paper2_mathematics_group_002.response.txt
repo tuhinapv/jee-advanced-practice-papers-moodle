@@ -1,0 +1,107 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q01 - Definite integral of a continuous functional equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a continuous function satisfying&lt;/p&gt;&lt;p&gt;\[f(x) = x^2 + \int_{0}^{1} (x - t)\,f(t)\,dt\]&lt;/p&gt;&lt;p&gt;for all \(x \in \mathbb{R}\). Then the value of \(\displaystyle \int_{0}^{2} f(x)\,dx\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(f : \mathbb{R} \to \mathbb{R}\) is continuous on \(\mathbb{R}\) and satisfies the integral equation \(f(x) = x^2 + \int_{0}^{1} (x - t)\,f(t)\,dt\) for all \(x \in \mathbb{R}\). We need to evaluate the definite integral \(\int_{0}^{2} f(x)\,dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is continuous on the closed interval \([0, 1]\), both \(f(t)\) and \(t\,f(t)\) are integrable on \([0, 1]\). Thus we may define two real constants \(A = \int_{0}^{1} f(t)\,dt\) and \(B = \int_{0}^{1} t\,f(t)\,dt\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using linearity of the definite integral with respect to the integrand (treating \(x\) as a constant with respect to the integration variable \(t\)):&lt;br/&gt;\[\int_{0}^{1} (x - t)\,f(t)\,dt = x\int_{0}^{1} f(t)\,dt - \int_{0}^{1} t\,f(t)\,dt = Ax - B.\]&lt;br/&gt;Also, for any polynomial, \(\int_{a}^{b} x^n\,dx = \left[\frac{x^{n+1}}{n+1}\right]_{a}^{b}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(A\) and \(B\) into the given relation yields:&lt;br/&gt;\[f(x) = x^2 + Ax - B.\]&lt;br/&gt;Now we substitute this expression for \(f(t)\) back into the definitions of \(A\) and \(B\):&lt;br/&gt;\[A = \int_{0}^{1} \left(t^2 + At - B\right)\,dt = \left[\frac{t^3}{3} + \frac{At^2}{2} - Bt\right]_{0}^{1} = \frac{1}{3} + \frac{A}{2} - B,\]&lt;br/&gt;which rearranges to&lt;br/&gt;\[\frac{A}{2} + B = \frac{1}{3} \quad \text{--- (1)}\]&lt;br/&gt;Similarly,&lt;br/&gt;\[B = \int_{0}^{1} t\left(t^2 + At - B\right)\,dt = \int_{0}^{1} \left(t^3 + At^2 - Bt\right)\,dt = \left[\frac{t^4}{4} + \frac{At^3}{3} - \frac{Bt^2}{2}\right]_{0}^{1} = \frac{1}{4} + \frac{A}{3} - \frac{B}{2},\]&lt;br/&gt;which rearranges to&lt;br/&gt;\[-\frac{A}{3} + \frac{3B}{2} = \frac{1}{4} \quad \text{--- (2)}\]&lt;br/&gt;From equation (1), \(B = \frac{1}{3} - \frac{A}{2}\). Substituting this into equation (2):&lt;br/&gt;\[-\frac{A}{3} + \frac{3}{2}\left(\frac{1}{3} - \frac{A}{2}\right) = \frac{1}{4} \implies -\frac{A}{3} + \frac{1}{2} - \frac{3A}{4} = \frac{1}{4}.\]&lt;br/&gt;Combining the \(A\) terms:&lt;br/&gt;\[-\frac{13A}{12} = \frac{1}{4} - \frac{1}{2} = -\frac{1}{4} \implies A = \frac{3}{13}.\]&lt;br/&gt;Then&lt;br/&gt;\[B = \frac{1}{3} - \frac{1}{2}\left(\frac{3}{13}\right) = \frac{1}{3} - \frac{3}{26} = \frac{26 - 9}{78} = \frac{17}{78}.\]&lt;br/&gt;Hence, \(f(x) = x^2 + \frac{3}{13}x - \frac{17}{78}\). Integrating from \(0\) to \(2\):&lt;br/&gt;\[\int_{0}^{2} f(x)\,dx = \int_{0}^{2} \left(x^2 + \frac{3}{13}x - \frac{17}{78}\right)\,dx = \left[\frac{x^3}{3} + \frac{3x^2}{26} - \frac{17x}{78}\right]_{0}^{2} = \frac{8}{3} + \frac{6}{13} - \frac{17}{39}.\]&lt;br/&gt;Taking the common denominator \(39\):&lt;br/&gt;\[\frac{8}{3} + \frac{18 - 17}{39} = \frac{104 + 1}{39} = \frac{105}{39} = \frac{35}{13}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the constants in equations (1) and (2): \(\frac{3}{26} + \frac{17}{78} = \frac{9 + 17}{78} = \frac{26}{78} = \frac{1}{3}\), and \(-\frac{1}{13} + \frac{51}{156} = \frac{-12 + 51}{156} = \frac{39}{156} = \frac{1}{4}\). Both equations are satisfied. Therefore, the value of \(\int_{0}^{2} f(x)\,dx\) is \(\frac{35}{13}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{31}{13}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{37}{13}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{35}{13}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{41}{13}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_Q02 - Vector equation with scalar and vector triple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}, \vec{v}, \vec{w}\) be three non-coplanar vectors in \(\mathbb{R}^3\) such that \(|\vec{u}| = 1\), \(|\vec{v}| = 2\), \(|\vec{w}| = 3\), and the angle between any two of them is \(\dfrac{\pi}{3}\). If \(\vec{r}\) is a vector in \(\mathbb{R}^3\) satisfying&lt;/p&gt;&lt;p&gt;\[\vec{r} \times \vec{v} = \vec{u} \times \vec{v} \quad \text{and} \quad \vec{r} \cdot \vec{w} = 0,\]&lt;/p&gt;&lt;p&gt;then which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{u}, \vec{v}, \vec{w} \in \mathbb{R}^3\) with magnitudes \(|\vec{u}| = 1\), \(|\vec{v}| = 2\), and \(|\vec{w}| = 3\), and pairwise angle \(\frac{\pi}{3}\). A vector \(\vec{r} \in \mathbb{R}^3\) satisfies \(\vec{r} \times \vec{v} = \vec{u} \times \vec{v}\) and \(\vec{r} \cdot \vec{w} = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Euclidean dot and cross products in \(\mathbb{R}^3\) are used. Two vectors have a zero cross product if and only if they are collinear (parallel or antiparallel, or one is the zero vector). Since \(\vec{v} \neq \vec{0}\), \((\vec{r} - \vec{u}) \times \vec{v} = \vec{0}\) implies \(\vec{r} - \vec{u} = \lambda \vec{v}\) for a unique scalar \(\lambda \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta\).&lt;br/&gt;2. Magnitude squared: \(|\vec{a} + \lambda\vec{b}|^2 = |\vec{a}|^2 + \lambda^2|\vec{b}|^2 + 2\lambda(\vec{a}\cdot\vec{b})\).&lt;br/&gt;3. Scalar triple product via Gram determinant: \([\vec{u}\;\vec{v}\;\vec{w}]^2 = \det\begin{pmatrix} \vec{u}\cdot\vec{u} &amp; \vec{u}\cdot\vec{v} &amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp; \vec{v}\cdot\vec{v} &amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp; \vec{w}\cdot\vec{v} &amp; \vec{w}\cdot\vec{w} \end{pmatrix}\).&lt;br/&gt;4. Vector triple product: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute all pairwise dot products using \(\cos(\pi/3) = \frac{1}{2}\):&lt;br/&gt;\[\vec{u}\cdot\vec{v} = (1)(2)\left(\frac{1}{2}\right) = 1, \quad \vec{u}\cdot\vec{w} = (1)(3)\left(\frac{1}{2}\right) = \frac{3}{2}, \quad \vec{v}\cdot\vec{w} = (2)(3)\left(\frac{1}{2}\right) = 3.\]&lt;br/&gt;From \(\vec{r} \times \vec{v} = \vec{u} \times \vec{v}\), we have \((\vec{r} - \vec{u}) \times \vec{v} = \vec{0}\), so \(\vec{r} = \vec{u} + \lambda\vec{v}\) for some \(\lambda \in \mathbb{R}\). Applying \(\vec{r} \cdot \vec{w} = 0\):&lt;br/&gt;\[(\vec{u} + \lambda\vec{v}) \cdot \vec{w} = 0 \implies \frac{3}{2} + 3\lambda = 0 \implies \lambda = -\frac{1}{2}.\]&lt;br/&gt;Thus \(\vec{r} = \vec{u} - \frac{1}{2}\vec{v}\).&lt;br/&gt;1. Magnitude of \(\vec{r}\):&lt;br/&gt;\[|\vec{r}|^2 = |\vec{u}|^2 + \frac{1}{4}|\vec{v}|^2 - \vec{u}\cdot\vec{v} = 1 + \frac{1}{4}(4) - 1 = 1 \implies |\vec{r}| = 1.\]&lt;br/&gt;2. Volume of the parallelepiped with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\):&lt;br/&gt;\[[\vec{u}\;\vec{v}\;\vec{w}]^2 = \det\begin{pmatrix} 1 &amp; 1 &amp; 3/2 \\ 1 &amp; 4 &amp; 3 \\ 3/2 &amp; 3 &amp; 9 \end{pmatrix} = 1(36 - 9) - 1\left(9 - \frac{9}{2}\right) + \frac{3}{2}(3 - 6) = 27 - \frac{9}{2} - \frac{9}{2} = 18.\]&lt;br/&gt;Hence the volume is \(|[\vec{u}\;\vec{v}\;\vec{w}]| = \sqrt{18} = 3\sqrt{2}\) (not \(6\sqrt{2}\)).&lt;br/&gt;3. Angle \(\theta\) between \(\vec{r}\) and \(\vec{v}\):&lt;br/&gt;\[\vec{r}\cdot\vec{v} = \left(\vec{u} - \frac{1}{2}\vec{v}\right)\cdot\vec{v} = \vec{u}\cdot\vec{v} - \frac{1}{2}|\vec{v}|^2 = 1 - \frac{1}{2}(4) = -1.\]&lt;br/&gt;Therefore \(\cos\theta = \frac{\vec{r}\cdot\vec{v}}{|\vec{r}||\vec{v}|} = \frac{-1}{(1)(2)} = -\frac{1}{2}\), which gives \(\theta = \frac{2\pi}{3}\) (not \(\frac{\pi}{3}\)).&lt;br/&gt;4. Vector triple product \(\vec{r} \times (\vec{v} \times \vec{w})\):&lt;br/&gt;\[\vec{r} \times (\vec{v} \times \vec{w}) = (\vec{r}\cdot\vec{w})\vec{v} - (\vec{r}\cdot\vec{v})\vec{w} = 0\cdot\vec{v} - (-1)\vec{w} = \vec{w}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(\vec{r} \cdot \vec{w} = \vec{u}\cdot\vec{w} - \frac{1}{2}(\vec{v}\cdot\vec{w}) = \frac{3}{2} - \frac{3}{2} = 0\) and \(\vec{r} \times \vec{v} = \vec{u} \times \vec{v} - \frac{1}{2}(\vec{v} \times \vec{v}) = \vec{u} \times \vec{v}\) confirms \(\vec{r} = \vec{u} - \frac{1}{2}\vec{v}\). Thus, the correct statements are that \(|\vec{r}| = 1\) and \(\vec{r} \times (\vec{v} \times \vec{w}) = \vec{w}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = 1\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(6\sqrt{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{r}\) and \(\vec{v}\) is \(\dfrac{\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{r} \times (\vec{v} \times \vec{w}) = \vec{w}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q03 - Area bounded by parabola and two intersecting lines</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units, truncated to two decimal places) of the region&lt;/p&gt;&lt;p&gt;\[R = \left\{(x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(3x + 4,\, 12 - x)\right\}.\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) in the \(xy\)-plane is bounded below by the parabola \(y = x^2\) and above by the curve \(y = \min(3x + 4, 12 - x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Area is non-negative and obtained by integrating the vertical height \(y_{\text{upper}}(x) - y_{\text{lower}}(x)\) over the interval of \(x\)-values where \(y_{\text{upper}}(x) \ge y_{\text{lower}}(x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(R = \{(x, y) : a \le x \le b,\; g(x) \le y \le f(x)\}\) with \(f(x) \ge g(x)\) on \([a, b]\), then&lt;br/&gt;\[\text{Area}(R) = \int_{a}^{b} \left(f(x) - g(x)\right)\,dx.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine where the two lines \(y = 3x + 4\) and \(y = 12 - x\) intersect:&lt;br/&gt;\[3x + 4 = 12 - x \implies 4x = 8 \implies x = 2,\]&lt;br/&gt;at which \(y = 10\).&lt;br/&gt;For \(x \le 2\), we have \(3x + 4 \le 12 - x\), so \(\min(3x + 4, 12 - x) = 3x + 4\).&lt;br/&gt;For \(x \ge 2\), we have \(12 - x \le 3x + 4\), so \(\min(3x + 4, 12 - x) = 12 - x\).&lt;br/&gt;Next, find the intersection of \(y = x^2\) with \(y = 3x + 4\) for \(x \le 2\):&lt;br/&gt;\[x^2 = 3x + 4 \implies x^2 - 3x - 4 = 0 \implies (x - 4)(x + 1) = 0.\]&lt;br/&gt;Since \(x \le 2\), the relevant intersection is \(x = -1\).&lt;br/&gt;Now find the intersection of \(y = x^2\) with \(y = 12 - x\) for \(x \ge 2\):&lt;br/&gt;\[x^2 = 12 - x \implies x^2 + x - 12 = 0 \implies (x + 4)(x - 3) = 0.\]&lt;br/&gt;Since \(x \ge 2\), the relevant intersection is \(x = 3\).&lt;br/&gt;Thus the region \(R\) spans \(x \in [-1, 3]\), and its area is split at \(x = 2\):&lt;br/&gt;\[\text{Area}(R) = \int_{-1}^{2} (3x + 4 - x^2)\,dx + \int_{2}^{3} (12 - x - x^2)\,dx.\]&lt;br/&gt;Evaluating the first integral:&lt;br/&gt;\[\int_{-1}^{2} (3x + 4 - x^2)\,dx = \left[\frac{3x^2}{2} + 4x - \frac{x^3}{3}\right]_{-1}^{2} = \left(6 + 8 - \frac{8}{3}\right) - \left(\frac{3}{2} - 4 + \frac{1}{3}\right) = \frac{34}{3} - \left(-\frac{13}{6}\right) = \frac{68 + 13}{6} = \frac{81}{6} = \frac{27}{2}.\]&lt;br/&gt;Evaluating the second integral:&lt;br/&gt;\[\int_{2}^{3} (12 - x - x^2)\,dx = \left[12x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{2}^{3} = \left(36 - \frac{9}{2} - 9\right) - \left(24 - 2 - \frac{8}{3}\right) = \frac{45}{2} - \frac{58}{3} = \frac{135 - 116}{6} = \frac{19}{6}.\]&lt;br/&gt;Summing the two parts:&lt;br/&gt;\text{Area}(R) = \frac{27}{2} + \frac{19}{6} = \frac{81 + 19}{6} = \frac{100}{6} = \frac{50}{3} \approx 16.6666\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both integrands are positive on their respective intervals: at \(x = 2\), \(3(2) + 4 - 2^2 = 6 &gt; 0\) and \(12 - 2 - 2^2 = 6 &gt; 0\). Truncating \(\frac{50}{3} = 16.6666\ldots\) to two decimal places gives \(16.66\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>16.66</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

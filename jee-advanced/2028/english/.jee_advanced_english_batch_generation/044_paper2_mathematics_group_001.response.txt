@@ -1,0 +1,567 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q01 - Monotonicity and invertibility of odd-even combinations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a continuous and strictly increasing function. Define \(g(x) = f(x) - f(-x)\) and \(h(x) = f(x) + f(-x)\) for all \(x \in \mathbb{R}\). Which of the following statements is always true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(u: \mathbb{R} \to \mathbb{R}\) is strictly increasing if \(x_1 &amp;lt; x_2 \implies u(x_1) &amp;lt; u(x_2)\), which guarantees injectivity (one-to-one). Surjectivity (onto \(\mathbb{R}\)) requires the range of \(u\) to be all of \(\mathbb{R}\), which for a continuous strictly increasing function means \(\lim_{x \to -\infty} u(x) = -\infty\) and \(\lim_{x \to \infty} u(x) = \infty\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Since \(f\) is strictly increasing on \(\mathbb{R}\), for any \(x_1, x_2 \in \mathbb{R}\) with \(x_1 &amp;lt; x_2\), we have \(f(x_1) &amp;lt; f(x_2)\). Also, \(x_1 &amp;lt; x_2\) implies \(-x_1 &amp;gt; -x_2\), so \(f(-x_1) &amp;gt; f(-x_2)\), which gives \(-f(-x_1) &amp;lt; -f(-x_2)\). Adding the two inequalities yields \(f(x_1) - f(-x_1) &amp;lt; f(x_2) - f(-x_2)\), i.e., \(g(x_1) &amp;lt; g(x_2)\). Therefore, \(g\) is strictly increasing on \(\mathbb{R}\), and hence one-to-one.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;To check whether \(g\) must be onto \(\mathbb{R}\), consider \(f(x) = \tan^{-1} x\), which is continuous and strictly increasing on \(\mathbb{R}\). Here \(g(x) = \tan^{-1} x - \tan^{-1}(-x) = 2\tan^{-1} x\), whose range is \((-\pi, \pi) \neq \mathbb{R}\). Thus, \(g\) is not necessarily onto \(\mathbb{R}\). Furthermore, \(g(-x) = f(-x) - f(x) = -g(x)\) for all \(x\), so \(g\) is always an odd function regardless of \(f(0)\). For \(h\), since \(h(-x) = f(-x) + f(x) = h(x)\), \(h\) is always an even function and therefore cannot be one-to-one on \(\mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The function \(g\) is strictly increasing and one-to-one on \(\mathbb{R}\), but not necessarily onto \(\mathbb{R}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(g\) is strictly increasing and onto \(\mathbb{R}\), whereas \(h\) is strictly decreasing on \([0, \infty)\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(g\) is strictly increasing and one-to-one on \(\mathbb{R}\), but not necessarily onto \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(h\) is one-to-one on \(\mathbb{R}\) whenever \(f\) is an odd function.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(g\) is neither even nor odd unless \(f(0) = 0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEE_ADVANCED_MATHEMATICS_Q02 - Sum of solutions of trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the sum of all values of \(\theta \in [0, 2\pi]\) satisfying the equation \(\sin^6 \theta + \cos^6 \theta = \dfrac{13}{16}\) and the condition \(\tan \theta &amp;gt; 0\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\theta \in [0, 2\pi]\) satisfying \(\sin^6 \theta + \cos^6 \theta = \dfrac{13}{16}\) and \(\tan \theta &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The condition \(\tan \theta &amp;gt; 0\) restricts \(\theta\) to the first and third quadrants, i.e., \(\theta \in \left(0, \dfrac{\pi}{2}\right) \cup \left(\pi, \dfrac{3\pi}{2}\right)\). In both intervals, \(\sin \theta\) and \(\cos \theta\) have the same non-zero sign, so \(\sin(2\theta) = 2\sin\theta\cos\theta &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using the algebraic identity \(a^3 + b^3 = (a + b)^3 - 3ab(a + b)\) with \(a = \sin^2 \theta\) and \(b = \cos^2 \theta\):
+\[
+\sin^6 \theta + \cos^6 \theta = (\sin^2 \theta + \cos^2 \theta)^3 - 3\sin^2 \theta \cos^2 \theta (\sin^2 \theta + \cos^2 \theta) = 1 - \frac{3}{4}\sin^2(2\theta).
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting into the given equation:
+\[
+1 - \frac{3}{4}\sin^2(2\theta) = \frac{13}{16} \implies \frac{3}{4}\sin^2(2\theta) = \frac{3}{16} \implies \sin^2(2\theta) = \frac{1}{4}.
+\]
+Since \(\tan \theta &amp;gt; 0\) implies \(\sin(2\theta) &amp;gt; 0\), we obtain \(\sin(2\theta) = \dfrac{1}{2}\).
+Because \(\theta \in [0, 2\pi]\), we have \(2\theta \in [0, 4\pi]\). The solutions to \(\sin(2\theta) = \dfrac{1}{2}\) in \([0, 4\pi]\) are:
+\[
+2\theta = \frac{\pi}{6},\ \frac{5\pi}{6},\ \frac{13\pi}{6},\ \frac{17\pi}{6}.
+\]
+Dividing by \(2\), the corresponding values of \(\theta\) are \(\dfrac{\pi}{12},\ \dfrac{5\pi}{12},\ \dfrac{13\pi}{12},\ \dfrac{17\pi}{12}\), all of which lie in \(\left(0, \dfrac{\pi}{2}\right) \cup \left(\pi, \dfrac{3\pi}{2}\right)\) and satisfy \(\tan \theta &amp;gt; 0\).
+Their sum is:
+\[
+\frac{\pi + 5\pi + 13\pi + 17\pi}{12} = \frac{36\pi}{12} = 3\pi.
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each of the four angles satisfies \(\sin(2\theta) = \frac{1}{2}\) and lies in the first or third quadrant. Thus, the required sum is \(3\pi\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(4\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(8\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3\pi\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q03 - Infinite series from geometric progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(a_1, a_2, a_3, \dots\) be a strictly increasing geometric progression with first term \(a_1 = 2\) and common ratio \(r &amp;gt; 1\). If \(3a_1, 2a_2, a_3\) are in arithmetic progression, find the sum of the infinite series \(\displaystyle\sum_{n=1}^{\infty} \frac{n}{a_n}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have a geometric progression \(\{a_n\}\) with \(a_1 = 2\) and common ratio \(r &amp;gt; 1\), so \(a_n = 2r^{n-1}\). Also, \(3a_1, 2a_2, a_3\) are in arithmetic progression.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(r &amp;gt; 1\), \(\left|\dfrac{1}{r}\right| &amp;lt; 1\), which guarantees convergence of the arithmetico-geometric series \(\sum_{n=1}^{\infty} \frac{n}{a_n}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Three numbers \(u, v, w\) are in AP if \(2v = u + w\). For \(|x| &amp;lt; 1\), \(\sum_{n=1}^{\infty} n x^{n-1} = \dfrac{1}{(1 - x)^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(3a_1, 2a_2, a_3\) are in AP:
+\[
+2(2a_2) = 3a_1 + a_3 \implies 4(2r) = 3(2) + 2r^2 \implies r^2 - 4r + 3 = 0.
+\]
+Factoring gives \((r - 1)(r - 3) = 0\). Since \(r &amp;gt; 1\), we must have \(r = 3\), so \(a_n = 2 \cdot 3^{n-1}\).
+Now evaluate the infinite series:
+\[
+S = \sum_{n=1}^{\infty} \frac{n}{2 \cdot 3^{n-1}} = \frac{1}{2} \sum_{n=1}^{\infty} n \left(\frac{1}{3}\right)^{n-1}.
+\]
+Using \(\sum_{n=1}^{\infty} n x^{n-1} = \dfrac{1}{(1 - x)^2}\) with \(x = \dfrac{1}{3}\):
+\[
+S = \frac{1}{2} \cdot \frac{1}{\left(1 - \frac{1}{3}\right)^2} = \frac{1}{2} \cdot \frac{1}{\frac{4}{9}} = \frac{9}{8}.
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The first few terms are \(\frac{1}{2} + \frac{1}{3} + \frac{1}{6} + \frac{2}{27} + \dots = 1 + \frac{2}{27} + \dots\), which is slightly greater than \(1\), consistent with \(\frac{9}{8} = 1.125\). The required sum is \(\dfrac{9}{8}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{9}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{9}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{3}{4}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{27}{16}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q04 - Properties of a 3x3 matrix satisfying quadratic equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix satisfying \(A^2 - 3A + 2I = O\), where \(I\) is the \(3 \times 3\) identity matrix and \(O\) is the \(3 \times 3\) zero matrix. If \(\det(A) = 4\), which of the following statements is/are necessarily true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A^2 - 3A + 2I = O\) and \(\det(A) = 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard properties of \(3 \times 3\) matrices, determinants, trace, and inverses apply.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Factoring the matrix polynomial gives \((A - I)(A - 2I) = O\). For any \(3 \times 3\) matrix \(A\), the characteristic polynomial is \(p(\lambda) = \det(\lambda I - A) = \lambda^3 - \operatorname{tr}(A)\lambda^2 + s\lambda - \det(A)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Inverse of \(A\):&lt;/em&gt; Rewriting \(A^2 - 3A + 2I = O\) as \(A(3I - A) = 2I\) shows that \(A\) is invertible and \(A^{-1} = \dfrac{1}{2}(3I - A)\).
+2. &lt;em&gt;Determinants of \(A - I\) and \(A - 2I\):&lt;/em&gt; Note that \(A \neq I\) (since \(\det(I) = 1 \neq 4\)) and \(A \neq 2I\) (since \(\det(2I) = 8 \neq 4\)). If \(A - I\) were invertible, multiplying \((A - I)(A - 2I) = O\) on the left by \((A - I)^{-1}\) would yield \(A - 2I = O\), a contradiction. Similarly, \(A - 2I\) cannot be invertible. Hence, \(\det(A - I) = 0\) and \(\det(A - 2I) = 0\).
+3. &lt;em&gt;Trace of \(A\):&lt;/em&gt; Since \(A\) satisfies \((\lambda - 1)(\lambda - 2) = 0\), every root of \(p(\lambda) = 0\) must be either \(1\) or \(2\), and both \(1\) and \(2\) are roots. The product of the three roots is \(\det(A) = 4\). The only multiset of three elements from \(\{1, 2\}\) with product \(4\) is \(\{1, 2, 2\}\). Thus, \(\operatorname{tr}(A) = 1 + 2 + 2 = 5\).
+4. &lt;em&gt;Symmetry:&lt;/em&gt; \(A\) need not be symmetric. For example, \(A = \begin{pmatrix} 2 &amp;amp; 1 &amp;amp; 0 \\ 0 &amp;amp; 1 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 2 \end{pmatrix}\) satisfies \(A^2 - 3A + 2I = O\) and \(\det(A) = 4\), yet \(A^T \neq A\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, \(\operatorname{tr}(A) = 5\), \(A^{-1} = \dfrac{1}{2}(3I - A)\), and \(\det(A - I) = 0\) are necessarily true, while \(A\) need not be symmetric.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\operatorname{tr}(A) = 5\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(A^{-1} = \dfrac{1}{2}(3I - A)\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(A - I) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(A\) must be a symmetric matrix.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q05 - Focal triangle and tangent properties of an ellipse</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the ellipse \(E: \dfrac{x^2}{25} + \dfrac{y^2}{9} = 1\) with foci \(S_1(-4, 0)\) and \(S_2(4, 0)\). Let \(P(x_0, y_0)\) be a point on \(E\) in the first quadrant such that \(\angle S_1 P S_2 = \dfrac{\pi}{2}\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse is \(\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1\) with \(a = 5\), \(b = 3\), \(c = \sqrt{a^2 - b^2} = 4\), foci \(S_1(-4, 0)\) and \(S_2(4, 0)\), and \(P(x_0, y_0)\) in the first quadrant (\(x_0 &amp;gt; 0, y_0 &amp;gt; 0\)) with \(\angle S_1 P S_2 = \dfrac{\pi}{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\angle S_1 P S_2 = \dfrac{\pi}{2}\), \(P\) lies on the circle with diameter \(S_1 S_2\), which is \(x^2 + y^2 = 16\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Equation of tangent to \(\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1\) at \((x_0, y_0)\) is \(\dfrac{x_0 x}{a^2} + \dfrac{y_0 y}{b^2} = 1\).
+2. Focal property: \(PS_1 + PS_2 = 2a = 10\), and by Pythagoras' theorem, \(PS_1^2 + PS_2^2 = S_1 S_2^2 = 64\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Solving \(x_0^2 + y_0^2 = 16\) and \(9x_0^2 + 25y_0^2 = 225\):
+\[
+9x_0^2 + 25(16 - x_0^2) = 225 \implies 16x_0^2 = 175 \implies x_0 = \frac{5\sqrt{7}}{4},
+\]
+and \(y_0^2 = 16 - \dfrac{175}{16} = \dfrac{81}{16} \implies y_0 = \dfrac{9}{4}\).
+1. &lt;em&gt;Area of \(\triangle S_1 P S_2\):&lt;/em&gt;
+\[
+\operatorname{Area}(\triangle S_1 P S_2) = \frac{1}{2} \cdot S_1 S_2 \cdot y_0 = \frac{1}{2} \cdot 8 \cdot \frac{9}{4} = 9.
+\]
+2. &lt;em&gt;Product \(PS_1 \cdot PS_2\):&lt;/em&gt; Since \(\triangle S_1 P S_2\) is right-angled at \(P\), \(\operatorname{Area}(\triangle S_1 P S_2) = \frac{1}{2} PS_1 \cdot PS_2 = 9 \implies PS_1 \cdot PS_2 = 18\).
+3. &lt;em&gt;Distance from origin to tangent at \(P\):&lt;/em&gt; The tangent at \(P\) is
+\[
+\frac{\frac{5\sqrt{7}}{4}x}{25} + \frac{\frac{9}{4}y}{9} = 1 \implies \frac{\sqrt{7}}{20}x + \frac{1}{4}y = 1 \implies \sqrt{7}x + 5y - 20 = 0.
+\]
+The perpendicular distance from \((0, 0)\) to this tangent is
+\[
+d = \frac{|-20|}{\sqrt{(\sqrt{7})^2 + 5^2}} = \frac{20}{\sqrt{32}} = \frac{20}{4\sqrt{2}} = \frac{5}{\sqrt{2}}.
+\]
+4. &lt;em&gt;Normal at \(P\):&lt;/em&gt; A normal to a non-circular ellipse passes through a focus if and only if the point is a vertex on the major axis, so the normal at \(P\) does not pass through \(S_2(4, 0)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, the area of \(\triangle S_1 P S_2\) is \(9\), the product \(PS_1 \cdot PS_2\) is \(18\), and the perpendicular distance from the centre to the tangent at \(P\) is \(\dfrac{5}{\sqrt{2}}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The area of \(\triangle S_1 P S_2\) is \(9\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The normal to \(E\) at \(P\) passes through \(S_2(4, 0)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The perpendicular distance from the centre of \(E\) to the tangent at \(P\) is \(\dfrac{5}{\sqrt{2}}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(PS_1 \cdot PS_2 = 18\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q06 - Differentiability and local monotonicity near origin</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by
+\[
+f(x) = \begin{cases} x^2 \sin\left(\dfrac{1}{x}\right) + \dfrac{x}{2}, &amp;amp; x \neq 0, \\ 0, &amp;amp; x = 0. \end{cases}
+\]
+Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = x^2 \sin\left(\frac{1}{x}\right) + \frac{x}{2}\) for \(x \neq 0\) and \(f(0) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard definitions of continuity, differentiability from first principles, and monotonicity on an open interval apply.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The derivative at \(x = 0\) is \(f'(0) = \lim_{h \to 0} \dfrac{f(h) - f(0)}{h}\), provided the limit exists.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Differentiability on \(\mathbb{R}\):&lt;/em&gt; For \(x \neq 0\), \(f\) is a combination of differentiable functions, with
+\[
+f'(x) = 2x \sin\left(\frac{1}{x}\right) - \cos\left(\frac{1}{x}\right) + \frac{1}{2}.
+\]
+At \(x = 0\):
+\[
+f'(0) = \lim_{h \to 0} \frac{h^2 \sin(1/h) + h/2}{h} = \lim_{h \to 0} \left(h \sin\left(\frac{1}{h}\right) + \frac{1}{2}\right) = \frac{1}{2},
+\]
+since \(\left|h \sin\left(\frac{1}{h}\right)\right| \le |h| \to 0\). Hence \(f\) is differentiable everywhere on \(\mathbb{R}\) with \(f'(0) = \frac{1}{2}\).
+2. &lt;em&gt;Discontinuity of \(f'\) at \(x = 0\):&lt;/em&gt; As \(x \to 0\), \(2x \sin\left(\frac{1}{x}\right) \to 0\), whereas \(\cos\left(\frac{1}{x}\right)\) oscillates between \(-1\) and \(1\). Thus \(\lim_{x \to 0} f'(x)\) does not exist, so \(f'\) is discontinuous at \(x = 0\).
+3. &lt;em&gt;Monotonicity near \(x = 0\):&lt;/em&gt; Consider the sequence \(x_n = \dfrac{1}{2n\pi}\) for positive integers \(n\). For every \(n \ge 1\), \(\sin(2n\pi) = 0\) and \(\cos(2n\pi) = 1\), so
+\[
+f'(x_n) = 0 - 1 + \frac{1}{2} = -\frac{1}{2} &amp;lt; 0.
+\]
+Since every open interval \((-\delta, \delta)\) contains \(x_n\) for sufficiently large \(n\), \(f'\) takes negative values inside \((-\delta, \delta)\). Therefore, \(f\) is not monotonically increasing on any open interval containing \(0\).
+4. &lt;em&gt;Local extremum check:&lt;/em&gt; Since \(f'(0) = \frac{1}{2} &amp;gt; 0\), \(f(x) &amp;lt; 0\) for sufficiently small \(x &amp;lt; 0\) and \(f(x) &amp;gt; 0\) for sufficiently small \(x &amp;gt; 0\), so \(f\) does not attain a local minimum at \(x = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(f\) is differentiable on \(\mathbb{R}\) with \(f'(0) = \frac{1}{2}\), \(f'\) is discontinuous at \(x = 0\), and \(f\) is not monotonically increasing on any open interval containing \(0\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is differentiable on \(\mathbb{R}\) with \(f'(0) = \dfrac{1}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f'\) is discontinuous at \(x = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) attains a local minimum at \(x = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is not monotonically increasing on any open interval containing \(0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q07 - Expectation and conditional probability of random variables</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A biased coin with probability of Head equal to \(\dfrac{2}{3}\) is tossed \(3\) independent times. Let \(X\) denote the number of Heads obtained, and define the random variable \(Y = |X - 2|\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of independent tosses \(n = 3\), probability of Head \(p = \dfrac{2}{3}\), probability of Tail \(q = \dfrac{1}{3}\), \(X \sim \operatorname{Binomial}\left(3, \frac{2}{3}\right)\), and \(Y = |X - 2|\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All \(3\) tosses are mutually independent.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;\(P(X = k) = \binom{3}{k} \left(\frac{2}{3}\right)^k \left(\frac{1}{3}\right)^{3-k}\) for \(k \in \{0, 1, 2, 3\}\). Expectation \(E[Y] = \sum y P(Y = y)\), variance \(\operatorname{Var}(Y) = E[Y^2] - (E[Y])^2\), and conditional probability \(P(A \mid B) = \dfrac{P(A \cap B)}{P(B)}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The distribution of \(X\) is:
+\[
+P(X = 0) = \frac{1}{27},\quad P(X = 1) = \frac{6}{27},\quad P(X = 2) = \frac{12}{27},\quad P(X = 3) = \frac{8}{27}.
+\]
+The distribution of \(Y = |X - 2|\) is:
+- \(Y = 0\) when \(X = 2\): \(P(Y = 0) = \dfrac{12}{27} = \dfrac{4}{9}\).
+- \(Y = 1\) when \(X = 1\) or \(X = 3\): \(P(Y = 1) = \dfrac{6}{27} + \dfrac{8}{27} = \dfrac{14}{27}\).
+- \(Y = 2\) when \(X = 0\): \(P(Y = 2) = \dfrac{1}{27}\).
+
+Now compute the expectation and variance of \(Y\):
+\[
+E[Y] = 0 \cdot \frac{12}{27} + 1 \cdot \frac{14}{27} + 2 \cdot \frac{1}{27} = \frac{16}{27}.
+\]
+\[
+E[Y^2] = 0^2 \cdot \frac{12}{27} + 1^2 \cdot \frac{14}{27} + 2^2 \cdot \frac{1}{27} = \frac{18}{27} = \frac{2}{3}.
+\]
+\[
+\operatorname{Var}(Y) = \frac{2}{3} - \left(\frac{16}{27}\right)^2 = \frac{486 - 256}{729} = \frac{230}{729}.
+\]
+For the conditional probability:
+\[
+P(Y \le 1) = P(Y = 0) + P(Y = 1) = \frac{12}{27} + \frac{14}{27} = \frac{26}{27},
+\]
+and the event \(\{X = 2\} \cap \{Y \le 1\}\) is simply \(\{X = 2\}\), so
+\[
+P(X = 2 \mid Y \le 1) = \frac{12/27}{26/27} = \frac{6}{13}.
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(E[Y] = \dfrac{16}{27}\) and \(P(X = 2 \mid Y \le 1) = \dfrac{6}{13}\) are correct, whereas \(\operatorname{Var}(Y) = \dfrac{230}{729} \neq \dfrac{256}{729}\) and \(P(Y = 1) = \dfrac{14}{27} \neq \dfrac{4}{9}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(E[Y] = \dfrac{16}{27}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\operatorname{Var}(Y) = \dfrac{256}{729}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(P(X = 2 \mid Y \le 1) = \dfrac{6}{13}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(P(Y = 1) = \dfrac{4}{9}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q08 - Counting equivalence relations with constraints</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\). Find the total number of equivalence relations \(R\) on \(A\) such that \((1, 2) \in R\) and \((2, 3) \notin R\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a \(5\)-element set \(A = \{1, 2, 3, 4, 5\}\) and seek the number of equivalence relations \(R\) on \(A\) satisfying \((1, 2) \in R\) and \((2, 3) \notin R\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;There is a one-to-one correspondence between equivalence relations on a finite set \(A\) and partitions of \(A\) into non-empty disjoint subsets (equivalence classes).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The number of partitions of an \(n\)-element set is the \(n\)-th Bell number \(B_n\), with \(B_1 = 1\), \(B_2 = 2\), \(B_3 = 5\), and \(B_4 = 15\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Because \((1, 2) \in R\), elements \(1\) and \(2\) must belong to the same equivalence class. Merging \(1\) and \(2\) into a single block \(u = \{1, 2\}\), each valid equivalence relation corresponds to a partition of the \(4\)-element set \(S = \{u, 3, 4, 5\}\) in which \(u\) and \(3\) are in different blocks.
+The total number of partitions of \(S\) is \(B_4 = 15\).
+The number of partitions of \(S\) in which \(u\) and \(3\) lie in the same block is obtained by merging \(u\) and \(3\) into a single block \(\{u, 3\}\), which equals the number of partitions of the \(3\)-element set \(\{\{u, 3\}, 4, 5\}\), namely \(B_3 = 5\).
+Therefore, the number of partitions of \(S\) in which \(u\) and \(3\) are in different blocks is:
+\[
+B_4 - B_3 = 15 - 5 = 10.
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Enumerating by block sizes of \(\{u, 3, 4, 5\}\) with \(u, 3\) separated gives \(1\) partition of type \((1,1,1,1)\), \(5\) of type \((2,1,1)\), \(2\) of type \((3,1)\), and \(2\) of type \((2,2)\), totaling \(1 + 5 + 2 + 2 = 10\). The required number of equivalence relations is \(10\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q09 - Coefficient in polynomial expansion</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the absolute value of the coefficient of \(x^{12}\) in the expansion of \((1 + x^2 + x^4)^8 (1 - x^2)^4\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the absolute value of the coefficient of \(x^{12}\) in \((1 + x^2 + x^4)^8 (1 - x^2)^4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(t = x^2\), so finding the coefficient of \(x^{12}\) is equivalent to finding the coefficient of \(t^6\) in \((1 + t + t^2)^8 (1 - t)^4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Using \(1 + t + t^2 = \dfrac{1 - t^3}{1 - t}\) for \(|t| &amp;lt; 1\), we have
+\[
+(1 + t + t^2)^8 (1 - t)^4 = \frac{(1 - t^3)^8}{(1 - t)^4} = (1 - t^3)^8 (1 - t)^{-4}.
+\]
+Also, \((1 - t)^{-4} = \sum_{r=0}^{\infty} \binom{r + 3}{3} t^r\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expand \((1 - t^3)^8\) up to \(t^6\):
+\[
+(1 - t^3)^8 = 1 - \binom{8}{1} t^3 + \binom{8}{2} t^6 - \dots = 1 - 8t^3 + 28t^6 - \dots
+\]
+The coefficient of \(t^6\) in \((1 - t^3)^8 (1 - t)^{-4}\) is obtained by combining \(1 \cdot [t^6](1 - t)^{-4}\), \(-8 \cdot [t^3](1 - t)^{-4}\), and \(28 \cdot [t^0](1 - t)^{-4}\):
+\[
+[t^6] = 1 \cdot \binom{6 + 3}{3} - 8 \cdot \binom{3 + 3}{3} + 28 \cdot \binom{0 + 3}{3} = \binom{9}{3} - 8\binom{6}{3} + 28\binom{3}{3}.
+\]
+Computing each binomial coefficient:
+\[
+\binom{9}{3} = \frac{9 \times 8 \times 7}{6} = 84,\quad \binom{6}{3} = \frac{6 \times 5 \times 4}{6} = 20,\quad \binom{3}{3} = 1.
+\]
+Thus,
+\[
+[t^6] = 84 - 8(20) + 28(1) = 84 - 160 + 28 = -48.
+\]
+The absolute value of the coefficient is \(|-48| = 48\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, writing \((1 + t + t^2)^8 (1 - t)^4 = (1 + t + t^2)^4 (1 - t^3)^4\) and using \([t^0](1+t+t^2)^4 = 1\), \([t^3](1+t+t^2)^4 = 16\), \([t^6](1+t+t^2)^4 = 10\) gives \(10 - 4(16) + 6(1) = -48\). Hence, the absolute value is \(48\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>48</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q10 - Distance from origin to plane through common normal of skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(L_1\) be the line passing through \(A(1, 0, -1)\) with direction ratios \((1, 2, 1)\), and \(L_2\) be the line passing through \(B(2, 1, 0)\) with direction ratios \((2, 1, -1)\). A line \(L\) is drawn perpendicular to both \(L_1\) and \(L_2\), intersecting \(L_1\) at \(P\) and \(L_2\) at \(Q\). If a plane \(\Pi\) passes through \(P\) and \(Q\) and is parallel to the vector \(\vec{v} = \hat{i} + \hat{j} + \hat{k}\), find the perpendicular distance from the origin \((0, 0, 0)\) to the plane \(\Pi\) (enter the value truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line \(L_1\) passes through \(A(1, 0, -1)\) along \(\vec{d}_1 = (1, 2, 1)\). Line \(L_2\) passes through \(B(2, 1, 0)\) along \(\vec{d}_2 = (2, 1, -1)\). \(P \in L_1\) and \(Q \in L_2\) lie on the common perpendicular \(L\). Plane \(\Pi\) contains \(P, Q\) and is parallel to \(\vec{v} = (1, 1, 1)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Parametrize \(P = (1 + t, 2t, -1 + t)\) and \(Q = (2 + 2s, 1 + s, -s)\) for real parameters \(t, s\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The direction of the common perpendicular is \(\vec{d}_1 \times \vec{d}_2\). A plane containing \(\vec{PQ}\) and parallel to \(\vec{v}\) has normal \(\vec{n} = \vec{PQ} \times \vec{v}\). The distance from \((0, 0, 0)\) to \(ax + by + cz + d = 0\) is \(\dfrac{|d|}{\sqrt{a^2 + b^2 + c^2}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{d}_1 \times \vec{d}_2\):
+\[
+\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; 2 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = (-3, 3, -3) = -3(1, -1, 1).
+\]
+Since \(\vec{PQ} = (1 + 2s - t, 1 + s - 2t, 1 - s - t)\) is parallel to \((1, -1, 1)\), set \(\vec{PQ} = \lambda(1, -1, 1)\):
+\[
+1 + 2s - t = \lambda,\quad 1 + s - 2t = -\lambda,\quad 1 - s - t = \lambda.
+\]
+Equating the first and third equations gives \(1 + 2s - t = 1 - s - t \implies s = 0\).
+Substituting \(s = 0\) into the first two equations and adding gives \((1 - t) + (1 - 2t) = 0 \implies t = \dfrac{2}{3}\).
+Thus, \(P = \left(\dfrac{5}{3}, \dfrac{4}{3}, -\dfrac{1}{3}\right)\) and \(Q = (2, 1, 0)\), with \(\vec{PQ} = \left(\dfrac{1}{3}, -\dfrac{1}{3}, \dfrac{1}{3}\right)\).
+The normal to \(\Pi\) is parallel to \((1, -1, 1) \times (1, 1, 1) = (-2, 0, 2) \parallel (-1, 0, 1)\).
+Using \(Q(2, 1, 0)\), the equation of \(\Pi\) is \(-1(x - 2) + 0(y - 1) + 1(z - 0) = 0\), or \(x - z - 2 = 0\).
+The perpendicular distance from \((0, 0, 0)\) to \(\Pi\) is:
+\[
+d = \frac{|-2|}{\sqrt{1^2 + 0^2 + (-1)^2}} = \frac{2}{\sqrt{2}} = \sqrt{2} \approx 1.4142\dots
+\]
+Truncating to two decimal places gives \(1.41\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(P\left(\frac{5}{3}, \frac{4}{3}, -\frac{1}{3}\right)\) in \(x - z - 2 = 0\) gives \(\frac{5}{3} - \left(-\frac{1}{3}\right) - 2 = 0\). Thus, the distance is \(1.41\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.41</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q11 - Variance of combined dataset</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A dataset \(S_1\) of \(4\) observations has mean \(8\) and variance \(4\), while a second dataset \(S_2\) of \(6\) observations has mean \(14\) and variance \(9\). Find the variance of the combined dataset \(S_1 \cup S_2\) of \(10\) observations (enter the exact value up to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For \(S_1\): \(n_1 = 4\), \(\mu_1 = 8\), \(\sigma_1^2 = 4\). For \(S_2\): \(n_2 = 6\), \(\mu_2 = 14\), \(\sigma_2^2 = 9\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The combined dataset has \(n = n_1 + n_2 = 10\) observations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Combined mean: \(\mu = \dfrac{n_1 \mu_1 + n_2 \mu_2}{n_1 + n_2}\).
+Combined variance: \(\sigma^2 = \dfrac{n_1(\sigma_1^2 + d_1^2) + n_2(\sigma_2^2 + d_2^2)}{n_1 + n_2}\), where \(d_1 = \mu_1 - \mu\) and \(d_2 = \mu_2 - \mu\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the combined mean:
+\[
+\mu = \frac{4(8) + 6(14)}{4 + 6} = \frac{32 + 84}{10} = \frac{116}{10} = 11.6.
+\]
+Compute the deviations from the combined mean:
+\[
+d_1 = 8 - 11.6 = -3.6 \implies d_1^2 = 12.96,
+\]
+\[
+d_2 = 14 - 11.6 = 2.4 \implies d_2^2 = 5.76.
+\]
+Substitute into the combined variance formula:
+\[
+\sigma^2 = \frac{4(4 + 12.96) + 6(9 + 5.76)}{10} = \frac{4(16.96) + 6(14.76)}{10} = \frac{67.84 + 88.56}{10} = \frac{156.40}{10} = 15.64.
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The combined variance is greater than the weighted average of individual variances \(\frac{4(4) + 6(9)}{10} = 7\) due to the difference in means. The exact combined variance is \(15.64\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>15.64</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q12 - Entries of negative fifth power of upper triangular matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem I:&lt;/strong&gt; Let \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 1 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\), and for every integer \(n \ge 1\), let \(S_n\) denote the sum of all \(9\) entries of \(A^n\).&lt;/p&gt;&lt;p&gt;If \(A^{-5} = \begin{pmatrix} 1 &amp;amp; a &amp;amp; b \\ 0 &amp;amp; 1 &amp;amp; c \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\), find the value of \(a + b + c\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 1 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\) and \(A^{-5} = \begin{pmatrix} 1 &amp;amp; a &amp;amp; b \\ 0 &amp;amp; 1 &amp;amp; c \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write \(A = I + N\), where \(N = \begin{pmatrix} 0 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\) is strictly upper triangular.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since \(I\) and \(N\) commute and \(N^3 = O\), the binomial theorem for \((I + N)^k\) terminates at \(N^2\):
+\[
+(I + N)^k = I + kN + \frac{k(k - 1)}{2} N^2 \quad \text{for all integers } k.
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(N^2\):
+\[
+N^2 = \begin{pmatrix} 0 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix} \begin{pmatrix} 0 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix} = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 4 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix},
+\]
+and \(N^3 = O\). Note that \(A^{-1} = (I + N)^{-1} = I - N + N^2\), and more generally for \(k = -5\):
+\[
+A^{-5} = I - 5N + \frac{(-5)(-6)}{2} N^2 = I - 5N + 15N^2.
+\]
+Substituting \(N\) and \(N^2\):
+\[
+A^{-5} = \begin{pmatrix} 1 &amp;amp; -10 &amp;amp; 60 \\ 0 &amp;amp; 1 &amp;amp; -10 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}.
+\]
+Thus, \(a = -10\), \(b = 60\), and \(c = -10\), giving \(a + b + c = -10 + 60 - 10 = 40\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Multiplying \(A^5 = \begin{pmatrix} 1 &amp;amp; 10 &amp;amp; 40 \\ 0 &amp;amp; 1 &amp;amp; 10 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\) by \(A^{-5}\) gives \(I\). Hence, \(a + b + c = 40\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>40</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q13 - Infinite telescoping sum from matrix entries</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem I:&lt;/strong&gt; Let \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 1 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\), and for every integer \(n \ge 1\), let \(S_n\) denote the sum of all \(9\) entries of \(A^n\).&lt;/p&gt;&lt;p&gt;Find the value of \(\displaystyle\sum_{n=1}^{\infty} \frac{1}{S_n - 3}\) (enter the exact value truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 1 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}\), and \(S_n\) is the sum of all entries of \(A^n\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using \(A = I + N\) with \(N^3 = O\), we express \(A^n\) explicitly for \(n \ge 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;\(A^n = I + nN + \dfrac{n(n - 1)}{2} N^2\), and the telescoping series \(\sum_{n=1}^{\infty} \left(\dfrac{1}{n} - \dfrac{1}{n + 1}\right) = 1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(N = \begin{pmatrix} 0 &amp;amp; 2 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 2 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\) and \(N^2 = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 4 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\), we obtain:
+\[
+A^n = \begin{pmatrix} 1 &amp;amp; 2n &amp;amp; 2n(n - 1) \\ 0 &amp;amp; 1 &amp;amp; 2n \\ 0 &amp;amp; 0 &amp;amp; 1 \end{pmatrix}.
+\]
+Summing all \(9\) entries gives:
+\[
+S_n = 3 + 4n + 2n(n - 1) = 2n^2 + 2n + 3.
+\]
+Therefore, \(S_n - 3 = 2n(n + 1)\). Substituting this into the infinite series:
+\[
+\sum_{n=1}^{\infty} \frac{1}{S_n - 3} = \sum_{n=1}^{\infty} \frac{1}{2n(n + 1)} = \frac{1}{2} \sum_{n=1}^{\infty} \left(\frac{1}{n} - \frac{1}{n + 1}\right) = \frac{1}{2} (1 - 0) = 0.5.
+\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Partial sums are \(\frac{1}{2}\left(1 - \frac{1}{N+1}\right) \to 0.5\) as \(N \to \infty\). The required value is \(0.5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q14 - Length of tangent intercept segment on parabola</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem II:&lt;/strong&gt; Consider the parabola \(y = 9 - x^2\) and a point \(P(t, 9 - t^2)\) on it, where \(t &amp;gt; 0\). The tangent to the parabola at \(P\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\).&lt;/p&gt;&lt;p&gt;If the tangent at \(P\) is parallel to the line \(4x + y = 5\), find the length of the segment \(AB\) (enter the value truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Parabola \(y = 9 - x^2\), point \(P(t, 9 - t^2)\) with \(t &amp;gt; 0\), tangent at \(P\) is parallel to \(4x + y = 5\), and meets the axes at \(A\) and \(B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(t &amp;gt; 0\), the tangent intersects the positive \(x\)-axis and positive \(y\)-axis.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The slope of the tangent at \(x = t\) is \(\left.\dfrac{dy}{dx}\right|_{x=t} = -2t\). Two parallel lines have equal slopes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The line \(4x + y = 5\) has slope \(-4\). Equating this to the slope of the tangent at \(P\):
+\[
+-2t = -4 \implies t = 2.
+\]
+Thus \(P = (2, 5)\), and the tangent equation is:
+\[
+y - 5 = -4(x - 2) \implies 4x + y = 13.
+\]
+Setting \(y = 0\) gives \(A = \left(\dfrac{13}{4}, 0\right)\), and setting \(x = 0\) gives \(B = (0, 13)\).
+The length of segment \(AB\) is:
+\[
+AB = \sqrt{\left(\frac{13}{4}\right)^2 + 13^2} = \frac{13}{4}\sqrt{1 + 16} = \frac{13\sqrt{17}}{4}.
+\]
+Since \(\sqrt{17} \approx 4.1231056\), we have:
+\[
+AB \approx 3.25 \times 4.1231056 \approx 13.40009\dots
+\]
+Truncating to two decimal places gives \(13.40\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking \(AB^2 = \frac{169 \times 17}{16} = \frac{2873}{16} = 179.5625\), and \(13.40^2 = 179.56 &amp;lt; 179.5625 &amp;lt; 13.41^2 = 179.8281\). Thus, the truncated value is \(13.40\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>13.40</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q15 - Minimum area of triangle formed by tangent and axes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem II:&lt;/strong&gt; Consider the parabola \(y = 9 - x^2\) and a point \(P(t, 9 - t^2)\) on it, where \(t &amp;gt; 0\). The tangent to the parabola at \(P\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\).&lt;/p&gt;&lt;p&gt;Let \(O\) be the origin \((0, 0)\). Find the minimum possible area of \(\triangle OAB\) as \(t\) varies over \((0, \infty)\) (enter the value truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Parabola \(y = 9 - x^2\), point \(P(t, 9 - t^2)\) with \(t &amp;gt; 0\). The tangent at \(P\) meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For all \(t &amp;gt; 0\), the intercepts \(x_A\) and \(y_B\) are positive, so the area of \(\triangle OAB\) is \(\Delta(t) = \dfrac{1}{2} x_A y_B\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;At a local minimum in \((0, \infty)\), \(\Delta'(t) = 0\) and \(\Delta''(t) &amp;gt; 0\) (or \(\Delta'(t)\) changes sign from negative to positive).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The tangent at \(P(t, 9 - t^2)\) has slope \(-2t\), so its equation is:
+\[
+y - (9 - t^2) = -2t(x - t) \implies 2tx + y = t^2 + 9.
+\]
+Thus, \(x_A = \dfrac{t^2 + 9}{2t}\) and \(y_B = t^2 + 9\). The area of \(\triangle OAB\) is:
+\[
+\Delta(t) = \frac{1}{2} \left(\frac{t^2 + 9}{2t}\right) (t^2 + 9) = \frac{(t^2 + 9)^2}{4t}.
+\]
+Differentiating with respect to \(t\):
+\[
+\Delta'(t) = \frac{1}{4} \cdot \frac{2(t^2 + 9)(2t)\cdot t - (t^2 + 9)^2}{t^2} = \frac{(t^2 + 9)(3t^2 - 9)}{4t^2} = \frac{3(t^2 + 9)(t^2 - 3)}{4t^2}.
+\]
+Setting \(\Delta'(t) = 0\) for \(t &amp;gt; 0\) gives \(t = \sqrt{3}\). For \(0 &amp;lt; t &amp;lt; \sqrt{3}\), \(\Delta'(t) &amp;lt; 0\), and for \(t &amp;gt; \sqrt{3}\), \(\Delta'(t) &amp;gt; 0\). Hence \(t = \sqrt{3}\) gives the global minimum on \((0, \infty)\).
+The minimum area is:
+\[
+\Delta(\sqrt{3}) = \frac{(3 + 9)^2}{4\sqrt{3}} = \frac{144}{4\sqrt{3}} = \frac{36}{\sqrt{3}} = 12\sqrt{3} \approx 12 \times 1.7320508 \approx 20.7846\dots
+\]
+Truncating to two decimal places gives \(20.78\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(t = \sqrt{3}\), \(12\sqrt{3} = \sqrt{432}\), and \(20.78^2 = 431.8084 &amp;lt; 432 &amp;lt; 20.79^2 = 432.2241\). Thus, the minimum area truncated to two decimal places is \(20.78\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>20.78</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

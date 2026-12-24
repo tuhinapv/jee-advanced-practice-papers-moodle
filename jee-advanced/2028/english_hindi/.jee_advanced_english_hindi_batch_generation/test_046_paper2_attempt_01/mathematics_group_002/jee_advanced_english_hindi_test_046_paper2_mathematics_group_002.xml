@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral of differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function for \(x &amp;gt; 0\) satisfying the differential equation
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+with the initial condition \(f(1) = -\frac{1}{16}\). Find the value of the definite integral \(\int_1^e f(x)\,dx\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(x &amp;gt; 0\) के लिए \(y = f(x)\) एक अवकलनीय फलन है जो प्रारंभिक स्थिति \(f(1) = -\frac{1}{16}\) के साथ अवकल समीकरण
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+को संतुष्ट करता है। निश्चित समाकल \(\int_1^e f(x)\,dx\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \(x \frac{dy}{dx} + 2y = x^2 \ln x\) for \(x &amp;gt; 0\), with \(y = f(x)\) and \(f(1) = -\frac{1}{16}\). We need to evaluate \(\int_1^e f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 0\), we can divide the differential equation by \(x\) without division by zero, and \(\ln x\) is well-defined and continuous on \([1, e]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear first-order differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution is given by \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\). Integration by parts states that \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given equation by \(x\), we obtain the standard linear form:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+Here, \(P(x) = \frac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2 \ln x} = x^2\]
+Multiplying the standard form by \(x^2\) gives:
+\[\frac{d}{dx}(x^2 y) = x^3 \ln x\]
+Integrating both sides with respect to \(x\) using integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\):
+\[x^2 y = \int x^3 \ln x\,dx = (\ln x)\frac{x^4}{4} - \int \frac{1}{x} \cdot \frac{x^4}{4}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+Applying the initial condition \(f(1) = -\frac{1}{16}\):
+\[1^2 \left(-\frac{1}{16}\right) = \frac{1^4}{4}\ln 1 - \frac{1^4}{16} + C \implies -\frac{1}{16} = 0 - \frac{1}{16} + C \implies C = 0\]
+Thus, the particular solution is:
+\[f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]
+Now, we evaluate the definite integral:
+\[\int_1^e f(x)\,dx = \frac{1}{4}\int_1^e x^2 \ln x\,dx - \frac{1}{16}\int_1^e x^2\,dx\]
+Using integration by parts for the first integral with \(u = \ln x\) and \(dv = x^2\,dx\):
+\[\int_1^e x^2 \ln x\,dx = \left[\frac{x^3}{3}\ln x\right]_1^e - \int_1^e \frac{x^2}{3}\,dx = \frac{e^3}{3} - \left[\frac{x^3}{9}\right]_1^e = \frac{e^3}{3} - \frac{e^3 - 1}{9} = \frac{2e^3 + 1}{9}\]
+For the second integral:
+\[\int_1^e x^2\,dx = \left[\frac{x^3}{3}\right]_1^e = \frac{e^3 - 1}{3}\]
+Substituting both results back:
+\[\int_1^e f(x)\,dx = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48} = \frac{4(2e^3 + 1) - 3(e^3 - 1)}{144} = \frac{8e^3 + 4 - 3e^3 + 3}{144} = \frac{5e^3 + 7}{144}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) gives \(f'(x) = \frac{x}{2}\ln x + \frac{x}{4} - \frac{x}{8} = \frac{x}{2}\ln x + \frac{x}{8}\), so \(x f'(x) + 2f(x) = \frac{x^2}{2}\ln x + \frac{x^2}{8} + \frac{x^2}{2}\ln x - \frac{x^2}{8} = x^2 \ln x\), confirming the solution. Therefore, the value of the definite integral is \(\frac{5e^3 + 7}{144}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x &amp;gt; 0\) के लिए प्रथम-कोटि का अवकल समीकरण \(x \frac{dy}{dx} + 2y = x^2 \ln x\) दिया गया है, जहाँ \(y = f(x)\) तथा प्रारंभिक शर्त \(f(1) = -\frac{1}{16}\) है। हमें \(\int_1^e f(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &amp;gt; 0\) है, हम शून्य से भाग दिए बिना समीकरण को \(x\) से विभाजित कर सकते हैं, और अंतराल \([1, e]\) पर \(\ln x\) सुपरिभाषित एवं सतत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;मानक रैखिक अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) के लिए समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, तथा व्यापक हल \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\) होता है। खंडशः समाकलन का सूत्र \(\int u\,dv = uv - \int v\,du\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए समीकरण को \(x\) से भाग देने पर मानक रैखिक रूप प्राप्त होता है:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+यहाँ \(P(x) = \frac{2}{x}\) और \(Q(x) = x \ln x\) है। समाकलन गुणक है:
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2 \ln x} = x^2\]
+मानक रूप को \(x^2\) से गुणा करने पर:
+\[\frac{d}{dx}(x^2 y) = x^3 \ln x\]
+\(u = \ln x\) और \(dv = x^3\,dx\) लेकर खंडशः समाकलन द्वारा दोनों पक्षों का समाकलन करने पर:
+\[x^2 y = \int x^3 \ln x\,dx = (\ln x)\frac{x^4}{4} - \int \frac{1}{x} \cdot \frac{x^4}{4}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+प्रारंभिक शर्त \(f(1) = -\frac{1}{16}\) लगाने पर:
+\[1^2 \left(-\frac{1}{16}\right) = \frac{1^4}{4}\ln 1 - \frac{1^4}{16} + C \implies -\frac{1}{16} = 0 - \frac{1}{16} + C \implies C = 0\]
+अतः विशिष्ट हल है:
+\[f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]
+अब निश्चित समाकल का मान ज्ञात करते हैं:
+\[\int_1^e f(x)\,dx = \frac{1}{4}\int_1^e x^2 \ln x\,dx - \frac{1}{16}\int_1^e x^2\,dx\]
+पहले समाकल के लिए \(u = \ln x\) और \(dv = x^2\,dx\) के साथ खंडशः समाकलन करने पर:
+\[\int_1^e x^2 \ln x\,dx = \left[\frac{x^3}{3}\ln x\right]_1^e - \int_1^e \frac{x^2}{3}\,dx = \frac{e^3}{3} - \left[\frac{x^3}{9}\right]_1^e = \frac{e^3}{3} - \frac{e^3 - 1}{9} = \frac{2e^3 + 1}{9}\]
+दूसरे समाकल के लिए:
+\[\int_1^e x^2\,dx = \left[\frac{x^3}{3}\right]_1^e = \frac{e^3 - 1}{3}\]
+दोनों मान रखने पर:
+\[\int_1^e f(x)\,dx = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48} = \frac{4(2e^3 + 1) - 3(e^3 - 1)}{144} = \frac{8e^3 + 4 - 3e^3 + 3}{144} = \frac{5e^3 + 7}{144}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) का अवकलन करने पर \(f'(x) = \frac{x}{2}\ln x + \frac{x}{8}\) प्राप्त होता है, जिससे \(x f'(x) + 2f(x) = x^2 \ln x\) सत्यापित होता है। अतः निश्चित समाकल का मान \(\frac{5e^3 + 7}{144}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5e^3 - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{5e^3 + 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{7e^3 + 5}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5e^3 + 7}{72}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_MULTIPLECORRECT_Q02 - Properties of continuous function from integral equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f: [0, 1] \to \mathbb{R}\) be a continuous function satisfying
+\[f(x) = x + \int_0^1 (5x^2 t - x t^2) f(t)\,dt \quad \text{for all } x \in [0, 1].\]
+Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(f: [0, 1] \to \mathbb{R}\) एक सतत फलन है जो सभी \(x \in [0, 1]\) के लिए समीकरण
+\[f(x) = x + \int_0^1 (5x^2 t - x t^2) f(t)\,dt\]
+को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a continuous function \(f: [0, 1] \to \mathbb{R}\) satisfying the integral equation \(f(x) = x + \int_0^1 (5x^2 t - x t^2) f(t)\,dt\) for all \(x \in [0, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x\) does not depend on the integration variable \(t\), terms involving \(x\) and \(x^2\) can be factored out of the definite integral, reducing the integral equation to a polynomial form with constant coefficients.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By linearity of definite integration, \(\int_0^1 (5x^2 t - x t^2) f(t)\,dt = 5x^2 \int_0^1 t f(t)\,dt - x \int_0^1 t^2 f(t)\,dt\). The extreme values of a differentiable function on a closed interval \([a, b]\) occur at critical points where \(f'(x) = 0\) or at the endpoints.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(A = \int_0^1 t^2 f(t)\,dt\) and \(B = \int_0^1 t f(t)\,dt\), where \(A\) and \(B\) are real constants. Then the given equation becomes:
+\[f(x) = (1 - A)x + 5B x^2\]
+Substituting this expression for \(f(t)\) into the definitions of \(A\) and \(B\):
+\[A = \int_0^1 t^2 \big((1 - A)t + 5B t^2\big)\,dt = (1 - A)\int_0^1 t^3\,dt + 5B\int_0^1 t^4\,dt = \frac{1 - A}{4} + B\]
+\[B = \int_0^1 t \big((1 - A)t + 5B t^2\big)\,dt = (1 - A)\int_0^1 t^2\,dt + 5B\int_0^1 t^3\,dt = \frac{1 - A}{3} + \frac{5B}{4}\]
+From the second equation:
+\[B - \frac{5B}{4} = \frac{1 - A}{3} \implies -\frac{B}{4} = \frac{1 - A}{3} \implies B = -\frac{4}{3}(1 - A)\]
+Substituting \(B = -\frac{4}{3}(1 - A)\) into the first equation:
+\[A = \frac{1 - A}{4} - \frac{4}{3}(1 - A) = -\frac{13}{12}(1 - A)\]
+Multiplying both sides by \(12\):
+\[12A = -13 + 13A \implies A = 13\]
+Then \(1 - A = -12\), and \(B = -\frac{4}{3}(-12) = 16\).
+Hence, the function is uniquely determined as:
+\[f(x) = -12x + 80x^2\]
+Now we evaluate each property:
+1. \(f(1) = -12(1) + 80(1)^2 = 68 \neq 92\).
+2. \(\int_0^1 f(x)\,dx = \int_0^1 (80x^2 - 12x)\,dx = \left[\frac{80x^3}{3} - 6x^2\right]_0^1 = \frac{80}{3} - 6 = \frac{62}{3}\).
+3. To find the minimum on \([0, 1]\), set \(f'(x) = 160x - 12 = 0\), which gives \(x = \frac{12}{160} = \frac{3}{40} \in (0, 1)\). Since \(f''(x) = 160 &amp;gt; 0\), \(f(x)\) attains its minimum at \(x = \frac{3}{40}\):
+\[f\left(\frac{3}{40}\right) = 80\left(\frac{3}{40}\right)^2 - 12\left(\frac{3}{40}\right) = \frac{9}{20} - \frac{18}{20} = -\frac{9}{20}\]
+4. Solving \(f(x) = 0\) gives \(4x(20x - 3) = 0\), so \(x = \frac{3}{20} \in (0, 1)\) is a root in the open interval \((0, 1)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(A = \int_0^1 (80t^4 - 12t^3)\,dt = 16 - 3 = 13\) and \(B = \int_0^1 (80t^3 - 12t^2)\,dt = 20 - 4 = 16\) confirms \(f(x) = 80x^2 - 12x\). Therefore, the correct statements are that \(\int_0^1 f(x)\,dx = \frac{62}{3}\) and that the minimum value of \(f(x)\) on \([0, 1]\) is \(-\frac{9}{20}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक सतत फलन \(f: [0, 1] \to \mathbb{R}\) दिया गया है जो सभी \(x \in [0, 1]\) के लिए समाकल समीकरण \(f(x) = x + \int_0^1 (5x^2 t - x t^2) f(t)\,dt\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x\) समाकलन चर \(t\) पर निर्भर नहीं करता है, इसलिए \(x\) और \(x^2\) वाले पदों को निश्चित समाकल से बाहर निकाला जा सकता है, जिससे समीकरण अचर गुणांकों वाले बहुपद रूप में बदल जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;निश्चित समाकलन की रैखिकता से, \(\int_0^1 (5x^2 t - x t^2) f(t)\,dt = 5x^2 \int_0^1 t f(t)\,dt - x \int_0^1 t^2 f(t)\,dt\)। बंद अंतराल \([a, b]\) पर किसी अवकलनीय फलन का न्यूनतम मान क्रांतिक बिंदुओं (जहाँ \(f'(x) = 0\)) या अंत्य बिंदुओं पर प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(A = \int_0^1 t^2 f(t)\,dt\) और \(B = \int_0^1 t f(t)\,dt\), जहाँ \(A\) तथा \(B\) वास्तविक अचर हैं। तब दिया गया समीकरण बनता है:
+\[f(x) = (1 - A)x + 5B x^2\]
+\(f(t)\) का यह व्यंजक \(A\) और \(B\) की परिभाषाओं में रखने पर:
+\[A = \int_0^1 t^2 \big((1 - A)t + 5B t^2\big)\,dt = (1 - A)\int_0^1 t^3\,dt + 5B\int_0^1 t^4\,dt = \frac{1 - A}{4} + B\]
+\[B = \int_0^1 t \big((1 - A)t + 5B t^2\big)\,dt = (1 - A)\int_0^1 t^2\,dt + 5B\int_0^1 t^3\,dt = \frac{1 - A}{3} + \frac{5B}{4}\]
+दूसरे समीकरण से:
+\[B - \frac{5B}{4} = \frac{1 - A}{3} \implies -\frac{B}{4} = \frac{1 - A}{3} \implies B = -\frac{4}{3}(1 - A)\]
+\(B = -\frac{4}{3}(1 - A)\) को पहले समीकरण में रखने पर:
+\[A = \frac{1 - A}{4} - \frac{4}{3}(1 - A) = -\frac{13}{12}(1 - A)\]
+दोनों पक्षों को \(12\) से गुणा करने पर:
+\[12A = -13 + 13A \implies A = 13\]
+तब \(1 - A = -12\) तथा \(B = -\frac{4}{3}(-12) = 16\)।
+अतः फलन अद्वितीय रूप से प्राप्त होता है:
+\[f(x) = -12x + 80x^2\]
+अब प्रत्येक कथन की जाँच करते हैं:
+1. \(f(1) = -12(1) + 80(1)^2 = 68 \neq 92\)।
+2. \(\int_0^1 f(x)\,dx = \int_0^1 (80x^2 - 12x)\,dx = \left[\frac{80x^3}{3} - 6x^2\right]_0^1 = \frac{80}{3} - 6 = \frac{62}{3}\)।
+3. \([0, 1]\) पर न्यूनतम मान के लिए, \(f'(x) = 160x - 12 = 0\) रखने पर \(x = \frac{12}{160} = \frac{3}{40} \in (0, 1)\) मिलता है। चूँकि \(f''(x) = 160 &amp;gt; 0\) है, \(f(x)\) का न्यूनतम मान \(x = \frac{3}{40}\) पर प्राप्त होता है:
+\[f\left(\frac{3}{40}\right) = 80\left(\frac{3}{40}\right)^2 - 12\left(\frac{3}{40}\right) = \frac{9}{20} - \frac{18}{20} = -\frac{9}{20}\]
+4. \(f(x) = 0\) को हल करने पर \(4x(20x - 3) = 0\) प्राप्त होता है, अतः खुले अंतराल \((0, 1)\) में \(x = \frac{3}{20}\) एक मूल है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(A = \int_0^1 (80t^4 - 12t^3)\,dt = 16 - 3 = 13\) और \(B = \int_0^1 (80t^3 - 12t^2)\,dt = 20 - 4 = 16\) से \(f(x) = 80x^2 - 12x\) की पुष्टि होती है। अतः सही कथन हैं कि \(\int_0^1 f(x)\,dx = \frac{62}{3}\) तथा \([0, 1]\) पर \(f(x)\) का न्यूनतम मान \(-\frac{9}{20}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(f(1) = 92\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\int_0^1 f(x)\,dx = \frac{62}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The minimum value of \(f(x)\) on \([0, 1]\) is \(-\frac{9}{20}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The equation \(f(x) = 0\) has no root in the open interval \((0, 1)\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_NUMERICALANSWER_Q03 - Volume of parallelepiped using scalar triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = \hat{i} + \hat{j} - \hat{k}\). Let \(\vec{c}\) be a vector such that \(|\vec{c}| = \sqrt{6}\), \(\vec{c}\) is perpendicular to \(\vec{a}\), and \(\vec{b} \cdot \vec{c} = 2\). Find the volume of the parallelepiped whose coterminous edges are \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए कि \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\) और \(\vec{b} = \hat{i} + \hat{j} - \hat{k}\) हैं। मान लीजिए \(\vec{c}\) एक ऐसा सदिश है कि \(|\vec{c}| = \sqrt{6}\), \(\vec{c}\) सदिश \(\vec{a}\) के लंबवत है, और \(\vec{b} \cdot \vec{c} = 2\) है। उस समांतरषट्फलक (parallelepiped) का आयतन ज्ञात कीजिए जिसकी सह-आदिम (coterminous) कोरें \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) हैं।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} + \hat{j} - \hat{k}\), and a vector \(\vec{c}\) satisfying \(|\vec{c}| = \sqrt{6}\), \(\vec{a} \cdot \vec{c} = 0\), and \(\vec{b} \cdot \vec{c} = 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\vec{c} = x\hat{i} + y\hat{j} + z\hat{k}\), where \(x, y, z \in \mathbb{R}\). Volume is a non-negative scalar quantity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The volume \(V\) of a parallelepiped with coterminous edges \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) is the absolute value of their scalar triple product:
+\[V = |[\vec{a}\ \vec{b}\ \vec{c}]| = |(\vec{a} \times \vec{b}) \cdot \vec{c}|\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the dot product conditions with \(\vec{c} = x\hat{i} + y\hat{j} + z\hat{k}\):
+\[\vec{a} \cdot \vec{c} = 0 \implies x + y + z = 0\]
+\[\vec{b} \cdot \vec{c} = 2 \implies x + y - z = 2\]
+Subtracting the second equation from the first:
+\[2z = -2 \implies z = -1\]
+Adding the two equations:
+\[2(x + y) = 2 \implies x + y = 1 \implies y = 1 - x\]
+Using the magnitude condition \(|\vec{c}|^2 = 6\):
+\[x^2 + y^2 + z^2 = 6 \implies x^2 + (1 - x)^2 + (-1)^2 = 6\]
+\[2x^2 - 2x + 2 = 6 \implies x^2 - x - 2 = 0 \implies (x - 2)(x + 1) = 0\]
+Thus, \(x = 2\) or \(x = -1\), giving two possible vectors: \(\vec{c}_1 = 2\hat{i} - \hat{j} - \hat{k}\) or \(\vec{c}_2 = -\hat{i} + 2\hat{j} - \hat{k}\).
+Next, we compute \(\vec{a} \times \vec{b}\):
+\[\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = (-1 - 1)\hat{i} - (-1 - 1)\hat{j} + (1 - 1)\hat{k} = -2\hat{i} + 2\hat{j}\]
+Now we compute the scalar triple product for both possible \(\vec{c}\):
+For \(\vec{c}_1 = 2\hat{i} - \hat{j} - \hat{k}\):
+\[(\vec{a} \times \vec{b}) \cdot \vec{c}_1 = (-2)(2) + (2)(-1) + (0)(-1) = -6\]
+For \(\vec{c}_2 = -\hat{i} + 2\hat{j} - \hat{k}\):
+\[(\vec{a} \times \vec{b}) \cdot \vec{c}_2 = (-2)(-1) + (2)(2) + (0)(-1) = 6\]
+In either case, the volume is \(V = |[\vec{a}\ \vec{b}\ \vec{c}]| = 6\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(\vec{c}_1\) and \(\vec{c}_2\) have magnitude \(\sqrt{4 + 1 + 1} = \sqrt{6}\), are orthogonal to \(\vec{a}\), and have dot product \(2\) with \(\vec{b}\). Both yield the same parallelepiped volume. Thus, the required volume is \(6\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} + \hat{j} - \hat{k}\) तथा एक सदिश \(\vec{c}\) दिया गया है जो \(|\vec{c}| = \sqrt{6}\), \(\vec{a} \cdot \vec{c} = 0\) और \(\vec{b} \cdot \vec{c} = 2\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(\vec{c} = x\hat{i} + y\hat{j} + z\hat{k}\), जहाँ \(x, y, z \in \mathbb{R}\)। आयतन एक ऋणेतर अदिश राशि है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;सह-आदिम कोरों \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) वाले समांतरषट्फलक का आयतन \(V\) उनके अदिश त्रिक गुणनफल के निरपेक्ष मान के बराबर होता है:
+\[V = |[\vec{a}\ \vec{b}\ \vec{c}]| = |(\vec{a} \times \vec{b}) \cdot \vec{c}|\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(\vec{c} = x\hat{i} + y\hat{j} + z\hat{k}\) के लिए बिंदु गुणनफल की शर्तों से:
+\[\vec{a} \cdot \vec{c} = 0 \implies x + y + z = 0\]
+\[\vec{b} \cdot \vec{c} = 2 \implies x + y - z = 2\]
+पहले समीकरण में से दूसरा समीकरण घटाने पर:
+\[2z = -2 \implies z = -1\]
+दोनों समीकरणों को जोड़ने पर:
+\[2(x + y) = 2 \implies x + y = 1 \implies y = 1 - x\]
+परिमाण की शर्त \(|\vec{c}|^2 = 6\) का उपयोग करने पर:
+\[x^2 + y^2 + z^2 = 6 \implies x^2 + (1 - x)^2 + (-1)^2 = 6\]
+\[2x^2 - 2x + 2 = 6 \implies x^2 - x - 2 = 0 \implies (x - 2)(x + 1) = 0\]
+अतः \(x = 2\) या \(x = -1\), जिससे दो संभावित सदिश प्राप्त होते हैं: \(\vec{c}_1 = 2\hat{i} - \hat{j} - \hat{k}\) या \(\vec{c}_2 = -\hat{i} + 2\hat{j} - \hat{k}\)।
+अब \(\vec{a} \times \vec{b}\) की गणना करते हैं:
+\[\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = (-1 - 1)\hat{i} - (-1 - 1)\hat{j} + (1 - 1)\hat{k} = -2\hat{i} + 2\hat{j}\]
+दोनों संभावित सदिशों के लिए अदिश त्रिक गुणनफल ज्ञात करने पर:
+\(\vec{c}_1 = 2\hat{i} - \hat{j} - \hat{k}\) के लिए:
+\[(\vec{a} \times \vec{b}) \cdot \vec{c}_1 = (-2)(2) + (2)(-1) + (0)(-1) = -6\]
+\(\vec{c}_2 = -\hat{i} + 2\hat{j} - \hat{k}\) के लिए:
+\[(\vec{a} \times \vec{b}) \cdot \vec{c}_2 = (-2)(-1) + (2)(2) + (0)(-1) = 6\]
+दोनों ही स्थितियों में आयतन \(V = |[\vec{a}\ \vec{b}\ \vec{c}]| = 6\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\vec{c}_1\) और \(\vec{c}_2\) दोनों का परिमाण \(\sqrt{4 + 1 + 1} = \sqrt{6}\) है, दोनों \(\vec{a}\) के लंबवत हैं और \(\vec{b}\) के साथ बिंदु गुणनफल \(2\) देते हैं। दोनों से समान आयतन प्राप्त होता है। अतः अभीष्ट आयतन \(6\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

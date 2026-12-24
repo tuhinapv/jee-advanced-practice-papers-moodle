@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Area bounded by differential equation curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function on \([0, \infty)\) satisfying the differential equation&lt;/p&gt;
+\[ (x + 1)\frac{dy}{dx} - y = e^{2x}(x + 1)^2 \]
+&lt;p&gt;with the initial condition \(f(0) = \dfrac{1}{2}\). What is the area bounded by the curve \(y = f(x)\), the \(x\)-axis, and the lines \(x = 0\) and \(x = 1\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \((x + 1)\dfrac{dy}{dx} - y = e^{2x}(x + 1)^2\) for \(x \ge 0\), along with the initial condition \(y(0) = f(0) = \dfrac{1}{2}\). We need to find the area bounded by \(y = f(x)\), the \(x\)-axis (\(y = 0\)), and the vertical lines \(x = 0\) and \(x = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x \ge 0\), we have \(x + 1 \ge 1 &amp;gt; 0\), so we can safely divide by \((x + 1)\) or \((x + 1)^2\) without division by zero. The area bounded by a curve \(y = f(x)\) and the \(x\)-axis from \(x = 0\) to \(x = 1\) is given by \(\int_{0}^{1} |f(x)|\,dx\). Once \(f(x)\) is determined, we will verify its sign on \([0, 1]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Quotient rule of differentiation: \(\dfrac{d}{dx}\left(\dfrac{y}{x+1}\right) = \dfrac{(x+1)\frac{dy}{dx} - y}{(x+1)^2}\).&lt;br/&gt;2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;br/&gt;3. Area under a non-negative curve \(y = f(x)\) on \([a, b]\): \(A = \int_{a}^{b} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing both sides of the given differential equation by \((x + 1)^2\) gives:&lt;br/&gt;
+\[ \frac{(x + 1)\frac{dy}{dx} - y}{(x + 1)^2} = e^{2x} \]
+Recognizing the left-hand side as the derivative of \(\dfrac{y}{x + 1}\), we obtain:&lt;br/&gt;
+\[ \frac{d}{dx}\left(\frac{y}{x + 1}\right) = e^{2x} \]
+Integrating both sides with respect to \(x\):&lt;br/&gt;
+\[ \frac{y}{x + 1} = \int e^{2x}\,dx = \frac{e^{2x}}{2} + C \]
+Using the initial condition \(y(0) = \dfrac{1}{2}\) at \(x = 0\):&lt;br/&gt;
+\[ \frac{1/2}{0 + 1} = \frac{e^0}{2} + C \implies \frac{1}{2} = \frac{1}{2} + C \implies C = 0 \]
+Thus, the particular solution is:&lt;br/&gt;
+\[ f(x) = \frac{1}{2}(x + 1)e^{2x} \]
+For all \(x \in [0, 1]\), both \((x + 1) &amp;gt; 0\) and \(e^{2x} &amp;gt; 0\), so \(f(x) &amp;gt; 0\). Therefore, the required area \(A\) is:&lt;br/&gt;
+\[ A = \int_{0}^{1} \frac{1}{2}(x + 1)e^{2x}\,dx \]
+Applying integration by parts with \(u = x + 1\) (\(du = dx\)) and \(dv = e^{2x}\,dx\) (\(v = \dfrac{e^{2x}}{2}\)):&lt;br/&gt;
+\[ \int_{0}^{1} (x + 1)e^{2x}\,dx = \left[ (x + 1)\frac{e^{2x}}{2} \right]_{0}^{1} - \int_{0}^{1} \frac{e^{2x}}{2}\,dx \]
+\[ = \left( 2\cdot\frac{e^2}{2} - 1\cdot\frac{1}{2} \right) - \left[ \frac{e^{2x}}{4} \right]_{0}^{1} = \left(e^2 - \frac{1}{2}\right) - \left(\frac{e^2 - 1}{4}\right) = \frac{4e^2 - 2 - e^2 + 1}{4} = \frac{3e^2 - 1}{4} \]
+Multiplying by \(\dfrac{1}{2}\) gives:&lt;br/&gt;
+\[ A = \frac{1}{2} \cdot \frac{3e^2 - 1}{4} = \frac{3e^2 - 1}{8} \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the derivative of \(f(x) = \frac{1}{2}(x+1)e^{2x}\) gives \(f'(x) = \frac{1}{2}e^{2x} + (x+1)e^{2x}\), so \((x+1)f'(x) - f(x) = (x+1)^2 e^{2x}\), confirming the solution. Since \(e^2 \approx 7.389\), \(\frac{3e^2 - 1}{8} \approx 2.646 &amp;gt; 0\), which is consistent with \(f(0) = 0.5\) and \(f(1) = e^2 \approx 7.389\) on an interval of length \(1\). The required area is \(\dfrac{3e^2 - 1}{8}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^2 + 1}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{5e^2 - 1}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^2 - 1}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{3e^2 - 2}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_MULTIPLE_CORRECT_Q02 - Triple products and geometry of vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 1\), \(|\vec{c}| = 2\), and&lt;/p&gt;
+\[ \vec{a}\cdot\vec{b} = 0, \qquad \vec{b}\cdot\vec{c} = 1, \qquad \vec{c}\cdot\vec{a} = 1. \]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c}\) in \(\mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 1\), \(|\vec{c}| = 2\), and pairwise dot products \(\vec{a}\cdot\vec{b} = 0\), \(\vec{b}\cdot\vec{c} = 1\), and \(\vec{c}\cdot\vec{a} = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use standard Euclidean inner product and right-handed cross product in \(\mathbb{R}^3\). Volume is always a non-negative scalar quantity, and angles between non-zero vectors lie in \([0, \pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Scalar triple product squared via the Gram determinant:
+\[ [\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix} \]
+2. Volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = |[\vec{a}\;\vec{b}\;\vec{c}]|\).&lt;br/&gt;
+3. Vector triple product identities: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}\) and \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\).&lt;br/&gt;
+4. Vector quadruple product identity: \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\;\vec{b}\;\vec{c}]\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the scalar triple product using the Gram determinant:&lt;br/&gt;
+\[ [\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; 1 &amp;amp; 1 \\ 1 &amp;amp; 1 &amp;amp; 4 \end{vmatrix} = 1(4 - 1) - 0 + 1(0 - 1) = 3 - 1 = 2 \]
+Thus, the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(|[\vec{a}\;\vec{b}\;\vec{c}]| = \sqrt{2}\). Since \([\vec{a}\;\vec{b}\;\vec{c}] \neq 0\), the vectors \(\vec{a}, \vec{b}, \vec{c}\) are linearly independent (non-coplanar).&lt;br/&gt;&lt;br/&gt;
+Next, let \(\vec{u} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{v} = (\vec{a} \times \vec{b}) \times \vec{c}\). Using the vector triple product formulas:&lt;br/&gt;
+\[ \vec{u} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c} = (1)\vec{b} - (0)\vec{c} = \vec{b} \]
+\[ \vec{v} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a} = (1)\vec{b} - (1)\vec{a} = \vec{b} - \vec{a} \]
+We find \(|\vec{u}| = |\vec{b}| = 1\), and since \(\vec{a}\cdot\vec{b} = 0\), \(|\vec{v}|^2 = |\vec{b} - \vec{a}|^2 = |\vec{b}|^2 + |\vec{a}|^2 - 2\vec{a}\cdot\vec{b} = 1 + 1 - 0 = 2\), so \(|\vec{v}| = \sqrt{2}\). Also, \(\vec{u}\cdot\vec{v} = \vec{b}\cdot(\vec{b} - \vec{a}) = |\vec{b}|^2 - \vec{b}\cdot\vec{a} = 1\). Therefore, if \(\theta\) is the angle between \(\vec{u}\) and \(\vec{v}\):&lt;br/&gt;
+\[ \cos\theta = \frac{\vec{u}\cdot\vec{v}}{|\vec{u}||\vec{v}|} = \frac{1}{1\cdot\sqrt{2}} = \frac{1}{\sqrt{2}} \implies \theta = \frac{\pi}{4} \]
+&lt;br/&gt;
+Next, evaluate \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\):&lt;br/&gt;
+\[ (\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\;\vec{b}\;\vec{c}]\vec{b} \]
+Taking the magnitude gives \(|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = |[\vec{a}\;\vec{b}\;\vec{c}]|\,|\vec{b}| = \sqrt{2}\cdot 1 = \sqrt{2}\), not \(2\sqrt{2}\).&lt;br/&gt;&lt;br/&gt;
+Finally, suppose a vector \(\vec{p}\) satisfies \(\vec{p}\cdot\vec{a} = \vec{p}\cdot\vec{b} = \vec{p}\cdot\vec{c} = 1\). Since \(\vec{a}, \vec{b}, \vec{c}\) form a basis of \(\mathbb{R}^3\), we can write \(\vec{p} = x\vec{a} + y\vec{b} + z\vec{c}\). Taking dot products with \(\vec{a}, \vec{b}, \vec{c}\) yields:&lt;br/&gt;
+\[ x + z = 1, \qquad y + z = 1, \qquad x + y + 4z = 1 \]
+From the first two equations, \(x = y = 1 - z\). Substituting into the third equation:&lt;br/&gt;
+\[ 2(1 - z) + 4z = 1 \implies 2 + 2z = 1 \implies z = -\frac{1}{2} \]
+Hence \(x = y = \dfrac{3}{2}\). The squared magnitude of \(\vec{p}\) is:&lt;br/&gt;
+\[ |\vec{p}|^2 = \vec{p}\cdot(x\vec{a} + y\vec{b} + z\vec{c}) = x(\vec{p}\cdot\vec{a}) + y(\vec{p}\cdot\vec{b}) + z(\vec{p}\cdot\vec{c}) = \frac{3}{2} + \frac{3}{2} - \frac{1}{2} = \frac{5}{2} \]
+Thus \(|\vec{p}| = \sqrt{\dfrac{5}{2}}\), not \(\sqrt{3}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram matrix is symmetric positive definite (leading principal minors are \(1, 1, 2 &amp;gt; 0\)), confirming that such vectors exist in \(\mathbb{R}^3\). The correct statements are that the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{2}\), and the angle between \(\vec{a} \times (\vec{b} \times \vec{c})\) and \((\vec{a} \times \vec{b}) \times \vec{c}\) is \(\dfrac{\pi}{4}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\) is \(2\sqrt{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\sqrt{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;If a vector \(\vec{p}\) satisfies \(\vec{p}\cdot\vec{a} = \vec{p}\cdot\vec{b} = \vec{p}\cdot\vec{c} = 1\), then \(|\vec{p}| = \sqrt{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{a} \times (\vec{b} \times \vec{c})\) and \((\vec{a} \times \vec{b}) \times \vec{c}\) is \(\dfrac{\pi}{4}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Definite integral using reciprocal substitution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;For \(x &amp;gt; 0\), define the function&lt;/p&gt;
+\[ f(x) = \int_{1}^{x} \frac{(\ln t)^2}{1 + t}\,dt. \]
+&lt;p&gt;Find the value of \(f(e^3) - f(e^{-3})\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the integral function \(f(x) = \int_{1}^{x} \dfrac{(\ln t)^2}{1 + t}\,dt\) for \(x &amp;gt; 0\), and we need to evaluate \(f(e^3) - f(e^{-3})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(t &amp;gt; 0\), the integrand \(\dfrac{(\ln t)^2}{1 + t}\) is continuous and non-negative, so \(f(x)\) is well-defined and differentiable for all \(x &amp;gt; 0\). Note that for \(x &amp;lt; 1\), the lower limit exceeds the upper limit, making \(f(e^{-3}) &amp;lt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Substitution in definite integrals: If \(t = \dfrac{1}{u}\), then \(dt = -\dfrac{1}{u^2}\,du\) and \(\ln\left(\dfrac{1}{u}\right) = -\ln u\).&lt;br/&gt;2. Standard power rule for logarithmic substitution: \(\int \dfrac{(\ln u)^2}{u}\,du = \dfrac{(\ln u)^3}{3} + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write out the two terms:
+\[ f(e^3) = \int_{1}^{e^3} \frac{(\ln t)^2}{1 + t}\,dt, \qquad f(e^{-3}) = \int_{1}^{e^{-3}} \frac{(\ln t)^2}{1 + t}\,dt \]
+In the integral for \(f(e^{-3})\), substitute \(t = \dfrac{1}{u}\), so \(dt = -\dfrac{du}{u^2}\). When \(t = 1\), \(u = 1\); when \(t = e^{-3}\), \(u = e^3\). Therefore:&lt;br/&gt;
+\[ f(e^{-3}) = \int_{1}^{e^3} \frac{\left(\ln(1/u)\right)^2}{1 + \frac{1}{u}}\left(-\frac{du}{u^2}\right) = -\int_{1}^{e^3} \frac{(-\ln u)^2}{\frac{u + 1}{u}} \cdot \frac{du}{u^2} = -\int_{1}^{e^3} \frac{(\ln u)^2}{u(1 + u)}\,du \]
+Now subtract \(f(e^{-3})\) from \(f(e^3)\):&lt;br/&gt;
+\[ f(e^3) - f(e^{-3}) = \int_{1}^{e^3} \frac{(\ln u)^2}{1 + u}\,du + \int_{1}^{e^3} \frac{(\ln u)^2}{u(1 + u)}\,du \]
+Combining the two integrals over the same limits \([1, e^3]\):&lt;br/&gt;
+\[ f(e^3) - f(e^{-3}) = \int_{1}^{e^3} \frac{(\ln u)^2(u + 1)}{u(1 + u)}\,du = \int_{1}^{e^3} \frac{(\ln u)^2}{u}\,du \]
+Let \(w = \ln u\), so \(dw = \dfrac{du}{u}\). When \(u = 1\), \(w = 0\); when \(u = e^3\), \(w = 3\). Thus:&lt;br/&gt;
+\[ f(e^3) - f(e^{-3}) = \int_{0}^{3} w^2\,dw = \left[ \frac{w^3}{3} \right]_{0}^{3} = \frac{27}{3} - 0 = 9 \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(f'(x) = \dfrac{(\ln x)^2}{1 + x}\), differentiating \(g(x) = f(x) - f(1/x)\) gives \(g'(x) = \dfrac{(\ln x)^2}{1 + x} + \dfrac{1}{x^2}\dfrac{(-\ln x)^2}{1 + 1/x} = \dfrac{(\ln x)^2}{1 + x} + \dfrac{(\ln x)^2}{x(x + 1)} = \dfrac{(\ln x)^2}{x}\). Integrating \(g'(x)\) from \(1\) to \(x\) with \(g(1) = 0\) confirms \(g(x) = \dfrac{(\ln x)^3}{3}\), so \(g(e^3) = \dfrac{3^3}{3} = 9\). The final answer is \(9\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

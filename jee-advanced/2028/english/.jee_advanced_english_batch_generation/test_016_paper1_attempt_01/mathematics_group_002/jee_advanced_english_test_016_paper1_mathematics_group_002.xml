@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Scalar triple product and vector identity</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(\vec{a} \cdot \vec{b} = 3\). Suppose \(\vec{c}\) is a vector in \(\mathbb{R}^3\) satisfying \(\vec{c} \cdot \vec{a} = 11\) and \(\vec{c} \cdot \vec{b} = 15\). If the volume of the tetrahedron whose coterminous edges are \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) is \(\dfrac{9}{2}\), then the value of \((\vec{c} \times \vec{a}) \cdot (\vec{c} \times \vec{b})\) is&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\) and \(|\vec{b}| = 3\), and dot products \(\vec{a} \cdot \vec{b} = 3\), \(\vec{c} \cdot \vec{a} = 11\), and \(\vec{c} \cdot \vec{b} = 15\). The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(V = \dfrac{9}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(|\vec{a}||\vec{b}| = 6 \neq |\vec{a} \cdot \vec{b}| = 3\), the vectors \(\vec{a}\) and \(\vec{b}\) are non-collinear (linearly independent). Therefore, the set \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\) forms a basis of \(\mathbb{R}^3\), where \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\). We may express \(\vec{c}\) uniquely as a linear combination \(\vec{c} = x\vec{a} + y\vec{b} + z(\vec{a} \times \vec{b})\) for some scalars \(x, y, z \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Magnitude squared of cross product (Lagrange's identity): \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).&lt;br/&gt;2. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \dfrac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \dfrac{1}{6}\left|(\vec{a} \times \vec{b}) \cdot \vec{c}\right|\).&lt;br/&gt;3. Dot product of two cross products: \((\vec{c} \times \vec{a}) \cdot (\vec{c} \times \vec{b}) = |\vec{c}|^2 (\vec{a} \cdot \vec{b}) - (\vec{c} \cdot \vec{a})(\vec{c} \cdot \vec{b})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(|\vec{a} \times \vec{b}|^2\):
+\[|\vec{a} \times \vec{b}|^2 = 2^2 \cdot 3^2 - 3^2 = 36 - 9 = 27.\]
+Next, take the dot product of \(\vec{c} = x\vec{a} + y\vec{b} + z(\vec{a} \times \vec{b})\) with \(\vec{a}\) and \(\vec{b}\), noting that \((\vec{a} \times \vec{b}) \cdot \vec{a} = 0\) and \((\vec{a} \times \vec{b}) \cdot \vec{b} = 0\):
+\[\vec{c} \cdot \vec{a} = x|\vec{a}|^2 + y(\vec{a} \cdot \vec{b}) \implies 4x + 3y = 11,\]
+\[\vec{c} \cdot \vec{b} = x(\vec{a} \cdot \vec{b}) + y|\vec{b}|^2 \implies 3x + 9y = 15 \implies x + 3y = 5.\]
+Subtracting \(x + 3y = 5\) from \(4x + 3y = 11\) gives \(3x = 6 \implies x = 2\). Substituting \(x = 2\) into \(x + 3y = 5\) gives \(3y = 3 \implies y = 1\).&lt;br/&gt;
+Now, use the tetrahedron volume condition to find \(z^2\):
+\[V = \frac{1}{6}\left|(\vec{a} \times \vec{b}) \cdot \vec{c}\right| = \frac{1}{6}\left|z\,|\vec{a} \times \vec{b}|^2\right| = \frac{27|z|}{6} = \frac{9}{2}.\]
+Solving for \(|z|\) yields \(|z| = 1\), so \(z^2 = 1\).&lt;br/&gt;
+Since \(\vec{a} \times \vec{b}\) is orthogonal to \(x\vec{a} + y\vec{b}\), we compute \(|\vec{c}|^2\) as:
+\[|\vec{c}|^2 = |2\vec{a} + \vec{b}|^2 + z^2|\vec{a} \times \vec{b}|^2 = \left(4|\vec{a}|^2 + 4(\vec{a} \cdot \vec{b}) + |\vec{b}|^2\right) + (1)(27)\]
+\[|\vec{c}|^2 = \left(4(4) + 4(3) + 9\right) + 27 = (16 + 12 + 9) + 27 = 37 + 27 = 64.\]
+Finally, apply the vector identity for \((\vec{c} \times \vec{a}) \cdot (\vec{c} \times \vec{b})\):
+\[(\vec{c} \times \vec{a}) \cdot (\vec{c} \times \vec{b}) = |\vec{c}|^2 (\vec{a} \cdot \vec{b}) - (\vec{c} \cdot \vec{a})(\vec{c} \cdot \vec{b}) = 64(3) - (11)(15) = 192 - 165 = 27.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that the result depends only on \(z^2\), so both orientations \(z = 1\) and \(z = -1\) give the same unique value. Also, by Cauchy–Schwarz, \(|2\vec{a} + \vec{b}|^2 = 37\) satisfies \(|\vec{c}|^2 = 64 \ge 37\), which is consistent. Hence, the value of \((\vec{c} \times \vec{a}) \cdot (\vec{c} \times \vec{b})\) is \(27\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(18\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(36\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(27\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(45\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,237 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Solution of first order linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(y = y(x)\) be a differentiable function defined on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+&lt;p&gt;with the initial condition \(y(1) = \dfrac{1}{4}\). What is the value of \(y(e)\)?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y = y(x)\), अंतराल \((0, \infty)\) पर परिभाषित एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+\[x \frac{dy}{dx} + 2y = x^2 \ln x\]
+&lt;p&gt;को प्रारंभिक प्रतिबंध \(y(1) = \dfrac{1}{4}\) के साथ संतुष्ट करता है। \(y(e)\) का मान क्या है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a first-order differential equation \(x \dfrac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), along with the initial condition \(y(1) = \dfrac{1}{4}\). We need to determine \(y(e)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x \in (0, \infty)\), we have \(x &amp;gt; 0\), so division by \(x\) is valid throughout the domain and \(\ln x\) is well-defined and real-valued.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation in standard form \(\dfrac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by:&lt;/p&gt;
+\[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\]
+&lt;p&gt;Integration by parts formula: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given differential equation by \(x\) yields the standard linear form:&lt;/p&gt;
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+&lt;p&gt;Here, \(P(x) = \dfrac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is:&lt;/p&gt;
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\]
+&lt;p&gt;Multiplying both sides by \(x^2\) gives:&lt;/p&gt;
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x\]
+&lt;p&gt;Integrating both sides with respect to \(x\):&lt;/p&gt;
+\[x^2 y = \int x^3 \ln x\,dx\]
+&lt;p&gt;Applying integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\) (so \(du = \dfrac{1}{x}\,dx\) and \(v = \dfrac{x^4}{4}\)):&lt;/p&gt;
+\[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+&lt;p&gt;Using the initial condition \(y(1) = \dfrac{1}{4}\) (and \(\ln 1 = 0\)):&lt;/p&gt;
+\[1^2 \cdot \frac{1}{4} = 0 - \frac{1}{16} + C \implies C = \frac{1}{4} + \frac{1}{16} = \frac{5}{16}\]
+&lt;p&gt;Thus, the particular solution is:&lt;/p&gt;
+\[x^2 y(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16} + \frac{5}{16}\]
+&lt;p&gt;Substituting \(x = e\) (with \(\ln e = 1\)):&lt;/p&gt;
+\[e^2 y(e) = \frac{e^4}{4}(1) - \frac{e^4}{16} + \frac{5}{16} = \frac{4e^4 - e^4 + 5}{16} = \frac{3e^4 + 5}{16}\]
+&lt;p&gt;Dividing by \(e^2\):&lt;/p&gt;
+\[y(e) = \frac{3e^4 + 5}{16e^2}\]
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \dfrac{x^2}{4}\ln x - \dfrac{x^2}{16} + \dfrac{5}{16x^2}\) gives \(x y'(x) + 2y(x) = x^2 \ln x\), and at \(x = 1\) we get \(y(1) = -\dfrac{1}{16} + \dfrac{5}{16} = \dfrac{1}{4}\), confirming the solution. Therefore, the value of \(y(e)\) is \(\dfrac{3e^4 + 5}{16e^2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in (0, \infty)\) के लिए प्रथम कोटि का अवकल समीकरण \(x \dfrac{dy}{dx} + 2y = x^2 \ln x\) तथा प्रारंभिक प्रतिबंध \(y(1) = \dfrac{1}{4}\) दिया गया है। हमें \(y(e)\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x \in (0, \infty)\), इसलिए \(x &amp;gt; 0\) है, अतः पूरे प्रांत में \(x\) से भाग देना वैध है और \(\ln x\) सुपरिभाषित तथा वास्तविक मान वाला है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;मानक रूप \(\dfrac{dy}{dx} + P(x)y = Q(x)\) के प्रथम कोटि रैखिक अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका व्यापक हल होता है:&lt;/p&gt;
+\[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C\]
+&lt;p&gt;खंडशः समाकलन का सूत्र: \(\int u\,dv = uv - \int v\,du\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए अवकल समीकरण को \(x\) से भाग देने पर मानक रैखिक रूप प्राप्त होता है:&lt;/p&gt;
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x\]
+&lt;p&gt;यहाँ \(P(x) = \dfrac{2}{x}\) और \(Q(x) = x \ln x\) है। समाकलन गुणक है:&lt;/p&gt;
+\[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2\]
+&lt;p&gt;दोनों पक्षों को \(x^2\) से गुणा करने पर:&lt;/p&gt;
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x\]
+&lt;p&gt;दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:&lt;/p&gt;
+\[x^2 y = \int x^3 \ln x\,dx\]
+&lt;p&gt;\(u = \ln x\) तथा \(dv = x^3\,dx\) लेकर खंडशः समाकलन करने पर (जिससे \(du = \dfrac{1}{x}\,dx\) और \(v = \dfrac{x^4}{4}\)):&lt;/p&gt;
+\[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C\]
+&lt;p&gt;प्रारंभिक प्रतिबंध \(y(1) = \dfrac{1}{4}\) (और \(\ln 1 = 0\)) का उपयोग करने पर:&lt;/p&gt;
+\[1^2 \cdot \frac{1}{4} = 0 - \frac{1}{16} + C \implies C = \frac{1}{4} + \frac{1}{16} = \frac{5}{16}\]
+&lt;p&gt;अतः विशिष्ट हल है:&lt;/p&gt;
+\[x^2 y(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16} + \frac{5}{16}\]
+&lt;p&gt;\(x = e\) (तथा \(\ln e = 1\)) रखने पर:&lt;/p&gt;
+\[e^2 y(e) = \frac{e^4}{4}(1) - \frac{e^4}{16} + \frac{5}{16} = \frac{4e^4 - e^4 + 5}{16} = \frac{3e^4 + 5}{16}\]
+&lt;p&gt;\(e^2\) से भाग देने पर:&lt;/p&gt;
+\[y(e) = \frac{3e^4 + 5}{16e^2}\]
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \dfrac{x^2}{4}\ln x - \dfrac{x^2}{16} + \dfrac{5}{16x^2}\) का अवकलन करने पर \(x y'(x) + 2y(x) = x^2 \ln x\) प्राप्त होता है, और \(x = 1\) पर \(y(1) = -\dfrac{1}{16} + \dfrac{5}{16} = \dfrac{1}{4}\) मिलता है, जो हल की पुष्टि करता है। अतः \(y(e)\) का मान \(\dfrac{3e^4 + 5}{16e^2}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{3e^4 - 5}{16e^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{3e^4 + 5}{16e^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{5e^4 + 3}{16e^2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{e^4 + 5}{4e^2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector triple product and scalar triple product</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\). Suppose \(\vec{c}\) is a vector in \(\mathbb{R}^3\) satisfying&lt;/p&gt;
+\[\vec{c} \times (\vec{a} \times \vec{b}) = \vec{a} - \vec{b} \quad \text{and} \quad \left[\vec{a}\;\;\vec{b}\;\;\vec{c}\right] = \frac{3}{2}.\]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\mathbb{R}^3\) में \(\vec{a}\) और \(\vec{b}\) दो मात्रक सदिश हैं जहाँ \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\) है। मान लीजिए \(\mathbb{R}^3\) में एक सदिश \(\vec{c}\) निम्नलिखित प्रतिबंधों को संतुष्ट करता है:&lt;/p&gt;
+\[\vec{c} \times (\vec{a} \times \vec{b}) = \vec{a} - \vec{b} \quad \text{तथा} \quad \left[\vec{a}\;\;\vec{b}\;\;\vec{c}\right] = \frac{3}{2}.\]
+&lt;p&gt;निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = |\vec{b}| = 1\), \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\), \(\vec{c} \times (\vec{a} \times \vec{b}) = \vec{a} - \vec{b}\), and the scalar triple product \(\left[\vec{a}\;\;\vec{b}\;\;\vec{c}\right] = \vec{c} \cdot (\vec{a} \times \vec{b}) = \dfrac{3}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(|\vec{a}| = |\vec{b}| = 1\) and \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\), the angle between \(\vec{a}\) and \(\vec{b}\) is \(\dfrac{\pi}{3}\). Therefore, \(\vec{a}\) and \(\vec{b}\) are linearly independent, and the set \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\) forms a basis of \(\mathbb{R}^3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \(\vec{c} \times (\vec{a} \times \vec{b}) = (\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b}\).&lt;br/&gt;2. Lagrange's identity: \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2|\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2\).&lt;br/&gt;3. Scalar projection of \(\vec{c}\) along \(\vec{d}\) is \(\dfrac{\vec{c} \cdot \vec{d}}{|\vec{d}|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding \(\vec{c} \times (\vec{a} \times \vec{b}) = \vec{a} - \vec{b}\) using the vector triple product identity:&lt;/p&gt;
+\[(\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b} = \vec{a} - \vec{b}\]
+&lt;p&gt;Since \(\vec{a}\) and \(\vec{b}\) are linearly independent, comparing their coefficients gives:&lt;/p&gt;
+\[\vec{c} \cdot \vec{b} = 1 \quad \text{and} \quad \vec{c} \cdot \vec{a} = 1\]
+&lt;p&gt;From these two relations, we immediately obtain:&lt;/p&gt;
+\[\vec{c} \cdot (\vec{a} + \vec{b}) = \vec{c} \cdot \vec{a} + \vec{c} \cdot \vec{b} = 1 + 1 = 2\]
+&lt;p&gt;and&lt;/p&gt;
+\[\vec{c} \cdot (\vec{a} - \vec{b}) = \vec{c} \cdot \vec{a} - \vec{c} \cdot \vec{b} = 1 - 1 = 0\]
+&lt;p&gt;Since \(\vec{c} \cdot (\vec{a} - \vec{b}) = 0\) and \(|\vec{a} - \vec{b}| = \sqrt{1 + 1 - 2(1/2)} = 1 \neq 0\), the scalar projection of \(\vec{c}\) along \(\vec{a} - \vec{b}\) is \(0\), not \(1\).&lt;/p&gt;
+&lt;p&gt;Next, express \(\vec{c}\) in the basis \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\):&lt;/p&gt;
+\[\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b})\]
+&lt;p&gt;Taking the dot product with \(\vec{a}\) and \(\vec{b}\) respectively (noting that \(\vec{a} \cdot (\vec{a} \times \vec{b}) = 0\) and \(\vec{b} \cdot (\vec{a} \times \vec{b}) = 0\)):&lt;/p&gt;
+\[\alpha + \frac{1}{2}\beta = 1 \quad \text{and} \quad \frac{1}{2}\alpha + \beta = 1\]
+&lt;p&gt;Solving this system gives \(\alpha = \beta = \dfrac{2}{3}\). Now taking the dot product with \(\vec{a} \times \vec{b}\):&lt;/p&gt;
+\[\vec{c} \cdot (\vec{a} \times \vec{b}) = \gamma |\vec{a} \times \vec{b}|^2\]
+&lt;p&gt;Using Lagrange's identity, \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = 1 - \dfrac{1}{4} = \dfrac{3}{4}\). Since \(\vec{c} \cdot (\vec{a} \times \vec{b}) = \dfrac{3}{2}\), we get:&lt;/p&gt;
+\[\frac{3}{4}\gamma = \frac{3}{2} \implies \gamma = 2\]
+&lt;p&gt;Hence, \(\vec{c} = \dfrac{2}{3}(\vec{a} + \vec{b}) + 2(\vec{a} \times \vec{b})\). Since \(\vec{a} + \vec{b}\) is orthogonal to \(\vec{a} \times \vec{b}\), we compute \(|\vec{c}|^2\):&lt;/p&gt;
+\[|\vec{c}|^2 = \frac{4}{9}|\vec{a} + \vec{b}|^2 + 4|\vec{a} \times \vec{b}|^2\]
+&lt;p&gt;Here, \(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + 2(\vec{a} \cdot \vec{b}) = 1 + 1 + 1 = 3\). Thus:&lt;/p&gt;
+\[|\vec{c}|^2 = \frac{4}{9}(3) + 4\left(\frac{3}{4}\right) = \frac{4}{3} + 3 = \frac{13}{3} \implies |\vec{c}| = \sqrt{\frac{13}{3}}\]
+&lt;p&gt;Therefore, the statement \(|\vec{c}| = \sqrt{\dfrac{11}{3}}\) is incorrect.&lt;/p&gt;
+&lt;p&gt;Finally, using Lagrange's identity for \(|\vec{c} \times (\vec{a} + \vec{b})|\):&lt;/p&gt;
+\[|\vec{c} \times (\vec{a} + \vec{b})|^2 = |\vec{c}|^2|\vec{a} + \vec{b}|^2 - \left(\vec{c} \cdot (\vec{a} + \vec{b})\right)^2 = \left(\frac{13}{3}\right)(3) - 2^2 = 13 - 4 = 9\]
+&lt;p&gt;Taking the positive square root gives \(|\vec{c} \times (\vec{a} + \vec{b})| = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All dot products and cross-product identities are consistent. Thus, the correct relations are \(|\vec{c} \times (\vec{a} + \vec{b})| = 3\) and \(\vec{c} \cdot (\vec{a} + \vec{b}) = 2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(|\vec{a}| = |\vec{b}| = 1\), \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\), \(\vec{c} \times (\vec{a} \times \vec{b}) = \vec{a} - \vec{b}\), तथा अदिश त्रिक गुणनफल \(\left[\vec{a}\;\;\vec{b}\;\;\vec{c}\right] = \vec{c} \cdot (\vec{a} \times \vec{b}) = \dfrac{3}{2}\) दिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(|\vec{a}| = |\vec{b}| = 1\) और \(\vec{a} \cdot \vec{b} = \dfrac{1}{2}\) है, इसलिए \(\vec{a}\) और \(\vec{b}\) के बीच का कोण \(\dfrac{\pi}{3}\) है। अतः \(\vec{a}\) और \(\vec{b}\) रैखिकतः स्वतंत्र हैं और समुच्चय \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\), \(\mathbb{R}^3\) का एक आधार बनाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणनफल सर्वसमिका: \(\vec{c} \times (\vec{a} \times \vec{b}) = (\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b}\)।&lt;br/&gt;2. लाग्रांज की सर्वसमिका: \(|\vec{u} \times \vec{v}|^2 = |\vec{u}|^2|\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2\)।&lt;br/&gt;3. \(\vec{d}\) के अनुदिश \(\vec{c}\) का अदिश प्रक्षेप \(\dfrac{\vec{c} \cdot \vec{d}}{|\vec{d}|}\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सदिश त्रिक गुणनफल सर्वसमिका से \(\vec{c} \times (\vec{a} \times \vec{b}) = \vec{a} - \vec{b}\) का प्रसार करने पर:&lt;/p&gt;
+\[(\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b} = \vec{a} - \vec{b}\]
+&lt;p&gt;चूँकि \(\vec{a}\) और \(\vec{b}\) रैखिकतः स्वतंत्र हैं, उनके गुणांकों की तुलना करने पर:&lt;/p&gt;
+\[\vec{c} \cdot \vec{b} = 1 \quad \text{तथा} \quad \vec{c} \cdot \vec{a} = 1\]
+&lt;p&gt;इन दोनों संबंधों से तुरंत प्राप्त होता है:&lt;/p&gt;
+\[\vec{c} \cdot (\vec{a} + \vec{b}) = \vec{c} \cdot \vec{a} + \vec{c} \cdot \vec{b} = 1 + 1 = 2\]
+&lt;p&gt;तथा&lt;/p&gt;
+\[\vec{c} \cdot (\vec{a} - \vec{b}) = \vec{c} \cdot \vec{a} - \vec{c} \cdot \vec{b} = 1 - 1 = 0\]
+&lt;p&gt;चूँकि \(\vec{c} \cdot (\vec{a} - \vec{b}) = 0\) और \(|\vec{a} - \vec{b}| = \sqrt{1 + 1 - 2(1/2)} = 1 \neq 0\) है, इसलिए \(\vec{a} - \vec{b}\) के अनुदिश \(\vec{c}\) का अदिश प्रक्षेप \(0\) है, न कि \(1\)।&lt;/p&gt;
+&lt;p&gt;अब, \(\vec{c}\) को आधार \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\) में व्यक्त करने पर:&lt;/p&gt;
+\[\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b})\]
+&lt;p&gt;\(\vec{a}\) और \(\vec{b}\) के साथ अदिश गुणनफल लेने पर (जहाँ \(\vec{a} \cdot (\vec{a} \times \vec{b}) = 0\) और \(\vec{b} \cdot (\vec{a} \times \vec{b}) = 0\)):&lt;/p&gt;
+\[\alpha + \frac{1}{2}\beta = 1 \quad \text{तथा} \quad \frac{1}{2}\alpha + \beta = 1\]
+&lt;p&gt;इस निकाय को हल करने पर \(\alpha = \beta = \dfrac{2}{3}\) प्राप्त होता है। अब \(\vec{a} \times \vec{b}\) के साथ अदिश गुणनफल लेने पर:&lt;/p&gt;
+\[\vec{c} \cdot (\vec{a} \times \vec{b}) = \gamma |\vec{a} \times \vec{b}|^2\]
+&lt;p&gt;लाग्रांज सर्वसमिका से \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = 1 - \dfrac{1}{4} = \dfrac{3}{4}\)। चूँकि \(\vec{c} \cdot (\vec{a} \times \vec{b}) = \dfrac{3}{2}\) है, अतः:&lt;/p&gt;
+\[\frac{3}{4}\gamma = \frac{3}{2} \implies \gamma = 2\]
+&lt;p&gt;अतः \(\vec{c} = \dfrac{2}{3}(\vec{a} + \vec{b}) + 2(\vec{a} \times \vec{b})\)। चूँकि \(\vec{a} + \vec{b}\), सदिश \(\vec{a} \times \vec{b}\) के लंबवत है, इसलिए \(|\vec{c}|^2\) की गणना करने पर:&lt;/p&gt;
+\[|\vec{c}|^2 = \frac{4}{9}|\vec{a} + \vec{b}|^2 + 4|\vec{a} \times \vec{b}|^2\]
+&lt;p&gt;यहाँ \(|\vec{a} + \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + 2(\vec{a} \cdot \vec{b}) = 1 + 1 + 1 = 3\)। इस प्रकार:&lt;/p&gt;
+\[|\vec{c}|^2 = \frac{4}{9}(3) + 4\left(\frac{3}{4}\right) = \frac{4}{3} + 3 = \frac{13}{3} \implies |\vec{c}| = \sqrt{\frac{13}{3}}\]
+&lt;p&gt;अतः कथन \(|\vec{c}| = \sqrt{\dfrac{11}{3}}\) गलत है।&lt;/p&gt;
+&lt;p&gt;अंततः, \(|\vec{c} \times (\vec{a} + \vec{b})|\) के लिए लाग्रांज की सर्वसमिका का उपयोग करने पर:&lt;/p&gt;
+\[|\vec{c} \times (\vec{a} + \vec{b})|^2 = |\vec{c}|^2|\vec{a} + \vec{b}|^2 - \left(\vec{c} \cdot (\vec{a} + \vec{b})\right)^2 = \left(\frac{13}{3}\right)(3) - 2^2 = 13 - 4 = 9\]
+&lt;p&gt;धनात्मक वर्गमूल लेने पर \(|\vec{c} \times (\vec{a} + \vec{b})| = 3\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सभी अदिश और सदिश गुणनफल सर्वसमिकाएँ संगत हैं। अतः सही संबंध \(|\vec{c} \times (\vec{a} + \vec{b})| = 3\) तथा \(\vec{c} \cdot (\vec{a} + \vec{b}) = 2\) हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(\left|\vec{c} \times (\vec{a} + \vec{b})\right| = 3\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\left|\vec{c}\right| = \sqrt{\dfrac{11}{3}}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(\vec{c} \cdot (\vec{a} + \vec{b}) = 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The scalar projection of \(\vec{c}\) along \(\vec{a} - \vec{b}\) is \(1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by modulus and parabolic curves</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the area (in square units) of the bounded region enclosed by the curves \(y = |x^2 - 1|\) and \(y = 3 - x^2\). (Take \(\sqrt{2} \approx 1.4142\) and enter your answer truncated to two decimal places.)&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;वक्रों \(y = |x^2 - 1|\) तथा \(y = 3 - x^2\) से घिरे परिबद्ध क्षेत्र का क्षेत्रफल (वर्ग मात्रक में) ज्ञात कीजिए। (\(\sqrt{2} \approx 1.4142\) लें तथा अपना उत्तर दशमलव के दो स्थानों तक छोटा करके दर्ज करें।)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the area enclosed by the two curves \(y = |x^2 - 1|\) and \(y = 3 - x^2\), and truncate the final numerical value to two decimal places using \(\sqrt{2} \approx 1.4142\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both curves are even functions of \(x\) (unchanged when \(x\) is replaced by \(-x\)), so the enclosed region is symmetric about the \(y\)-axis. We can evaluate the area for \(x \ge 0\) and double it. Also, \(|x^2 - 1| = 1 - x^2\) for \(0 \le x &amp;lt; 1\), and \(|x^2 - 1| = x^2 - 1\) for \(x \ge 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area \(A\) enclosed between an upper curve \(y = f(x)\) and a lower curve \(y = g(x)\) over \([a, b]\) is:&lt;/p&gt;
+\[A = \int_a^b \left(f(x) - g(x)\right)dx\]
+&lt;p&gt;By symmetry about the \(y\)-axis, \(A = 2\int_0^b \left(f(x) - g(x)\right)dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the points of intersection of \(y = |x^2 - 1|\) and \(y = 3 - x^2\):&lt;br/&gt;- For \(|x| &amp;lt; 1\): \(1 - x^2 = 3 - x^2 \implies 1 = 3\), which has no solution. In this interval, \(3 - x^2 &amp;gt; 1 - x^2\).&lt;br/&gt;- For \(|x| \ge 1\): \(x^2 - 1 = 3 - x^2 \implies 2x^2 = 4 \implies x^2 = 2 \implies x = \pm\sqrt{2}\).&lt;/p&gt;
+&lt;p&gt;Thus, for \(x \in [0, \sqrt{2}]\), the upper curve is \(y = 3 - x^2\) and the lower curve is \(y = |x^2 - 1|\). Splitting the integral at \(x = 1\):&lt;/p&gt;
+\[A = 2 \left[ \int_0^1 \left((3 - x^2) - (1 - x^2)\right)dx + \int_1^{\sqrt{2}} \left((3 - x^2) - (x^2 - 1)\right)dx \right]\]
+&lt;p&gt;Simplifying the integrands:&lt;/p&gt;
+\[A = 2 \left[ \int_0^1 2\,dx + \int_1^{\sqrt{2}} (4 - 2x^2)\,dx \right]\]
+&lt;p&gt;Evaluating each integral:&lt;/p&gt;
+\[\int_0^1 2\,dx = \left[2x\right]_0^1 = 2\]
+\[\int_1^{\sqrt{2}} (4 - 2x^2)\,dx = \left[4x - \frac{2x^3}{3}\right]_1^{\sqrt{2}} = \left(4\sqrt{2} - \frac{4\sqrt{2}}{3}\right) - \left(4 - \frac{2}{3}\right) = \frac{8\sqrt{2}}{3} - \frac{10}{3}\]
+&lt;p&gt;Combining the two parts:&lt;/p&gt;
+\[A = 2 \left(2 + \frac{8\sqrt{2}}{3} - \frac{10}{3}\right) = 2 \left(\frac{8\sqrt{2} - 4}{3}\right) = \frac{16\sqrt{2} - 8}{3}\]
+&lt;p&gt;Substituting \(\sqrt{2} \approx 1.4142\):&lt;/p&gt;
+\[A \approx \frac{16(1.4142) - 8}{3} = \frac{22.6272 - 8}{3} = \frac{14.6272}{3} \approx 4.87573\]
+&lt;p&gt;Truncating to two decimal places gives \(4.87\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), the vertical height between the curves is \(3 - 1 = 2\); at \(x = 1\), it is \(2 - 0 = 2\); at \(x = \sqrt{2}\), it is \(0\). The area is positive and bounded by a rectangle of width \(2\sqrt{2} \approx 2.828\) and height \(3\), so \(A &amp;lt; 8.48\), which is consistent with \(4.87\). The final answer is \(4.87\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें दो वक्रों \(y = |x^2 - 1|\) और \(y = 3 - x^2\) से घिरे क्षेत्र का क्षेत्रफल ज्ञात करना है तथा \(\sqrt{2} \approx 1.4142\) का उपयोग करके अंतिम संख्यात्मक मान को दशमलव के दो स्थानों तक छोटा करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दोनों वक्र \(x\) के सम फलन हैं (अर्थात \(x\) को \(-x\) से बदलने पर अपरिवर्तित रहते हैं), इसलिए घिरा हुआ क्षेत्र \(y\)-अक्ष के परितः सममित है। हम \(x \ge 0\) के लिए क्षेत्रफल ज्ञात करके उसे दोगुना कर सकते हैं। साथ ही, \(0 \le x &amp;lt; 1\) के लिए \(|x^2 - 1| = 1 - x^2\) और \(x \ge 1\) के लिए \(|x^2 - 1| = x^2 - 1\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;अंतराल \([a, b]\) पर ऊपरी वक्र \(y = f(x)\) और निचले वक्र \(y = g(x)\) के बीच घिरा क्षेत्रफल \(A\) होता है:&lt;/p&gt;
+\[A = \int_a^b \left(f(x) - g(x)\right)dx\]
+&lt;p&gt;\(y\)-अक्ष के परितः सममिति के कारण, \(A = 2\int_0^b \left(f(x) - g(x)\right)dx\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \(y = |x^2 - 1|\) और \(y = 3 - x^2\) के प्रतिच्छेदन बिंदु ज्ञात करते हैं:&lt;br/&gt;- \(|x| &amp;lt; 1\) के लिए: \(1 - x^2 = 3 - x^2 \implies 1 = 3\), जिसका कोई हल नहीं है। इस अंतराल में \(3 - x^2 &amp;gt; 1 - x^2\) है।&lt;br/&gt;- \(|x| \ge 1\) के लिए: \(x^2 - 1 = 3 - x^2 \implies 2x^2 = 4 \implies x^2 = 2 \implies x = \pm\sqrt{2}\)।&lt;/p&gt;
+&lt;p&gt;इस प्रकार, \(x \in [0, \sqrt{2}]\) के लिए ऊपरी वक्र \(y = 3 - x^2\) और निचला वक्र \(y = |x^2 - 1|\) है। समाकल को \(x = 1\) पर विभाजित करने पर:&lt;/p&gt;
+\[A = 2 \left[ \int_0^1 \left((3 - x^2) - (1 - x^2)\right)dx + \int_1^{\sqrt{2}} \left((3 - x^2) - (x^2 - 1)\right)dx \right]\]
+&lt;p&gt;समाकल्य को सरल करने पर:&lt;/p&gt;
+\[A = 2 \left[ \int_0^1 2\,dx + \int_1^{\sqrt{2}} (4 - 2x^2)\,dx \right]\]
+&lt;p&gt;प्रत्येक समाकल का मान निकालने पर:&lt;/p&gt;
+\[\int_0^1 2\,dx = \left[2x\right]_0^1 = 2\]
+\[\int_1^{\sqrt{2}} (4 - 2x^2)\,dx = \left[4x - \frac{2x^3}{3}\right]_1^{\sqrt{2}} = \left(4\sqrt{2} - \frac{4\sqrt{2}}{3}\right) - \left(4 - \frac{2}{3}\right) = \frac{8\sqrt{2}}{3} - \frac{10}{3}\]
+&lt;p&gt;दोनों भागों को संयोजित करने पर:&lt;/p&gt;
+\[A = 2 \left(2 + \frac{8\sqrt{2}}{3} - \frac{10}{3}\right) = 2 \left(\frac{8\sqrt{2} - 4}{3}\right) = \frac{16\sqrt{2} - 8}{3}\]
+&lt;p&gt;\(\sqrt{2} \approx 1.4142\) रखने पर:&lt;/p&gt;
+\[A \approx \frac{16(1.4142) - 8}{3} = \frac{22.6272 - 8}{3} = \frac{14.6272}{3} \approx 4.87573\]
+&lt;p&gt;दशमलव के दो स्थानों तक छोटा करने पर \(4.87\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x = 0\) पर वक्रों के बीच ऊर्ध्वाधर ऊँचाई \(3 - 1 = 2\) है; \(x = 1\) पर यह \(2 - 0 = 2\) है; \(x = \sqrt{2}\) पर यह \(0\) है। क्षेत्रफल धनात्मक है और चौड़ाई \(2\sqrt{2} \approx 2.828\) तथा ऊँचाई \(3\) वाले आयत के भीतर स्थित है, इसलिए \(A &amp;lt; 8.48\), जो \(4.87\) के संगत है। अंतिम उत्तर \(4.87\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4.87</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

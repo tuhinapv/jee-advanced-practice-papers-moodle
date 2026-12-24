@@ -1,0 +1,49 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Magnitude of vector from dot and triple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = \sqrt{3}\), and \(\vec{a} \cdot \vec{b} = 3\). If \(\vec{r}\) is a vector in \(\mathbb{R}^3\) satisfying \(\vec{r} \cdot \vec{a} = 5\), \(\vec{r} \cdot \vec{b} = 6\), and the scalar triple product \([\vec{r}\ \vec{a}\ \vec{b}] = 6\), then what is the value of \(|\vec{r}|\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}\) और \(\vec{b}\), \(\mathbb{R}^3\) में दो सदिश हैं इस प्रकार कि \(|\vec{a}| = 2\), \(|\vec{b}| = \sqrt{3}\), तथा \(\vec{a} \cdot \vec{b} = 3\) है। यदि \(\vec{r}\), \(\mathbb{R}^3\) में एक ऐसा सदिश है जो \(\vec{r} \cdot \vec{a} = 5\), \(\vec{r} \cdot \vec{b} = 6\), और अदिश त्रिक गुणनफल \([\vec{r}\ \vec{a}\ \vec{b}] = 6\) को संतुष्ट करता है, तो \(|\vec{r}|\) का मान क्या है?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a}, \vec{b} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\) and \(|\vec{b}| = \sqrt{3}\), and dot product \(\vec{a} \cdot \vec{b} = 3\). A third vector \(\vec{r} \in \mathbb{R}^3\) satisfies \(\vec{r} \cdot \vec{a} = 5\), \(\vec{r} \cdot \vec{b} = 6\), and \([\vec{r}\ \vec{a}\ \vec{b}] = 6\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = 4(3) - 3^2 = 3 &amp;gt; 0\), the vectors \(\vec{a}\) and \(\vec{b}\) are non-collinear. Therefore, the set \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\) forms a basis for \(\mathbb{R}^3\), and \(\vec{r}\) can be uniquely expressed as a linear combination \(\vec{r} = x\vec{a} + y\vec{b} + z(\vec{a} \times \vec{b})\) for real scalars \(x, y, z \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).&lt;br/&gt;2. Orthogonality of cross product: \(\vec{a} \cdot (\vec{a} \times \vec{b}) = 0\) and \(\vec{b} \cdot (\vec{a} \times \vec{b}) = 0\).&lt;br/&gt;3. Scalar triple product: \([\vec{r}\ \vec{a}\ \vec{b}] = \vec{r} \cdot (\vec{a} \times \vec{b})\).&lt;br/&gt;4. Squared norm of an orthogonal sum: if \(\vec{u} \perp \vec{v}\), then \(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the dot product of \(\vec{r} = x\vec{a} + y\vec{b} + z(\vec{a} \times \vec{b})\) with \(\vec{a}\):&lt;br/&gt;\[\vec{r} \cdot \vec{a} = x|\vec{a}|^2 + y(\vec{b} \cdot \vec{a}) + 0 = 4x + 3y = 5.\]&lt;br/&gt;Taking the dot product of \(\vec{r}\) with \(\vec{b}\):&lt;br/&gt;\[\vec{r} \cdot \vec{b} = x(\vec{a} \cdot \vec{b}) + y|\vec{b}|^2 + 0 = 3x + 3y = 6.\]&lt;br/&gt;Subtracting the second equation from the first gives:&lt;br/&gt;\[(4x + 3y) - (3x + 3y) = 5 - 6 \implies x = -1.\]&lt;br/&gt;Substituting \(x = -1\) into \(3x + 3y = 6\) yields:&lt;br/&gt;\[3(-1) + 3y = 6 \implies 3y = 9 \implies y = 3.\]&lt;br/&gt;Next, using the scalar triple product \([\vec{r}\ \vec{a}\ \vec{b}] = \vec{r} \cdot (\vec{a} \times \vec{b})\):&lt;br/&gt;\[[\vec{r}\ \vec{a}\ \vec{b}] = 0 + 0 + z|\vec{a} \times \vec{b}|^2 = 3z = 6 \implies z = 2.\]&lt;br/&gt;Thus, \(\vec{r} = -\vec{a} + 3\vec{b} + 2(\vec{a} \times \vec{b})\).&lt;br/&gt;Since \(\vec{a} \times \vec{b}\) is perpendicular to both \(\vec{a}\) and \(\vec{b}\), it is perpendicular to \(-\vec{a} + 3\vec{b}\). Hence:&lt;br/&gt;\[|\vec{r}|^2 = |-\vec{a} + 3\vec{b}|^2 + |2(\vec{a} \times \vec{b})|^2.\]&lt;br/&gt;Computing each term:&lt;br/&gt;\[|-\vec{a} + 3\vec{b}|^2 = |\vec{a}|^2 - 6(\vec{a} \cdot \vec{b}) + 9|\vec{b}|^2 = 4 - 6(3) + 9(3) = 4 - 18 + 27 = 13,\]&lt;br/&gt;\[|2(\vec{a} \times \vec{b})|^2 = 4|\vec{a} \times \vec{b}|^2 = 4(3) = 12.\]&lt;br/&gt;Therefore, \(|\vec{r}|^2 = 13 + 12 = 25\), which gives \(|\vec{r}| = 5\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the conditions with \(\vec{r} = -\vec{a} + 3\vec{b} + 2(\vec{a} \times \vec{b})\): \(\vec{r} \cdot \vec{a} = -4 + 9 = 5\), \(\vec{r} \cdot \vec{b} = -3 + 9 = 6\), and \(\vec{r} \cdot (\vec{a} \times \vec{b}) = 2(3) = 6\). All conditions hold, and \(|\vec{r}| &amp;gt; 0\). Thus, the value of \(|\vec{r}|\) is \(5\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}^3\) में दो सदिश \(\vec{a}, \vec{b}\) दिए गए हैं जिनके परिमाण \(|\vec{a}| = 2\) और \(|\vec{b}| = \sqrt{3}\) हैं, तथा अदिश गुणनफल \(\vec{a} \cdot \vec{b} = 3\) है। एक तीसरा सदिश \(\vec{r} \in \mathbb{R}^3\) शर्तों \(\vec{r} \cdot \vec{a} = 5\), \(\vec{r} \cdot \vec{b} = 6\), तथा \([\vec{r}\ \vec{a}\ \vec{b}] = 6\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2 = 4(3) - 3^2 = 3 &amp;gt; 0\) है, सदिश \(\vec{a}\) और \(\vec{b}\) असंरेखीय (non-collinear) हैं। अतः समुच्चय \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\), \(\mathbb{R}^3\) का एक आधार (basis) बनाता है, और \(\vec{r}\) को वास्तविक अदिशों \(x, y, z \in \mathbb{R}\) के लिए अद्वितीय रूप से \(\vec{r} = x\vec{a} + y\vec{b} + z(\vec{a} \times \vec{b})\) के रूप में व्यक्त किया जा सकता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. लाग्रांज सर्वसमिका: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\)।&lt;br/&gt;2. सदिश गुणनफल की लंबता: \(\vec{a} \cdot (\vec{a} \times \vec{b}) = 0\) तथा \(\vec{b} \cdot (\vec{a} \times \vec{b}) = 0\)।&lt;br/&gt;3. अदिश त्रिक गुणनफल: \([\vec{r}\ \vec{a}\ \vec{b}] = \vec{r} \cdot (\vec{a} \times \vec{b})\)।&lt;br/&gt;4. लंबवत सदिशों के योग का वर्ग परिमाण: यदि \(\vec{u} \perp \vec{v}\), तो \(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(\vec{r} = x\vec{a} + y\vec{b} + z(\vec{a} \times \vec{b})\) का \(\vec{a}\) के साथ अदिश गुणनफल लेने पर:&lt;br/&gt;\[\vec{r} \cdot \vec{a} = x|\vec{a}|^2 + y(\vec{b} \cdot \vec{a}) + 0 = 4x + 3y = 5.\]&lt;br/&gt;\(\vec{r}\) का \(\vec{b}\) के साथ अदिश गुणनफल लेने पर:&lt;br/&gt;\[\vec{r} \cdot \vec{b} = x(\vec{a} \cdot \vec{b}) + y|\vec{b}|^2 + 0 = 3x + 3y = 6.\]&lt;br/&gt;पहले समीकरण में से दूसरे समीकरण को घटाने पर:&lt;br/&gt;\[(4x + 3y) - (3x + 3y) = 5 - 6 \implies x = -1.\]&lt;br/&gt;\(x = -1\) को \(3x + 3y = 6\) में रखने पर:&lt;br/&gt;\[3(-1) + 3y = 6 \implies 3y = 9 \implies y = 3.\]&lt;br/&gt;अब अदिश त्रिक गुणनफल \([\vec{r}\ \vec{a}\ \vec{b}] = \vec{r} \cdot (\vec{a} \times \vec{b})\) का उपयोग करने पर:&lt;br/&gt;\[[\vec{r}\ \vec{a}\ \vec{b}] = 0 + 0 + z|\vec{a} \times \vec{b}|^2 = 3z = 6 \implies z = 2.\]&lt;br/&gt;अतः \(\vec{r} = -\vec{a} + 3\vec{b} + 2(\vec{a} \times \vec{b})\) है।&lt;br/&gt;चूँकि \(\vec{a} \times \vec{b}\), \(\vec{a}\) और \(\vec{b}\) दोनों के लंबवत है, इसलिए यह \(-\vec{a} + 3\vec{b}\) के भी लंबवत है। अतः:&lt;br/&gt;\[|\vec{r}|^2 = |-\vec{a} + 3\vec{b}|^2 + |2(\vec{a} \times \vec{b})|^2.\]&lt;br/&gt;प्रत्येक पद की गणना करने पर:&lt;br/&gt;\[|-\vec{a} + 3\vec{b}|^2 = |\vec{a}|^2 - 6(\vec{a} \cdot \vec{b}) + 9|\vec{b}|^2 = 4 - 6(3) + 9(3) = 4 - 18 + 27 = 13,\]&lt;br/&gt;\[|2(\vec{a} \times \vec{b})|^2 = 4|\vec{a} \times \vec{b}|^2 = 4(3) = 12.\]&lt;br/&gt;इसलिए \(|\vec{r}|^2 = 13 + 12 = 25\), जिससे \(|\vec{r}| = 5\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\vec{r} = -\vec{a} + 3\vec{b} + 2(\vec{a} \times \vec{b})\) के साथ शर्तों की जाँच करने पर: \(\vec{r} \cdot \vec{a} = -4 + 9 = 5\), \(\vec{r} \cdot \vec{b} = -3 + 9 = 6\), तथा \(\vec{r} \cdot (\vec{a} \times \vec{b}) = 2(3) = 6\)। सभी शर्तें संतुष्ट होती हैं और \(|\vec{r}| &amp;gt; 0\) है। अतः \(|\vec{r}|\) का मान \(5\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{13}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(5\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\sqrt{37}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(7\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

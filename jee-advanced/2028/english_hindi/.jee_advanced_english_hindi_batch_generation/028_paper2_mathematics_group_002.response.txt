@@ -1,0 +1,309 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q01 - Solution of first-order linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Let \(y = y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation
+        \[x \frac{dy}{dx} + 2y = x^2 \ln x, \quad x &gt; 0,\]
+        with the initial condition \(y(1) = \frac{1}{4}\). Find the value of \(y(e)\).&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;मान लीजिए \(y = y(x)\), अंतराल \((0, \infty)\) पर एक अवकलनीय फलन है जो अवकल समीकरण
+        \[x \frac{dy}{dx} + 2y = x^2 \ln x, \quad x &gt; 0\]
+        को प्रारंभिक प्रतिबंध \(y(1) = \frac{1}{4}\) के साथ संतुष्ट करता है। \(y(e)\) का मान ज्ञात कीजिए।&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        We are given the first-order differential equation \(x \frac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), along with the initial condition \(y(1) = \frac{1}{4}\). We need to determine \(y(e)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        Since the domain is \(x &gt; 0\), we can divide the differential equation by \(x\) without division-by-zero issues, and \(\ln x\) is well-defined and real-valued on \((0, \infty)\). Moreover, \(|x| = x\) for \(x &gt; 0\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        A first-order linear differential equation in standard form \(\frac{dy}{dx} + P(x)y = Q(x)\) has an integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by
+        \[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C.\]
+        We also use integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        Dividing the given equation by \(x &gt; 0\), we obtain the standard linear form:
+        \[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]
+        Here, \(P(x) = \frac{2}{x}\) and \(Q(x) = x \ln x\). The integrating factor is:
+        \[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+        Multiplying both sides of the standard form by \(x^2\):
+        \[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]
+        Integrating both sides with respect to \(x\), we apply integration by parts to \(\int x^3 \ln x\,dx\) with \(u = \ln x\) and \(dv = x^3\,dx\) (so \(du = \frac{1}{x}\,dx\) and \(v = \frac{x^4}{4}\)):
+        \[x^2 y = \frac{x^4 \ln x}{4} - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4 \ln x}{4} - \frac{1}{4}\int x^3\,dx = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + C.\]
+        Applying the initial condition \(y(1) = \frac{1}{4}\) (and noting \(\ln 1 = 0\)):
+        \[1^2 \cdot \frac{1}{4} = 0 - \frac{1}{16} + C \implies C = \frac{1}{4} + \frac{1}{16} = \frac{5}{16}.\]
+        Thus, the particular solution is:
+        \[x^2 y(x) = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + \frac{5}{16}.\]
+        Substituting \(x = e\) (with \(\ln e = 1\)):
+        \[e^2 y(e) = \frac{e^4}{4} - \frac{e^4}{16} + \frac{5}{16} = \frac{3e^4 + 5}{16}.\]
+        Dividing by \(e^2\) yields:
+        \[y(e) = \frac{3e^4 + 5}{16e^2}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        Differentiating \(y(x) = \frac{x^2 \ln x}{4} - \frac{x^2}{16} + \frac{5}{16x^2}\) gives
+        \[y'(x) = \frac{2x \ln x + x}{4} - \frac{x}{8} - \frac{5}{8x^3},\]
+        so \(x y'(x) + 2y(x) = \frac{x^2 \ln x}{2} + \frac{x^2}{4} - \frac{x^2}{8} - \frac{5}{8x^2} + \frac{x^2 \ln x}{2} - \frac{x^2}{8} + \frac{5}{8x^2} = x^2 \ln x\), and \(y(1) = -\frac{1}{16} + \frac{5}{16} = \frac{1}{4}\). Both conditions are verified. Hence, the correct value is \(\frac{3e^4 + 5}{16e^2}\).&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;
+        हमें \(x \in (0, \infty)\) के लिए प्रथम कोटि का अवकल समीकरण \(x \frac{dy}{dx} + 2y = x^2 \ln x\) तथा प्रारंभिक प्रतिबंध \(y(1) = \frac{1}{4}\) दिया गया है। हमें \(y(e)\) का मान ज्ञात करना है।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+        चूँकि प्रांत \(x &gt; 0\) है, हम शून्य से भाग की समस्या के बिना समीकरण को \(x\) से विभाजित कर सकते हैं, तथा \((0, \infty)\) पर \(\ln x\) सुपरिभाषित और वास्तविक मान वाला है। इसके अतिरिक्त, \(x &gt; 0\) के लिए \(|x| = x\) होता है।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+        मानक रूप \(\frac{dy}{dx} + P(x)y = Q(x)\) वाले प्रथम कोटि के रैखिक अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका व्यापक हल निम्नलिखित होता है:
+        \[y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\,dx + C.\]
+        हम खंडशः समाकलन सूत्र \(\int u\,dv = uv - \int v\,du\) का भी उपयोग करते हैं।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+        दिए गए समीकरण को \(x &gt; 0\) से भाग देने पर मानक रैखिक रूप प्राप्त होता है:
+        \[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]
+        यहाँ \(P(x) = \frac{2}{x}\) और \(Q(x) = x \ln x\) है। समाकलन गुणक है:
+        \[\text{IF} = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+        मानक रूप के दोनों पक्षों को \(x^2\) से गुणा करने पर:
+        \[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]
+        दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर, \(\int x^3 \ln x\,dx\) के लिए \(u = \ln x\) तथा \(dv = x^3\,dx\) (जिससे \(du = \frac{1}{x}\,dx\) और \(v = \frac{x^4}{4}\)) लेकर खंडशः समाकलन लागू करते हैं:
+        \[x^2 y = \frac{x^4 \ln x}{4} - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4 \ln x}{4} - \frac{1}{4}\int x^3\,dx = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + C.\]
+        प्रारंभिक प्रतिबंध \(y(1) = \frac{1}{4}\) रखने पर (तथा \(\ln 1 = 0\) का उपयोग करने पर):
+        \[1^2 \cdot \frac{1}{4} = 0 - \frac{1}{16} + C \implies C = \frac{1}{4} + \frac{1}{16} = \frac{5}{16}.\]
+        अतः विशिष्ट हल है:
+        \[x^2 y(x) = \frac{x^4 \ln x}{4} - \frac{x^4}{16} + \frac{5}{16}.\]
+        \(x = e\) रखने पर (\(\ln e = 1\) के साथ):
+        \[e^2 y(e) = \frac{e^4}{4} - \frac{e^4}{16} + \frac{5}{16} = \frac{3e^4 + 5}{16}.\]
+        \(e^2\) से भाग देने पर प्राप्त होता है:
+        \[y(e) = \frac{3e^4 + 5}{16e^2}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+        \(y(x) = \frac{x^2 \ln x}{4} - \frac{x^2}{16} + \frac{5}{16x^2}\) का अवकलन करने पर
+        \[y'(x) = \frac{2x \ln x + x}{4} - \frac{x}{8} - \frac{5}{8x^3},\]
+        अतः \(x y'(x) + 2y(x) = \frac{x^2 \ln x}{2} + \frac{x^2}{4} - \frac{x^2}{8} - \frac{5}{8x^2} + \frac{x^2 \ln x}{2} - \frac{x^2}{8} + \frac{5}{8x^2} = x^2 \ln x\), तथा \(y(1) = -\frac{1}{16} + \frac{5}{16} = \frac{1}{4}\)। दोनों शर्तें सत्यापित होती हैं। इसलिए, सही उत्तर \(\frac{3e^4 + 5}{16e^2}\) है।&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3e^4 + 3}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{e^4 + 3}{4e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{3e^4 + 5}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3e^4 - 5}{16e^2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_Q02 - Properties of reciprocal system of vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\), and
+        \[\vec{a} \cdot \vec{b} = 0, \quad \vec{b} \cdot \vec{c} = 2, \quad \vec{c} \cdot \vec{a} = 1.\]
+        Define the reciprocal vectors \(\vec{p}, \vec{q}, \vec{r}\) by
+        \[\vec{p} = \frac{\vec{b} \times \vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]}, \quad \vec{q} = \frac{\vec{c} \times \vec{a}}{[\vec{a}\ \vec{b}\ \vec{c}]}, \quad \vec{r} = \frac{\vec{a} \times \vec{b}}{[\vec{a}\ \vec{b}\ \vec{c}]}.\]
+        Which of the following statements is/are correct?&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\), \(\mathbb{R}^3\) में तीन असमतलीय सदिश हैं जहाँ \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\), और
+        \[\vec{a} \cdot \vec{b} = 0, \quad \vec{b} \cdot \vec{c} = 2, \quad \vec{c} \cdot \vec{a} = 1.\]
+        व्युत्क्रम सदिश \(\vec{p}, \vec{q}, \vec{r}\) इस प्रकार परिभाषित हैं:
+        \[\vec{p} = \frac{\vec{b} \times \vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]}, \quad \vec{q} = \frac{\vec{c} \times \vec{a}}{[\vec{a}\ \vec{b}\ \vec{c}]}, \quad \vec{r} = \frac{\vec{a} \times \vec{b}}{[\vec{a}\ \vec{b}\ \vec{c}]}.\]
+        निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        We are given \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\), with dot products \(\vec{a} \cdot \vec{b} = 0\), \(\vec{b} \cdot \vec{c} = 2\), and \(\vec{c} \cdot \vec{a} = 1\). The reciprocal triad \(\vec{p}, \vec{q}, \vec{r}\) is defined with respect to \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        All vectors are in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the usual right-handed cross product and scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}] = \vec{u} \cdot (\vec{v} \times \vec{w})\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        1. Square of the scalar triple product:
+        \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+        2. Reciprocal triad identities: \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{[\vec{a}\ \vec{b}\ \vec{c}]}\), and any vector \(\vec{v}\) can be expanded as \(\vec{v} = (\vec{v}\cdot\vec{a})\vec{p} + (\vec{v}\cdot\vec{b})\vec{q} + (\vec{v}\cdot\vec{c})\vec{r}\).&lt;br/&gt;
+        3. Lagrange's vector identity: \((\vec{u}_1 \times \vec{u}_2) \cdot (\vec{v}_1 \times \vec{v}_2) = (\vec{u}_1\cdot\vec{v}_1)(\vec{u}_2\cdot\vec{v}_2) - (\vec{u}_1\cdot\vec{v}_2)(\vec{u}_2\cdot\vec{v}_1)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        First, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\):
+        \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 0 &amp; 1 \\ 0 &amp; 4 &amp; 2 \\ 1 &amp; 2 &amp; 4 \end{vmatrix} = 1(16 - 4) - 0 + 1(0 - 4) = 12 - 4 = 8.\]
+        Hence, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = 2\sqrt{2}\). Using \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{[\vec{a}\ \vec{b}\ \vec{c}]}\), we immediately obtain
+        \[|[\vec{p}\ \vec{q}\ \vec{r}]| = \frac{1}{2\sqrt{2}}.\]
+        Next, we compute the squared magnitudes and pairwise dot products of \(\vec{p}, \vec{q}, \vec{r}\) using Lagrange's identity and \([\vec{a}\ \vec{b}\ \vec{c}]^2 = 8\):
+        \[|\vec{p}|^2 = \frac{|\vec{b}\times\vec{c}|^2}{8} = \frac{4\cdot 4 - 2^2}{8} = \frac{12}{8} = \frac{3}{2},\]
+        \[|\vec{q}|^2 = \frac{|\vec{c}\times\vec{a}|^2}{8} = \frac{4\cdot 1 - 1^2}{8} = \frac{3}{8},\]
+        \[|\vec{r}|^2 = \frac{|\vec{a}\times\vec{b}|^2}{8} = \frac{1\cdot 4 - 0^2}{8} = \frac{4}{8} = \frac{1}{2}.\]
+        For the pairwise dot products:
+        \[\vec{p}\cdot\vec{q} = \frac{(\vec{b}\times\vec{c})\cdot(\vec{c}\times\vec{a})}{8} = \frac{(\vec{b}\cdot\vec{c})(\vec{c}\cdot\vec{a}) - (\vec{b}\cdot\vec{a})(\vec{c}\cdot\vec{c})}{8} = \frac{2\cdot 1 - 0\cdot 4}{8} = \frac{1}{4},\]
+        \[\vec{q}\cdot\vec{r} = \frac{(\vec{c}\times\vec{a})\cdot(\vec{a}\times\vec{b})}{8} = \frac{(\vec{c}\cdot\vec{a})(\vec{a}\cdot\vec{b}) - (\vec{c}\cdot\vec{b})(\vec{a}\cdot\vec{a})}{8} = \frac{1\cdot 0 - 2\cdot 1}{8} = -\frac{1}{4},\]
+        \[\vec{r}\cdot\vec{p} = \frac{(\vec{a}\times\vec{b})\cdot(\vec{b}\times\vec{c})}{8} = \frac{(\vec{a}\cdot\vec{b})(\vec{b}\cdot\vec{c}) - (\vec{a}\cdot\vec{c})(\vec{b}\cdot\vec{b})}{8} = \frac{0\cdot 2 - 1\cdot 4}{8} = -\frac{1}{2}.\]
+        Therefore,
+        \[\vec{p}\cdot\vec{q} + \vec{q}\cdot\vec{r} + \vec{r}\cdot\vec{p} = \frac{1}{4} - \frac{1}{4} - \frac{1}{2} = -\frac{1}{2} \neq \frac{1}{2}.\]
+        Also,
+        \[|\vec{p} + \vec{q} + \vec{r}|^2 = |\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2 + 2(\vec{p}\cdot\vec{q} + \vec{q}\cdot\vec{r} + \vec{r}\cdot\vec{p}) = \left(\frac{3}{2} + \frac{3}{8} + \frac{1}{2}\right) + 2\left(-\frac{1}{2}\right) = \frac{19}{8} - 1 = \frac{11}{8} \neq \frac{19}{8}.\]
+        Finally, if \(\vec{v}\) satisfies \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 2\), and \(\vec{v}\cdot\vec{c} = 3\), then \(\vec{v} = \vec{p} + 2\vec{q} + 3\vec{r}\). Computing \(|\vec{v}|^2\):
+        \[|\vec{v}|^2 = |\vec{p}|^2 + 4|\vec{q}|^2 + 9|\vec{r}|^2 + 4(\vec{p}\cdot\vec{q}) + 12(\vec{q}\cdot\vec{r}) + 6(\vec{r}\cdot\vec{p})\]
+        \[= \frac{3}{2} + 4\left(\frac{3}{8}\right) + 9\left(\frac{1}{2}\right) + 4\left(\frac{1}{4}\right) + 12\left(-\frac{1}{4}\right) + 6\left(-\frac{1}{2}\right) = \frac{15}{2} + 1 - 3 - 3 = \frac{5}{2}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        All dot products and determinant values are consistent with a positive-definite Gram matrix (\(\det = 8 &gt; 0\)). Thus, the correct statements are \(|[\vec{p}\ \vec{q}\ \vec{r}]| = \frac{1}{2\sqrt{2}}\) and \(|\vec{v}|^2 = \frac{5}{2}\) when \(\vec{v}\cdot\vec{a}=1, \vec{v}\cdot\vec{b}=2, \vec{v}\cdot\vec{c}=3\).&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;
+        हमें \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 2\) तथा अदिश गुणनफल \(\vec{a} \cdot \vec{b} = 0\), \(\vec{b} \cdot \vec{c} = 2\), और \(\vec{c} \cdot \vec{a} = 1\) दिए गए हैं। व्युत्क्रम त्रिक \(\vec{p}, \vec{q}, \vec{r}\) को \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\) के सापेक्ष परिभाषित किया गया है।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+        सभी सदिश मानक त्रि-विमीय यूक्लिडियन समष्टि \(\mathbb{R}^3\) में हैं, जहाँ सदिश गुणनफल और अदिश त्रिक गुणनफल \([\vec{u}\ \vec{v}\ \vec{w}] = \vec{u} \cdot (\vec{v} \times \vec{w})\) दक्षिणहस्त नियम का पालन करते हैं।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+        1. अदिश त्रिक गुणनफल का वर्ग:
+        \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+        2. व्युत्क्रम त्रिक सर्वसमिकाएँ: \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{[\vec{a}\ \vec{b}\ \vec{c}]}\), तथा किसी भी सदिश \(\vec{v}\) को \(\vec{v} = (\vec{v}\cdot\vec{a})\vec{p} + (\vec{v}\cdot\vec{b})\vec{q} + (\vec{v}\cdot\vec{c})\vec{r}\) के रूप में लिखा जा सकता है।&lt;br/&gt;
+        3. लाग्रांज की सदिश सर्वसमिका: \((\vec{u}_1 \times \vec{u}_2) \cdot (\vec{v}_1 \times \vec{v}_2) = (\vec{u}_1\cdot\vec{v}_1)(\vec{u}_2\cdot\vec{v}_2) - (\vec{u}_1\cdot\vec{v}_2)(\vec{u}_2\cdot\vec{v}_1)\)।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+        सर्वप्रथम \([\vec{a}\ \vec{b}\ \vec{c}]^2\) की गणना करते हैं:
+        \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 0 &amp; 1 \\ 0 &amp; 4 &amp; 2 \\ 1 &amp; 2 &amp; 4 \end{vmatrix} = 1(16 - 4) - 0 + 1(0 - 4) = 12 - 4 = 8.\]
+        अतः \(|[\vec{a}\ \vec{b}\ \vec{c}]| = 2\sqrt{2}\)। सूत्र \([\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{[\vec{a}\ \vec{b}\ \vec{c}]}\) का उपयोग करने पर हमें तुरंत प्राप्त होता है:
+        \[|[\vec{p}\ \vec{q}\ \vec{r}]| = \frac{1}{2\sqrt{2}}.\]
+        अब हम लाग्रांज की सर्वसमिका और \([\vec{a}\ \vec{b}\ \vec{c}]^2 = 8\) का उपयोग करके \(\vec{p}, \vec{q}, \vec{r}\) के परिमाणों के वर्ग तथा युग्मित अदिश गुणनफल ज्ञात करते हैं:
+        \[|\vec{p}|^2 = \frac{|\vec{b}\times\vec{c}|^2}{8} = \frac{4\cdot 4 - 2^2}{8} = \frac{12}{8} = \frac{3}{2},\]
+        \[|\vec{q}|^2 = \frac{|\vec{c}\times\vec{a}|^2}{8} = \frac{4\cdot 1 - 1^2}{8} = \frac{3}{8},\]
+        \[|\vec{r}|^2 = \frac{|\vec{a}\times\vec{b}|^2}{8} = \frac{1\cdot 4 - 0^2}{8} = \frac{4}{8} = \frac{1}{2}.\]
+        युग्मित अदिश गुणनफल:
+        \[\vec{p}\cdot\vec{q} = \frac{(\vec{b}\times\vec{c})\cdot(\vec{c}\times\vec{a})}{8} = \frac{(\vec{b}\cdot\vec{c})(\vec{c}\cdot\vec{a}) - (\vec{b}\cdot\vec{a})(\vec{c}\cdot\vec{c})}{8} = \frac{2\cdot 1 - 0\cdot 4}{8} = \frac{1}{4},\]
+        \[\vec{q}\cdot\vec{r} = \frac{(\vec{c}\times\vec{a})\cdot(\vec{a}\times\vec{b})}{8} = \frac{(\vec{c}\cdot\vec{a})(\vec{a}\cdot\vec{b}) - (\vec{c}\cdot\vec{b})(\vec{a}\cdot\vec{a})}{8} = \frac{1\cdot 0 - 2\cdot 1}{8} = -\frac{1}{4},\]
+        \[\vec{r}\cdot\vec{p} = \frac{(\vec{a}\times\vec{b})\cdot(\vec{b}\times\vec{c})}{8} = \frac{(\vec{a}\cdot\vec{b})(\vec{b}\cdot\vec{c}) - (\vec{a}\cdot\vec{c})(\vec{b}\cdot\vec{b})}{8} = \frac{0\cdot 2 - 1\cdot 4}{8} = -\frac{1}{2}.\]
+        अतः,
+        \[\vec{p}\cdot\vec{q} + \vec{q}\cdot\vec{r} + \vec{r}\cdot\vec{p} = \frac{1}{4} - \frac{1}{4} - \frac{1}{2} = -\frac{1}{2} \neq \frac{1}{2}.\]
+        साथ ही,
+        \[|\vec{p} + \vec{q} + \vec{r}|^2 = |\vec{p}|^2 + |\vec{q}|^2 + |\vec{r}|^2 + 2(\vec{p}\cdot\vec{q} + \vec{q}\cdot\vec{r} + \vec{r}\cdot\vec{p}) = \left(\frac{3}{2} + \frac{3}{8} + \frac{1}{2}\right) + 2\left(-\frac{1}{2}\right) = \frac{19}{8} - 1 = \frac{11}{8} \neq \frac{19}{8}.\]
+        अंततः, यदि \(\vec{v}\) शर्तों \(\vec{v}\cdot\vec{a} = 1\), \(\vec{v}\cdot\vec{b} = 2\), और \(\vec{v}\cdot\vec{c} = 3\) को संतुष्ट करता है, तो \(\vec{v} = \vec{p} + 2\vec{q} + 3\vec{r}\) होगा। \(|\vec{v}|^2\) की गणना करने पर:
+        \[|\vec{v}|^2 = |\vec{p}|^2 + 4|\vec{q}|^2 + 9|\vec{r}|^2 + 4(\vec{p}\cdot\vec{q}) + 12(\vec{q}\cdot\vec{r}) + 6(\vec{r}\cdot\vec{p})\]
+        \[= \frac{3}{2} + 4\left(\frac{3}{8}\right) + 9\left(\frac{1}{2}\right) + 4\left(\frac{1}{4}\right) + 12\left(-\frac{1}{4}\right) + 6\left(-\frac{1}{2}\right) = \frac{15}{2} + 1 - 3 - 3 = \frac{5}{2}.\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+        सभी अदिश गुणनफल और सारणिक मान धनात्मक-निश्चित ग्राम आव्यूह (\(\det = 8 &gt; 0\)) के संगत हैं। अतः सही कथन \(|[\vec{p}\ \vec{q}\ \vec{r}]| = \frac{1}{2\sqrt{2}}\) तथा \(\vec{v}\cdot\vec{a}=1, \vec{v}\cdot\vec{b}=2, \vec{v}\cdot\vec{c}=3\) होने पर \(|\vec{v}|^2 = \frac{5}{2}\) हैं।&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|[\vec{p}\ \vec{q}\ \vec{r}]| = \frac{1}{2\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{p} + \vec{q} + \vec{r}|^2 = \frac{19}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;If a vector \(\vec{v}\) satisfies \(\vec{v} \cdot \vec{a} = 1\), \(\vec{v} \cdot \vec{b} = 2\), and \(\vec{v} \cdot \vec{c} = 3\), then \(|\vec{v}|^2 = \frac{5}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{p} \cdot \vec{q} + \vec{q} \cdot \vec{r} + \vec{r} \cdot \vec{p} = \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q03 - Area bounded by parabola and tangent</text>
+    </name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Find the area of the region in the first quadrant bounded by the arc of the parabola \(y = x^2 - 4x + 3\) for \(x \ge 3\), the \(x\)-axis, and the tangent to the parabola at the point \((4, 3)\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;प्रथम चतुर्थांश में \(x \ge 3\) के लिए परवलय \(y = x^2 - 4x + 3\) के चाप, \(x\)-अक्ष, तथा बिंदु \((4, 3)\) पर परवलय की स्पर्श रेखा द्वारा घिरे क्षेत्र का क्षेत्रफल ज्ञात कीजिए। (अपना उत्तर दशमलव के दो स्थानों तक ट्रंकेट करके दर्ज करें।)&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+        The curve is the parabola \(y = x^2 - 4x + 3\), restricted to the arc \(x \ge 3\) in the first quadrant. The other boundaries are the \(x\)-axis (\(y = 0\)) and the tangent line to the parabola at the point \((4, 3)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+        On \([3, 4]\), \(y = (x-1)(x-3) \ge 0\), so the parabola lies above the \(x\)-axis. Since the parabola is strictly convex (\(y'' = 2 &gt; 0\)), the tangent line at \((4, 3)\) lies below the parabola for all \(x \neq 4\). Area is taken as a non-negative quantity.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+        The equation of the tangent to \(y = f(x)\) at \((x_0, y_0)\) is \(y - y_0 = f'(x_0)(x - x_0)\). The area between upper curve \(y = f(x)\) and lower curve \(y = g(x)\) over \([a, b]\) is \(\int_a^b (f(x) - g(x))\,dx\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+        First, find the equation of the tangent at \((4, 3)\):
+        \[\frac{dy}{dx} = 2x - 4 \implies \left.\frac{dy}{dx}\right|_{x=4} = 2(4) - 4 = 4.\]
+        Thus, the tangent line is
+        \[y - 3 = 4(x - 4) \implies y = 4x - 13.\]
+        This tangent meets the \(x\)-axis (\(y = 0\)) at \(4x - 13 = 0 \implies x = \frac{13}{4} = 3.25\).&lt;br/&gt;
+        The parabola meets the \(x\)-axis at \(x = 3\) (for \(x \ge 3\)). Therefore, the required area \(A\) is the area under the parabola from \(x = 3\) to \(x = 4\) minus the area of the right-angled triangle formed by the tangent, the \(x\)-axis, and the vertical line \(x = 4\):
+        \[A = \int_3^4 (x^2 - 4x + 3)\,dx - \frac{1}{2}\left(4 - \frac{13}{4}\right)(3).\]
+        Computing the definite integral:
+        \[\int_3^4 (x^2 - 4x + 3)\,dx = \left[\frac{x^3}{3} - 2x^2 + 3x\right]_3^4 = \left(\frac{64}{3} - 32 + 12\right) - (9 - 18 + 9) = \frac{64}{3} - 20 = \frac{4}{3}.\]
+        Computing the triangle area:
+        \[\frac{1}{2}\left(\frac{3}{4}\right)(3) = \frac{9}{8}.\]
+        Subtracting the two gives:
+        \[A = \frac{4}{3} - \frac{9}{8} = \frac{32 - 27}{24} = \frac{5}{24} = 0.20833\ldots\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+        We can verify by splitting the integral at \(x = \frac{13}{4}\):
+        \[A = \int_3^{13/4} (x^2 - 4x + 3)\,dx + \int_{13/4}^4 (x - 4)^2\,dx = \frac{13}{192} + \frac{27}{192} = \frac{40}{192} = \frac{5}{24}.\]
+        Truncating \(0.20833\ldots\) to two decimal places gives \(0.20\).&lt;/p&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;
+        वक्र परवलय \(y = x^2 - 4x + 3\) है, जो प्रथम चतुर्थांश में \(x \ge 3\) के चाप तक सीमित है। अन्य सीमाएँ \(x\)-अक्ष (\(y = 0\)) और बिंदु \((4, 3)\) पर परवलय की स्पर्श रेखा हैं।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+        अंतराल \([3, 4]\) पर \(y = (x-1)(x-3) \ge 0\) है, इसलिए परवलय \(x\)-अक्ष के ऊपर स्थित है। चूँकि परवलय पूर्णतः उत्तल (\(y'' = 2 &gt; 0\)) है, बिंदु \((4, 3)\) पर स्पर्श रेखा सभी \(x \neq 4\) के लिए परवलय के नीचे स्थित होती है। क्षेत्रफल एक ऋणेतर राशि के रूप में लिया जाता है।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+        बिंदु \((x_0, y_0)\) पर \(y = f(x)\) की स्पर्श रेखा का समीकरण \(y - y_0 = f'(x_0)(x - x_0)\) होता है। अंतराल \([a, b]\) पर ऊपरी वक्र \(y = f(x)\) और निचले वक्र \(y = g(x)\) के बीच का क्षेत्रफल \(\int_a^b (f(x) - g(x))\,dx\) होता है।&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;
+        सर्वप्रथम, \((4, 3)\) पर स्पर्श रेखा का समीकरण ज्ञात करते हैं:
+        \[\frac{dy}{dx} = 2x - 4 \implies \left.\frac{dy}{dx}\right|_{x=4} = 2(4) - 4 = 4.\]
+        अतः स्पर्श रेखा का समीकरण है:
+        \[y - 3 = 4(x - 4) \implies y = 4x - 13.\]
+        यह स्पर्श रेखा \(x\)-अक्ष (\(y = 0\)) को \(4x - 13 = 0 \implies x = \frac{13}{4} = 3.25\) पर काटती है।&lt;br/&gt;
+        \(x \ge 3\) के लिए परवलय \(x\)-अक्ष को \(x = 3\) पर मिलता है। इसलिए अभीष्ट क्षेत्रफल \(A\), \(x = 3\) से \(x = 4\) तक परवलय के नीचे के क्षेत्रफल में से स्पर्श रेखा, \(x\)-अक्ष और ऊर्ध्वाधर रेखा \(x = 4\) द्वारा बने समकोण त्रिभुज का क्षेत्रफल घटाने पर प्राप्त होता है:
+        \[A = \int_3^4 (x^2 - 4x + 3)\,dx - \frac{1}{2}\left(4 - \frac{13}{4}\right)(3).\]
+        निश्चित समाकलन की गणना:
+        \[\int_3^4 (x^2 - 4x + 3)\,dx = \left[\frac{x^3}{3} - 2x^2 + 3x\right]_3^4 = \left(\frac{64}{3} - 32 + 12\right) - (9 - 18 + 9) = \frac{64}{3} - 20 = \frac{4}{3}.\]
+        त्रिभुज का क्षेत्रफल:
+        \[\frac{1}{2}\left(\frac{3}{4}\right)(3) = \frac{9}{8}.\]
+        दोनों को घटाने पर:
+        \[A = \frac{4}{3} - \frac{9}{8} = \frac{32 - 27}{24} = \frac{5}{24} = 0.20833\ldots\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+        हम \(x = \frac{13}{4}\) पर समाकलन को विभाजित करके सत्यापन कर सकते हैं:
+        \[A = \int_3^{13/4} (x^2 - 4x + 3)\,dx + \int_{13/4}^4 (x - 4)^2\,dx = \frac{13}{192} + \frac{27}{192} = \frac{40}{192} = \frac{5}{24}.\]
+        \(0.20833\ldots\) को दशमलव के दो स्थानों तक ट्रंकेट करने पर \(0.20\) प्राप्त होता है।&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.20</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

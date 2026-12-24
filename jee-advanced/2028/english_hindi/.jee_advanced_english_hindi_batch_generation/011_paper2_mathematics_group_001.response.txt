@@ -1,0 +1,842 @@
+<quiz>
+  
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q01 - Equivalence relation via symmetric difference</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a finite non-empty set containing \(n\) elements (\(n \ge 3\)), and let \(P(A)\) denote the power set of \(A\). Define a relation \(R\) on \(P(A)\) by&lt;/p&gt;
+\[ (X, Y) \in R \iff |X \triangle Y| \text{ is even,} \]
+&lt;p&gt;where \(X \triangle Y = (X \setminus Y) \cup (Y \setminus X)\) is the symmetric difference of \(X\) and \(Y\), and \(|S|\) denotes the cardinality of a set \(S\). Which of the following statements is true?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(A\) एक परिमित अरिक्त समुच्चय है जिसमें \(n\) अवयव हैं (\(n \ge 3\)), और \(P(A)\) समुच्चय \(A\) के घात समुच्चय को दर्शाता है। \(P(A)\) पर एक संबंध \(R\) इस प्रकार परिभाषित है कि&lt;/p&gt;
+\[ (X, Y) \in R \iff |X \triangle Y| \text{ सम है,} \]
+&lt;p&gt;जहाँ \(X \triangle Y = (X \setminus Y) \cup (Y \setminus X)\), समुच्चयों \(X\) और \(Y\) का सममित अंतर है, तथा \(|S|\) किसी समुच्चय \(S\) की गणन-संख्या को दर्शाता है। निम्नलिखित में से कौन-सा कथन सत्य है?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a set \(P(A)\) is an equivalence relation if and only if it is reflexive, symmetric, and transitive. Symmetric difference \(\triangle\) is associative and satisfies \(X \triangle X = \emptyset\) and \(|U \triangle V| = |U| + |V| - 2|U \cap V|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Check reflexivity: For any \(X \in P(A)\), \(X \triangle X = \emptyset\), so \(|X \triangle X| = 0\), which is even. Hence \((X, X) \in R\).&lt;br/&gt;Check symmetry: Since \(X \triangle Y = Y \triangle X\), if \(|X \triangle Y|\) is even, then \(|Y \triangle X|\) is also even. Hence \(R\) is symmetric.&lt;br/&gt;Check transitivity: Suppose \((X, Y) \in R\) and \((Y, Z) \in R\), so \(|X \triangle Y|\) and \(|Y \triangle Z|\) are both even. Using associativity of symmetric difference, \(X \triangle Z = (X \triangle Y) \triangle (Y \triangle Z)\). Therefore, \(|X \triangle Z| = |X \triangle Y| + |Y \triangle Z| - 2|(X \triangle Y) \cap (Y \triangle Z)|\), which is a sum and difference of even integers and hence even. Thus \((X, Z) \in R\), proving transitivity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Since \(|X \triangle Y| = |X| + |Y| - 2|X \cap Y|\), \(|X \triangle Y|\) is even if and only if \(|X|\) and \(|Y|\) have the same parity (both even or both odd). Therefore, all subsets of \(A\) with even cardinality form one equivalence class, and all subsets of \(A\) with odd cardinality form a second equivalence class. Since \(n \ge 1\), the number of subsets of even cardinality equals \(\sum_{k \text{ even}} \binom{n}{k} = 2^{n-1}\), and the number of subsets of odd cardinality equals \(\sum_{k \text{ odd}} \binom{n}{k} = 2^{n-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Thus, \(R\) is an equivalence relation that partitions \(P(A)\) into exactly two equivalence classes of equal size \(2^{n-1}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: सैद्धांतिक सिद्धांत&lt;/strong&gt;&lt;br/&gt;समुच्चय \(P(A)\) पर एक संबंध \(R\) तुल्यता संबंध होता है यदि और केवल यदि वह स्वतुल्य, सममित और संक्रामक हो। सममित अंतर \(\triangle\) साहचर्य होता है और \(X \triangle X = \emptyset\) तथा \(|U \triangle V| = |U| + |V| - 2|U \cap V|\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मूल्यांकन&lt;/strong&gt;&lt;br/&gt;स्वतुल्यता की जाँच: किसी भी \(X \in P(A)\) के लिए, \(X \triangle X = \emptyset\), अतः \(|X \triangle X| = 0\), जो कि सम है। इसलिए \((X, X) \in R\)।&lt;br/&gt;सममिति की जाँच: चूँकि \(X \triangle Y = Y \triangle X\), यदि \(|X \triangle Y|\) सम है, तो \(|Y \triangle X|\) भी सम होगा। अतः \(R\) सममित है।&lt;br/&gt;संक्रामकता की जाँच: मान लीजिए \((X, Y) \in R\) और \((Y, Z) \in R\), अर्थात \(|X \triangle Y|\) और \(|Y \triangle Z|\) दोनों सम हैं। सममित अंतर के साहचर्य नियम से, \(X \triangle Z = (X \triangle Y) \triangle (Y \triangle Z)\)। अतः \(|X \triangle Z| = |X \triangle Y| + |Y \triangle Z| - 2|(X \triangle Y) \cap (Y \triangle Z)|\), जो सम पूर्णांकों का योग और अंतर होने के कारण सम है। इस प्रकार \((X, Z) \in R\), जिससे संक्रामकता सिद्ध होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: अनुप्रयोग&lt;/strong&gt;&lt;br/&gt;चूँकि \(|X \triangle Y| = |X| + |Y| - 2|X \cap Y|\), इसलिए \(|X \triangle Y|\) सम होता है यदि और केवल यदि \(|X|\) और \(|Y|\) की समता समान हो (या तो दोनों सम हों या दोनों विषम हों)। अतः सम गणन-संख्या वाले \(A\) के सभी उपसमुच्चय एक तुल्यता वर्ग बनाते हैं, और विषम गणन-संख्या वाले सभी उपसमुच्चय दूसरा तुल्यता वर्ग बनाते हैं। चूँकि \(n \ge 1\), सम गणन-संख्या वाले उपसमुच्चयों की संख्या \(\sum_{k \text{ सम}} \binom{n}{k} = 2^{n-1}\) है, तथा विषम गणन-संख्या वाले उपसमुच्चयों की संख्या \(\sum_{k \text{ विषम}} \binom{n}{k} = 2^{n-1}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: अंतिम निष्कर्ष&lt;/strong&gt;&lt;br/&gt;अतः \(R\) एक तुल्यता संबंध है जो \(P(A)\) को समान आकार \(2^{n-1}\) के ठीक दो तुल्यता वर्गों में विभाजित करता है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation that partitions \(P(A)\) into exactly two equivalence classes of equal size.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is reflexive and symmetric, but not transitive.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation that partitions \(P(A)\) into \(n + 1\) equivalence classes based on subset cardinality.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is symmetric and transitive, but not reflexive.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q02 - Maximum modulus of complex quadratic expression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z\) be a complex number satisfying \(|z - 2 - 2i| \le 1\). Find the maximum possible value of \(|z^2 - 4z + 5|\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(z\) एक सम्मिश्र संख्या है जो \(|z - 2 - 2i| \le 1\) को संतुष्ट करती है। \(|z^2 - 4z + 5|\) का अधिकतम संभव मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a complex number \(z \in \mathbb{C}\) satisfying the inequality \(|z - (2 + 2i)| \le 1\), and we need to maximize \(|z^2 - 4z + 5|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(w = z - 2 - 2i\). Then the given condition becomes \(|w| \le 1\), and \(z - 2 = w + 2i\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Complete the square in the target expression: \(z^2 - 4z + 5 = (z - 2)^2 + 1\). By the triangle inequality for complex numbers, \(|a + b + c| \le |a| + |b| + |c|\), with equality holding when \(a, b, c\) have the same argument (or are zero).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute \(z - 2 = w + 2i\) into \((z - 2)^2 + 1\):&lt;br/&gt;
+\(z^2 - 4z + 5 = (w + 2i)^2 + 1 = w^2 + 4iw - 4 + 1 = w^2 + 4iw - 3\).&lt;br/&gt;
+Applying the triangle inequality:&lt;br/&gt;
+\(|z^2 - 4z + 5| = |w^2 + 4iw - 3| \le |w^2| + |4iw| + |-3| = |w|^2 + 4|w| + 3\).&lt;br/&gt;
+Since \(|w| \le 1\), we have \(|w|^2 + 4|w| + 3 \le 1^2 + 4(1) + 3 = 8\).&lt;br/&gt;
+Now check if equality is achieved: choose \(w = i\), so \(|w| = 1 \le 1\). At \(w = i\) (which corresponds to \(z = 2 + 3i\)),&lt;br/&gt;
+\(w^2 + 4iw - 3 = i^2 + 4i(i) - 3 = -1 - 4 - 3 = -8\),&lt;br/&gt;
+whose modulus is \(|-8| = 8\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(z = 2 + 3i\), \(|z - 2 - 2i| = |i| = 1 \le 1\), and \(|z^2 - 4z + 5| = 8\). Hence, the maximum possible value is \(8\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक सम्मिश्र संख्या \(z \in \mathbb{C}\) दी गई है जो असमिका \(|z - (2 + 2i)| \le 1\) को संतुष्ट करती है, और हमें \(|z^2 - 4z + 5|\) का अधिकतम मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(w = z - 2 - 2i\) है। तब दी गई शर्त \(|w| \le 1\) हो जाती है, और \(z - 2 = w + 2i\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;दिए गए व्यंजक में पूर्ण वर्ग बनाएँ: \(z^2 - 4z + 5 = (z - 2)^2 + 1\)। सम्मिश्र संख्याओं के लिए त्रिभुज असमिका के अनुसार, \(|a + b + c| \le |a| + |b| + |c|\), जहाँ समता तब प्राप्त होती है जब \(a, b, c\) के कोणांक समान हों (या वे शून्य हों)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\((z - 2)^2 + 1\) में \(z - 2 = w + 2i\) प्रतिस्थापित करने पर:&lt;br/&gt;
+\(z^2 - 4z + 5 = (w + 2i)^2 + 1 = w^2 + 4iw - 4 + 1 = w^2 + 4iw - 3\)।&lt;br/&gt;
+त्रिभुज असमिका लगाने पर:&lt;br/&gt;
+\(|z^2 - 4z + 5| = |w^2 + 4iw - 3| \le |w^2| + |4iw| + |-3| = |w|^2 + 4|w| + 3\)।&lt;br/&gt;
+चूँकि \(|w| \le 1\), इसलिए \(|w|^2 + 4|w| + 3 \le 1^2 + 4(1) + 3 = 8\)।&lt;br/&gt;
+समता की जाँच के लिए \(w = i\) चुनें, जिससे \(|w| = 1 \le 1\)। \(w = i\) (अर्थात \(z = 2 + 3i\)) पर,&lt;br/&gt;
+\(w^2 + 4iw - 3 = i^2 + 4i(i) - 3 = -1 - 4 - 3 = -8\),&lt;br/&gt;
+जिसका मापांक \(|-8| = 8\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(z = 2 + 3i\) पर, \(|z - 2 - 2i| = |i| = 1 \le 1\) और \(|z^2 - 4z + 5| = 8\)। अतः अधिकतम संभव मान \(8\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(10\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(12\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEE_ADVANCED_MATHEMATICS_Q03 - Sum of solutions of trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the sum of all distinct solutions of the equation&lt;/p&gt;
+\[ \cos(3x) + \cos(2x) = \sin\left(\frac{3x}{2}\right) + \sin\left(\frac{x}{2}\right) \]
+&lt;p&gt;in the interval \((0, 2\pi]\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;अंतराल \((0, 2\pi]\) में समीकरण&lt;/p&gt;
+\[ \cos(3x) + \cos(2x) = \sin\left(\frac{3x}{2}\right) + \sin\left(\frac{x}{2}\right) \]
+&lt;p&gt;के सभी भिन्न हलों का योगफल ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The trigonometric equation is \(\cos(3x) + \cos(2x) = \sin\left(\frac{3x}{2}\right) + \sin\left(\frac{x}{2}\right)\), and \(x \in (0, 2\pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Angles are in radians, and we count each distinct value of \(x \in (0, 2\pi]\) only once.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use the sum-to-product identities:&lt;br/&gt;
+\(\cos A + \cos B = 2\cos\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\),&lt;br/&gt;
+\(\sin A + \sin B = 2\sin\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\).&lt;br/&gt;
+Also, \(\cos\theta = \cos\alpha \implies \theta = 2n\pi \pm \alpha\) for \(n \in \mathbb{Z}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Transforming both sides:&lt;br/&gt;
+\(2\cos\left(\frac{5x}{2}\right)\cos\left(\frac{x}{2}\right) = 2\sin(x)\cos\left(\frac{x}{2}\right)\).&lt;br/&gt;
+Rearranging gives:&lt;br/&gt;
+\(\cos\left(\frac{x}{2}\right)\left[\cos\left(\frac{5x}{2}\right) - \sin(x)\right] = 0\).&lt;br/&gt;
+Case 1: \(\cos\left(\frac{x}{2}\right) = 0 \implies \frac{x}{2} = \frac{\pi}{2} \implies x = \pi\) in \((0, 2\pi]\).&lt;br/&gt;
+Case 2: \(\cos\left(\frac{5x}{2}\right) = \sin(x) = \cos\left(\frac{\pi}{2} - x\right)\).&lt;br/&gt;
+Thus, \(\frac{5x}{2} = 2n\pi \pm \left(\frac{\pi}{2} - x\right)\) for \(n \in \mathbb{Z}\).&lt;br/&gt;
+Subcase 2a (taking the \(+\) sign): \(\frac{7x}{2} = 2n\pi + \frac{\pi}{2} \implies x = \frac{(4n+1)\pi}{7}\).&lt;br/&gt;
+For \(x \in (0, 2\pi]\), \(n = 0, 1, 2, 3\) yield \(x = \frac{\pi}{7}, \frac{5\pi}{7}, \frac{9\pi}{7}, \frac{13\pi}{7}\).&lt;br/&gt;
+Subcase 2b (taking the \(-\) sign): \(\frac{3x}{2} = 2m\pi - \frac{\pi}{2} \implies x = \frac{(4m-1)\pi}{3}\).&lt;br/&gt;
+For \(x \in (0, 2\pi]\), \(m = 1\) yields \(x = \pi\) (already obtained in Case 1), and \(m = 2\) yields \(\frac{7\pi}{3} &gt; 2\pi\).&lt;br/&gt;
+Hence, the distinct solutions in \((0, 2\pi]\) are \(\pi, \frac{\pi}{7}, \frac{5\pi}{7}, \frac{9\pi}{7}, \frac{13\pi}{7}\).&lt;br/&gt;
+Their sum is:&lt;br/&gt;
+\(\pi + \frac{1 + 5 + 9 + 13}{7}\pi = \pi + \frac{28\pi}{7} = \pi + 4\pi = 5\pi\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = \pi\), LHS \(= \cos(3\pi) + \cos(2\pi) = -1 + 1 = 0\) and RHS \(= \sin(3\pi/2) + \sin(\pi/2) = -1 + 1 = 0\). All five solutions are valid and distinct. Thus, the sum of all distinct solutions is \(5\pi\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;त्रिकोणमितीय समीकरण \(\cos(3x) + \cos(2x) = \sin\left(\frac{3x}{2}\right) + \sin\left(\frac{x}{2}\right)\) है, तथा \(x \in (0, 2\pi]\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;कोण रेडियन में हैं, और हम \((0, 2\pi]\) में \(x\) के प्रत्येक भिन्न मान को केवल एक बार गिनते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;योग-से-गुणनफल सर्वसमिकाओं का उपयोग करें:&lt;br/&gt;
+\(\cos A + \cos B = 2\cos\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\),&lt;br/&gt;
+\(\sin A + \sin B = 2\sin\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\)।&lt;br/&gt;
+साथ ही, \(\cos\theta = \cos\alpha \implies \theta = 2n\pi \pm \alpha\), जहाँ \(n \in \mathbb{Z}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दोनों पक्षों को रूपांतरित करने पर:&lt;br/&gt;
+\(2\cos\left(\frac{5x}{2}\right)\cos\left(\frac{x}{2}\right) = 2\sin(x)\cos\left(\frac{x}{2}\right)\)।&lt;br/&gt;
+पुनर्व्यवस्थित करने पर:&lt;br/&gt;
+\(\cos\left(\frac{x}{2}\right)\left[\cos\left(\frac{5x}{2}\right) - \sin(x)\right] = 0\)।&lt;br/&gt;
+स्थिति 1: \(\cos\left(\frac{x}{2}\right) = 0 \implies \frac{x}{2} = \frac{\pi}{2} \implies (0, 2\pi]\) में \(x = \pi\)।&lt;br/&gt;
+स्थिति 2: \(\cos\left(\frac{5x}{2}\right) = \sin(x) = \cos\left(\frac{\pi}{2} - x\right)\)।&lt;br/&gt;
+अतः \(n \in \mathbb{Z}\) के लिए \(\frac{5x}{2} = 2n\pi \pm \left(\frac{\pi}{2} - x\right)\)।&lt;br/&gt;
+उपस्थिति 2a (\(+\) चिह्न लेने पर): \(\frac{7x}{2} = 2n\pi + \frac{\pi}{2} \implies x = \frac{(4n+1)\pi}{7}\)।&lt;br/&gt;
+\(x \in (0, 2\pi]\) के लिए, \(n = 0, 1, 2, 3\) से \(x = \frac{\pi}{7}, \frac{5\pi}{7}, \frac{9\pi}{7}, \frac{13\pi}{7}\) प्राप्त होते हैं।&lt;br/&gt;
+उपस्थिति 2b (\(-\) चिह्न लेने पर): \(\frac{3x}{2} = 2m\pi - \frac{\pi}{2} \implies x = \frac{(4m-1)\pi}{3}\)।&lt;br/&gt;
+\(x \in (0, 2\pi]\) के लिए, \(m = 1\) से \(x = \pi\) (जो स्थिति 1 में पहले ही आ चुका है) और \(m = 2\) से \(\frac{7\pi}{3} &gt; 2\pi\) मिलता है।&lt;br/&gt;
+अतः \((0, 2\pi]\) में भिन्न हल \(\pi, \frac{\pi}{7}, \frac{5\pi}{7}, \frac{9\pi}{7}, \frac{13\pi}{7}\) हैं।&lt;br/&gt;
+इनका योगफल:&lt;br/&gt;
+\(\pi + \frac{1 + 5 + 9 + 13}{7}\pi = \pi + \frac{28\pi}{7} = \pi + 4\pi = 5\pi\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x = \pi\) पर, बायाँ पक्ष \(= \cos(3\pi) + \cos(2\pi) = -1 + 1 = 0\) तथा दायाँ पक्ष \(= \sin(3\pi/2) + \sin(\pi/2) = -1 + 1 = 0\)। सभी पाँचों हल वैध और भिन्न हैं। अतः सभी भिन्न हलों का योगफल \(5\pi\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(3\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(4\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{9\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(5\pi\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q04 - Symmetric functions of quadratic roots</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\alpha\) and \(\beta\) (\(\alpha &gt; \beta\)) be the roots of the quadratic equation \(x^2 - 6x + 1 = 0\). Define \(a_n = \alpha^n + \beta^n\) for all integers \(n \ge 0\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\alpha\) और \(\beta\) (\(\alpha &gt; \beta\)) द्विघात समीकरण \(x^2 - 6x + 1 = 0\) के मूल हैं। सभी पूर्णांकों \(n \ge 0\) के लिए \(a_n = \alpha^n + \beta^n\) परिभाषित कीजिए। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The roots \(\alpha, \beta\) satisfy \(x^2 - 6x + 1 = 0\) with \(\alpha &gt; \beta\), and \(a_n = \alpha^n + \beta^n\) for \(n \ge 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;By Vieta's formulas, \(\alpha + \beta = 6\) and \(\alpha\beta = 1\). Both roots are real and positive since the discriminant is \(36 - 4 = 32 &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since \(\alpha\) and \(\beta\) satisfy \(x^2 = 6x - 1\), multiplying by \(x^n\) gives \(x^{n+2} = 6x^{n+1} - x^n\). Also, \(\alpha - \beta = \sqrt{(\alpha + \beta)^2 - 4\alpha\beta}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Adding \(\alpha^{n+2} = 6\alpha^{n+1} - \alpha^n\) and \(\beta^{n+2} = 6\beta^{n+1} - \beta^n\) gives \(a_{n+2} = 6a_{n+1} - a_n\), i.e., \(a_{n+2} + a_n = 6a_{n+1}\) for all integers \(n \ge 0\). Thus, the recurrence relation \(a_{n+2} + a_n = 6a_{n+1}\) holds.&lt;br/&gt;
+2. Compute initial terms: \(a_0 = \alpha^0 + \beta^0 = 2\) (even), and \(a_1 = \alpha + \beta = 6\) (even). By mathematical induction, if \(a_n\) and \(a_{n+1}\) are even, then \(a_{n+2} = 6a_{n+1} - a_n\) is also an even integer. Hence, \(a_n\) is an even integer for every integer \(n \ge 0\).&lt;br/&gt;
+3. Setting \(n = 2024\) in the recurrence gives \(\frac{a_{2026} + a_{2024}}{a_{2025}} = 6\), not \(12\).&lt;br/&gt;
+4. Observe that \(\alpha - \beta = \sqrt{36 - 4} = 4\sqrt{2}\), which is irrational. Now \(\alpha^{10} - \beta^{10} = (\alpha - \beta)(\alpha^9 + \alpha^8\beta + \dots + \beta^9)\). Here \(\alpha^9 + \alpha^8\beta + \dots + \beta^9 = (\alpha^9 + \beta^9) + \alpha\beta(\alpha^7 + \beta^7) + \dots + (\alpha\beta)^4(\alpha + \beta) = a_9 + a_7 + a_5 + a_3 + a_1\), which is a positive even integer. The product of a non-zero integer and an irrational number \(4\sqrt{2}\) is irrational, so \(\alpha^{10} - \beta^{10}\) is not rational.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, only the statements \(a_{n+2} + a_n = 6a_{n+1}\) for all integers \(n \ge 0\) and that \(a_n\) is an even integer for every integer \(n \ge 0\) are correct.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;मूल \(\alpha, \beta\) समीकरण \(x^2 - 6x + 1 = 0\) को \(\alpha &gt; \beta\) के साथ संतुष्ट करते हैं, और \(n \ge 0\) के लिए \(a_n = \alpha^n + \beta^n\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;विएटा के सूत्रों से, \(\alpha + \beta = 6\) और \(\alpha\beta = 1\) है। विविक्तकर \(36 - 4 = 32 &gt; 0\) होने के कारण दोनों मूल वास्तविक और धनात्मक हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;चूँकि \(\alpha\) और \(\beta\) समीकरण \(x^2 = 6x - 1\) को संतुष्ट करते हैं, \(x^n\) से गुणा करने पर \(x^{n+2} = 6x^{n+1} - x^n\) प्राप्त होता है। साथ ही, \(\alpha - \beta = \sqrt{(\alpha + \beta)^2 - 4\alpha\beta}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. \(\alpha^{n+2} = 6\alpha^{n+1} - \alpha^n\) और \(\beta^{n+2} = 6\beta^{n+1} - \beta^n\) को जोड़ने पर सभी पूर्णांकों \(n \ge 0\) के लिए \(a_{n+2} = 6a_{n+1} - a_n\), अर्थात \(a_{n+2} + a_n = 6a_{n+1}\) प्राप्त होता है।&lt;br/&gt;
+2. प्रारंभिक पद ज्ञात करें: \(a_0 = \alpha^0 + \beta^0 = 2\) (सम), और \(a_1 = \alpha + \beta = 6\) (सम)। गणितीय आगमन द्वारा, यदि \(a_n\) और \(a_{n+1}\) सम हैं, तो \(a_{n+2} = 6a_{n+1} - a_n\) भी एक सम पूर्णांक होगा। अतः प्रत्येक पूर्णांक \(n \ge 0\) के लिए \(a_n\) एक सम पूर्णांक है।&lt;br/&gt;
+3. पुनरावृत्ति संबंध में \(n = 2024\) रखने पर \(\frac{a_{2026} + a_{2024}}{a_{2025}} = 6\) प्राप्त होता है, न कि \(12\)।&lt;br/&gt;
+4. ध्यान दें कि \(\alpha - \beta = \sqrt{36 - 4} = 4\sqrt{2}\) एक अपरिमेय संख्या है। अब \(\alpha^{10} - \beta^{10} = (\alpha - \beta)(\alpha^9 + \alpha^8\beta + \dots + \beta^9) = (\alpha - \beta)(a_9 + a_7 + a_5 + a_3 + a_1)\) है। यहाँ \(a_9 + a_7 + a_5 + a_3 + a_1\) एक धनात्मक सम पूर्णांक है। एक अशून्य पूर्णांक और अपरिमेय संख्या \(4\sqrt{2}\) का गुणनफल अपरिमेय होता है, इसलिए \(\alpha^{10} - \beta^{10}\) परिमेय नहीं है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अतः केवल यही कथन सही हैं कि सभी पूर्णांकों \(n \ge 0\) के लिए \(a_{n+2} + a_n = 6a_{n+1}\) है तथा प्रत्येक पूर्णांक \(n \ge 0\) के लिए \(a_n\) एक सम पूर्णांक है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(a_{n+2} + a_n = 6a_{n+1}\) for all integers \(n \ge 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(a_n\) is an even integer for every integer \(n \ge 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\dfrac{a_{2026} + a_{2024}}{a_{2025}} = 12\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\alpha^{10} - \beta^{10}\) is a rational number&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q05 - Properties of Cayley transform of skew-symmetric matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real skew-symmetric matrix such that \(I + A\) is invertible, where \(I\) is the \(3 \times 3\) identity matrix. Define \(B = (I - A)(I + A)^{-1}\). Which of the following statements is/are necessarily true?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(A\) एक \(3 \times 3\) वास्तविक विषम-सममित आव्यूह है इस प्रकार कि \(I + A\) व्युत्क्रमणीय है, जहाँ \(I\), \(3 \times 3\) तत्समक आव्यूह है। \(B = (I - A)(I + A)^{-1}\) परिभाषित कीजिए। निम्नलिखित में से कौन-सा/से कथन आवश्यक रूप से सत्य है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix with \(A^T = -A\), \(\det(I + A) \neq 0\), and \(B = (I - A)(I + A)^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard matrix algebra rules apply: \((XY)^T = Y^T X^T\), \((X^{-1})^T = (X^T)^{-1}\), and \(\det(X^T) = \det(X)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Since \((I - A)(I + A) = I - A^2 = (I + A)(I - A)\), multiplying on the left and right by \((I + A)^{-1}\) shows that \((I + A)^{-1}(I - A) = (I - A)(I + A)^{-1} = B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Compute \(B^T\):&lt;br/&gt;
+\(B^T = \left((I - A)(I + A)^{-1}\right)^T = \left((I + A)^{-1}\right)^T (I - A)^T = (I + A^T)^{-1} (I - A^T)\).&lt;br/&gt;
+Since \(A^T = -A\), we get \(B^T = (I - A)^{-1}(I + A)\).&lt;br/&gt;
+Wait: first check if \(I - A\) is invertible. Since \(\det(I - A) = \det((I + A)^T) = \det(I + A) \neq 0\), \(I - A\) is indeed invertible.&lt;br/&gt;
+Now compute \(B^T B\):&lt;br/&gt;
+\(B^T B = (I - A)^{-1}(I + A)(I - A)(I + A)^{-1}\).&lt;br/&gt;
+Since \((I + A)\) and \((I - A)\) commute, \(B^T B = (I - A)^{-1}(I - A)(I + A)(I + A)^{-1} = I \cdot I = I\). Thus \(B^T B = I\) is necessarily true.&lt;br/&gt;
+2. Compute \(\det(B)\):&lt;br/&gt;
+\(\det(B) = \det(I - A)\det((I + A)^{-1}) = \frac{\det(I - A)}{\det(I + A)} = \frac{\det((I + A)^T)}{\det(I + A)} = 1\). Thus \(\det(B) = 1\) is necessarily true.&lt;br/&gt;
+3. Check \(I + B\):&lt;br/&gt;
+\(I + B = (I + A)(I + A)^{-1} + (I - A)(I + A)^{-1} = 2(I + A)^{-1}\). Since \((I + A)^{-1}\) is invertible, \(I + B\) is invertible (not singular).&lt;br/&gt;
+4. Check if \(B\) is symmetric: If \(B\) were symmetric, then \(B = B^T = B^{-1} \implies B^2 = I\). Taking \(A = \begin{pmatrix} 0 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\) gives \(B = \begin{pmatrix} 0 &amp; -1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\), which is not symmetric.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, only \(B^T B = I\) and \(\det(B) = 1\) are necessarily true.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;\(A\) एक \(3 \times 3\) वास्तविक आव्यूह है जिसमें \(A^T = -A\), \(\det(I + A) \neq 0\), तथा \(B = (I - A)(I + A)^{-1}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;आव्यूह बीजगणित के मानक नियम लागू होते हैं: \((XY)^T = Y^T X^T\), \((X^{-1})^T = (X^T)^{-1}\), और \(\det(X^T) = \det(X)\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;चूँकि \((I - A)(I + A) = I - A^2 = (I + A)(I - A)\), बाएँ और दाएँ से \((I + A)^{-1}\) द्वारा गुणा करने पर \((I + A)^{-1}(I - A) = (I - A)(I + A)^{-1} = B\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. \(B^T\) की गणना करें:&lt;br/&gt;
+\(B^T = \left((I - A)(I + A)^{-1}\right)^T = \left((I + A)^{-1}\right)^T (I - A)^T = (I + A^T)^{-1} (I - A^T)\)।&lt;br/&gt;
+चूँकि \(A^T = -A\), हमें \(B^T = (I - A)^{-1}(I + A)\) मिलता है (यहाँ \(\det(I - A) = \det((I + A)^T) = \det(I + A) \neq 0\) होने के कारण \(I - A\) व्युत्क्रमणीय है)।&lt;br/&gt;
+अब \(B^T B\) की गणना करें:&lt;br/&gt;
+\(B^T B = (I - A)^{-1}(I + A)(I - A)(I + A)^{-1} = (I - A)^{-1}(I - A)(I + A)(I + A)^{-1} = I\)। अतः \(B^T B = I\) आवश्यक रूप से सत्य है।&lt;br/&gt;
+2. \(\det(B)\) की गणना करें:&lt;br/&gt;
+\(\det(B) = \frac{\det(I - A)}{\det(I + A)} = \frac{\det((I + A)^T)}{\det(I + A)} = 1\)। अतः \(\det(B) = 1\) आवश्यक रूप से सत्य है।&lt;br/&gt;
+3. \(I + B\) की जाँच करें:&lt;br/&gt;
+\(I + B = (I + A)(I + A)^{-1} + (I - A)(I + A)^{-1} = 2(I + A)^{-1}\), जो व्युत्क्रमणीय है (अव्युत्क्रमणीय नहीं)।&lt;br/&gt;
+4. सममितता की जाँच: \(A = \begin{pmatrix} 0 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\) लेने पर \(B = \begin{pmatrix} 0 &amp; -1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix}\) प्राप्त होता है, जो सममित नहीं है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अतः केवल \(B^T B = I\) और \(\det(B) = 1\) आवश्यक रूप से सत्य हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(I + B\) is a singular matrix&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(B^T B = I\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(B\) is a symmetric matrix&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(\det(B) = 1\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q06 - Common tangents to parabola and circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the parabola \(y^2 = 4x\) and the circle \(x^2 + y^2 - 6x + 1 = 0\). Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;परवलय \(y^2 = 4x\) और वृत्त \(x^2 + y^2 - 6x + 1 = 0\) पर विचार कीजिए। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The parabola is \(y^2 = 4x\) (with \(a = 1\), focus \((1, 0)\), directrix \(x = -1\)), and the circle is \(x^2 + y^2 - 6x + 1 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Cartesian coordinates are used. Rewriting the circle equation gives \((x - 3)^2 + y^2 = 8\), so its centre is \(C(3, 0)\) and radius is \(r = 2\sqrt{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A tangent of slope \(m\) (\(m \neq 0\)) to \(y^2 = 4x\) is \(y = mx + \frac{1}{m}\), i.e., \(m^2 x - my + 1 = 0\). The perpendicular distance from centre \((x_0, y_0)\) to \(Ax + By + C = 0\) is \(\frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Intersection points: Substituting \(y^2 = 4x\) into the circle equation gives \(x^2 + 4x - 6x + 1 = 0 \implies (x - 1)^2 = 0\). Thus \(x = 1\) (a repeated root) and \(y = \pm 2\). Since the intersection at both \((1, 2)\) and \((1, -2)\) has multiplicity \(2\), the parabola and the circle touch each other at these two distinct points.&lt;br/&gt;
+2. Common tangents: For \(y = mx + \frac{1}{m}\) to touch the circle \((x - 3)^2 + y^2 = 8\), the distance from \(C(3, 0)\) must equal \(2\sqrt{2}\):&lt;br/&gt;
+\(\frac{|3m^2 + 1|}{\sqrt{m^4 + m^2}} = 2\sqrt{2} \implies (3m^2 + 1)^2 = 8(m^4 + m^2) \implies 9m^4 + 6m^2 + 1 = 8m^4 + 8m^2 \implies (m^2 - 1)^2 = 0\).&lt;br/&gt;
+Hence \(m = 1\) and \(m = -1\) are the only slopes, giving two common tangents \(y = x + 1\) and \(y = -x - 1\). Since \(m_1 m_2 = (1)(-1) = -1\), the two common tangents are perpendicular to each other.&lt;br/&gt;
+3. Points of contact: The points of contact of \(y = x + 1\) and \(y = -x - 1\) with \(y^2 = 4x\) are \(\left(\frac{1}{m^2}, \frac{2}{m}\right) = (1, 2)\) and \((1, -2)\). The line joining \((1, 2)\) and \((1, -2)\) is \(x = 1\), which passes through the focus \((1, 0)\) and is perpendicular to the axis \(y = 0\), so it is the latus rectum of the parabola.&lt;br/&gt;
+4. Centre comparison: The centre of the circle is \((3, 0)\), whereas the focus of the parabola is \((1, 0)\), so they are not the same.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, the parabola and circle touch at two distinct points, their two common tangents are perpendicular, and the line joining the points of contact is the latus rectum of the parabola.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;परवलय \(y^2 = 4x\) है (जहाँ \(a = 1\), नाभि \((1, 0)\), नियता \(x = -1\)), और वृत्त \(x^2 + y^2 - 6x + 1 = 0\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मानक कार्तीय निर्देशांक प्रयुक्त किए गए हैं। वृत्त के समीकरण को पुनः लिखने पर \((x - 3)^2 + y^2 = 8\) प्राप्त होता है, अतः इसका केंद्र \(C(3, 0)\) और त्रिज्या \(r = 2\sqrt{2}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;परवलय \(y^2 = 4x\) की ढाल \(m\) (\(m \neq 0\)) वाली स्पर्श रेखा \(y = mx + \frac{1}{m}\), अर्थात \(m^2 x - my + 1 = 0\) होती है। केंद्र \((x_0, y_0)\) से रेखा \(Ax + By + C = 0\) की लंबवत दूरी \(\frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}\) होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. प्रतिच्छेदन बिंदु: वृत्त के समीकरण में \(y^2 = 4x\) रखने पर \(x^2 + 4x - 6x + 1 = 0 \implies (x - 1)^2 = 0\) मिलता है। अतः \(x = 1\) (द्वि-मूल) और \(y = \pm 2\)। चूँकि \((1, 2)\) और \((1, -2)\) दोनों पर प्रतिच्छेदन की बहुलता \(2\) है, इसलिए परवलय और वृत्त इन दो भिन्न बिंदुओं पर एक-दूसरे को स्पर्श करते हैं।&lt;br/&gt;
+2. उभयनिष्ठ स्पर्श रेखाएँ: \(y = mx + \frac{1}{m}\) के वृत्त \((x - 3)^2 + y^2 = 8\) को स्पर्श करने के लिए \(C(3, 0)\) से दूरी \(2\sqrt{2}\) होनी चाहिए:&lt;br/&gt;
+\(\frac{|3m^2 + 1|}{\sqrt{m^4 + m^2}} = 2\sqrt{2} \implies (3m^2 + 1)^2 = 8(m^4 + m^2) \implies (m^2 - 1)^2 = 0\)।&lt;br/&gt;
+अतः \(m = 1\) और \(m = -1\) एकमात्र ढाल हैं, जिससे दो उभयनिष्ठ स्पर्श रेखाएँ \(y = x + 1\) और \(y = -x - 1\) मिलती हैं। चूँकि \(m_1 m_2 = -1\), दोनों उभयनिष्ठ स्पर्श रेखाएँ परस्पर लंबवत हैं।&lt;br/&gt;
+3. स्पर्श बिंदु: \(y = x + 1\) और \(y = -x - 1\) के \(y^2 = 4x\) पर स्पर्श बिंदु \((1, 2)\) और \((1, -2)\) हैं। इन्हें मिलाने वाली रेखा \(x = 1\) नाभि \((1, 0)\) से गुजरती है और अक्ष \(y = 0\) के लंबवत है, अतः यह परवलय की नाभिलंब जीवा है।&lt;br/&gt;
+4. केंद्र की तुलना: वृत्त का केंद्र \((3, 0)\) है, जबकि परवलय की नाभि \((1, 0)\) है, अतः वे समान नहीं हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अतः परवलय और वृत्त दो भिन्न बिंदुओं पर स्पर्श करते हैं, उनकी दोनों उभयनिष्ठ स्पर्श रेखाएँ परस्पर लंबवत हैं, और स्पर्श बिंदुओं को मिलाने वाली रेखा परवलय की नाभिलंब जीवा है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The parabola and the circle touch each other at two distinct points.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The centre of the circle coincides with the focus of the parabola.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The two common tangents to the parabola and the circle are perpendicular to each other.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The line joining the points of contact of the common tangents is the latus rectum of the parabola.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q07 - Differentiability and extrema of piecewise polynomial</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by&lt;/p&gt;
+\[ f(x) = (x^2 - 4)|x^2 - 1| + 3x. \]
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(f: \mathbb{R} \to \mathbb{R}\) इस प्रकार परिभाषित है कि&lt;/p&gt;
+\[ f(x) = (x^2 - 4)|x^2 - 1| + 3x. \]
+&lt;p&gt;निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function is \(f(x) = (x^2 - 4)|x^2 - 1| + 3x\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We split the domain at \(x = -1\) and \(x = 1\), where \(x^2 - 1 = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function is differentiable at \(x = c\) if and only if it is continuous at \(c\) and the left-hand derivative \(f'(c^-)\) equals the right-hand derivative \(f'(c^+)\). A sign change of \(f'\) from positive to negative across \(c\) indicates a local maximum at \(c\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write \(f(x)\) piecewise:&lt;br/&gt;
+- For \(|x| \ge 1\): \(f(x) = (x^2 - 4)(x^2 - 1) + 3x = x^4 - 5x^2 + 3x + 4\).&lt;br/&gt;
+- For \(|x| &amp;lt; 1\): \(f(x) = -(x^2 - 4)(x^2 - 1) + 3x = -x^4 + 5x^2 + 3x - 4\).&lt;br/&gt;
+1. Continuity: Polynomials are continuous everywhere, and at \(x = \pm 1\), \(|x^2 - 1| = 0\), so both branches give \(f(1) = 3\) and \(f(-1) = -3\). Thus \(f\) is continuous everywhere on \(\mathbb{R}\).&lt;br/&gt;
+2. Differentiability at \(x = 1\):&lt;br/&gt;
+\(f'(1^-) = \left.(-4x^3 + 10x + 3)\right|_{x=1} = -4 + 10 + 3 = 9\).&lt;br/&gt;
+\(f'(1^+) = \left.(4x^3 - 10x + 3)\right|_{x=1} = 4 - 10 + 3 = -3\).&lt;br/&gt;
+Since \(f'(1^-) \neq f'(1^+)\), \(f\) is not differentiable at \(x = 1\). Moreover, since \(f'\) changes sign from \(+\) to \(-\) at \(x = 1\), \(f\) attains a local maximum at \(x = 1\).&lt;br/&gt;
+3. Differentiability at \(x = -1\):&lt;br/&gt;
+\(f'(-1^-) = \left.(4x^3 - 10x + 3)\right|_{x=-1} = -4 + 10 + 3 = 9\).&lt;br/&gt;
+\(f'(-1^+) = \left.(-4x^3 + 10x + 3)\right|_{x=-1} = 4 - 10 + 3 = -3\).&lt;br/&gt;
+Since \(f'(-1^-) \neq f'(-1^+)\), \(f\) is not differentiable at \(x = -1\). Since \(f'\) changes sign from \(+\) to \(-\) at \(x = -1\), \(f\) also attains a local maximum at \(x = -1\).&lt;br/&gt;
+For all \(x \notin \{-1, 1\}\), \(f\) is a polynomial and hence differentiable. Thus \(f\) is non-differentiable at exactly two points.&lt;br/&gt;
+4. Monotonicity on \((2, \infty)\): For \(x &gt; 2\), \(f'(x) = 4x^3 - 10x + 3 = x(4x^2 - 10) + 3 &gt; 2(16 - 10) + 3 = 15 &gt; 0\), so \(f\) is strictly increasing on \((2, \infty)\).&lt;br/&gt;
+5. Behaviour at \(x = 0\): \(f'(0) = 3 \neq 0\), so \(f\) does not have a local minimum at \(x = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(f\) is continuous everywhere and non-differentiable at exactly two points, attains local maxima at \(x = 1\) and \(x = -1\), and is strictly increasing on \((2, \infty)\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;सभी \(x \in \mathbb{R}\) के लिए फलन \(f(x) = (x^2 - 4)|x^2 - 1| + 3x\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम प्रांत को \(x = -1\) और \(x = 1\) पर विभाजित करते हैं, जहाँ \(x^2 - 1 = 0\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;कोई फलन \(x = c\) पर अवकलनीय होता है यदि और केवल यदि वह \(c\) पर संतत हो और बायाँ अवकलज \(f'(c^-)\) दाएँ अवकलज \(f'(c^+)\) के बराबर हो। \(c\) के पार \(f'\) का चिह्न धनात्मक से ऋणात्मक में बदलना \(c\) पर स्थानीय उच्चिष्ठ को दर्शाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(f(x)\) को खंडशः लिखने पर:&lt;br/&gt;
+- \(|x| \ge 1\) के लिए: \(f(x) = x^4 - 5x^2 + 3x + 4\)।&lt;br/&gt;
+- \(|x| &amp;lt; 1\) के लिए: \(f(x) = -x^4 + 5x^2 + 3x - 4\)।&lt;br/&gt;
+1. सांतत्य: बहुपद सर्वत्र संतत होते हैं, और \(x = \pm 1\) पर दोनों शाखाएँ \(f(1) = 3\) तथा \(f(-1) = -3\) देती हैं। अतः \(f\), \(\mathbb{R}\) पर सर्वत्र संतत है।&lt;br/&gt;
+2. \(x = 1\) पर अवकलनीयता:&lt;br/&gt;
+\(f'(1^-) = -4 + 10 + 3 = 9\), तथा \(f'(1^+) = 4 - 10 + 3 = -3\)।&lt;br/&gt;
+चूँकि \(f'(1^-) \neq f'(1^+)\), \(f\) बिंदु \(x = 1\) पर अवकलनीय नहीं है। साथ ही, \(x = 1\) पर \(f'\) का चिह्न \(+\) से \(-\) में बदलता है, अतः \(x = 1\) पर \(f\) का स्थानीय उच्चिष्ठ है।&lt;br/&gt;
+3. \(x = -1\) पर अवकलनीयता:&lt;br/&gt;
+\(f'(-1^-) = -4 + 10 + 3 = 9\), तथा \(f'(-1^+) = 4 - 10 + 3 = -3\)।&lt;br/&gt;
+अतः \(f\) बिंदु \(x = -1\) पर अवकलनीय नहीं है, और यहाँ भी \(f\) का स्थानीय उच्चिष्ठ है।&lt;br/&gt;
+\(x \notin \{-1, 1\}\) के लिए \(f\) बहुपद होने से अवकलनीय है। इस प्रकार \(f\) ठीक दो बिंदुओं पर अनवकलनीय है।&lt;br/&gt;
+4. \((2, \infty)\) पर एकदिष्टता: \(x &gt; 2\) के लिए, \(f'(x) = 4x^3 - 10x + 3 &gt; 2(16 - 10) + 3 = 15 &gt; 0\), अतः \(f\) अंतराल \((2, \infty)\) पर निरंतर वर्धमान है।&lt;br/&gt;
+5. \(x = 0\) पर व्यवहार: \(f'(0) = 3 \neq 0\), अतः \(x = 0\) पर स्थानीय निम्निष्ठ नहीं है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अतः \(f\) सर्वत्र संतत है और ठीक दो बिंदुओं पर अनवकलनीय है, \(x = 1\) और \(x = -1\) पर स्थानीय उच्चिष्ठ प्राप्त करता है, तथा \((2, \infty)\) पर निरंतर वर्धमान है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is continuous everywhere on \(\mathbb{R}\) but not differentiable at exactly two points.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) attains a local maximum at \(x = 1\) and at \(x = -1\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is strictly increasing on \((2, \infty)\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) has a local minimum at \(x = 0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q08 - Number of restricted onto functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\) and \(B = \{1, 2, 3\}\). Find the number of onto (surjective) functions \(f: A \to B\) such that \(f(i) \neq i\) for every \(i \in \{1, 2, 3\}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(A = \{1, 2, 3, 4, 5\}\) और \(B = \{1, 2, 3\}\) हैं। ऐसे आच्छादक (surjective) फलनों \(f: A \to B\) की संख्या ज्ञात कीजिए जिनके लिए प्रत्येक \(i \in \{1, 2, 3\}\) हेतु \(f(i) \neq i\) हो।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Domain \(A = \{1, 2, 3, 4, 5\}\), codomain \(B = \{1, 2, 3\}\). Conditions: \(f\) is onto \(B\), and \(f(1) \neq 1\), \(f(2) \neq 2\), \(f(3) \neq 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(U\) be the set of all functions \(f: A \to B\) satisfying \(f(i) \neq i\) for \(i \in \{1, 2, 3\}\). For \(k \in \{1, 2, 3\}\), let \(E_k \subseteq U\) be the set of functions in \(U\) whose range does not contain \(k\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Principle of Inclusion-Exclusion, the number of onto functions in \(U\) is:&lt;br/&gt;
+\(|U| - \sum_{k=1}^3 |E_k| + \sum_{1 \le j &lt; k \le 3} |E_j \cap E_k| - |E_1 \cap E_2 \cap E_3|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Compute \(|U|\): For \(i \in \{1, 2, 3\}\), \(f(i)\) has \(2\) choices (any element of \(B\) except \(i\)). For \(i \in \{4, 5\}\), \(f(i)\) has \(3\) choices. Thus:&lt;br/&gt;
+\(|U| = 2^3 \times 3^2 = 8 \times 9 = 72\).&lt;br/&gt;
+2. Compute \(|E_1|\) (functions in \(U\) missing \(1\) in their range):&lt;br/&gt;
+- \(f(1) \in \{2, 3\}\) (\(2\) choices),&lt;br/&gt;
+- \(f(2) \in \{3\}\) since \(f(2) \neq 2\) and \(f(2) \neq 1\) (\(1\) choice),&lt;br/&gt;
+- \(f(3) \in \{2\}\) since \(f(3) \neq 3\) and \(f(3) \neq 1\) (\(1\) choice),&lt;br/&gt;
+- \(f(4), f(5) \in \{2, 3\}\) (\(2\) choices each).&lt;br/&gt;
+So \(|E_1| = 2 \times 1 \times 1 \times 2 \times 2 = 8\). By symmetry, \(|E_2| = |E_3| = 8\).&lt;br/&gt;
+3. Compute pairwise intersections \(|E_j \cap E_k|\): If two elements of \(B\) are missed, all values of \(f\) must equal the remaining element \(m \in B\). However, \(f(m) \neq m\) is required, which is impossible. Thus \(|E_j \cap E_k| = 0\) for all \(j &lt; k\), and \(|E_1 \cap E_2 \cap E_3| = 0\).&lt;br/&gt;
+4. Therefore, the number of required onto functions is \(72 - (8 + 8 + 8) + 0 - 0 = 72 - 24 = 48\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All constraints are satisfied and no double counting remains. The required number of onto functions is \(48\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;प्रांत \(A = \{1, 2, 3, 4, 5\}\), सहप्रांत \(B = \{1, 2, 3\}\)। शर्तें: \(f\), \(B\) पर आच्छादक है, तथा \(f(1) \neq 1\), \(f(2) \neq 2\), \(f(3) \neq 3\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए \(U\) उन सभी फलनों \(f: A \to B\) का समुच्चय है जो \(i \in \{1, 2, 3\}\) के लिए \(f(i) \neq i\) को संतुष्ट करते हैं। प्रत्येक \(k \in \{1, 2, 3\}\) के लिए, मान लीजिए \(E_k \subseteq U\) उन फलनों का समुच्चय है जिनके परिसर में \(k\) नहीं है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;समावेश-अपवर्जन सिद्धांत द्वारा, \(U\) में आच्छादक फलनों की संख्या है:&lt;br/&gt;
+\(|U| - \sum_{k=1}^3 |E_k| + \sum_{1 \le j &lt; k \le 3} |E_j \cap E_k| - |E_1 \cap E_2 \cap E_3|\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. \(|U|\) की गणना: \(i \in \{1, 2, 3\}\) के लिए \(f(i)\) के \(2\) विकल्प हैं। \(i \in \{4, 5\}\) के लिए \(f(i)\) के \(3\) विकल्प हैं। अतः \(|U| = 2^3 \times 3^2 = 8 \times 9 = 72\)।&lt;br/&gt;
+2. \(|E_1|\) की गणना (परिसर में \(1\) न हो):&lt;br/&gt;
+\(f(1) \in \{2, 3\}\) (\(2\) विकल्प), \(f(2) \in \{3\}\) (\(1\) विकल्प), \(f(3) \in \{2\}\) (\(1\) विकल्प), और \(f(4), f(5) \in \{2, 3\}\) (प्रत्येक के \(2\) विकल्प)।&lt;br/&gt;
+अतः \(|E_1| = 2 \times 1 \times 1 \times 2 \times 2 = 8\)। सममिति से, \(|E_2| = |E_3| = 8\)।&lt;br/&gt;
+3. युग्मवार सर्वनिष्ठ \(|E_j \cap E_k|\): यदि \(B\) के दो अवयव छूट जाते हैं, तो \(f\) के सभी मान शेष एकमात्र अवयव \(m \in B\) के बराबर होने चाहिए, जो \(f(m) \neq m\) के कारण असंभव है। अतः \(|E_j \cap E_k| = 0\) तथा \(|E_1 \cap E_2 \cap E_3| = 0\)।&lt;br/&gt;
+4. इसलिए, अभीष्ट आच्छादक फलनों की संख्या \(72 - (8 + 8 + 8) = 72 - 24 = 48\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सभी शर्तें संतुष्ट हैं। अभीष्ट आच्छादक फलनों की संख्या \(48\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>48</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q09 - Sum of squares of terms in arithmetic progression</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(a_1, a_2, \dots, a_{15}\) be \(15\) real numbers in arithmetic progression such that \(a_1 + a_8 + a_{15} = 24\), \(a_1 a_{15} = 39\), and \(a_1 &amp;lt; a_{15}\). Find the value of \(\displaystyle\sum_{k=1}^{15} a_k^2\), truncated to two decimal places.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(a_1, a_2, \dots, a_{15}\) समांतर श्रेणी में \(15\) वास्तविक संख्याएँ हैं इस प्रकार कि \(a_1 + a_8 + a_{15} = 24\), \(a_1 a_{15} = 39\), और \(a_1 &amp;lt; a_{15}\)। \(\displaystyle\sum_{k=1}^{15} a_k^2\) का मान दशमलव के दो स्थानों तक काँट-छाँट (truncate) कर ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(a_1, a_2, \dots, a_{15}\) form an arithmetic progression (AP) with \(a_1 + a_8 + a_{15} = 24\), \(a_1 a_{15} = 39\), and \(a_1 &amp;lt; a_{15}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the common difference of the AP be \(d\). Since \(a_1 &amp;lt; a_{15}\), we have \(d &amp;gt; 0\). Also, \(a_8\) is the middle term of the \(15\)-term AP.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In an AP, \(a_1 + a_{15} = 2a_8\), \(a_{8+j} = a_8 + jd\), and the sum of squares of the first \(n\) natural numbers is \(\sum_{j=1}^n j^2 = \frac{n(n+1)(2n+1)}{6}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. From \(a_1 + a_8 + a_{15} = 24\) and \(a_1 + a_{15} = 2a_8\), we get \(3a_8 = 24 \implies a_8 = 8\).&lt;br/&gt;
+2. Express \(a_1\) and \(a_{15}\) in terms of \(a_8\) and \(d\): \(a_1 = 8 - 7d\) and \(a_{15} = 8 + 7d\).&lt;br/&gt;
+3. Using \(a_1 a_{15} = 39\):&lt;br/&gt;
+\((8 - 7d)(8 + 7d) = 39 \implies 64 - 49d^2 = 39 \implies 49d^2 = 25\).&lt;br/&gt;
+Since \(d &amp;gt; 0\), \(7d = 5 \implies d = \frac{5}{7}\).&lt;br/&gt;
+4. Now compute \(\sum_{k=1}^{15} a_k^2\) by indexing symmetrically around \(a_8\):&lt;br/&gt;
+\(\sum_{k=1}^{15} a_k^2 = \sum_{j=-7}^{7} (8 + jd)^2 = \sum_{j=-7}^{7} (64 + 16jd + j^2 d^2)\).&lt;br/&gt;
+By symmetry, \(\sum_{j=-7}^{7} 16jd = 0\). Thus:&lt;br/&gt;
+\(\sum_{k=1}^{15} a_k^2 = 15(64) + 2d^2 \sum_{j=1}^{7} j^2 = 960 + 2 \left(\frac{25}{49}\right) \left(\frac{7 \times 8 \times 15}{6}\right) = 960 + \frac{50}{49} \times 140 = 960 + \frac{1000}{7}\).&lt;br/&gt;
+Since \(\frac{1000}{7} = 142.85714\dots\), the sum is \(960 + 142.85714\dots = 1102.85714\dots\).&lt;br/&gt;
+Truncating to two decimal places gives \(1102.85\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Here \(a_1 = 8 - 5 = 3\), \(a_{15} = 8 + 5 = 13\), \(a_1 a_{15} = 39\), and \(a_1 &amp;lt; a_{15}\). The truncated value is \(1102.85\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;\(a_1, a_2, \dots, a_{15}\) एक समांतर श्रेणी (AP) में हैं जहाँ \(a_1 + a_8 + a_{15} = 24\), \(a_1 a_{15} = 39\), तथा \(a_1 &amp;lt; a_{15}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए समांतर श्रेणी का सार्व अंतर \(d\) है। चूँकि \(a_1 &amp;lt; a_{15}\), इसलिए \(d &amp;gt; 0\) है। साथ ही, \(a_8\) इस \(15\)-पदीय समांतर श्रेणी का मध्य पद है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;किसी समांतर श्रेणी में, \(a_1 + a_{15} = 2a_8\), \(a_{8+j} = a_8 + jd\), तथा प्रथम \(n\) प्राकृत संख्याओं के वर्गों का योग \(\sum_{j=1}^n j^2 = \frac{n(n+1)(2n+1)}{6}\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. \(a_1 + a_8 + a_{15} = 24\) और \(a_1 + a_{15} = 2a_8\) से, \(3a_8 = 24 \implies a_8 = 8\) प्राप्त होता है।&lt;br/&gt;
+2. \(a_1\) और \(a_{15}\) को \(a_8\) और \(d\) के पदों में लिखने पर: \(a_1 = 8 - 7d\) और \(a_{15} = 8 + 7d\)।&lt;br/&gt;
+3. \(a_1 a_{15} = 39\) का उपयोग करने पर:&lt;br/&gt;
+\((8 - 7d)(8 + 7d) = 39 \implies 64 - 49d^2 = 39 \implies 49d^2 = 25\)।&lt;br/&gt;
+चूँकि \(d &amp;gt; 0\), इसलिए \(7d = 5 \implies d = \frac{5}{7}\)।&lt;br/&gt;
+4. अब \(a_8\) के सापेक्ष सममित रूप से लिखकर \(\sum_{k=1}^{15} a_k^2\) की गणना करें:&lt;br/&gt;
+\(\sum_{k=1}^{15} a_k^2 = \sum_{j=-7}^{7} (8 + jd)^2 = \sum_{j=-7}^{7} (64 + 16jd + j^2 d^2)\)।&lt;br/&gt;
+सममिति से \(\sum_{j=-7}^{7} 16jd = 0\)। अतः:&lt;br/&gt;
+\(\sum_{k=1}^{15} a_k^2 = 15(64) + 2d^2 \sum_{j=1}^{7} j^2 = 960 + 2\left(\frac{25}{49}\right)\left(\frac{7 \times 8 \times 15}{6}\right) = 960 + \frac{1000}{7}\)।&lt;br/&gt;
+चूँकि \(\frac{1000}{7} = 142.85714\dots\), योगफल \(1102.85714\dots\) है।&lt;br/&gt;
+दशमलव के दो स्थानों तक काँट-छाँट (truncate) करने पर \(1102.85\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;यहाँ \(a_1 = 3\), \(a_{15} = 13\), \(a_1 a_{15} = 39\), तथा \(a_1 &amp;lt; a_{15}\) है। काँट-छाँट किया गया मान \(1102.85\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1102.85</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q10 - Parameters for infinite solutions of linear system</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the system of linear equations \(AX = B\), where&lt;/p&gt;
+\[ A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 1 \\ 2 &amp;amp; 3 &amp;amp; 2 \\ 3 &amp;amp; 5 &amp;amp; \alpha \end{pmatrix}, \quad X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}, \quad B = \begin{pmatrix} 4 \\ 7 \\ \beta \end{pmatrix}, \]
+&lt;p&gt;and \(\alpha, \beta \in \mathbb{R}\). If this system has infinitely many solutions, find the value of \(\alpha^2 + \beta^2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;रैखिक समीकरणों के निकाय \(AX = B\) पर विचार कीजिए, जहाँ&lt;/p&gt;
+\[ A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 1 \\ 2 &amp;amp; 3 &amp;amp; 2 \\ 3 &amp;amp; 5 &amp;amp; \alpha \end{pmatrix}, \quad X = \begin{pmatrix} x \\ y \\ z \end{pmatrix}, \quad B = \begin{pmatrix} 4 \\ 7 \\ \beta \end{pmatrix}, \]
+&lt;p&gt;तथा \(\alpha, \beta \in \mathbb{R}\) हैं। यदि इस निकाय के अनंत हल हैं, तो \(\alpha^2 + \beta^2\) का मान ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The linear system \(AX = B\) has coefficient matrix \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 1 \\ 2 &amp;amp; 3 &amp;amp; 2 \\ 3 &amp;amp; 5 &amp;amp; \alpha \end{pmatrix}\) and constant vector \(B = \begin{pmatrix} 4 \\ 7 \\ \beta \end{pmatrix}\), and it possesses infinitely many solutions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use Cramer's rule / Gaussian elimination on the augmented matrix \([A \mid B]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a \(3 \times 3\) system to have infinitely many solutions, we must have \(\det(A) = 0\) and the rank of \(A\) must equal the rank of the augmented matrix \([A \mid B]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Compute \(\det(A)\):&lt;br/&gt;
+\(\det(A) = 1(3\alpha - 10) - 2(2\alpha - 6) + 1(10 - 9) = 3\alpha - 10 - 4\alpha + 12 + 1 = 3 - \alpha\).&lt;br/&gt;
+Setting \(\det(A) = 0\) gives \(\alpha = 3\).&lt;br/&gt;
+2. Apply elementary row operations to \([A \mid B]\) with \(\alpha = 3\):&lt;br/&gt;
+\(\left[\begin{array}{ccc|c} 1 &amp;amp; 2 &amp;amp; 1 &amp;amp; 4 \\ 2 &amp;amp; 3 &amp;amp; 2 &amp;amp; 7 \\ 3 &amp;amp; 5 &amp;amp; 3 &amp;amp; \beta \end{array}\right] \xrightarrow{R_3 \to R_3 - (R_1 + R_2)} \left[\begin{array}{ccc|c} 1 &amp;amp; 2 &amp;amp; 1 &amp;amp; 4 \\ 2 &amp;amp; 3 &amp;amp; 2 &amp;amp; 7 \\ 0 &amp;amp; 0 &amp;amp; 0 &amp;amp; \beta - 11 \end{array}\right]\).&lt;br/&gt;
+3. Notice that the first two rows have a non-zero \(2 \times 2\) minor \(\begin{vmatrix} 1 &amp;amp; 2 \\ 2 &amp;amp; 3 \end{vmatrix} = -1 \neq 0\), so \(\operatorname{rank}(A) = 2\).&lt;br/&gt;
+For consistency (and thus infinitely many solutions), the third row must be all zeros, requiring \(\beta - 11 = 0 \implies \beta = 11\).&lt;br/&gt;
+4. Compute \(\alpha^2 + \beta^2 = 3^2 + 11^2 = 9 + 121 = 130\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;When \(\alpha = 3\) and \(\beta = 11\), the third equation is the sum of the first two equations, so the system reduces to two independent planes intersecting in a line (infinitely many solutions). Hence, \(\alpha^2 + \beta^2 = 130\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;रैखिक निकाय \(AX = B\) में गुणांक आव्यूह \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 1 \\ 2 &amp;amp; 3 &amp;amp; 2 \\ 3 &amp;amp; 5 &amp;amp; \alpha \end{pmatrix}\) तथा अचर सदिश \(B = \begin{pmatrix} 4 \\ 7 \\ \beta \end{pmatrix}\) है, और इसके अनंत हल हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम संवर्धित आव्यूह \([A \mid B]\) पर क्रेमर के नियम / गाउसीय विलोपन का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;किसी \(3 \times 3\) निकाय के अनंत हल होने के लिए, \(\det(A) = 0\) होना चाहिए तथा आव्यूह \(A\) की कोटि संवर्धित आव्यूह \([A \mid B]\) की कोटि के बराबर होनी चाहिए।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. \(\det(A)\) की गणना करें:&lt;br/&gt;
+\(\det(A) = 1(3\alpha - 10) - 2(2\alpha - 6) + 1(10 - 9) = 3\alpha - 10 - 4\alpha + 12 + 1 = 3 - \alpha\)।&lt;br/&gt;
+\(\det(A) = 0\) रखने पर \(\alpha = 3\) प्राप्त होता है।&lt;br/&gt;
+2. \(\alpha = 3\) के साथ \([A \mid B]\) पर प्रारंभिक पंक्ति संक्रियाएँ लागू करें:&lt;br/&gt;
+\(\left[\begin{array}{ccc|c} 1 &amp;amp; 2 &amp;amp; 1 &amp;amp; 4 \\ 2 &amp;amp; 3 &amp;amp; 2 &amp;amp; 7 \\ 3 &amp;amp; 5 &amp;amp; 3 &amp;amp; \beta \end{array}\right] \xrightarrow{R_3 \to R_3 - (R_1 + R_2)} \left[\begin{array}{ccc|c} 1 &amp;amp; 2 &amp;amp; 1 &amp;amp; 4 \\ 2 &amp;amp; 3 &amp;amp; 2 &amp;amp; 7 \\ 0 &amp;amp; 0 &amp;amp; 0 &amp;amp; \beta - 11 \end{array}\right]\)।&lt;br/&gt;
+3. पहली दो पंक्तियों में एक अशून्य \(2 \times 2\) उपसारणिक \(\begin{vmatrix} 1 &amp;amp; 2 \\ 2 &amp;amp; 3 \end{vmatrix} = -1 \neq 0\) है, अतः \(\operatorname{rank}(A) = 2\)।&lt;br/&gt;
+संगति (और अनंत हलों) के लिए, तीसरी पंक्ति के सभी अवयव शून्य होने चाहिए, जिससे \(\beta - 11 = 0 \implies \beta = 11\) प्राप्त होता है।&lt;br/&gt;
+4. \(\alpha^2 + \beta^2 = 3^2 + 11^2 = 9 + 121 = 130\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(\alpha = 3\) और \(\beta = 11\) पर तीसरा समीकरण पहले दो समीकरणों का योग है, अतः निकाय के अनंत हल हैं। इसलिए \(\alpha^2 + \beta^2 = 130\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>130</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q11 - Distance from point to plane in 3D</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A plane \(P\) passes through the points \(A(1, 1, 1)\) and \(B(2, 3, 0)\), and is perpendicular to the plane \(2x - y + z = 5\). Find the perpendicular distance of the point \(C(3, -1, 4)\) from the plane \(P\), truncated to two decimal places.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;एक समतल \(P\) बिंदुओं \(A(1, 1, 1)\) और \(B(2, 3, 0)\) से होकर जाता है, तथा समतल \(2x - y + z = 5\) के लंबवत है। बिंदु \(C(3, -1, 4)\) की समतल \(P\) से लंबवत दूरी दशमलव के दो स्थानों तक काँट-छाँट (truncate) कर ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Plane \(P\) contains \(A(1, 1, 1)\) and \(B(2, 3, 0)\), and is perpendicular to \(2x - y + z = 5\). Point \(C\) has coordinates \((3, -1, 4)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the equation of plane \(P\) passing through \(A(1, 1, 1)\) be \(a(x - 1) + b(y - 1) + c(z - 1) = 0\), where \((a, b, c)\) are direction ratios of the normal to \(P\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Two planes \(a_1 x + b_1 y + c_1 z + d_1 = 0\) and \(a_2 x + b_2 y + c_2 z + d_2 = 0\) are perpendicular if and only if \(a_1 a_2 + b_1 b_2 + c_1 c_2 = 0\). The perpendicular distance from \((x_0, y_0, z_0)\) to \(ax + by + cz + d = 0\) is \(\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Since \(P\) passes through \(B(2, 3, 0)\):&lt;br/&gt;
+\(a(2 - 1) + b(3 - 1) + c(0 - 1) = 0 \implies a + 2b - c = 0\).&lt;br/&gt;
+2. Since \(P\) is perpendicular to \(2x - y + z = 5\), whose normal has direction ratios \((2, -1, 1)\):&lt;br/&gt;
+\(2a - b + c = 0\).&lt;br/&gt;
+3. Add the two equations to eliminate \(c\):&lt;br/&gt;
+\(3a + b = 0 \implies b = -3a\).&lt;br/&gt;
+Substitute \(b = -3a\) into \(a + 2b - c = 0\):&lt;br/&gt;
+\(c = a + 2(-3a) = -5a\).&lt;br/&gt;
+Choosing \(a = 1\) gives \((a, b, c) = (1, -3, -5)\).&lt;br/&gt;
+4. Thus, the equation of plane \(P\) is:&lt;br/&gt;
+\(1(x - 1) - 3(y - 1) - 5(z - 1) = 0 \implies x - 3y - 5z + 7 = 0\).&lt;br/&gt;
+5. The perpendicular distance from \(C(3, -1, 4)\) to \(P\) is:&lt;br/&gt;
+\(d = \frac{|3 - 3(-1) - 5(4) + 7|}{\sqrt{1^2 + (-3)^2 + (-5)^2}} = \frac{|3 + 3 - 20 + 7|}{\sqrt{1 + 9 + 25}} = \frac{|-7|}{\sqrt{35}} = \frac{7}{\sqrt{35}} = \sqrt{\frac{7}{5}} = \sqrt{1.4}\).&lt;br/&gt;
+Since \(\sqrt{1.4} = 1.183215\dots\), truncating to two decimal places gives \(1.18\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Check \(A(1, 1, 1)\): \(1 - 3 - 5 + 7 = 0\); check \(B(2, 3, 0)\): \(2 - 9 - 0 + 7 = 0\); check orthogonality: \(1(2) + (-3)(-1) + (-5)(1) = 2 + 3 - 5 = 0\). The truncated distance is \(1.18\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;समतल \(P\) बिंदुओं \(A(1, 1, 1)\) और \(B(2, 3, 0)\) से गुजरता है, तथा समतल \(2x - y + z = 5\) के लंबवत है। बिंदु \(C\) के निर्देशांक \((3, -1, 4)\) हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मान लीजिए\(A(1, 1, 1)\) से गुजरने वाले समतल \(P\) का समीकरण \(a(x - 1) + b(y - 1) + c(z - 1) = 0\) है, जहाँ \((a, b, c)\), \(P\) के अभिलंब के दिक्-अनुपात हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;दो समतल \(a_1 x + b_1 y + c_1 z + d_1 = 0\) और \(a_2 x + b_2 y + c_2 z + d_2 = 0\) लंबवत होते हैं यदि और केवल यदि \(a_1 a_2 + b_1 b_2 + c_1 c_2 = 0\)। बिंदु \((x_0, y_0, z_0)\) से समतल \(ax + by + cz + d = 0\) की लंबवत दूरी \(\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\) होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. चूँकि \(P\) बिंदु \(B(2, 3, 0)\) से गुजरता है:&lt;br/&gt;
+\(a(2 - 1) + b(3 - 1) + c(0 - 1) = 0 \implies a + 2b - c = 0\)।&lt;br/&gt;
+2. चूँकि \(P\) समतल \(2x - y + z = 5\) के लंबवत है, जिसके अभिलंब के दिक्-अनुपात \((2, -1, 1)\) हैं:&lt;br/&gt;
+\(2a - b + c = 0\)।&lt;br/&gt;
+3. दोनों समीकरणों को जोड़ने पर \(3a + b = 0 \implies b = -3a\)। इसे पहले समीकरण में रखने पर \(c = a + 2(-3a) = -5a\)। \(a = 1\) लेने पर \((a, b, c) = (1, -3, -5)\) प्राप्त होता है।&lt;br/&gt;
+4. अतः समतल \(P\) का समीकरण है:&lt;br/&gt;
+\(1(x - 1) - 3(y - 1) - 5(z - 1) = 0 \implies x - 3y - 5z + 7 = 0\)।&lt;br/&gt;
+5. बिंदु \(C(3, -1, 4)\) से \(P\) की लंबवत दूरी:&lt;br/&gt;
+\(d = \frac{|3 - 3(-1) - 5(4) + 7|}{\sqrt{1^2 + (-3)^2 + (-5)^2}} = \frac{|-7|}{\sqrt{35}} = \frac{7}{\sqrt{35}} = \sqrt{1.4} = 1.183215\dots\)।&lt;br/&gt;
+दशमलव के दो स्थानों तक काँट-छाँट (truncate) करने पर \(1.18\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(A(1, 1, 1)\) के लिए \(1 - 3 - 5 + 7 = 0\); \(B(2, 3, 0)\) के लिए \(2 - 9 + 7 = 0\); तथा \(1(2) + (-3)(-1) + (-5)(1) = 0\)। काँट-छाँट की गई दूरी \(1.18\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.18</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q12 - Biased die probability of equal outcomes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; A biased six-sided die has faces numbered \(1, 2, 3, 4, 5, 6\) such that the probability of obtaining face \(k\) is proportional to \(k\) for each \(k \in \{1, 2, 3, 4, 5, 6\}\). The die is rolled twice independently, and let \(X\) denote the absolute difference between the two outcomes.&lt;/p&gt;
+&lt;p&gt;Based on the above information, find the probability \(P(X = 0)\), truncated to two decimal places.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;आधार 1 (Stem 1):&lt;/strong&gt; एक अभिनत छह-फलकीय पासे के फलकों पर \(1, 2, 3, 4, 5, 6\) अंकित हैं इस प्रकार कि प्रत्येक \(k \in \{1, 2, 3, 4, 5, 6\}\) के लिए फलक \(k\) प्राप्त होने की प्रायिकता \(k\) के अनुक्रमानुपाती है। पासे को स्वतंत्र रूप से दो बार उछाला जाता है, और मान लीजिए \(X\) दोनों परिणामों के बीच के निरपेक्ष अंतर को दर्शाता है।&lt;/p&gt;
+&lt;p&gt;उपरोक्त जानकारी के आधार पर, प्रायिकता \(P(X = 0)\) का मान दशमलव के दो स्थानों तक काँट-छाँट (truncate) कर ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;For a single roll of the biased die, \(P(\text{face } k) = c k\) for \(k \in \{1, 2, 3, 4, 5, 6\}\), where \(c\) is a proportionality constant. The die is rolled twice independently, and \(X = |Y_1 - Y_2|\), where \(Y_1, Y_2\) are the two outcomes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the two rolls are independent, \(P(Y_1 = j, Y_2 = k) = P(Y_1 = j)P(Y_2 = k)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Total probability equals \(1\): \(\sum_{k=1}^6 P(\text{face } k) = 1\). Also, \(\sum_{k=1}^n k = \frac{n(n+1)}{2}\) and \(\sum_{k=1}^n k^2 = \frac{n(n+1)(2n+1)}{6}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Determine \(c\):&lt;br/&gt;
+\(\sum_{k=1}^6 c k = c(1 + 2 + 3 + 4 + 5 + 6) = 21c = 1 \implies c = \frac{1}{21}\).&lt;br/&gt;
+Thus, \(P(Y = k) = \frac{k}{21}\) for \(k \in \{1, 2, 3, 4, 5, 6\}\).&lt;br/&gt;
+2. The event \(X = 0\) occurs if and only if \(Y_1 = Y_2\):&lt;br/&gt;
+\(P(X = 0) = \sum_{k=1}^6 P(Y_1 = k)P(Y_2 = k) = \sum_{k=1}^6 \left(\frac{k}{21}\right)^2 = \frac{1^2 + 2^2 + 3^2 + 4^2 + 5^2 + 6^2}{441}\).&lt;br/&gt;
+Since \(\sum_{k=1}^6 k^2 = \frac{6 \times 7 \times 13}{6} = 91\), we obtain:&lt;br/&gt;
+\(P(X = 0) = \frac{91}{441} = \frac{13}{63} = 0.206349\dots\).&lt;br/&gt;
+Truncating to two decimal places gives \(0.20\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For a fair die, \(P(X = 0) = \frac{1}{6} \approx 0.167\); for a biased die favouring larger faces, the probability of matching outcomes is slightly higher (\(0.206\)). The truncated value is \(0.20\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;अभिनत पासे की एक उछाल में, \(k \in \{1, 2, 3, 4, 5, 6\}\) के लिए \(P(\text{फलक } k) = c k\) है, जहाँ \(c\) आनुपातिकता स्थिरांक है। पासे को स्वतंत्र रूप से दो बार उछाला जाता है, और \(X = |Y_1 - Y_2|\) है, जहाँ \(Y_1, Y_2\) दोनों परिणाम हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि दोनों उछाल स्वतंत्र हैं, इसलिए \(P(Y_1 = j, Y_2 = k) = P(Y_1 = j)P(Y_2 = k)\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;कुल प्रायिकता \(1\) होती है: \(\sum_{k=1}^6 P(\text{फलक } k) = 1\)। साथ ही, \(\sum_{k=1}^n k = \frac{n(n+1)}{2}\) तथा \(\sum_{k=1}^n k^2 = \frac{n(n+1)(2n+1)}{6}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. \(c\) ज्ञात करें:&lt;br/&gt;
+\(\sum_{k=1}^6 c k = c(1 + 2 + 3 + 4 + 5 + 6) = 21c = 1 \implies c = \frac{1}{21}\)।&lt;br/&gt;
+अतः प्रत्येक \(k \in \{1, 2, 3, 4, 5, 6\}\) के लिए \(P(Y = k) = \frac{k}{21}\) है।&lt;br/&gt;
+2. घटना \(X = 0\) तब और केवल तब घटित होती है जब \(Y_1 = Y_2\) हो:&lt;br/&gt;
+\(P(X = 0) = \sum_{k=1}^6 P(Y_1 = k)P(Y_2 = k) = \sum_{k=1}^6 \left(\frac{k}{21}\right)^2 = \frac{1^2 + 2^2 + 3^2 + 4^2 + 5^2 + 6^2}{441}\)।&lt;br/&gt;
+चूँकि \(\sum_{k=1}^6 k^2 = \frac{6 \times 7 \times 13}{6} = 91\), इसलिए:&lt;br/&gt;
+\(P(X = 0) = \frac{91}{441} = \frac{13}{63} = 0.206349\dots\)।&lt;br/&gt;
+दशमलव के दो स्थानों तक काँट-छाँट (truncate) करने पर \(0.20\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;एक निष्पक्ष पासे के लिए \(P(X = 0) = \frac{1}{6} \approx 0.167\) होता है; बड़े फलकों के पक्ष में अभिनत पासे के लिए समान परिणाम आने की प्रायिकता थोड़ी अधिक (\(0.206\)) है। काँट-छाँट किया गया मान \(0.20\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.20</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q13 - Expected absolute difference for biased die</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; A biased six-sided die has faces numbered \(1, 2, 3, 4, 5, 6\) such that the probability of obtaining face \(k\) is proportional to \(k\) for each \(k \in \{1, 2, 3, 4, 5, 6\}\). The die is rolled twice independently, and let \(X\) denote the absolute difference between the two outcomes.&lt;/p&gt;
+&lt;p&gt;Based on the above information, find the expected value \(E(X)\), truncated to two decimal places.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;आधार 1 (Stem 1):&lt;/strong&gt; एक अभिनत छह-फलकीय पासे के फलकों पर \(1, 2, 3, 4, 5, 6\) अंकित हैं इस प्रकार कि प्रत्येक \(k \in \{1, 2, 3, 4, 5, 6\}\) के लिए फलक \(k\) प्राप्त होने की प्रायिकता \(k\) के अनुक्रमानुपाती है। पासे को स्वतंत्र रूप से दो बार उछाला जाता है, और मान लीजिए \(X\) दोनों परिणामों के बीच के निरपेक्ष अंतर को दर्शाता है।&lt;/p&gt;
+&lt;p&gt;उपरोक्त जानकारी के आधार पर, प्रत्याशित मान \(E(X)\) दशमलव के दो स्थानों तक काँट-छाँट (truncate) कर ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the probability law \(P(Y = k) = \frac{k}{21}\) for \(k \in \{1, 2, 3, 4, 5, 6\}\), two independent outcomes \(Y_1, Y_2\) are observed, and \(X = |Y_1 - Y_2|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;By symmetry of \(|Y_1 - Y_2|\), \(E(|Y_1 - Y_2|) = 2 \sum_{1 \le j &amp;lt; k \le 6} (k - j) P(Y_1 = j) P(Y_2 = k)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The expectation of a discrete random variable \(X = g(Y_1, Y_2)\) is \(E(X) = \sum_{j=1}^6 \sum_{k=1}^6 |j - k| P(Y_1 = j) P(Y_2 = k)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(S = \sum_{1 \le j &amp;lt; k \le 6} (k - j) j k\):&lt;br/&gt;
+- For \(k = 2\): \(j = 1 \implies (1)(1)(2) = 2\).&lt;br/&gt;
+- For \(k = 3\): \(j = 1, 2 \implies (2)(1)(3) + (1)(2)(3) = 6 + 6 = 12\).&lt;br/&gt;
+- For \(k = 4\): \(j = 1, 2, 3 \implies (3)(1)(4) + (2)(2)(4) + (1)(3)(4) = 12 + 16 + 12 = 40\).&lt;br/&gt;
+- For \(k = 5\): \(j = 1, 2, 3, 4 \implies (4)(1)(5) + (3)(2)(5) + (2)(3)(5) + (1)(4)(5) = 20 + 30 + 30 + 20 = 100\).&lt;br/&gt;
+- For \(k = 6\): \(j = 1, 2, 3, 4, 5 \implies (5)(1)(6) + (4)(2)(6) + (3)(3)(6) + (2)(4)(6) + (1)(5)(6) = 30 + 48 + 54 + 48 + 30 = 210\).&lt;br/&gt;
+Summing these values gives \(S = 2 + 12 + 40 + 100 + 210 = 364\).&lt;br/&gt;
+Therefore:&lt;br/&gt;
+\(E(X) = \frac{2S}{21^2} = \frac{2 \times 364}{441} = \frac{728}{441} = \frac{104}{63} = 1.650793\dots\).&lt;br/&gt;
+Truncating to two decimal places gives \(1.65\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(X \in \{0, 1, 2, 3, 4, 5\}\), an expected value of \(1.65\) is well within bounds. Thus, \(E(X) = 1.65\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;प्रायिकता नियम \(P(Y = k) = \frac{k}{21}\) (\(k \in \{1, 2, 3, 4, 5, 6\}\)) के साथ दो स्वतंत्र परिणाम \(Y_1, Y_2\) देखे जाते हैं, और \(X = |Y_1 - Y_2|\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(|Y_1 - Y_2|\) की सममिति से, \(E(|Y_1 - Y_2|) = 2 \sum_{1 \le j &amp;lt; k \le 6} (k - j) P(Y_1 = j) P(Y_2 = k)\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;असतत यादृच्छिक चर \(X = g(Y_1, Y_2)\) की प्रत्याशा \(E(X) = \sum_{j=1}^6 \sum_{k=1}^6 |j - k| P(Y_1 = j) P(Y_2 = k)\) होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(S = \sum_{1 \le j &amp;lt; k \le 6} (k - j) j k\) की गणना करें:&lt;br/&gt;
+- \(k = 2\) के लिए: \(j = 1 \implies (1)(1)(2) = 2\)।&lt;br/&gt;
+- \(k = 3\) के लिए: \(j = 1, 2 \implies 6 + 6 = 12\)।&lt;br/&gt;
+- \(k = 4\) के लिए: \(j = 1, 2, 3 \implies 12 + 16 + 12 = 40\)।&lt;br/&gt;
+- \(k = 5\) के लिए: \(j = 1, 2, 3, 4 \implies 20 + 30 + 30 + 20 = 100\)।&lt;br/&gt;
+- \(k = 6\) के लिए: \(j = 1, 2, 3, 4, 5 \implies 30 + 48 + 54 + 48 + 30 = 210\)।&lt;br/&gt;
+इन सभी मानों को जोड़ने पर \(S = 2 + 12 + 40 + 100 + 210 = 364\) प्राप्त होता है।&lt;br/&gt;
+अतः:&lt;br/&gt;
+\(E(X) = \frac{2S}{21^2} = \frac{2 \times 364}{441} = \frac{728}{441} = \frac{104}{63} = 1.650793\dots\)।&lt;br/&gt;
+दशमलव के दो स्थानों तक काँट-छाँट (truncate) करने पर \(1.65\) प्राप्त होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \(X \in \{0, 1, 2, 3, 4, 5\}\), इसलिए \(1.65\) का प्रत्याशित मान सीमा के भीतर है। अतः \(E(X) = 1.65\)।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.65</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q14 - Distance from origin to tangent of ellipse</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; Consider the ellipse \(E: \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\). A tangent is drawn to the ellipse \(E\) at a point \(P(4\cos\theta, 3\sin\theta)\) in the first quadrant \(\left(0 &amp;lt; \theta &amp;lt; \dfrac{\pi}{2}\right)\), intersecting the coordinate axes at \(A\) and \(B\).&lt;/p&gt;
+&lt;p&gt;Based on the above information, find the square of the perpendicular distance from the origin \(O(0, 0)\) to the tangent line \(AB\) when \(\theta = \dfrac{\pi}{4}\), truncated to two decimal places.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;आधार 2 (Stem 2):&lt;/strong&gt; दीर्घवृत्त \(E: \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\) पर विचार कीजिए। प्रथम चतुर्थांश \(\left(0 &amp;lt; \theta &amp;lt; \dfrac{\pi}{2}\right)\) में स्थित बिंदु \(P(4\cos\theta, 3\sin\theta)\) पर दीर्घवृत्त \(E\) की एक स्पर्श रेखा खींची जाती है, जो निर्देशांक अक्षों को \(A\) और \(B\) पर प्रतिच्छेद करती है।&lt;/p&gt;
+&lt;p&gt;उपरोक्त जानकारी के आधार पर, जब \(\theta = \dfrac{\pi}{4}\) हो, तो मूलबिंदु \(O(0, 0)\) से स्पर्श रेखा \(AB\) की लंबवत दूरी का वर्ग दशमलव के दो स्थानों तक काँट-छाँट (truncate) कर ज्ञात कीजिए।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\) with semi-axes \(a = 4\) and \(b = 3\). Point of tangency is \(P(4\cos\theta, 3\sin\theta)\) at \(\theta = \frac{\pi}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Cartesian coordinates are used, with origin \(O(0, 0)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\). The perpendicular distance from \((0, 0)\) to \(Ax + By + C = 0\) is \(d = \frac{|C|}{\sqrt{A^2 + B^2}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. The equation of the tangent at \(P(4\cos\theta, 3\sin\theta)\) is:&lt;br/&gt;
+\(\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} = 1\).&lt;br/&gt;
+2. Substituting \(\theta = \frac{\pi}{4}\) (where \(\cos\frac{\pi}{4} = \sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}\)):&lt;br/&gt;
+\(\frac{x}{4\sqrt{2}} + \frac{y}{3\sqrt{2}} = 1 \implies 3x + 4y - 12\sqrt{2} = 0\).&lt;br/&gt;
+3. The perpendicular distance \(d\) from \(O(0, 0)\) to this line is:&lt;br/&gt;
+\(d = \frac{|-12\sqrt{2}|}{\sqrt{3^2 + 4^2}} = \frac{12\sqrt{2}}{5}\).&lt;br/&gt;
+4. Squaring \(d\):&lt;br/&gt;
+\(d^2 = \frac{144 \times 2}{25} = \frac{288}{25} = 11.52\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(3 \le d \le 4\) since the tangent lies between the minor and major circle radii; indeed \(\frac{12\sqrt{2}}{5} \approx 3.394 \in [3, 4]\), and \(d^2 = 11.52\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;दीर्घवृत्त \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\) में अर्ध-अक्ष \(a = 4\) और \(b = 3\) हैं। स्पर्श बिंदु \(\theta = \frac{\pi}{4}\) पर \(P(4\cos\theta, 3\sin\theta)\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;मानक कार्तीय निर्देशांक तथा मूलबिंदु \(O(0, 0)\) प्रयुक्त किए गए हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) के बिंदु \((a\cos\theta, b\sin\theta)\) पर स्पर्श रेखा का समीकरण \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\) होता है। \((0, 0)\) से रेखा \(Ax + By + C = 0\) की लंबवत दूरी \(d = \frac{|C|}{\sqrt{A^2 + B^2}}\) होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. \(P(4\cos\theta, 3\sin\theta)\) पर स्पर्श रेखा का समीकरण है:&lt;br/&gt;
+\(\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} = 1\)।&lt;br/&gt;
+2. \(\theta = \frac{\pi}{4}\) (जहाँ \(\cos\frac{\pi}{4} = \sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}\)) रखने पर:&lt;br/&gt;
+\(\frac{x}{4\sqrt{2}} + \frac{y}{3\sqrt{2}} = 1 \implies 3x + 4y - 12\sqrt{2} = 0\)।&lt;br/&gt;
+3. \(O(0, 0)\) से इस रेखा की लंबवत दूरी \(d\) है:&lt;br/&gt;
+\(d = \frac{|-12\sqrt{2}|}{\sqrt{3^2 + 4^2}} = \frac{12\sqrt{2}}{5}\)।&lt;br/&gt;
+4. \(d\) का वर्ग करने पर:&lt;br/&gt;
+\(d^2 = \frac{144 \times 2}{25} = \frac{288}{25} = 11.52\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(d = \frac{12\sqrt{2}}{5} \approx 3.394 \in [3, 4]\), तथा \(d^2 = 11.52\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>11.52</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q15 - Minimum area of triangle formed by ellipse tangent</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; Consider the ellipse \(E: \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\). A tangent is drawn to the ellipse \(E\) at a point \(P(4\cos\theta, 3\sin\theta)\) in the first quadrant \(\left(0 &amp;lt; \theta &amp;lt; \dfrac{\pi}{2}\right)\), intersecting the coordinate axes at \(A\) and \(B\).&lt;/p&gt;
+&lt;p&gt;Based on the above information, find the minimum possible area of triangle \(OAB\) as \(\theta\) varies in \(\left(0, \dfrac{\pi}{2}\right)\), where \(O(0, 0)\) is the origin.&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;आधार 2 (Stem 2):&lt;/strong&gt; दीर्घवृत्त \(E: \dfrac{x^2}{16} + \dfrac{y^2}{9} = 1\) पर विचार कीजिए। प्रथम चतुर्थांश \(\left(0 &amp;lt; \theta &amp;lt; \dfrac{\pi}{2}\right)\) में स्थित बिंदु \(P(4\cos\theta, 3\sin\theta)\) पर दीर्घवृत्त \(E\) की एक स्पर्श रेखा खींची जाती है, जो निर्देशांक अक्षों को \(A\) और \(B\) पर प्रतिच्छेद करती है।&lt;/p&gt;
+&lt;p&gt;उपरोक्त जानकारी के आधार पर, \(\theta \in \left(0, \dfrac{\pi}{2}\right)\) के लिए त्रिभुज \(OAB\) का न्यूनतम संभव क्षेत्रफल ज्ञात कीजिए, जहाँ \(O(0, 0)\) मूलबिंदु है।&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\), tangent at \(P(4\cos\theta, 3\sin\theta)\) with \(\theta \in \left(0, \frac{\pi}{2}\right)\), meeting the \(x\)-axis at \(A\) and \(y\)-axis at \(B\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(0 &amp;lt; \theta &amp;lt; \frac{\pi}{2}\), both \(\cos\theta &amp;gt; 0\) and \(\sin\theta &amp;gt; 0\), so the \(x\)- and \(y\)-intercepts are positive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The tangent at \(P\) is \(\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} = 1\). The area of right triangle \(OAB\) is \(\Delta(\theta) = \frac{1}{2} \cdot OA \cdot OB\). A differentiable function attains a local minimum at a critical point \(\theta_0\) where \(\Delta'(\theta_0) = 0\) and \(\Delta''(\theta_0) &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Find intercepts \(A\) and \(B\):&lt;br/&gt;
+Setting \(y = 0\) gives \(x = \frac{4}{\cos\theta}\), so \(OA = \frac{4}{\cos\theta}\).&lt;br/&gt;
+Setting \(x = 0\) gives \(y = \frac{3}{\sin\theta}\), so \(OB = \frac{3}{\sin\theta}\).&lt;br/&gt;
+2. Express the area \(\Delta(\theta)\):&lt;br/&gt;
+\(\Delta(\theta) = \frac{1}{2} \left(\frac{4}{\cos\theta}\right)\left(\frac{3}{\sin\theta}\right) = \frac{6}{\sin\theta\cos\theta} = \frac{12}{\sin(2\theta)}\).&lt;br/&gt;
+3. Differentiate with respect to \(\theta\):&lt;br/&gt;
+\(\Delta'(\theta) = \frac{-24\cos(2\theta)}{\sin^2(2\theta)}\).&lt;br/&gt;
+Setting \(\Delta'(\theta) = 0\) for \(\theta \in \left(0, \frac{\pi}{2}\right)\) gives \(\cos(2\theta) = 0 \implies 2\theta = \frac{\pi}{2} \implies \theta = \frac{\pi}{4}\).&lt;br/&gt;
+4. Second derivative test at \(\theta = \frac{\pi}{4}\):&lt;br/&gt;
+\(\Delta''(\theta) = \frac{48\sin^3(2\theta) + 96\cos^2(2\theta)\sin(2\theta)}{\sin^4(2\theta)}\), so at \(\theta = \frac{\pi}{4}\), \(\Delta''\left(\frac{\pi}{4}\right) = 48 &amp;gt; 0\), confirming a global minimum on \(\left(0, \frac{\pi}{2}\right)\).&lt;br/&gt;
+5. Minimum area:&lt;br/&gt;
+\(\Delta\left(\frac{\pi}{4}\right) = \frac{12}{\sin(\pi/2)} = 12\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As \(\theta \to 0^+\) or \(\theta \to \frac{\pi}{2}^-\), \(\Delta(\theta) \to +\infty\), so \(\Delta\left(\frac{\pi}{4}\right) = 12\) is indeed the global minimum area. Thus, the minimum possible area is \(12\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;दीर्घवृत्त \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\), \(\theta \in \left(0, \frac{\pi}{2}\right)\) के साथ \(P(4\cos\theta, 3\sin\theta)\) पर स्पर्श रेखा, जो \(x\)-अक्ष को \(A\) पर और \(y\)-अक्ष को \(B\) पर मिलती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(0 &amp;lt; \theta &amp;lt; \frac{\pi}{2}\), इसलिए \(\cos\theta &amp;gt; 0\) और \(\sin\theta &amp;gt; 0\) दोनों धनात्मक हैं, अतः अंतःखंड धनात्मक हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\(P\) पर स्पर्श रेखा \(\frac{x\cos\theta}{4} + \frac{y\sin\theta}{3} = 1\) है। समकोण त्रिभुज \(OAB\) का क्षेत्रफल \(\Delta(\theta) = \frac{1}{2} \cdot OA \cdot OB\) है। एक अवकलनीय फलन क्रांतिक बिंदु \(\theta_0\) पर स्थानीय निम्निष्ठ प्राप्त करता है जहाँ \(\Delta'(\theta_0) = 0\) और \(\Delta''(\theta_0) &amp;gt; 0\) हो।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;1. अंतःखंड \(A\) और \(B\) ज्ञात करें:&lt;br/&gt;
+\(y = 0\) रखने पर \(OA = \frac{4}{\cos\theta}\) तथा \(x = 0\) रखने पर \(OB = \frac{3}{\sin\theta}\) मिलता है।&lt;br/&gt;
+2. क्षेत्रफल \(\Delta(\theta)\) व्यक्त करें:&lt;br/&gt;
+\(\Delta(\theta) = \frac{1}{2} \left(\frac{4}{\cos\theta}\right)\left(\frac{3}{\sin\theta}\right) = \frac{6}{\sin\theta\cos\theta} = \frac{12}{\sin(2\theta)}\)।&lt;br/&gt;
+3. \(\theta\) के सापेक्ष अवकलन करने पर:&lt;br/&gt;
+\(\Delta'(\theta) = \frac{-24\cos(2\theta)}{\sin^2(2\theta)}\)।&lt;br/&gt;
+\(\theta \in \left(0, \frac{\pi}{2}\right)\) के लिए \(\Delta'(\theta) = 0 \implies \cos(2\theta) = 0 \implies \theta = \frac{\pi}{4}\)।&lt;br/&gt;
+4. \(\theta = \frac{\pi}{4}\) पर द्वितीय अवकलज परीक्षण:&lt;br/&gt;
+\(\Delta''\left(\frac{\pi}{4}\right) = 48 &amp;gt; 0\), जो \(\left(0, \frac{\pi}{2}\right)\) पर सार्वत्रिक निम्निष्ठ की पुष्टि करता है।&lt;br/&gt;
+5. न्यूनतम क्षेत्रफल:&lt;br/&gt;
+\(\Delta\left(\frac{\pi}{4}\right) = \frac{12}{\sin(\pi/2)} = 12\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;जैसे-जैसे \(\theta \to 0^+\) या \(\theta \to \frac{\pi}{2}^-\), \(\Delta(\theta) \to +\infty\) होता है, अतः \(\Delta\left(\frac{\pi}{4}\right) = 12\) ही न्यूनतम संभव क्षेत्रफल है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,247 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Scalar triple product of vector combinations</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors in \(\mathbb{R}^3\) such that the angle between them is \(\frac{\pi}{3}\). Let \(\vec{c}\) be a vector in \(\mathbb{R}^3\) satisfying \(|\vec{c}| = 3\), \(\vec{c} \cdot \vec{a} = 2\), \(\vec{c} \cdot \vec{b} = 1\), and \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Then the value of the scalar triple product \([\vec{a} + \vec{b}\ \ \vec{b} + \vec{c}\ \ \vec{c} \times \vec{a}]\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}\) और \(\vec{b}\), \(\mathbb{R}^3\) में दो मात्रक सदिश इस प्रकार हैं कि उनके बीच का कोण \(\frac{\pi}{3}\) है। मान लीजिए \(\vec{c}\), \(\mathbb{R}^3\) में एक सदिश है जो \(|\vec{c}| = 3\), \(\vec{c} \cdot \vec{a} = 2\), \(\vec{c} \cdot \vec{b} = 1\) तथा \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) को संतुष्ट करता है। तब अदिश त्रिक गुणनफल \([\vec{a} + \vec{b}\ \ \vec{b} + \vec{c}\ \ \vec{c} \times \vec{a}]\) का मान है:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b} \in \mathbb{R}^3\) with \(|\vec{a}| = 1\), \(|\vec{b}| = 1\), and angle \(\theta = \frac{\pi}{3}\) between them. Thus, \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\frac{\pi}{3} = \frac{1}{2}\). For vector \(\vec{c} \in \mathbb{R}^3\), we have \(|\vec{c}| = 3\), \(\vec{c} \cdot \vec{a} = 2\), \(\vec{c} \cdot \vec{b} = 1\), and \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed vector algebra in \(\mathbb{R}^3\) is used. To ensure that such a vector \(\vec{c}\) exists, we note that the Gram determinant of \(\vec{a}, \vec{b}, \vec{c}\) is:
+\[\det\begin{pmatrix} 1 &amp;amp; 1/2 &amp;amp; 2 \\ 1/2 &amp;amp; 1 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; 9 \end{pmatrix} = 1(9 - 1) - \frac{1}{2}\left(\frac{9}{2} - 2\right) + 2\left(\frac{1}{2} - 2\right) = 8 - \frac{5}{4} - 3 = \frac{15}{4} &amp;gt; 0,\]
+so a valid configuration with \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{\sqrt{15}}{2} &amp;gt; 0\) exists.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Definition of scalar triple product: \([\vec{u}\ \vec{v}\ \vec{w}] = (\vec{u} \times \vec{v}) \cdot \vec{w}\).&lt;br/&gt;
+2. Distributivity of the cross product over addition.&lt;br/&gt;
+3. Lagrange's identity for the scalar quadruple product:
+\[(\vec{u} \times \vec{v}) \cdot (\vec{w} \times \vec{z}) = (\vec{u} \cdot \vec{w})(\vec{v} \cdot \vec{z}) - (\vec{u} \cdot \vec{z})(\vec{v} \cdot \vec{w}).\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expand the cross product \((\vec{a} + \vec{b}) \times (\vec{b} + \vec{c})\):
+\[(\vec{a} + \vec{b}) \times (\vec{b} + \vec{c}) = \vec{a} \times \vec{b} + \vec{a} \times \vec{c} + \vec{b} \times \vec{b} + \vec{b} \times \vec{c} = \vec{a} \times \vec{b} + \vec{a} \times \vec{c} + \vec{b} \times \vec{c},\]
+since \(\vec{b} \times \vec{b} = \vec{0}\).&lt;br/&gt;
+Now take the dot product with \(\vec{c} \times \vec{a}\):
+\[[\vec{a} + \vec{b}\ \ \vec{b} + \vec{c}\ \ \vec{c} \times \vec{a}] = (\vec{a} \times \vec{b}) \cdot (\vec{c} \times \vec{a}) + (\vec{a} \times \vec{c}) \cdot (\vec{c} \times \vec{a}) + (\vec{b} \times \vec{c}) \cdot (\vec{c} \times \vec{a}).\]
+Evaluate each term using Lagrange's identity:&lt;br/&gt;
+First term:
+\[(\vec{a} \times \vec{b}) \cdot (\vec{c} \times \vec{a}) = (\vec{a} \cdot \vec{c})(\vec{b} \cdot \vec{a}) - (\vec{a} \cdot \vec{a})(\vec{b} \cdot \vec{c}) = (2)\left(\frac{1}{2}\right) - (1)(1) = 1 - 1 = 0.\]
+Second term:
+\[(\vec{a} \times \vec{c}) \cdot (\vec{c} \times \vec{a}) = -|\vec{a} \times \vec{c}|^2 = -\left(|\vec{a}|^2|\vec{c}|^2 - (\vec{a} \cdot \vec{c})^2\right) = -(1 \cdot 9 - 2^2) = -(9 - 4) = -5.\]
+Third term:
+\[(\vec{b} \times \vec{c}) \cdot (\vec{c} \times \vec{a}) = (\vec{b} \cdot \vec{c})(\vec{c} \cdot \vec{a}) - (\vec{b} \cdot \vec{a})(\vec{c} \cdot \vec{c}) = (1)(2) - \left(\frac{1}{2}\right)(9) = 2 - \frac{9}{2} = -\frac{5}{2}.\]
+Summing the three terms:
+\[[\vec{a} + \vec{b}\ \ \vec{b} + \vec{c}\ \ \vec{c} \times \vec{a}] = 0 - 5 - \frac{5}{2} = -\frac{15}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a check, using explicit coordinates \(\vec{a} = (1, 0, 0)\), \(\vec{b} = \left(\frac{1}{2}, \frac{\sqrt{3}}{2}, 0\right)\), and \(\vec{c} = (2, 0, \sqrt{5})\), we have \(\vec{a} + \vec{b} = \left(\frac{3}{2}, \frac{\sqrt{3}}{2}, 0\right)\), \(\vec{b} + \vec{c} = \left(\frac{5}{2}, \frac{\sqrt{3}}{2}, \sqrt{5}\right)\), and \(\vec{c} \times \vec{a} = (0, \sqrt{5}, 0)\). Then \(((\vec{a} + \vec{b}) \times (\vec{b} + \vec{c})) \cdot (\vec{c} \times \vec{a}) = \left(-\frac{3\sqrt{5}}{2}\right)\sqrt{5} = -\frac{15}{2}\).&lt;br/&gt;
+Thus, the value of the scalar triple product is \(-\frac{15}{2}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}^3\) में दो मात्रक सदिश \(\vec{a}, \vec{b}\) दिए गए हैं जहाँ \(|\vec{a}| = 1\), \(|\vec{b}| = 1\) और उनके बीच का कोण \(\theta = \frac{\pi}{3}\) है। अतः \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\frac{\pi}{3} = \frac{1}{2}\) है। सदिश \(\vec{c} \in \mathbb{R}^3\) के लिए \(|\vec{c}| = 3\), \(\vec{c} \cdot \vec{a} = 2\), \(\vec{c} \cdot \vec{b} = 1\) तथा \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\) दिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(\mathbb{R}^3\) में मानक दक्षिणावर्ती सदिश बीजगणित का उपयोग किया गया है। यह सुनिश्चित करने के लिए कि ऐसा सदिश \(\vec{c}\) अस्तित्व में है, हम \(\vec{a}, \vec{b}, \vec{c}\) के ग्राम सारणिक (Gram determinant) की जाँच करते हैं:
+\[\det\begin{pmatrix} 1 &amp;amp; 1/2 &amp;amp; 2 \\ 1/2 &amp;amp; 1 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; 9 \end{pmatrix} = 1(9 - 1) - \frac{1}{2}\left(\frac{9}{2} - 2\right) + 2\left(\frac{1}{2} - 2\right) = 8 - \frac{5}{4} - 3 = \frac{15}{4} &amp;gt; 0,\]
+अतः \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{\sqrt{15}}{2} &amp;gt; 0\) के साथ एक वैध विन्यास संभव है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल की परिभाषा: \([\vec{u}\ \vec{v}\ \vec{w}] = (\vec{u} \times \vec{v}) \cdot \vec{w}\) ।&lt;br/&gt;
+2. सदिश गुणनफल का योग पर वितरण नियम।&lt;br/&gt;
+3. अदिश चतुष्क गुणनफल के लिए लाग्रांज की सर्वसमिका:
+\[(\vec{u} \times \vec{v}) \cdot (\vec{w} \times \vec{z}) = (\vec{u} \cdot \vec{w})(\vec{v} \cdot \vec{z}) - (\vec{u} \cdot \vec{z})(\vec{v} \cdot \vec{w}).\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;सदिश गुणनफल \((\vec{a} + \vec{b}) \times (\vec{b} + \vec{c})\) का प्रसार करने पर:
+\[(\vec{a} + \vec{b}) \times (\vec{b} + \vec{c}) = \vec{a} \times \vec{b} + \vec{a} \times \vec{c} + \vec{b} \times \vec{b} + \vec{b} \times \vec{c} = \vec{a} \times \vec{b} + \vec{a} \times \vec{c} + \vec{b} \times \vec{c},\]
+क्योंकि \(\vec{b} \times \vec{b} = \vec{0}\) होता है।&lt;br/&gt;
+अब \(\vec{c} \times \vec{a}\) के साथ अदिश गुणनफल लेने पर:
+\[[\vec{a} + \vec{b}\ \ \vec{b} + \vec{c}\ \ \vec{c} \times \vec{a}] = (\vec{a} \times \vec{b}) \cdot (\vec{c} \times \vec{a}) + (\vec{a} \times \vec{c}) \cdot (\vec{c} \times \vec{a}) + (\vec{b} \times \vec{c}) \cdot (\vec{c} \times \vec{a}).\]
+लाग्रांज की सर्वसमिका से प्रत्येक पद का मान ज्ञात करने पर:&lt;br/&gt;
+पहला पद:
+\[(\vec{a} \times \vec{b}) \cdot (\vec{c} \times \vec{a}) = (\vec{a} \cdot \vec{c})(\vec{b} \cdot \vec{a}) - (\vec{a} \cdot \vec{a})(\vec{b} \cdot \vec{c}) = (2)\left(\frac{1}{2}\right) - (1)(1) = 1 - 1 = 0.\]
+दूसरा पद:
+\[(\vec{a} \times \vec{c}) \cdot (\vec{c} \times \vec{a}) = -|\vec{a} \times \vec{c}|^2 = -\left(|\vec{a}|^2|\vec{c}|^2 - (\vec{a} \cdot \vec{c})^2\right) = -(1 \cdot 9 - 2^2) = -(9 - 4) = -5.\]
+तीसरा पद:
+\[(\vec{b} \times \vec{c}) \cdot (\vec{c} \times \vec{a}) = (\vec{b} \cdot \vec{c})(\vec{c} \cdot \vec{a}) - (\vec{b} \cdot \vec{a})(\vec{c} \cdot \vec{c}) = (1)(2) - \left(\frac{1}{2}\right)(9) = 2 - \frac{9}{2} = -\frac{5}{2}.\]
+तीनों पदों को जोड़ने पर:
+\[[\vec{a} + \vec{b}\ \ \vec{b} + \vec{c}\ \ \vec{c} \times \vec{a}] = 0 - 5 - \frac{5}{2} = -\frac{15}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सत्यापन के लिए, निर्देशांक \(\vec{a} = (1, 0, 0)\), \(\vec{b} = \left(\frac{1}{2}, \frac{\sqrt{3}}{2}, 0\right)\) और \(\vec{c} = (2, 0, \sqrt{5})\) लेने पर \(\vec{a} + \vec{b} = \left(\frac{3}{2}, \frac{\sqrt{3}}{2}, 0\right)\), \(\vec{b} + \vec{c} = \left(\frac{5}{2}, \frac{\sqrt{3}}{2}, \sqrt{5}\right)\) तथा \(\vec{c} \times \vec{a} = (0, \sqrt{5}, 0)\) प्राप्त होता है। तब \(((\vec{a} + \vec{b}) \times (\vec{b} + \vec{c})) \cdot (\vec{c} \times \vec{a}) = \left(-\frac{3\sqrt{5}}{2}\right)\sqrt{5} = -\frac{15}{2}\) प्राप्त होता है।&lt;br/&gt;
+अतः अदिश त्रिक गुणनफल का मान \(-\frac{15}{2}\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{15}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(-\frac{15}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(-\frac{5}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{5}{2}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:ch009-vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_MULTIPLE_CORRECT_Q02 - Properties of solution to linear differential equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : (0, \infty) \to \mathbb{R}\) be a twice-differentiable function satisfying the differential equation
+\[x \frac{dy}{dx} + 2y = x^2 \ln x + \frac{1}{x}\]
+with \(y = f(x)\) and \(f(1) = \frac{15}{16}\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f : (0, \infty) \to \mathbb{R}\) एक दो बार अवकलनीय फलन है जो अवकल समीकरण
+\[x \frac{dy}{dx} + 2y = x^2 \ln x + \frac{1}{x}\]
+को \(y = f(x)\) तथा \(f(1) = \frac{15}{16}\) के साथ संतुष्ट करता है। निम्नलिखित में से कौन-सा/कौन-से कथन सही है/हैं?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(f : (0, \infty) \to \mathbb{R}\) satisfies \(x \frac{dy}{dx} + 2y = x^2 \ln x + \frac{1}{x}\) for \(x &amp;gt; 0\), with initial condition \(f(1) = \frac{15}{16}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x \in (0, \infty)\), \(\ln x\) is real-valued and smooth, and division by \(x\) is valid everywhere on the domain.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard linear first-order ODE \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\mu(x) = e^{\int P(x)\,dx}\).&lt;br/&gt;
+2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;br/&gt;
+3. A twice-differentiable function has a point of inflection only where \(f''(x)\) changes sign.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the differential equation by \(x &amp;gt; 0\) gives:
+\[\frac{dy}{dx} + \frac{2}{x} y = x \ln x + \frac{1}{x^2}.\]
+The integrating factor is \(\mu(x) = e^{\int \frac{2}{x}\,dx} = x^2\). Multiplying the original equation by \(x\) yields:
+\[x^2 \frac{dy}{dx} + 2xy = x^3 \ln x + 1 \implies \frac{d}{dx}\left(x^2 y\right) = x^3 \ln x + 1.\]
+Integrating both sides with respect to \(x\):
+\[x^2 y = \int x^3 \ln x\,dx + \int 1\,dx.\]
+Using integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\):
+\[\int x^3 \ln x\,dx = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16}.\]
+Therefore,
+\[x^2 f(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16} + x + C.\]
+Applying \(f(1) = \frac{15}{16}\):
+\[1^2 \cdot \frac{15}{16} = 0 - \frac{1}{16} + 1 + C \implies \frac{15}{16} = \frac{15}{16} + C \implies C = 0.\]
+Hence, for all \(x &amp;gt; 0\):
+\[f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} + \frac{1}{x}.\]
+Now evaluate each statement:&lt;br/&gt;
+1. Value at \(x = e\):
+\[f(e) = \frac{e^2}{4}\ln e - \frac{e^2}{16} + \frac{1}{e} = \frac{e^2}{4} - \frac{e^2}{16} + \frac{1}{e} = \frac{3e^2}{16} + \frac{1}{e}.\]
+This statement is correct.&lt;br/&gt;
+2. Derivative at \(x = 1\):
+\[f'(x) = \frac{2x}{4}\ln x + \frac{x^2}{4}\cdot\frac{1}{x} - \frac{2x}{16} - \frac{1}{x^2} = \frac{x}{2}\ln x + \frac{x}{8} - \frac{1}{x^2}.\]
+At \(x = 1\), \(f'(1) = 0 + \frac{1}{8} - 1 = -\frac{7}{8} \neq \frac{7}{8}\). So the statement \(f'(1) = \frac{7}{8}\) is incorrect.&lt;br/&gt;
+3. Definite integral \(\int_{1}^{e} f(x)\,dx\):
+\[\int_{1}^{e} \frac{x^2}{4}\ln x\,dx = \left[\frac{x^3}{12}\ln x\right]_{1}^{e} - \int_{1}^{e} \frac{x^2}{12}\,dx = \frac{e^3}{12} - \frac{e^3 - 1}{36} = \frac{2e^3 + 1}{36}.\]
+\[\int_{1}^{e} \left(-\frac{x^2}{16} + \frac{1}{x}\right)\,dx = -\frac{e^3 - 1}{48} + 1.\]
+Adding these together:
+\[\int_{1}^{e} f(x)\,dx = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48} + 1 = \frac{8e^3 + 4 - 3e^3 + 3}{144} + 1 = \frac{5e^3 + 151}{144}.\]
+This statement is correct.&lt;br/&gt;
+4. Inflection point check:
+Differentiating \(f'(x)\) gives:
+\[f''(x) = \frac{1}{2}\ln x + \frac{1}{2} + \frac{1}{8} + \frac{2}{x^3} = \frac{1}{2}\ln x + \frac{5}{8} + \frac{2}{x^3}.\]
+For \(x &amp;gt; 0\), \(f'''(x) = \frac{1}{2x} - \frac{6}{x^4} = \frac{x^3 - 12}{2x^4}\), so \(f''(x)\) attains its global minimum on \((0, \infty)\) at \(x = 12^{1/3}\), where
+\[f''\left(12^{1/3}\right) = \frac{1}{6}\ln 12 + \frac{5}{8} + \frac{2}{12} &amp;gt; 0.\]
+Thus \(f''(x) &amp;gt; 0\) for all \(x &amp;gt; 0\), meaning \(f\) is strictly convex on \((0, \infty)\) and has no point of inflection. The statement claiming a point of inflection at \(x = 12^{1/3}\) is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(x)\) back into the ODE confirms \(x f'(x) + 2f(x) = \frac{x^2}{2}\ln x + \frac{x^2}{8} - \frac{1}{x} + \frac{x^2}{2}\ln x - \frac{x^2}{8} + \frac{2}{x} = x^2\ln x + \frac{1}{x}\).&lt;br/&gt;
+Therefore, the correct statements are \(f(e) = \frac{3e^2}{16} + \frac{1}{e}\) and \(\int_{1}^{e} f(x)\,dx = \frac{5e^3 + 151}{144}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;फलन \(f : (0, \infty) \to \mathbb{R}\) सभी \(x &amp;gt; 0\) के लिए अवकल समीकरण \(x \frac{dy}{dx} + 2y = x^2 \ln x + \frac{1}{x}\) को प्रारंभिक शर्त \(f(1) = \frac{15}{16}\) के साथ संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x \in (0, \infty)\) है, अतः \(\ln x\) वास्तविक और संतत अवकलनीय है तथा प्रांत में सर्वत्र \(x\) से भाग देना वैध है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. मानक प्रथम कोटि रैखिक अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) का समाकलन गुणक \(\mu(x) = e^{\int P(x)\,dx}\) होता है।&lt;br/&gt;
+2. खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\) ।&lt;br/&gt;
+3. किसी दो बार अवकलनीय फलन में नति परिवर्तन बिंदु (point of inflection) केवल वहीं होता है जहाँ \(f''(x)\) का चिह्न बदलता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;अवकल समीकरण को \(x &amp;gt; 0\) से भाग देने पर:
+\[\frac{dy}{dx} + \frac{2}{x} y = x \ln x + \frac{1}{x^2}.\]
+समाकलन गुणक \(\mu(x) = e^{\int \frac{2}{x}\,dx} = x^2\) है। मूल समीकरण को \(x\) से गुणा करने पर:
+\[x^2 \frac{dy}{dx} + 2xy = x^3 \ln x + 1 \implies \frac{d}{dx}\left(x^2 y\right) = x^3 \ln x + 1.\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[x^2 y = \int x^3 \ln x\,dx + \int 1\,dx.\]
+\(u = \ln x\) और \(dv = x^3\,dx\) लेकर खंडशः समाकलन करने पर:
+\[\int x^3 \ln x\,dx = \frac{x^4}{4}\ln x - \int \frac{x^4}{4}\cdot\frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16}.\]
+अतः,
+\[x^2 f(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16} + x + C.\]
+\(f(1) = \frac{15}{16}\) रखने पर:
+\[1^2 \cdot \frac{15}{16} = 0 - \frac{1}{16} + 1 + C \implies \frac{15}{16} = \frac{15}{16} + C \implies C = 0.\]
+इसलिए, सभी \(x &amp;gt; 0\) के लिए:
+\[f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16} + \frac{1}{x}.\]
+अब प्रत्येक कथन की जाँच करने पर:&lt;br/&gt;
+1. \(x = e\) पर मान:
+\[f(e) = \frac{e^2}{4}\ln e - \frac{e^2}{16} + \frac{1}{e} = \frac{e^2}{4} - \frac{e^2}{16} + \frac{1}{e} = \frac{3e^2}{16} + \frac{1}{e}.\]
+यह कथन सही है।&lt;br/&gt;
+2. \(x = 1\) पर अवकलज:
+\[f'(x) = \frac{2x}{4}\ln x + \frac{x^2}{4}\cdot\frac{1}{x} - \frac{2x}{16} - \frac{1}{x^2} = \frac{x}{2}\ln x + \frac{x}{8} - \frac{1}{x^2}.\]
+\(x = 1\) पर, \(f'(1) = 0 + \frac{1}{8} - 1 = -\frac{7}{8} \neq \frac{7}{8}\) है। अतः \(f'(1) = \frac{7}{8}\) वाला कथन गलत है।&lt;br/&gt;
+3. निश्चित समाकल \(\int_{1}^{e} f(x)\,dx\):
+\[\int_{1}^{e} \frac{x^2}{4}\ln x\,dx = \left[\frac{x^3}{12}\ln x\right]_{1}^{e} - \int_{1}^{e} \frac{x^2}{12}\,dx = \frac{e^3}{12} - \frac{e^3 - 1}{36} = \frac{2e^3 + 1}{36}.\]
+\[\int_{1}^{e} \left(-\frac{x^2}{16} + \frac{1}{x}\right)\,dx = -\frac{e^3 - 1}{48} + 1.\]
+इन्हें जोड़ने पर:
+\[\int_{1}^{e} f(x)\,dx = \frac{2e^3 + 1}{36} - \frac{e^3 - 1}{48} + 1 = \frac{8e^3 + 4 - 3e^3 + 3}{144} + 1 = \frac{5e^3 + 151}{144}.\]
+यह कथन सही है।&lt;br/&gt;
+4. नति परिवर्तन बिंदु की जाँच:
+\(f'(x)\) का पुनः अवकलन करने पर:
+\[f''(x) = \frac{1}{2}\ln x + \frac{1}{2} + \frac{1}{8} + \frac{2}{x^3} = \frac{1}{2}\ln x + \frac{5}{8} + \frac{2}{x^3}.\]
+\(x &amp;gt; 0\) के लिए \(f'''(x) = \frac{1}{2x} - \frac{6}{x^4} = \frac{x^3 - 12}{2x^4}\) है, जिससे \(f''(x)\) का \((0, \infty)\) पर न्यूनतम मान \(x = 12^{1/3}\) पर प्राप्त होता है, जहाँ
+\[f''\left(12^{1/3}\right) = \frac{1}{6}\ln 12 + \frac{5}{8} + \frac{2}{12} &amp;gt; 0.\]
+अतः सभी \(x &amp;gt; 0\) के लिए \(f''(x) &amp;gt; 0\) है, अर्थात् \(f\) अंतराल \((0, \infty)\) पर पूर्णतः अवतल-ऊपर (strictly convex) है और इसका कोई नति परिवर्तन बिंदु नहीं है। इसलिए \(x = 12^{1/3}\) पर नति परिवर्तन बिंदु होने का कथन गलत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(f(x)\) को पुनः अवकल समीकरण में रखने पर \(x f'(x) + 2f(x) = \frac{x^2}{2}\ln x + \frac{x^2}{8} - \frac{1}{x} + \frac{x^2}{2}\ln x - \frac{x^2}{8} + \frac{2}{x} = x^2\ln x + \frac{1}{x}\) सत्यापित होता है।&lt;br/&gt;
+अतः सही कथन \(f(e) = \frac{3e^2}{16} + \frac{1}{e}\) तथा \(\int_{1}^{e} f(x)\,dx = \frac{5e^3 + 151}{144}\) हैं।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(f(e) = \frac{3e^2}{16} + \frac{1}{e}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f'(1) = \frac{7}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(\int_{1}^{e} f(x)\,dx = \frac{5e^3 + 151}{144}\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f(x)\) has a point of inflection at \(x = 12^{1/3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:ch008-integral-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Area bounded by modulus curves</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the area (in square units) of the bounded region enclosed by the curves \(y = |x^2 - 1|\) and \(y = 2|x| + 2\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;वक्रों \(y = |x^2 - 1|\) और \(y = 2|x| + 2\) से घिरे परिबद्ध क्षेत्र का क्षेत्रफल (वर्ग इकाई में) ज्ञात कीजिए। (अपना उत्तर दशमलव के दो स्थानों तक ट्रंकेट करके दर्ज करें।)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the area of the bounded region enclosed between the two curves \(y = |x^2 - 1|\) and \(y = 2|x| + 2\) in the \(xy\)-plane.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both functions are even functions of \(x\) because replacing \(x\) with \(-x\) leaves both \(|x^2 - 1|\) and \(2|x| + 2\) unchanged. Therefore, the enclosed region is symmetric about the \(y\)-axis, and the total area is twice the area in the first quadrant (\(x \ge 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area between two curves \(y_{\text{upper}}(x)\) and \(y_{\text{lower}}(x)\) over \([a, b]\) is:
+\[A = \int_{a}^{b} \left(y_{\text{upper}}(x) - y_{\text{lower}}(x)\right)\,dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Consider \(x \ge 0\), where \(|x| = x\).&lt;br/&gt;
+Case 1: \(0 \le x \le 1\). Here \(x^2 - 1 \le 0\), so \(|x^2 - 1| = 1 - x^2\). Comparing the two curves:
+\[(2x + 2) - (1 - x^2) = x^2 + 2x + 1 = (x + 1)^2 &amp;gt; 0.\]
+Thus, \(y = 2x + 2\) lies strictly above \(y = 1 - x^2\) on \([0, 1]\).&lt;br/&gt;
+Case 2: \(x &amp;gt; 1\). Here \(x^2 - 1 &amp;gt; 0\), so \(|x^2 - 1| = x^2 - 1\). Finding the point of intersection:
+\[x^2 - 1 = 2x + 2 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0.\]
+Since \(x &amp;gt; 1\), the intersection occurs at \(x = 3\). On \([1, 3]\), \(2x + 2 \ge x^2 - 1\).&lt;br/&gt;
+Therefore, by symmetry about the \(y\)-axis, the total enclosed area \(A\) is:
+\[A = 2\left[\int_{0}^{1} \left((2x + 2) - (1 - x^2)\right)\,dx + \int_{1}^{3} \left((2x + 2) - (x^2 - 1)\right)\,dx\right].\]
+Compute the first integral:
+\[I_1 = \int_{0}^{1} (x^2 + 2x + 1)\,dx = \left[\frac{x^3}{3} + x^2 + x\right]_{0}^{1} = \frac{1}{3} + 1 + 1 = \frac{7}{3}.\]
+Compute the second integral:
+\[I_2 = \int_{1}^{3} (-x^2 + 2x + 3)\,dx = \left[-\frac{x^3}{3} + x^2 + 3x\right]_{1}^{3} = (-9 + 9 + 9) - \left(-\frac{1}{3} + 1 + 3\right) = 9 - \frac{11}{3} = \frac{16}{3}.\]
+Summing the two parts and multiplying by \(2\):
+\[A = 2\left(\frac{7}{3} + \frac{16}{3}\right) = 2 \cdot \frac{23}{3} = \frac{46}{3} \approx 15.3333\ldots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;At \(x = 0\), the vertical height is \(2 - 1 = 1\); at \(x = 1\), it is \(4 - 0 = 4\); at \(x = 3\), it is \(8 - 8 = 0\). The area is positive and bounded between \(0\) and \(2 \times 3 \times 8 = 48\), so \(\frac{46}{3}\) is reasonable. Truncating to two decimal places gives \(15.33\).&lt;br/&gt;
+The final answer is \(15.33\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आंकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(xy\)-तल में वक्रों \(y = |x^2 - 1|\) तथा \(y = 2|x| + 2\) से घिरे परिबद्ध क्षेत्र का क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;दोनों फलन \(x\) के सम फलन हैं क्योंकि \(x\) को \(-x\) से बदलने पर \(|x^2 - 1|\) और \(2|x| + 2\) दोनों अपरिवर्तित रहते हैं। अतः परिबद्ध क्षेत्र \(y\)-अक्ष के परितः सममित है और कुल क्षेत्रफल प्रथम चतुर्थांश (\(x \ge 0\)) में स्थित क्षेत्रफल का दोगुना होगा।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;अंतराल \([a, b]\) पर दो वक्रों \(y_{\text{upper}}(x)\) और \(y_{\text{lower}}(x)\) के बीच का क्षेत्रफल:
+\[A = \int_{a}^{b} \left(y_{\text{upper}}(x) - y_{\text{lower}}(x)\right)\,dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;\(x \ge 0\) के लिए, \(|x| = x\) होता है।&lt;br/&gt;
+स्थिति 1: \(0 \le x \le 1\)। यहाँ \(x^2 - 1 \le 0\), अतः \(|x^2 - 1| = 1 - x^2\)। दोनों वक्रों की तुलना करने पर:
+\[(2x + 2) - (1 - x^2) = x^2 + 2x + 1 = (x + 1)^2 &amp;gt; 0.\]
+अतः \([0, 1]\) पर \(y = 2x + 2\) सदैव \(y = 1 - x^2\) से ऊपर स्थित है।&lt;br/&gt;
+स्थिति 2: \(x &amp;gt; 1\)। यहाँ \(x^2 - 1 &amp;gt; 0\), अतः \(|x^2 - 1| = x^2 - 1\)। प्रतिच्छेदन बिंदु ज्ञात करने पर:
+\[x^2 - 1 = 2x + 2 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0.\]
+चूँकि \(x &amp;gt; 1\), प्रतिच्छेदन बिंदु \(x = 3\) पर है। अंतराल \([1, 3]\) पर \(2x + 2 \ge x^2 - 1\) है।&lt;br/&gt;
+अतः \(y\)-अक्ष के परितः सममिति से कुल परिबद्ध क्षेत्रफल \(A\):
+\[A = 2\left[\int_{0}^{1} \left((2x + 2) - (1 - x^2)\right)\,dx + \int_{1}^{3} \left((2x + 2) - (x^2 - 1)\right)\,dx\right].\]
+पहले समाकल की गणना करने पर:
+\[I_1 = \int_{0}^{1} (x^2 + 2x + 1)\,dx = \left[\frac{x^3}{3} + x^2 + x\right]_{0}^{1} = \frac{1}{3} + 1 + 1 = \frac{7}{3}.\]
+दूसरे समाकल की गणना करने पर:
+\[I_2 = \int_{1}^{3} (-x^2 + 2x + 3)\,dx = \left[-\frac{x^3}{3} + x^2 + 3x\right]_{1}^{3} = (-9 + 9 + 9) - \left(-\frac{1}{3} + 1 + 3\right) = 9 - \frac{11}{3} = \frac{16}{3}.\]
+दोनों भागों को जोड़कर \(2\) से गुणा करने पर:
+\[A = 2\left(\frac{7}{3} + \frac{16}{3}\right) = 2 \cdot \frac{23}{3} = \frac{46}{3} \approx 15.3333\ldots\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x = 0\) पर ऊर्ध्वाधर ऊँचाई \(2 - 1 = 1\), \(x = 1\) पर \(4 - 0 = 4\) तथा \(x = 3\) पर \(8 - 8 = 0\) है। क्षेत्रफल धनात्मक है और \(0\) तथा \(2 \times 3 \times 8 = 48\) के बीच है, अतः \(\frac{46}{3}\) तर्कसंगत है। दशमलव के दो स्थानों तक ट्रंकेट करने पर \(15.33\) प्राप्त होता है।&lt;br/&gt;
+अंतिम उत्तर \(15.33\) है।&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>15.33</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:ch008-integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral using symmetry and functional equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a continuous function satisfying&lt;/p&gt;\[f(x) + f(2 - x) = x^2 - 2x + 4 \quad \text{for all } x \in \mathbb{R}.\]&lt;p&gt;Evaluate the definite integral&lt;/p&gt;\[I = \int_{0}^{2} \left( f(x) + \frac{\pi \sin\!\left(\frac{\pi x}{2}\right)}{1 + 2^{x - 1}} \right) dx.\]</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a continuous function \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f(x) + f(2 - x) = x^2 - 2x + 4\) for all \(x \in \mathbb{R}\). We need to evaluate the definite integral \(I = \int_{0}^{2} \left( f(x) + \frac{\pi \sin(\pi x / 2)}{1 + 2^{x - 1}} \right) dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Both \(f(x)\) and \(\frac{\pi \sin(\pi x / 2)}{1 + 2^{x - 1}}\) are continuous on the closed interval \([0, 2]\), so the integral can be split into two definite integrals, \(I = I_1 + I_2\), where \(I_1 = \int_{0}^{2} f(x)\,dx\) and \(I_2 = \int_{0}^{2} \frac{\pi \sin(\pi x / 2)}{1 + 2^{x - 1}}\,dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the King's property of definite integrals: \[\int_{a}^{b} g(x)\,dx = \int_{a}^{b} g(a + b - x)\,dx.\] Here \(a = 0\) and \(b = 2\), so \(a + b - x = 2 - x\). We also use the trigonometric identity \(\sin(\pi - \theta) = \sin \theta\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, evaluate \(I_1 = \int_{0}^{2} f(x)\,dx\). Replacing \(x\) with \(2 - x\) gives \(I_1 = \int_{0}^{2} f(2 - x)\,dx\). Adding the two expressions for \(I_1\): \[2I_1 = \int_{0}^{2} \big(f(x) + f(2 - x)\big)\,dx = \int_{0}^{2} (x^2 - 2x + 4)\,dx.\] Integrating term by term: \[2I_1 = \left[ \frac{x^3}{3} - x^2 + 4x \right]_{0}^{2} = \left(\frac{8}{3} - 4 + 8\right) - 0 = \frac{20}{3}.\] Dividing by \(2\) yields \(I_1 = \frac{10}{3}\).&lt;br/&gt;&lt;br/&gt;Next, evaluate \(I_2 = \int_{0}^{2} \frac{\pi \sin(\pi x / 2)}{1 + 2^{x - 1}}\,dx\). Replacing \(x\) with \(2 - x\), we note that \(\sin\!\left(\frac{\pi(2 - x)}{2}\right) = \sin\!\left(\pi - \frac{\pi x}{2}\right) = \sin\!\left(\frac{\pi x}{2}\right)\) and \(2^{(2 - x) - 1} = 2^{1 - x} = \frac{1}{2^{x - 1}}\). Thus: \[I_2 = \int_{0}^{2} \frac{\pi \sin(\pi x / 2)}{1 + 2^{1 - x}}\,dx = \int_{0}^{2} \frac{2^{x - 1} \cdot \pi \sin(\pi x / 2)}{2^{x - 1} + 1}\,dx.\] Adding the two expressions for \(I_2\): \[2I_2 = \int_{0}^{2} \pi \sin\!\left(\frac{\pi x}{2}\right) \left(\frac{1 + 2^{x - 1}}{1 + 2^{x - 1}}\right) dx = \int_{0}^{2} \pi \sin\!\left(\frac{\pi x}{2}\right) dx.\] Integrating gives: \[2I_2 = \pi \left[ -\frac{2}{\pi} \cos\!\left(\frac{\pi x}{2}\right) \right]_{0}^{2} = -2\big(\cos \pi - \cos 0\big) = -2(-1 - 1) = 4.\] Dividing by \(2\) yields \(I_2 = 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Combining both parts, \(I = I_1 + I_2 = \frac{10}{3} + 2 = \frac{16}{3}\). Note that \(x^2 - 2x + 4 = (x - 1)^2 + 3\) is symmetric about \(x = 1\), so \(f(x) = \frac{1}{2}(x^2 - 2x + 4)\) is a valid continuous solution of the functional equation, and \(\frac{\pi \sin(\pi x / 2)}{1 + 2^{x - 1}} &gt; 0\) on \((0, 2)\), confirming \(I &gt; \frac{10}{3}\). Therefore, the value of the definite integral is \(\dfrac{16}{3}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{13}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{22}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{16}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{26}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Properties of reciprocal system of unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that&lt;/p&gt;\[\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \frac{1}{2} \quad \text{and} \quad [\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0.\]&lt;p&gt;Define the vectors&lt;/p&gt;\[\vec{p} = \frac{\vec{b} \times \vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]}, \qquad \vec{q} = \frac{\vec{c} \times \vec{a}}{[\vec{a}\ \vec{b}\ \vec{c}]}, \qquad \vec{s} = \frac{\vec{a} \times \vec{b}}{[\vec{a}\ \vec{b}\ \vec{c}]}.\]&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c}\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), pairwise dot products \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\), and positive scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). The vectors \(\vec{p}, \vec{q}, \vec{s}\) form the reciprocal triad to \(\vec{a}, \vec{b}, \vec{c}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\), the triad \((\vec{a}, \vec{b}, \vec{c})\) is right-handed and non-coplanar, so \([\vec{a}\ \vec{b}\ \vec{c}] = +\sqrt{[\vec{a}\ \vec{b}\ \vec{c}]^2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The square of the scalar triple product is given by the Gram determinant: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\] 2. For the reciprocal system, \([\vec{p}\ \vec{q}\ \vec{s}] = \frac{1}{[\vec{a}\ \vec{b}\ \vec{c}]}\). 3. Dot product of cross products: \((\vec{u}\times\vec{v})\cdot(\vec{w}\times\vec{z}) = (\vec{u}\cdot\vec{w})(\vec{v}\cdot\vec{z}) - (\vec{u}\cdot\vec{z})(\vec{v}\cdot\vec{w})\). 4. Vector triple product identity: \((\vec{u}\times\vec{v})\times(\vec{v}\times\vec{w}) = [\vec{u}\ \vec{v}\ \vec{w}]\vec{v}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]\): \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\] Since \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\), we get \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}}\).&lt;br/&gt;&lt;br/&gt;Next, evaluate \([\vec{p}\ \vec{q}\ \vec{s}]\): Using the vector identity \((\vec{b}\times\vec{c})\cdot\big((\vec{c}\times\vec{a})\times(\vec{a}\times\vec{b})\big) = [\vec{a}\ \vec{b}\ \vec{c}]^2\), we obtain: \[[\vec{p}\ \vec{q}\ \vec{s}] = \frac{[\vec{a}\ \vec{b}\ \vec{c}]^2}{[\vec{a}\ \vec{b}\ \vec{c}]^3} = \frac{1}{[\vec{a}\ \vec{b}\ \vec{c}]} = \sqrt{2}.\] Thus, \([\vec{p}\ \vec{q}\ \vec{s}] = \sqrt{2}\) is correct.&lt;br/&gt;&lt;br/&gt;Next, find the magnitudes and pairwise dot products of \(\vec{p}, \vec{q}, \vec{s}\): Since the angle between any two of \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{\pi}{3}\), we have \(|\vec{b}\times\vec{c}| = |\vec{c}\times\vec{a}| = |\vec{a}\times\vec{b}| = \sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\). Therefore: \[|\vec{p}| = |\vec{q}| = |\vec{s}| = \frac{\sqrt{3}/2}{1/\sqrt{2}} = \sqrt{\frac{3}{2}}.\] Now compute \(\vec{p}\cdot\vec{q}\): \[(\vec{b}\times\vec{c})\cdot(\vec{c}\times\vec{a}) = (\vec{b}\cdot\vec{c})(\vec{c}\cdot\vec{a}) - (\vec{b}\cdot\vec{a})(\vec{c}\cdot\vec{c}) = \frac{1}{2}\cdot\frac{1}{2} - \frac{1}{2}\cdot 1 = -\frac{1}{4}.\] Dividing by \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \frac{1}{2}\) gives \(\vec{p}\cdot\vec{q} = -\frac{1}{2}\). By symmetry, \(\vec{q}\cdot\vec{s} = \vec{s}\cdot\vec{p} = -\frac{1}{2}\).&lt;br/&gt;&lt;br/&gt;For the angle \(\phi\) between \(\vec{p}\) and \(\vec{q}\): \[\cos\phi = \frac{\vec{p}\cdot\vec{q}}{|\vec{p}||\vec{q}|} = \frac{-1/2}{3/2} = -\frac{1}{3},\] so \(\phi = \cos^{-1}\!\left(-\frac{1}{3}\right)\), not \(\cos^{-1}\!\left(\frac{1}{3}\right)\).&lt;br/&gt;&lt;br/&gt;For \(|\vec{p} + \vec{q} + \vec{s}|\): \[|\vec{p} + \vec{q} + \vec{s}|^2 = |\vec{p}|^2 + |\vec{q}|^2 + |\vec{s}|^2 + 2(\vec{p}\cdot\vec{q} + \vec{q}\cdot\vec{s} + \vec{s}\cdot\vec{p}) = \frac{3}{2} + \frac{3}{2} + \frac{3}{2} + 2\left(-\frac{1}{2} - \frac{1}{2} - \frac{1}{2}\right) = \frac{9}{2} - 3 = \frac{3}{2}.\] Taking the square root gives \(|\vec{p} + \vec{q} + \vec{s}| = \sqrt{\frac{3}{2}}\), which is correct.&lt;br/&gt;&lt;br/&gt;Finally, compute \(\vec{p}\times\vec{q}\): \[\vec{p}\times\vec{q} = \frac{(\vec{b}\times\vec{c})\times(\vec{c}\times\vec{a})}{[\vec{a}\ \vec{b}\ \vec{c}]^2} = \frac{[\vec{b}\ \vec{c}\ \vec{a}]\vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]^2} = \frac{\vec{c}}{[\vec{a}\ \vec{b}\ \vec{c}]} = \sqrt{2}\,\vec{c},\] not \(\frac{\vec{c}}{\sqrt{2}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking consistency, \((\vec{p}\times\vec{q})\cdot\vec{s} = \sqrt{2}\,\vec{c}\cdot\vec{s} = \sqrt{2}(1) = \sqrt{2}\), which matches \([\vec{p}\ \vec{q}\ \vec{s}] = \sqrt{2}\). Therefore, the correct statements are \([\vec{p}\ \vec{q}\ \vec{s}] = \sqrt{2}\) and \(\left|\vec{p} + \vec{q} + \vec{s}\right| = \sqrt{\dfrac{3}{2}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\([\vec{p}\ \vec{q}\ \vec{s}] = \sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{p}\) and \(\vec{q}\) is \(\cos^{-1}\!\left(\dfrac{1}{3}\right)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\left|\vec{p} + \vec{q} + \vec{s}\right| = \sqrt{\dfrac{3}{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{p} \times \vec{q} = \dfrac{\vec{c}}{\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Integral equation via linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : (0, \infty) \to \mathbb{R}\) be a differentiable function satisfying&lt;/p&gt;\[f(x) = \frac{5}{2}x + \int_{1}^{x} \frac{f(t)}{t}\,dt \quad \text{for all } x &amp;gt; 0.\]&lt;p&gt;Find the value of&lt;/p&gt;\[I = \int_{1}^{e} \frac{f(x)}{x^2}\,dx.\]&lt;p&gt;(Enter your answer truncated to at most two decimal places.)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(f : (0, \infty) \to \mathbb{R}\) satisfying the integral equation \(f(x) = \frac{5}{2}x + \int_{1}^{x} \frac{f(t)}{t}\,dt\) for all \(x &amp;gt; 0\). We need to find \(I = \int_{1}^{e} \frac{f(x)}{x^2}\,dx\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is differentiable on \((0, \infty)\) and \(t &amp;gt; 0\), the integrand \(\frac{f(t)}{t}\) is continuous on \((0, \infty)\), allowing us to apply the Fundamental Theorem of Calculus to differentiate the integral with respect to \(x\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Fundamental Theorem of Calculus: \(\frac{d}{dx}\left(\int_{a}^{x} g(t)\,dt\right) = g(x)\).&lt;br/&gt;2. Linear first-order differential equation: \(y'(x) + P(x)y(x) = Q(x)\) has integrating factor \(\mu(x) = e^{\int P(x)\,dx}\).&lt;br/&gt;3. Substitution method in definite integrals.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, substitute \(x = 1\) into the given integral equation to find the initial condition: \[f(1) = \frac{5}{2}(1) + \int_{1}^{1} \frac{f(t)}{t}\,dt = \frac{5}{2}.\] Next, differentiate both sides of the equation with respect to \(x\): \[f'(x) = \frac{5}{2} + \frac{f(x)}{x}.\] Rearranging gives a first-order linear differential equation: \[f'(x) - \frac{1}{x}f(x) = \frac{5}{2}.\] The integrating factor is: \[\mu(x) = e^{-\int \frac{1}{x}\,dx} = e^{-\ln x} = \frac{1}{x} \quad (x &amp;gt; 0).\] Multiplying the differential equation by \(\frac{1}{x}\): \[\frac{d}{dx}\left(\frac{f(x)}{x}\right) = \frac{5}{2x}.\] Integrating both sides with respect to \(x\): \[\frac{f(x)}{x} = \frac{5}{2}\ln x + C.\] Using the initial condition \(f(1) = \frac{5}{2}\): \[\frac{5/2}{1} = \frac{5}{2}\ln(1) + C \implies C = \frac{5}{2}.\] Thus, \[f(x) = \frac{5}{2}x(\ln x + 1).\] Now substitute \(f(x)\) into the target integral \(I\): \[I = \int_{1}^{e} \frac{f(x)}{x^2}\,dx = \frac{5}{2}\int_{1}^{e} \frac{\ln x + 1}{x}\,dx.\] Let \(u = \ln x + 1\), so \(du = \frac{1}{x}\,dx\). When \(x = 1\), \(u = 1\); when \(x = e\), \(u = 2\). Therefore: \[I = \frac{5}{2}\int_{1}^{2} u\,du = \frac{5}{2}\left[\frac{u^2}{2}\right]_{1}^{2} = \frac{5}{4}(4 - 1) = \frac{15}{4} = 3.75.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(x) = \frac{5}{2}x(\ln x + 1)\) back into the original equation: \(\frac{5}{2}x + \int_1^x \frac{5}{2}(\ln t + 1)\,dt = \frac{5}{2}x + \frac{5}{2}[t \ln t]_1^x = \frac{5}{2}x(\ln x + 1) = f(x)\), which verifies the solution. Thus, the exact value of \(I\) is \(3.75\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

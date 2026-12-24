@@ -1,0 +1,515 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_Q01 - Venturi meter flow rate with manometer</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Water of density \(\rho_w = 1.0 \times 10^3\text{ kg m}^{-3}\) flows steadily through a horizontal Venturi meter having cross-sectional areas \(A_1 = 3.0 \times 10^{-3}\text{ m}^2\) at the wider section and \(A_2 = 1.0 \times 10^{-3}\text{ m}^2\) at the throat, as shown in the diagram. The two sections are connected to a U-tube manometer containing an immiscible liquid of density \(\rho_m = 2.6 \times 10^3\text{ kg m}^{-3}\). If the difference in the levels of the manometric liquid in the two limbs is \(h = 0.25\text{ m}\) and \(g = 10\text{ m s}^{-2}\), what is the volume flow rate of water through the pipe?&lt;/p&gt;
+&lt;p&gt;&lt;svg viewBox="0 0 520 270" width="500" height="260" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect x="0" y="0" width="520" height="270" fill="#ffffff"/&gt;
+  &lt;!-- Main Venturi Pipe --&gt;
+  &lt;path d="M 40,45 L 150,45 L 220,75 L 280,75 L 350,45 L 480,45" fill="none" stroke="#1e293b" stroke-width="2.5"/&gt;
+  &lt;path d="M 40,125 L 150,125 L 220,95 L 280,95 L 350,125 L 480,125" fill="none" stroke="#1e293b" stroke-width="2.5"/&gt;
+  &lt;!-- Water shading inside pipe --&gt;
+  &lt;polygon points="40,47 150,47 220,77 280,77 350,47 480,47 480,123 350,123 280,93 220,93 150,123 40,123" fill="#dbeafe" opacity="0.7"/&gt;
+  &lt;!-- Flow arrows --&gt;
+  &lt;line x1="60" y1="85" x2="115" y2="85" stroke="#1d4ed8" stroke-width="2"/&gt;
+  &lt;polygon points="115,80 127,85 115,90" fill="#1d4ed8"/&gt;
+  &lt;line x1="395" y1="85" x2="450" y2="85" stroke="#1d4ed8" stroke-width="2"/&gt;
+  &lt;polygon points="450,80 462,85 450,90" fill="#1d4ed8"/&gt;
+  &lt;!-- Labels A1, A2 --&gt;
+  &lt;text x="95" y="36" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle"&gt;A₁&lt;/text&gt;
+  &lt;text x="250" y="64" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle"&gt;A₂&lt;/text&gt;
+  &lt;!-- U-tube Manometer --&gt;
+  &lt;path d="M 110,125 L 110,215 A 70,40 0 0,0 250,215 L 250,95" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;path d="M 124,125 L 124,210 A 56,30 0 0,0 236,210 L 236,95" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;!-- Water in U-tube limbs --&gt;
+  &lt;rect x="111" y="125" width="12" height="80" fill="#dbeafe"/&gt;
+  &lt;rect x="237" y="95" width="12" height="75" fill="#dbeafe"/&gt;
+  &lt;!-- Manometric liquid --&gt;
+  &lt;path d="M 111,205 L 111,215 A 69,39 0 0,0 249,215 L 249,170 L 237,170 L 237,210 A 57,31 0 0,1 123,210 L 123,205 Z" fill="#f59e0b" opacity="0.85"/&gt;
+  &lt;!-- Height difference h --&gt;
+  &lt;line x1="124" y1="205" x2="295" y2="205" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/&gt;
+  &lt;line x1="250" y1="170" x2="295" y2="170" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/&gt;
+  &lt;line x1="285" y1="170" x2="285" y2="205" stroke="#dc2626" stroke-width="1.5"/&gt;
+  &lt;polygon points="282,175 285,170 288,175" fill="#dc2626"/&gt;
+  &lt;polygon points="282,200 285,205 288,200" fill="#dc2626"/&gt;
+  &lt;text x="305" y="192" font-family="sans-serif" font-size="14" fill="#dc2626"&gt;h = 0.25 m&lt;/text&gt;
+  &lt;text x="180" y="258" font-family="sans-serif" font-size="13" fill="#92400e" text-anchor="middle"&gt;Manometric liquid (ρₘ)&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the Venturi meter and manometer diagram, water of density \(\rho_w = 1.0 \times 10^3\text{ kg m}^{-3}\) flows horizontally from a wider cross-section of area \(A_1 = 3.0 \times 10^{-3}\text{ m}^2\) to a narrow throat of area \(A_2 = 1.0 \times 10^{-3}\text{ m}^2\). The manometric liquid has density \(\rho_m = 2.6 \times 10^3\text{ kg m}^{-3}\), the level difference between the two limbs is \(h = 0.25\text{ m}\), and \(g = 10\text{ m s}^{-2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Assume steady, incompressible, non-viscous (streamline) flow along the horizontal central axis of the pipe. Hydrostatic equilibrium holds in the vertical U-tube manometer limbs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Equation of continuity: \(A_1 v_1 = A_2 v_2 = Q\), where \(Q\) is the volume flow rate.&lt;br/&gt;2. Bernoulli's equation for horizontal flow: \(P_1 + \frac{1}{2}\rho_w v_1^2 = P_2 + \frac{1}{2}\rho_w v_2^2\).&lt;br/&gt;3. Manometric pressure difference: \(P_1 - P_2 = (\rho_m - \rho_w) g h\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the pressure difference between the wider section and the throat:&lt;br/&gt;\[\Delta P = P_1 - P_2 = (2.6 \times 10^3 - 1.0 \times 10^3) \times 10 \times 0.25 = 1600 \times 2.5 = 4000\text{ Pa}.\]&lt;br/&gt;From continuity, \(v_2 = \frac{A_1}{A_2} v_1 = \frac{3.0 \times 10^{-3}}{1.0 \times 10^{-3}} v_1 = 3v_1\).&lt;br/&gt;Substituting into Bernoulli's equation:&lt;br/&gt;\[\frac{1}{2}\rho_w (v_2^2 - v_1^2) = \Delta P \implies \frac{1}{2}(1000)(9v_1^2 - v_1^2) = 4000.\]&lt;br/&gt;\[4000 v_1^2 = 4000 \implies v_1 = 1.0\text{ m s}^{-1}.\]&lt;br/&gt;Therefore, the volume flow rate is:&lt;br/&gt;\[Q = A_1 v_1 = 3.0 \times 10^{-3}\text{ m}^3\text{ s}^{-1} = 3.0\text{ L s}^{-1}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking units: \(\text{m}^2 \times \text{m s}^{-1} = \text{m}^3\text{ s}^{-1}\), and \(1\text{ m}^3 = 10^3\text{ L}\), so \(3.0 \times 10^{-3}\text{ m}^3\text{ s}^{-1} = 3.0\text{ L s}^{-1}\). The speed at the throat is \(v_2 = 3.0\text{ m s}^{-1}\), which is physically reasonable. The volume flow rate of water is \(3.0\text{ L s}^{-1}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(1.5\text{ L s}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(3.0\text{ L s}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(4.5\text{ L s}^{-1}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6.0\text{ L s}^{-1}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_ELECTROMAGNETISM_Q02 - Charge flow in switched RC bridge circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In the circuit shown below, the ideal battery has EMF \(E = 20\text{ V}\), the resistances are \(R_1 = 4\,\Omega\), \(R_2 = 6\,\Omega\), \(R_3 = 6\,\Omega\), and \(R_4 = 4\,\Omega\), and the capacitor has capacitance \(C = 5.0\,\mu\text{F}\). Initially, the switch \(S\) is open and the circuit has reached steady state. The switch \(S\) is then closed. What is the magnitude of the total charge that flows through the capacitor after \(S\) is closed until the new steady state is established?&lt;/p&gt;
+&lt;p&gt;&lt;svg viewBox="0 0 500 280" width="480" height="270" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect x="0" y="0" width="500" height="280" fill="#ffffff"/&gt;
+  &lt;!-- Outer loop wires --&gt;
+  &lt;polyline points="80,210 80,60 150,60" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;line x1="210" y1="60" x2="290" y2="60" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;polyline points="350,60 420,60 420,210 270,210" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;line x1="230" y1="210" x2="80" y2="210" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;!-- Lower branch --&gt;
+  &lt;line x1="80" y1="140" x2="150" y2="140" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;line x1="210" y1="140" x2="290" y2="140" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;line x1="350" y1="140" x2="420" y2="140" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;!-- R1, R2 --&gt;
+  &lt;rect x="150" y="50" width="60" height="20" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;text x="180" y="42" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#0f172a"&gt;R₁ = 4 Ω&lt;/text&gt;
+  &lt;rect x="290" y="50" width="60" height="20" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;text x="320" y="42" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#0f172a"&gt;R₂ = 6 Ω&lt;/text&gt;
+  &lt;!-- R3, R4 --&gt;
+  &lt;rect x="150" y="130" width="60" height="20" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;text x="180" y="122" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#0f172a"&gt;R₃ = 6 Ω&lt;/text&gt;
+  &lt;rect x="290" y="130" width="60" height="20" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;text x="320" y="122" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#0f172a"&gt;R₄ = 4 Ω&lt;/text&gt;
+  &lt;!-- Capacitor C between A(250,60) and B(250,140) --&gt;
+  &lt;line x1="250" y1="60" x2="250" y2="92" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;line x1="234" y1="92" x2="266" y2="92" stroke="#1e293b" stroke-width="2.5"/&gt;
+  &lt;line x1="234" y1="104" x2="266" y2="104" stroke="#1e293b" stroke-width="2.5"/&gt;
+  &lt;line x1="250" y1="104" x2="250" y2="140" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;text x="276" y="102" font-family="sans-serif" font-size="13" fill="#0f172a"&gt;C = 5.0 μF&lt;/text&gt;
+  &lt;!-- Switch S in parallel with R4 --&gt;
+  &lt;polyline points="265,140 265,180 305,180" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;line x1="305" y1="180" x2="338" y2="165" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;circle cx="305" cy="180" r="3" fill="#1e293b"/&gt;
+  &lt;circle cx="340" cy="180" r="3" fill="#1e293b"/&gt;
+  &lt;polyline points="340,180 375,180 375,140" fill="none" stroke="#1e293b" stroke-width="2"/&gt;
+  &lt;text x="322" y="198" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#dc2626"&gt;S&lt;/text&gt;
+  &lt;!-- Battery E at bottom --&gt;
+  &lt;line x1="245" y1="194" x2="245" y2="226" stroke="#1e293b" stroke-width="2.5"/&gt;
+  &lt;line x1="255" y1="201" x2="255" y2="219" stroke="#1e293b" stroke-width="4"/&gt;
+  &lt;text x="234" y="200" font-family="sans-serif" font-size="13" fill="#0f172a"&gt;+&lt;/text&gt;
+  &lt;text x="250" y="248" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#0f172a"&gt;E = 20 V&lt;/text&gt;
+  &lt;!-- Node dots and labels --&gt;
+  &lt;circle cx="250" cy="60" r="3.5" fill="#0f172a"/&gt;
+  &lt;text x="250" y="50" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#1d4ed8"&gt;A&lt;/text&gt;
+  &lt;circle cx="250" cy="140" r="3.5" fill="#0f172a"/&gt;
+  &lt;text x="242" y="156" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#1d4ed8"&gt;B&lt;/text&gt;
+  &lt;circle cx="80" cy="140" r="3.5" fill="#0f172a"/&gt;
+  &lt;text x="64" y="144" font-family="sans-serif" font-size="13" fill="#0f172a"&gt;P&lt;/text&gt;
+  &lt;circle cx="420" cy="140" r="3.5" fill="#0f172a"/&gt;
+  &lt;text x="434" y="144" font-family="sans-serif" font-size="13" fill="#0f172a"&gt;Q&lt;/text&gt;
+&lt;/svg&gt;&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the circuit schematic, an ideal battery of EMF \(E = 20\text{ V}\) maintains a constant potential difference between nodes \(P\) (positive) and \(Q\) (negative). Two parallel resistive branches connect \(P\) to \(Q\): the upper branch has \(R_1 = 4\,\Omega\) and \(R_2 = 6\,\Omega\) meeting at node \(A\), while the lower branch has \(R_3 = 6\,\Omega\) and \(R_4 = 4\,\Omega\) meeting at node \(B\). A capacitor \(C = 5.0\,\mu\text{F}\) is connected between \(A\) and \(B\), and a switch \(S\) is connected in parallel with \(R_4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Take the potential at node \(Q\) as the reference, \(V_Q = 0\text{ V}\), so \(V_P = 20\text{ V}\). In DC steady state, no current flows through the capacitor branch. Let \(q\) denote the charge on the plate of the capacitor connected to node \(A\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;In steady state, the potential at the junction of a resistive voltage divider between \(P\) and \(Q\) is given by \(V = V_P \frac{R_{\text{right}}}{R_{\text{left}} + R_{\text{right}}}\). The charge on the upper plate of the capacitor is \(q = C(V_A - V_B)\), and the charge flowing through the capacitor during a transition is \(\Delta q = q_f - q_i\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;When switch \(S\) is open, the steady-state potentials at nodes \(A\) and \(B\) are:&lt;br/&gt;\[V_A = 20 \times \frac{6}{4 + 6} = 12\text{ V}, \qquad V_B = 20 \times \frac{4}{6 + 4} = 8\text{ V}.\]&lt;br/&gt;Thus, the initial charge on the plate connected to \(A\) is:&lt;br/&gt;\[q_i = C(V_A - V_B) = (5.0\,\mu\text{F})(12\text{ V} - 8\text{ V}) = +20\,\mu\text{C}.\]&lt;br/&gt;When switch \(S\) is closed, resistor \(R_4\) is short-circuited, so node \(B\) is directly connected to node \(Q\):&lt;br/&gt;\[V_B' = V_Q = 0\text{ V}.\]&lt;br/&gt;Since the battery is ideal, the potential across the upper branch remains \(20\text{ V}\), so in the new steady state:&lt;br/&gt;\[V_A' = 12\text{ V}.\]&lt;br/&gt;The final charge on the plate connected to \(A\) is:&lt;br/&gt;\[q_f = C(V_A' - V_B') = (5.0\,\mu\text{F})(12\text{ V} - 0\text{ V}) = +60\,\mu\text{C}.\]&lt;br/&gt;Therefore, the magnitude of charge that flows through the capacitor is:&lt;br/&gt;\[|\Delta q| = |q_f - q_i| = |60\,\mu\text{C} - 20\,\mu\text{C}| = 40\,\mu\text{C}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The potential difference across the capacitor increases from \(4\text{ V}\) to \(12\text{ V}\), an increase of \(8\text{ V}\), which corresponds to an additional charge of \(5.0\,\mu\text{F} \times 8\text{ V} = 40\,\mu\text{C}\). The magnitude of charge flowing through the capacitor is \(40\,\mu\text{C}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(20\,\mu\text{C}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(30\,\mu\text{C}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(40\,\mu\text{C}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(60\,\mu\text{C}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-electromagnetic-waves] JEEADV_PHYSICS_EMWAVES_Q03 - Radiation pressure and energy density of EM waves</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the following two statements regarding plane electromagnetic waves in vacuum:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; When a plane electromagnetic wave of intensity \(I\) is completely absorbed by a flat surface of area \(A\) at normal incidence, the radiation pressure exerted on the surface is \(\dfrac{2I}{c}\), where \(c\) is the speed of light in vacuum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; In a plane electromagnetic wave propagating in vacuum, the time-averaged electric energy density is equal to the time-averaged magnetic energy density, and each equals half of the total time-averaged energy density.&lt;/p&gt;
+&lt;p&gt;Which of the following is correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;An electromagnetic wave carries both energy and linear momentum. When incident normally on a surface, the momentum transferred per unit time per unit area equals the radiation pressure. Inside a vacuum, the total energy density of a plane electromagnetic wave is shared between its oscillating electric and magnetic fields.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Statement&lt;/strong&gt;&lt;br/&gt;For a plane electromagnetic wave of intensity \(I\) (energy incident per unit area per unit time), the incident momentum per unit area per unit time is \(\frac{I}{c}\). When the wave is completely absorbed by the surface, the change in momentum per unit area per unit time is \(\frac{I}{c} - 0 = \frac{I}{c}\). Hence, the radiation pressure for complete absorption is \(\frac{I}{c}\) (whereas \(\frac{2I}{c}\) corresponds to complete reflection). Therefore, the first statement is incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Statement&lt;/strong&gt;&lt;br/&gt;In vacuum, the instantaneous electric and magnetic field amplitudes satisfy \(E_0 = c B_0\), and \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\). The time-averaged electric energy density is \(\langle u_E \rangle = \frac{1}{4}\varepsilon_0 E_0^2\), and the time-averaged magnetic energy density is \(\langle u_B \rangle = \frac{1}{4\mu_0} B_0^2 = \frac{1}{4\mu_0} \frac{E_0^2}{c^2} = \frac{1}{4}\varepsilon_0 E_0^2\). Thus, \(\langle u_E \rangle = \langle u_B \rangle = \frac{1}{2}\langle u_{\text{total}} \rangle\). Therefore, the second statement is correct.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first statement is incorrect, and the second statement is correct.&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Statement I is correct, but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is incorrect, but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:electromagnetic-waves</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-general] JEEADV_PHYSICS_GENERAL_Q04 - Error analysis in Young modulus experiment</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a Searle's apparatus experiment to determine Young's modulus \(Y\) of a steel wire, a load \(M = 4.0\text{ kg}\) (known with negligible error) produces an extension \(\Delta L = 1.00\text{ mm}\) in a wire of length \(L = 2.00\text{ m}\) and diameter \(d = 0.80\text{ mm}\). The length \(L\) is measured with a metre scale of least count \(1\text{ mm}\), the extension \(\Delta L\) is measured with a micrometer of least count \(0.01\text{ mm}\), and the diameter \(d\) is measured with a screw gauge of pitch \(0.5\text{ mm}\) having \(100\) divisions on its circular scale (with zero error \(= 0\)). Take \(g = 10\text{ m s}^{-2}\) exactly and \(\pi \approx 3.14\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Load \(M = 4.0\text{ kg}\) (exact), \(g = 10\text{ m s}^{-2}\) (exact), wire length \(L = 2.00\text{ m}\) with uncertainty \(\delta L = 1\text{ mm} = 0.001\text{ m}\), extension \(\Delta L = 1.00\text{ mm}\) with uncertainty \(\delta(\Delta L) = 0.01\text{ mm}\), diameter \(d = 0.80\text{ mm}\), screw gauge pitch \(p = 0.5\text{ mm}\), and number of circular scale divisions \(N = 100\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The maximum fractional error in a derived quantity is obtained by taking the sum of the magnitudes of individual relative errors weighted by their respective exponents.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Least count of a screw gauge: \(\text{LC} = \frac{\text{pitch}}{N}\).&lt;br/&gt;2. Young's modulus: \(Y = \frac{F L}{A \Delta L} = \frac{4 M g L}{\pi d^2 \Delta L}\).&lt;br/&gt;3. Maximum fractional error: \(\frac{\delta Y}{Y} = \frac{\delta L}{L} + 2\frac{\delta d}{d} + \frac{\delta(\Delta L)}{\Delta L}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. The least count of the screw gauge is \(\text{LC} = \frac{0.5\text{ mm}}{100} = 0.005\text{ mm}\), so \(\delta d = 0.005\text{ mm}\).&lt;br/&gt;2. Individual percentage error contributions:&lt;br/&gt;   - From \(L\): \(\frac{\delta L}{L} \times 100\% = \frac{0.001}{2.00} \times 100\% = 0.05\%\).&lt;br/&gt;   - From \(d\): \(2\frac{\delta d}{d} \times 100\% = 2 \times \frac{0.005}{0.80} \times 100\% = 1.25\%\).&lt;br/&gt;   - From \(\Delta L\): \(\frac{\delta(\Delta L)}{\Delta L} \times 100\% = \frac{0.01}{1.00} \times 100\% = 1.00\%\).&lt;br/&gt;3. The maximum percentage error in \(Y\) is \(0.05\% + 1.25\% + 1.00\% = 2.30\%\). Notice that the error in diameter \(d\) contributes \(1.25\%\), which is the largest individual contribution.&lt;br/&gt;4. The calculated value of Young's modulus is:&lt;br/&gt;\[Y = \frac{4 \times 4.0 \times 10 \times 2.00}{3.14 \times (0.80 \times 10^{-3})^2 \times (1.00 \times 10^{-3})} = \frac{320}{3.14 \times 0.64 \times 10^{-9}} \approx 1.59 \times 10^{11}\text{ N m}^{-2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The least count of the screw gauge is \(0.005\text{ mm}\), the maximum percentage error in \(Y\) is \(2.30\%\), the measurement of diameter \(d\) makes the largest contribution to the fractional error in \(Y\), and the calculated value of \(Y\) is approximately \(1.59 \times 10^{11}\text{ N m}^{-2}\) (not \(3.18 \times 10^{11}\text{ N m}^{-2}\)).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The least count of the screw gauge is \(0.005\text{ mm}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The maximum percentage error in the determination of \(Y\) is \(2.30\%\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The measurement of diameter \(d\) contributes the largest share to the maximum fractional error in \(Y\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The calculated value of \(Y\) is approximately \(3.18 \times 10^{11}\text{ N m}^{-2}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:general</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_Q05 - Elliptical transfer orbit of a satellite</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A satellite of mass \(m\) is initially moving in a circular orbit of radius \(R\) and time period \(T_0\) around a planet of mass \(M\) (\(M \gg m\)). At a point \(P\) on its orbit, an onboard thruster fires instantaneously, increasing the speed of the satellite from \(v_0\) to \(\sqrt{\dfrac{3}{2}}\,v_0\) along the same tangential direction. Which of the following statements about the resulting orbit is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Initial circular orbit radius \(R\), orbital speed \(v_0 = \sqrt{\frac{GM}{R}}\), time period \(T_0 = 2\pi \sqrt{\frac{R^3}{GM}}\). At point \(P\) (distance \(r_p = R\)), the speed is instantaneously increased tangentially to \(v_p = \sqrt{\frac{3}{2}}v_0 = \sqrt{\frac{3GM}{2R}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Because \(M \gg m\), the planet remains stationary at one focus of the orbit. Since the impulse is purely tangential and \(v_p &amp;gt; v_0\) while \(v_p &amp;lt; \sqrt{2}v_0\) (escape speed), the new orbit is an ellipse with \(P\) as the perigee (closest approach).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Total mechanical energy in an elliptical orbit: \(E = \frac{1}{2}m v^2 - \frac{GMm}{r} = -\frac{GMm}{2a}\), where \(a\) is the semi-major axis.&lt;br/&gt;2. Conservation of angular momentum: \(m v_p r_p = m v_a r_a\).&lt;br/&gt;3. Geometry of ellipse: \(r_p = a(1 - e)\), \(r_a = a(1 + e)\), and \(r_p + r_a = 2a\).&lt;br/&gt;4. Kepler's third law: \(T' = 2\pi \sqrt{\frac{a^3}{GM}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;At perigee \(P\):&lt;br/&gt;\[E = \frac{1}{2}m \left(\frac{3GM}{2R}\right) - \frac{GMm}{R} = -\frac{GMm}{4R}.\]&lt;br/&gt;Equating this to \(-\frac{GMm}{2a}\):&lt;br/&gt;\[-\frac{GMm}{2a} = -\frac{GMm}{4R} \implies a = 2R.\]&lt;br/&gt;Thus, the apogee distance is:&lt;br/&gt;\[r_a = 2a - r_p = 4R - R = 3R.\]&lt;br/&gt;The eccentricity of the elliptical orbit is:&lt;br/&gt;\[e = \frac{r_a - r_p}{r_a + r_p} = \frac{3R - R}{3R + R} = \frac{1}{2}.\]&lt;br/&gt;By conservation of angular momentum, the minimum speed (at apogee) is:&lt;br/&gt;\[v_a = v_p \frac{r_p}{r_a} = \sqrt{\frac{3GM}{2R}} \cdot \frac{R}{3R} = \sqrt{\frac{GM}{6R}}.\]&lt;br/&gt;The time period of the new elliptical orbit is:&lt;br/&gt;\[T' = 2\pi \sqrt{\frac{(2R)^3}{GM}} = 2\sqrt{2}\, T_0.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(e = \frac{1}{2} \in (0, 1)\), the orbit is bound and elliptical. The maximum distance from the planet's centre is \(3R\), the eccentricity is \(\frac{1}{2}\), and the new time period is \(2\sqrt{2}\,T_0\). The minimum speed at apogee is \(\sqrt{\frac{GM}{6R}}\), not \(\sqrt{\frac{GM}{3R}}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The maximum distance of the satellite from the centre of the planet in the new orbit is \(3R\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The eccentricity of the new elliptical orbit is \(\dfrac{1}{2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The minimum speed of the satellite in the new orbit is \(\sqrt{\dfrac{GM}{3R}}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The time period of the new orbit is \(2\sqrt{2}\,T_0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-thermal-physics] JEEADV_PHYSICS_THERMAL_Q06 - Equilibrium of two gas chambers with diathermal piston</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An insulated horizontal cylinder of total internal volume \(3V_0\) is divided into two compartments \(A\) and \(B\) by a frictionless, thermally conducting (diathermal) piston that is initially held fixed. Compartment \(A\) (initial volume \(V_0\)) contains \(1\text{ mol}\) of an ideal monoatomic gas at temperature \(T_0\) and pressure \(P_0\). Compartment \(B\) (initial volume \(2V_0\)) contains \(1\text{ mol}\) of the same ideal monoatomic gas at temperature \(3T_0\). The piston is now released, and the system eventually reaches a state of thermodynamic equilibrium. Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Total volume \(V_{\text{total}} = 3V_0\), insulated outer cylinder (\(Q_{\text{total}} = 0\), \(W_{\text{total}} = 0\)). Compartment \(A\): \(n_A = 1\text{ mol}\), \(V_{A,i} = V_0\), \(T_{A,i} = T_0\), \(P_{A,i} = P_0 = \frac{RT_0}{V_0}\). Compartment \(B\): \(n_B = 1\text{ mol}\), \(V_{B,i} = 2V_0\), \(T_{B,i} = 3T_0\). Both gases are ideal monoatomic with \(C_V = \frac{3}{2}R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Because the piston is frictionless and diathermal, in the final equilibrium state both compartments must have the same pressure \(P_f\) and the same temperature \(T_f\). Because the outer cylinder is rigid and adiabatic, total internal energy is conserved.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Ideal gas law: \(P V = n R T\).&lt;br/&gt;2. Internal energy of an ideal monoatomic gas: \(U = \frac{3}{2} n R T\).&lt;br/&gt;3. Conservation of total internal energy: \(U_{A,i} + U_{B,i} = U_{A,f} + U_{B,f}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Total initial internal energy:&lt;br/&gt;\[U_{\text{total}} = \frac{3}{2}(1)R T_0 + \frac{3}{2}(1)R (3T_0) = 6 R T_0.\]&lt;br/&gt;At final equilibrium at common temperature \(T_f\):&lt;br/&gt;\[\frac{3}{2}(1 + 1) R T_f = 6 R T_0 \implies 3 R T_f = 6 R T_0 \implies T_f = 2T_0.\]&lt;br/&gt;Since \(n_A = n_B = 1\text{ mol}\), \(P_f\) is common, and \(T_f\) is common, the ideal gas law gives \(V_{A,f} = V_{B,f}\). Because \(V_{A,f} + V_{B,f} = 3V_0\):&lt;br/&gt;\[V_{A,f} = V_{B,f} = \frac{3}{2}V_0.\]&lt;br/&gt;The final common pressure is:&lt;br/&gt;\[P_f = \frac{n_A R T_f}{V_{A,f}} = \frac{R(2T_0)}{\frac{3}{2}V_0} = \frac{4}{3} \frac{RT_0}{V_0} = \frac{4}{3}P_0.\]&lt;br/&gt;Also, since the process involves spontaneous heat conduction across a finite temperature difference and damped motion of the piston in an isolated system, the total entropy of the universe increases (\(\Delta S_{\text{total}} &amp;gt; 0\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The final equilibrium temperature is \(2T_0\), the final volume of compartment \(A\) is \(\frac{3}{2}V_0\), and the final pressure is \(\frac{4}{3}P_0\). The total entropy of the two-compartment system increases rather than remaining zero.&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The final equilibrium temperature of the gas in both compartments is \(2T_0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The final equilibrium pressure in the cylinder is \(\dfrac{4}{3}P_0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The final volume occupied by the gas in compartment \(A\) is \(\dfrac{3}{2}V_0\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The total entropy change of the two-compartment system during this process is zero.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:thermal-physics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_ELECTROMAGNETISM_Q07 - Conducting rod on rails with RC load</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Two long, smooth, parallel horizontal conducting rails separated by a distance \(L\) are connected at one end through a resistor \(R\) in series with an initially uncharged capacitor \(C\). A uniform vertical magnetic field \(B\) acts perpendicular to the plane of the rails. A conducting rod of mass \(m\) and negligible resistance is placed perpendicular to the rails and given an initial velocity \(v_0\) away from the \(RC\) branch at \(t = 0\). Neglecting self-inductance of the loop, which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Rail separation \(L\), series load consisting of resistor \(R\) and initially uncharged capacitor \(C\) (\(q(0) = 0\)), uniform perpendicular magnetic field \(B\), rod mass \(m\) with zero resistance, initial velocity \(v_0\) at \(t = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(v(t)\) be the speed of the rod away from the \(RC\) branch, \(q(t)\) be the charge on the capacitor, and \(I(t) = \frac{dq}{dt}\) be the induced current opposing the motion of the rod.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Motional EMF: \(\mathcal{E} = B L v\).&lt;br/&gt;2. Kirchhoff's loop rule: \(B L v - I R - \frac{q}{C} = 0\).&lt;br/&gt;3. Magnetic braking force and Newton's second law: \(m \frac{dv}{dt} = -I B L = -B L \frac{dq}{dt}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Integrating Newton's second law from \(t = 0\) (where \(v = v_0, q = 0\)) to any time \(t\):&lt;br/&gt;\[m(v - v_0) = -B L q.\]&lt;br/&gt;As \(t \to \infty\), the current \(I \to 0\), so the rod reaches a constant terminal velocity \(v_f\) and the capacitor reaches a steady charge \(q_f\) satisfying \(B L v_f = \frac{q_f}{C}\), i.e., \(q_f = C B L v_f\). Substituting this into the momentum-charge relation:&lt;br/&gt;\[m(v_f - v_0) = -C B^2 L^2 v_f \implies v_f = \frac{m v_0}{m + C B^2 L^2}.\]&lt;br/&gt;The steady-state charge on the capacitor is:&lt;br/&gt;\[q_f = C B L v_f = \frac{m C B L v_0}{m + C B^2 L^2}.\]&lt;br/&gt;The total heat dissipated in the resistor \(R\) equals the loss in kinetic energy minus the energy stored in the capacitor:&lt;br/&gt;\[H = \frac{1}{2}m v_0^2 - \frac{1}{2}m v_f^2 - \frac{q_f^2}{2C}.\]&lt;br/&gt;Substituting \(v_f\) and \(q_f = C B L v_f\):&lt;br/&gt;\[H = \frac{1}{2}m v_0^2 - \frac{1}{2}(m + C B^2 L^2) v_f^2 = \frac{1}{2}m v_0^2 \left(1 - \frac{m}{m + C B^2 L^2}\right) = \frac{m C B^2 L^2 v_0^2}{2(m + C B^2 L^2)},\]&lt;br/&gt;which is independent of \(R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;In the limit \(C \to \infty\) (capacitor acts as a short circuit), \(v_f \to 0\) and \(H \to \frac{1}{2}m v_0^2\), which matches pure resistive braking. Thus, the terminal velocity is \(\frac{m v_0}{m + C B^2 L^2}\), the steady-state charge is \(\frac{m C B L v_0}{m + C B^2 L^2}\), and the total heat dissipated is independent of \(R\) and equal to \(\frac{m C B^2 L^2 v_0^2}{2(m + C B^2 L^2)}\). The rod does not come to rest.&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The rod attains a constant non-zero terminal velocity \(\dfrac{m v_0}{m + C B^2 L^2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The steady-state charge stored on the capacitor is \(\dfrac{m C B L v_0}{m + C B^2 L^2}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The total heat dissipated in the resistor \(R\) is \(\dfrac{m C B^2 L^2 v_0^2}{2(m + C B^2 L^2)}\), which is independent of \(R\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The rod eventually comes to rest as \(t \to \infty\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-general] JEEADV_PHYSICS_GENERAL_Q08 - Resonance column air length with end correction</text></name>
+    <questiontext format="html"><text>&lt;p&gt;In a resonance column experiment to determine the speed of sound in air, a tuning fork of frequency \(f_1 = 512\text{ Hz}\) produces the first resonance at an air column length \(l_1 = 16.0\text{ cm}\) and the second resonance at \(l_2 = 50.0\text{ cm}\). Assuming the end correction \(e\) remains unchanged, find the length (in \(\text{cm}\)) of the air column at the first resonance when the tuning fork is replaced by another one of frequency \(f_2 = 640\text{ Hz}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;First tuning fork frequency \(f_1 = 512\text{ Hz}\), first resonance length \(l_1 = 16.0\text{ cm}\), second resonance length \(l_2 = 50.0\text{ cm}\). Second tuning fork frequency \(f_2 = 640\text{ Hz}\). End correction \(e\) is constant.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The air column behaves as a pipe closed at one end (the water surface) and open at the top, with an antinode formed at a distance \(e\) above the open end.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For the first and second resonances at frequency \(f_1\): \(l_1 + e = \frac{\lambda_1}{4}\) and \(l_2 + e = \frac{3\lambda_1}{4}\).&lt;br/&gt;2. Wavelength and speed of sound: \(\lambda_1 = 2(l_2 - l_1)\), \(v = f_1 \lambda_1\).&lt;br/&gt;3. End correction: \(e = \frac{l_2 - 3l_1}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine the wavelength for \(f_1 = 512\text{ Hz}\):&lt;br/&gt;\[\lambda_1 = 2(l_2 - l_1) = 2(50.0 - 16.0) = 68.0\text{ cm} = 0.68\text{ m}.\]&lt;br/&gt;The speed of sound in the air column is:&lt;br/&gt;\[v = f_1 \lambda_1 = 512 \times 0.68 = 348.16\text{ m s}^{-1}.\]&lt;br/&gt;The end correction is:&lt;br/&gt;\[e = \frac{l_2 - 3l_1}{2} = \frac{50.0 - 3(16.0)}{2} = \frac{2.0}{2} = 1.0\text{ cm}.\]&lt;br/&gt;For the second tuning fork of frequency \(f_2 = 640\text{ Hz}\), the new wavelength is:&lt;br/&gt;\[\lambda_2 = \frac{v}{f_2} = \frac{348.16}{640} = 0.544\text{ m} = 54.4\text{ cm}.\]&lt;br/&gt;Thus, the air column length at the first resonance for \(f_2\) is:&lt;br/&gt;\[l_1' = \frac{\lambda_2}{4} - e = \frac{54.4}{4} - 1.0 = 13.6 - 1.0 = 12.6\text{ cm}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(f_2 &amp;gt; f_1\), the wavelength decreases, so the first resonance length \(l_1' = 12.6\text{ cm}\) is smaller than \(l_1 = 16.0\text{ cm}\), which is physically consistent. The required length is \(12.60\text{ cm}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12.6</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:general</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_Q09 - Kinetic energy of rolling sphere on accelerating plank</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A uniform solid sphere of mass \(M = 2.0\text{ kg}\) and radius \(R = 0.25\text{ m}\) is placed on a rough horizontal plank of mass \(m = 2.0\text{ kg}\) resting on a smooth horizontal floor. Starting from rest, a constant horizontal force \(F = 18\text{ N}\) is applied to the plank. Assuming the sphere rolls without slipping on the plank, find the total kinetic energy (in \(\text{J}\)) of the sphere at the instant when the plank has moved a distance \(d = 3.5\text{ m}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of solid sphere \(M = 2.0\text{ kg}\), radius \(R = 0.25\text{ m}\), mass of plank \(m = 2.0\text{ kg}\), applied horizontal force on plank \(F = 18\text{ N}\), displacement of plank \(d = 3.5\text{ m}\) from rest. Floor is smooth; sphere rolls without slipping on the plank.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Take the direction of \(F\) (to the right) as positive for linear acceleration. As the plank accelerates to the right, static friction \(f\) acts to the right on the bottom of the sphere and to the left on the plank. This friction produces a counterclockwise angular acceleration \(\alpha\) of the sphere about its centre of mass.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Plank equation of motion: \(F - f = m a_p\).&lt;br/&gt;2. Sphere translational and rotational equations: \(f = M a_s\) and \(f R = I \alpha = \frac{2}{5}M R^2 \alpha\).&lt;br/&gt;3. Rolling without slipping condition at the contact point: \(a_p = a_s + \alpha R\).&lt;br/&gt;4. Total kinetic energy of the sphere: \(K_s = \frac{1}{2}M v_s^2 + \frac{1}{2}I \omega^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the rotational equation of the sphere:&lt;br/&gt;\[f = \frac{2}{5}M \alpha R \implies M a_s = \frac{2}{5}M \alpha R \implies \alpha R = \frac{5}{2}a_s.\]&lt;br/&gt;Substituting into the no-slipping condition:&lt;br/&gt;\[a_p = a_s + \frac{5}{2}a_s = \frac{7}{2}a_s.\]&lt;br/&gt;Substituting \(f = M a_s\) and \(a_p = \frac{7}{2}a_s\) into the plank's equation of motion:&lt;br/&gt;\[F - M a_s = m \left(\frac{7}{2}a_s\right) \implies 18 = \left(2.0 + \frac{7}{2}(2.0)\right) a_s = 9.0 a_s \implies a_s = 2.0\text{ m s}^{-2}.\]&lt;br/&gt;Hence, \(a_p = \frac{7}{2}(2.0) = 7.0\text{ m s}^{-2}\) and \(\alpha R = \frac{5}{2}(2.0) = 5.0\text{ m s}^{-2}\).&lt;br/&gt;Time taken for the plank to move \(d = 3.5\text{ m}\) from rest:&lt;br/&gt;\[d = \frac{1}{2}a_p t^2 \implies 3.5 = \frac{1}{2}(7.0) t^2 \implies t = 1.0\text{ s}.\]&lt;br/&gt;At \(t = 1.0\text{ s}\), the sphere has \(v_s = a_s t = 2.0\text{ m s}^{-1}\) and \(\omega R = \alpha R t = 5.0\text{ m s}^{-1}\).&lt;br/&gt;Its total kinetic energy is:&lt;br/&gt;\[K_s = \frac{1}{2}M v_s^2 + \frac{1}{2}\left(\frac{2}{5}M R^2\right)\omega^2 = \frac{1}{2}(2.0)(2.0)^2 + \frac{1}{5}(2.0)(5.0)^2 = 4.0 + 10.0 = 14.0\text{ J}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking energy conservation: total work done by \(F\) is \(W = F d = 18 \times 3.5 = 63\text{ J}\). At \(t = 1.0\text{ s}\), the plank's speed is \(v_p = 7.0\text{ m s}^{-1}\), so its kinetic energy is \(\frac{1}{2}(2.0)(7.0)^2 = 49\text{ J}\). Since \(49\text{ J} + 14\text{ J} = 63\text{ J}\), mechanical energy is conserved (static friction does zero net work). The kinetic energy of the sphere is \(14\text{ J}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>14</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-thermal-physics] JEEADV_PHYSICS_THERMAL_Q10 - Steady state heat conduction melting ice</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A composite rod is formed by joining two cylindrical rods \(A\) and \(B\) of identical cross-sectional area \(S = 2.0 \times 10^{-4}\text{ m}^2\) end-to-end. Rod \(A\) has length \(L_A = 0.32\text{ m}\) and thermal conductivity \(k_A = 160\text{ W m}^{-1}\text{ K}^{-1}\), while rod \(B\) has length \(L_B = 0.36\text{ m}\) and thermal conductivity \(k_B = 120\text{ W m}^{-1}\text{ K}^{-1}\). The free end of \(A\) is maintained at \(100^\circ\text{C}\), and the free end of \(B\) is kept in contact with a large block of ice at \(0^\circ\text{C}\). Neglecting lateral heat losses, find the mass of ice (in grams) that melts in \(7.0\text{ minutes}\) after steady state is reached. (Take the latent heat of fusion of ice as \(L_f = 3.36 \times 10^5\text{ J kg}^{-1}\)).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Cross-sectional area \(S = 2.0 \times 10^{-4}\text{ m}^2\), \(L_A = 0.32\text{ m}\), \(k_A = 160\text{ W m}^{-1}\text{ K}^{-1}\), \(L_B = 0.36\text{ m}\), \(k_B = 120\text{ W m}^{-1}\text{ K}^{-1}\). End temperatures: \(T_1 = 100^\circ\text{C}\), \(T_2 = 0^\circ\text{C}\). Time \(t = 7.0\text{ min} = 420\text{ s}\). Latent heat of fusion \(L_f = 3.36 \times 10^5\text{ J kg}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;One-dimensional steady-state heat conduction occurs with no radial heat loss, so the two rods are in thermal series carrying the same heat current \(H\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Thermal resistance of a rod: \(R_{\text{th}} = \frac{L}{k S}\).&lt;br/&gt;2. Series thermal resistance: \(R_{\text{eq}} = R_A + R_B\).&lt;br/&gt;3. Heat current: \(H = \frac{\Delta T}{R_{\text{eq}}}\), and total heat transferred in time \(t\): \(Q = H t = m L_f\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the thermal resistances:&lt;br/&gt;\[R_A = \frac{0.32}{160 \times 2.0 \times 10^{-4}} = \frac{0.32}{0.032} = 10\text{ K W}^{-1},\]&lt;br/&gt;\[R_B = \frac{0.36}{120 \times 2.0 \times 10^{-4}} = \frac{0.36}{0.024} = 15\text{ K W}^{-1}.\]&lt;br/&gt;Equivalent thermal resistance: \(R_{\text{eq}} = 10 + 15 = 25\text{ K W}^{-1}\).&lt;br/&gt;Steady-state heat current:&lt;br/&gt;\[H = \frac{100 - 0}{25} = 4.0\text{ W}.\]&lt;br/&gt;Total heat delivered to the ice in \(t = 420\text{ s}\):&lt;br/&gt;\[Q = 4.0 \times 420 = 1680\text{ J}.\]&lt;br/&gt;Mass of ice melted:&lt;br/&gt;\[m = \frac{Q}{L_f} = \frac{1680}{3.36 \times 10^5} = 5.0 \times 10^{-3}\text{ kg} = 5.0\text{ g}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All units are consistent in SI and converted cleanly to grams. The mass of ice melted in \(7.0\text{ minutes}\) is \(5.0\text{ g}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:thermal-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_ELECTROMAGNETISM_Q11 - Electrostatic self-energy of non-uniformly charged sphere</text></name>
+    <questiontext format="html"><text>&lt;p&gt;A solid non-conducting sphere of radius \(R = 0.30\text{ m}\) carries a total charge \(Q = 6.0\,\mu\text{C}\) distributed with a spherically symmetric volume charge density \(\rho(r) = \dfrac{k}{r}\) for \(0 &amp;lt; r \le R\), where \(k\) is a positive constant. Taking \(\dfrac{1}{4\pi\varepsilon_0} = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\), find the total electrostatic potential energy (self-energy, in \(\text{J}\)) of this charge distribution.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Radius \(R = 0.30\text{ m}\), total charge \(Q = 6.0\,\mu\text{C} = 6.0 \times 10^{-6}\text{ C}\), volume charge density \(\rho(r) = \frac{k}{r}\) for \(0 &amp;lt; r \le R\) and \(\rho(r) = 0\) for \(r &amp;gt; R\). Coulomb constant \(\frac{1}{4\pi\varepsilon_0} = 9.0 \times 10^9\text{ N m}^2\text{ C}^{-2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The electrostatic self-energy is the total energy stored in the electric field throughout all space, with zero potential energy reference when all infinitesimal charges are infinitely separated.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Gauss's law: \(E(r) = \frac{q_{\text{enc}}(r)}{4\pi\varepsilon_0 r^2}\).&lt;br/&gt;2. Electrostatic energy density: \(u = \frac{1}{2}\varepsilon_0 E^2\), so \(U = \int_0^\infty \frac{1}{2}\varepsilon_0 E^2 (4\pi r^2\,dr)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the charge enclosed within radius \(r \le R\):&lt;br/&gt;\[q_{\text{enc}}(r) = \int_0^r \frac{k}{r'} (4\pi r'^2\,dr') = 4\pi k \int_0^r r'\,dr' = 2\pi k r^2.\]&lt;br/&gt;Setting \(r = R\) gives the total charge \(Q = 2\pi k R^2\), so \(k = \frac{Q}{2\pi R^2}\).&lt;br/&gt;For \(r \le R\), the electric field is:&lt;br/&gt;\[E_{\text{in}}(r) = \frac{2\pi k r^2}{4\pi\varepsilon_0 r^2} = \frac{k}{2\varepsilon_0} = \frac{Q}{4\pi\varepsilon_0 R^2} \quad (\text{constant}).\]&lt;br/&gt;For \(r &amp;gt; R\), \(E_{\text{out}}(r) = \frac{Q}{4\pi\varepsilon_0 r^2}\).&lt;br/&gt;The energy stored inside the sphere is:&lt;br/&gt;\[U_{\text{in}} = \frac{1}{2}\varepsilon_0 \left(\frac{Q}{4\pi\varepsilon_0 R^2}\right)^2 \left(\frac{4}{3}\pi R^3\right) = \frac{Q^2}{24\pi\varepsilon_0 R}.\]&lt;br/&gt;The energy stored outside the sphere is:&lt;br/&gt;\[U_{\text{out}} = \int_R^\infty \frac{1}{2}\varepsilon_0 \left(\frac{Q}{4\pi\varepsilon_0 r^2}\right)^2 (4\pi r^2\,dr) = \frac{Q^2}{8\pi\varepsilon_0 R}.\]&lt;br/&gt;Total electrostatic self-energy:&lt;br/&gt;\[U = U_{\text{in}} + U_{\text{out}} = \frac{Q^2}{24\pi\varepsilon_0 R} + \frac{3Q^2}{24\pi\varepsilon_0 R} = \frac{Q^2}{6\pi\varepsilon_0 R} = \frac{2}{3} \left(\frac{1}{4\pi\varepsilon_0}\right)\frac{Q^2}{R}.\]&lt;br/&gt;Substituting the numerical values:&lt;br/&gt;\[U = \frac{2}{3} \times (9.0 \times 10^9) \times \frac{(6.0 \times 10^{-6})^2}{0.30} = 6.0 \times 10^9 \times \frac{36 \times 10^{-12}}{0.30} = 6.0 \times 10^9 \times 1.2 \times 10^{-10} = 0.72\text{ J}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For a uniformly charged sphere, \(U = \frac{3}{5}\frac{Q^2}{4\pi\varepsilon_0 R}\); here charge is more concentrated near the centre (\(\rho \propto 1/r\)), so the self-energy coefficient \(\frac{2}{3} \approx 0.667\) is slightly larger than \(\frac{3}{5} = 0.60\), which is physically expected. The total electrostatic potential energy is \(0.72\text{ J}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.72</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_Q12 - Stem 1 Q1 Acceleration of centre of mass</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; Two blocks \(A\) and \(B\) of masses \(m_A = 2.0\text{ kg}\) and \(m_B = 4.0\text{ kg}\) are connected by a massless spring of force constant \(k = 600\text{ N m}^{-1}\) and rest on a smooth horizontal surface. Initially, the spring is at its natural length and both blocks are at rest. At \(t = 0\), a constant horizontal force \(F = 18\text{ N}\) begins to act on block \(B\) towards the right (away from block \(A\)).&lt;/p&gt;
+&lt;p&gt;Find the acceleration (in \(\text{m s}^{-2}\)) of the centre of mass of the two-block system for \(t &amp;gt; 0\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Masses \(m_A = 2.0\text{ kg}\) and \(m_B = 4.0\text{ kg}\), spring constant \(k = 600\text{ N m}^{-1}\), external horizontal force \(F = 18\text{ N}\) acting on block \(B\) on a smooth horizontal surface.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Take the rightward direction as positive. The spring force is internal to the two-block system, and the surface is frictionless.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Newton's second law for a system of particles, the acceleration of the centre of mass is governed solely by the net external force: \(F_{\text{ext}} = (m_A + m_B) a_{\text{cm}}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting the given values:&lt;br/&gt;\[a_{\text{cm}} = \frac{F}{m_A + m_B} = \frac{18}{2.0 + 4.0} = \frac{18}{6.0} = 3.0\text{ m s}^{-2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(F\) is constant and there is no friction, \(a_{\text{cm}}\) is constant and equal to \(3.00\text{ m s}^{-2}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-mechanics] JEEADV_PHYSICS_MECHANICS_Q13 - Stem 1 Q2 Maximum extension of the spring</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; Two blocks \(A\) and \(B\) of masses \(m_A = 2.0\text{ kg}\) and \(m_B = 4.0\text{ kg}\) are connected by a massless spring of force constant \(k = 600\text{ N m}^{-1}\) and rest on a smooth horizontal surface. Initially, the spring is at its natural length and both blocks are at rest. At \(t = 0\), a constant horizontal force \(F = 18\text{ N}\) begins to act on block \(B\) towards the right (away from block \(A\)).&lt;/p&gt;
+&lt;p&gt;Find the maximum extension (in \(\text{cm}\)) of the spring during the subsequent motion.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Masses \(m_A = 2.0\text{ kg}\) and \(m_B = 4.0\text{ kg}\), spring constant \(k = 600\text{ N m}^{-1}\), constant horizontal force \(F = 18\text{ N}\) applied to block \(B\) starting from rest with initial spring extension \(x(0) = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Analyze the relative motion in the non-inertial centre-of-mass (COM) frame, which accelerates to the right at \(a_{\text{cm}} = 3.0\text{ m s}^{-2}\). In this frame, pseudo-forces \(-m_A a_{\text{cm}}\) and \(-m_B a_{\text{cm}}\) act on \(A\) and \(B\) respectively.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Reduced mass: \(\mu = \frac{m_A m_B}{m_A + m_B}\).&lt;br/&gt;2. Equation of relative motion for spring extension \(x\): \(\mu \ddot{x} = F_{\text{rel}} - k x\), where \(F_{\text{rel}} = \frac{m_A F}{m_A + m_B}\).&lt;br/&gt;3. Work-energy theorem in the COM frame: at maximum extension \(x_{\max}\), relative velocity \(\dot{x} = 0\), so \(\frac{1}{2}k x_{\max}^2 = F_{\text{rel}} x_{\max}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;In the COM frame, the net external (plus pseudo) force on \(A\) is \(F_A' = -m_A a_{\text{cm}} = -2.0 \times 3.0 = -6.0\text{ N}\), and on \(B\) is \(F_B' = F - m_B a_{\text{cm}} = 18 - 4.0 \times 3.0 = +6.0\text{ N}\).&lt;br/&gt;Thus, the effective constant stretching force is \(F_{\text{rel}} = 6.0\text{ N}\).&lt;br/&gt;Alternatively, if \(A\) moves left by \(x_A\) and \(B\) moves right by \(x_B\) in the COM frame, then \(m_A x_A = m_B x_B\) and \(x_A + x_B = x_{\max}\). The total work done by \(F_A'\) and \(F_B'\) at maximum extension is:&lt;br/&gt;\[W = 6.0 x_A + 6.0 x_B = 6.0 (x_A + x_B) = 6.0 x_{\max}.\]&lt;br/&gt;Equating this to the elastic potential energy stored in the spring:&lt;br/&gt;\[\frac{1}{2} k x_{\max}^2 = F_{\text{rel}} x_{\max} \implies x_{\max} = \frac{2 F_{\text{rel}}}{k} = \frac{2 \times 6.0}{600} = 0.020\text{ m} = 2.0\text{ cm}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The equilibrium extension in the COM frame is \(x_{\text{eq}} = \frac{F_{\text{rel}}}{k} = 1.0\text{ cm}\); since the system starts from rest at \(x = 0\), it executes SHM of amplitude \(1.0\text{ cm}\) about \(x_{\text{eq}}\), reaching \(x_{\max} = 2 x_{\text{eq}} = 2.0\text{ cm}\). The maximum extension is \(2.00\text{ cm}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-electricity-and-magnetism] JEEADV_PHYSICS_ELECTROMAGNETISM_Q14 - Stem 2 Average power in series LCR circuit</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; A series \(LCR\) circuit containing an inductor of inductance \(L = 0.56\text{ H}\), a capacitor of capacitance \(C = 10\,\mu\text{F}\), and a resistor of resistance \(R = 60\,\Omega\) is connected across an alternating voltage source given by \(V(t) = 200\sqrt{2}\sin(\omega t)\text{ V}\), where \(\omega = 500\text{ rad s}^{-1}\).&lt;/p&gt;
+&lt;p&gt;Find the average power (in \(\text{W}\)) dissipated in the circuit.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Inductance \(L = 0.56\text{ H}\), capacitance \(C = 10\,\mu\text{F} = 10^{-5}\text{ F}\), resistance \(R = 60\,\Omega\), peak voltage \(V_0 = 200\sqrt{2}\text{ V}\), angular frequency \(\omega = 500\text{ rad s}^{-1}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The circuit operates in AC steady state. The inductor and capacitor are ideal (purely reactive), so power is dissipated only in the resistor \(R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Inductive reactance: \(X_L = \omega L\); capacitive reactance: \(X_C = \frac{1}{\omega C}\).&lt;br/&gt;2. Impedance: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\).&lt;br/&gt;3. RMS voltage and current: \(V_{\text{rms}} = \frac{V_0}{\sqrt{2}}\), \(I_{\text{rms}} = \frac{V_{\text{rms}}}{Z}\).&lt;br/&gt;4. Average power dissipated: \(P_{\text{avg}} = I_{\text{rms}}^2 R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Calculate the reactances:&lt;br/&gt;\[X_L = 500 \times 0.56 = 280\,\Omega,\]&lt;br/&gt;\[X_C = \frac{1}{500 \times 10^{-5}} = \frac{1}{5 \times 10^{-3}} = 200\,\Omega.\]&lt;br/&gt;Compute the circuit impedance:&lt;br/&gt;\[Z = \sqrt{60^2 + (280 - 200)^2} = \sqrt{60^2 + 80^2} = 100\,\Omega.\]&lt;br/&gt;The RMS voltage is \(V_{\text{rms}} = \frac{200\sqrt{2}}{\sqrt{2}} = 200\text{ V}\), so the RMS current is:&lt;br/&gt;\[I_{\text{rms}} = \frac{200}{100} = 2.0\text{ A}.\]&lt;br/&gt;Therefore, the average power dissipated is:&lt;br/&gt;\[P_{\text{avg}} = I_{\text{rms}}^2 R = (2.0)^2 \times 60 = 240\text{ W}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, \(P_{\text{avg}} = V_{\text{rms}} I_{\text{rms}} \cos\phi = 200 \times 2.0 \times \frac{60}{100} = 240\text{ W}\). The average power dissipated in the circuit is \(240\text{ W}\).&lt;/p&gt;
+</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>240</text>
+      <tolerance>0.5</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:electricity-and-magnetism</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

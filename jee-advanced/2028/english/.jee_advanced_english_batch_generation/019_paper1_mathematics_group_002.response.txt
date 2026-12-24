@@ -1,0 +1,54 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Volume of tetrahedron from vector equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = 2\hat{i} + \hat{j} - \hat{k}\), and \(\vec{c} = 4\hat{i} + \hat{j} + \hat{k}\) be three vectors in \(\mathbb{R}^3\). If \(\vec{r}\) is a vector satisfying the equation \[\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{a} = \vec{c},\] then the volume (in cubic units) of the tetrahedron whose three coterminous edges are represented by \(\vec{a}\), \(\vec{b}\), and \(\vec{r}\) is&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors in \(\mathbb{R}^3\): \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = 2\hat{i} + \hat{j} - \hat{k}\), and \(\vec{c} = 4\hat{i} + \hat{j} + \hat{k}\). The unknown vector \(\vec{r}\) satisfies the vector equation \(\vec{r} \times \vec{a} + (\vec{r} \cdot \vec{b})\vec{a} = \vec{c}\). We need to find the volume of the tetrahedron formed by the coterminous edges \(\vec{a}\), \(\vec{b}\), and \(\vec{r}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in a standard right-handed Cartesian coordinate system with orthonormal basis vectors \(\hat{i}, \hat{j}, \hat{k}\). The volume of a tetrahedron is non-negative and is obtained by taking the absolute value of the scalar triple product divided by \(6\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Orthogonality of cross product: \((\vec{r} \times \vec{a}) \cdot \vec{a} = 0\).&lt;br/&gt;2. Vector triple product identity: \((\vec{r} \times \vec{a}) \times \vec{b} = (\vec{r} \cdot \vec{b})\vec{a} - (\vec{a} \cdot \vec{b})\vec{r}\).&lt;br/&gt;3. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{r}\): \(V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{r}]\right| = \frac{1}{6}\left|(\vec{a} \times \vec{b}) \cdot \vec{r}\right|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, take the dot product of both sides of the given equation with \(\vec{a}\):
+\[(\vec{r} \times \vec{a}) \cdot \vec{a} + (\vec{r} \cdot \vec{b})(\vec{a} \cdot \vec{a}) = \vec{c} \cdot \vec{a}.\]
+Since \((\vec{r} \times \vec{a}) \cdot \vec{a} = 0\), this simplifies to:
+\[(\vec{r} \cdot \vec{b})|\vec{a}|^2 = \vec{c} \cdot \vec{a}.\]
+Compute \(|\vec{a}|^2\) and \(\vec{c} \cdot \vec{a}\):
+\[|\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3, \qquad \vec{c} \cdot \vec{a} = (4)(1) + (1)(1) + (1)(1) = 6.\]
+Therefore,
+\[\vec{r} \cdot \vec{b} = \frac{6}{3} = 2.\]
+Substitute \(\vec{r} \cdot \vec{b} = 2\) back into the original equation:
+\[\vec{r} \times \vec{a} = \vec{c} - 2\vec{a} = (4\hat{i} + \hat{j} + \hat{k}) - 2(\hat{i} + \hat{j} + \hat{k}) = 2\hat{i} - \hat{j} - \hat{k}.\]
+Let \(\vec{d} = 2\hat{i} - \hat{j} - \hat{k}\), so \(\vec{r} \times \vec{a} = \vec{d}\). Now take the cross product of both sides on the right with \(\vec{b}\):
+\[(\vec{r} \times \vec{a}) \times \vec{b} = \vec{d} \times \vec{b}.\]
+Using the vector triple product identity on the left-hand side:
+\[(\vec{r} \cdot \vec{b})\vec{a} - (\vec{a} \cdot \vec{b})\vec{r} = \vec{d} \times \vec{b}.\]
+Compute \(\vec{a} \cdot \vec{b}\) and \(\vec{d} \times \vec{b}\):
+\[\vec{a} \cdot \vec{b} = (1)(2) + (1)(1) + (1)(-1) = 2.\]
+\[\vec{d} \times \vec{b} = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 2 &amp;amp; -1 &amp;amp; -1 \\ 2 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = \hat{i}(1 + 1) - \hat{j}(-2 + 2) + \hat{k}(2 + 2) = 2\hat{i} + 4\hat{k}.\]
+Substituting \(\vec{r} \cdot \vec{b} = 2\) and \(\vec{a} \cdot \vec{b} = 2\):
+\[2\vec{a} - 2\vec{r} = 2\hat{i} + 4\hat{k} \implies 2\vec{r} = 2(\hat{i} + \hat{j} + \hat{k}) - (2\hat{i} + 4\hat{k}) = 2\hat{j} - 2\hat{k},\]
+which gives \(\vec{r} = \hat{j} - \hat{k}\).&lt;br/&gt;
+Now compute the scalar triple product \([\vec{a}\ \vec{b}\ \vec{r}]\):
+\[[\vec{a}\ \vec{b}\ \vec{r}] = \begin{vmatrix} 1 &amp;amp; 1 &amp;amp; 1 \\ 2 &amp;amp; 1 &amp;amp; -1 \\ 0 &amp;amp; 1 &amp;amp; -1 \end{vmatrix} = 1(-1 + 1) - 1(-2 - 0) + 1(2 - 0) = 0 + 2 + 2 = 4.\]
+Hence, the volume of the tetrahedron is:
+\[V = \frac{1}{6}\left|[\vec{a}\ \vec{b}\ \vec{r}]\right| = \frac{4}{6} = \frac{2}{3}\text{ cubic units}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verify \(\vec{r} = \hat{j} - \hat{k}\) in the original equation: \(\vec{r} \cdot \vec{b} = 0 + 1 + 1 = 2\), and \(\vec{r} \times \vec{a} = (\hat{j} - \hat{k}) \times (\hat{i} + \hat{j} + \hat{k}) = 2\hat{i} - \hat{j} - \hat{k}\), so \(\vec{r} \times \vec{a} + 2\vec{a} = 4\hat{i} + \hat{j} + \hat{k} = \vec{c}\). The volume is positive and dimensionally consistent. Thus, the volume of the tetrahedron is \(\frac{2}{3}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(1\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\frac{4}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\frac{2}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(2\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

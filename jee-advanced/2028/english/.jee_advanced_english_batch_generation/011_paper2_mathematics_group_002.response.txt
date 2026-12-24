@@ -1,0 +1,123 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Area bounded by differential equation curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function satisfying the differential equation \[(x^2 + 1)\frac{dy}{dx} + 2xy = 4x^2\] for all \(x \in \mathbb{R}\), with the initial condition \(f(0) = 0\). Find the area bounded by the curve \(y = f(x)\), the \(x\)-axis, and the vertical lines \(x = 0\) and \(x = 1\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The differential equation is \((x^2 + 1)\dfrac{dy}{dx} + 2xy = 4x^2\) for all \(x \in \mathbb{R}\), with \(y(0) = f(0) = 0\). We need the area bounded by \(y = f(x)\), \(y = 0\), \(x = 0\), and \(x = 1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \([0, 1]\), \(x^2 + 1 &gt; 0\), so we can divide by \(x^2 + 1\) without singularity. Also, we will verify the sign of \(f(x)\) on \([0, 1]\) before computing the area as \(\int_{0}^{1} |f(x)|\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation \(\dfrac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), giving \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\). Alternatively, observe the product rule \(\dfrac{d}{dx}\big((x^2 + 1)y\big) = (x^2 + 1)\dfrac{dy}{dx} + 2xy\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Rewriting the left-hand side using the product rule:&lt;br/&gt;\[\frac{d}{dx}\big((x^2 + 1)y\big) = 4x^2\]Integrating both sides with respect to \(x\):&lt;br/&gt;\[(x^2 + 1)y = \int 4x^2\,dx = \frac{4}{3}x^3 + C\]Applying the initial condition \(y(0) = 0\):&lt;br/&gt;\[(0 + 1)(0) = 0 + C \implies C = 0\]Thus, the solution is:&lt;br/&gt;\[f(x) = \frac{4x^3}{3(x^2 + 1)}\]For \(x \in [0, 1]\), both \(4x^3 \ge 0\) and \(3(x^2 + 1) &gt; 0\), so \(f(x) \ge 0\) throughout \([0, 1]\). Therefore, the required area \(A\) is:&lt;br/&gt;\[A = \int_{0}^{1} \frac{4x^3}{3(x^2 + 1)}\,dx = \frac{4}{3} \int_{0}^{1} \frac{x(x^2 + 1 - 1)}{x^2 + 1}\,dx = \frac{4}{3} \int_{0}^{1} \left(x - \frac{x}{x^2 + 1}\right)dx\]Evaluating the antiderivative:&lt;br/&gt;\[A = \frac{4}{3} \left[ \frac{x^2}{2} - \frac{1}{2}\ln(x^2 + 1) \right]_{0}^{1} = \frac{4}{3} \left( \left(\frac{1}{2} - \frac{1}{2}\ln 2\right) - (0 - 0) \right) = \frac{2}{3}(1 - \ln 2)\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\ln 2 \approx 0.693 &lt; 1\), the value \(\frac{2}{3}(1 - \ln 2) \approx 0.2046\) is positive, consistent with \(f(x) \ge 0\) on \([0, 1]\) and \(0 \le f(x) \le \frac{2}{3}\). The bounded area is \(\frac{2}{3}(1 - \ln 2)\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{1}{3}(2 - \ln 2)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{2}{3}(1 - \ln 2)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{2}{3}(1 + \ln 2)\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{1}{3}(1 - 2\ln 2)\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Triple products and coplanarity of unit vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{b} \cdot \vec{c} = 0\) and \[\vec{a} \times (\vec{b} \times \vec{c}) = \frac{\sqrt{3}}{2}\vec{b} - \frac{1}{2}\vec{c}.\] Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three unit vectors \(\vec{a}, \vec{b}, \vec{c}\) in \(\mathbb{R}^3\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), \(\vec{b} \cdot \vec{c} = 0\), and \(\vec{a} \times (\vec{b} \times \vec{c}) = \frac{\sqrt{3}}{2}\vec{b} - \frac{1}{2}\vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b}\) and \(\vec{c}\) are orthogonal unit vectors, the set \(\{\vec{b}, \vec{c}, \vec{b} \times \vec{c}\}\) forms a right-handed orthonormal basis of \(\mathbb{R}^3\), and \(\vec{b}, \vec{c}\) are linearly independent.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \(\vec{p} \times (\vec{q} \times \vec{r}) = (\vec{p} \cdot \vec{r})\vec{q} - (\vec{p} \cdot \vec{q})\vec{r}\) and \((\vec{p} \times \vec{q}) \times \vec{r} = (\vec{p} \cdot \vec{r})\vec{q} - (\vec{q} \cdot \vec{r})\vec{p}\).&lt;br/&gt;2. Parseval's identity in an orthonormal basis \(\{\hat{e}_1, \hat{e}_2, \hat{e}_3\}\): \(|\vec{a}|^2 = (\vec{a}\cdot\hat{e}_1)^2 + (\vec{a}\cdot\hat{e}_2)^2 + (\vec{a}\cdot\hat{e}_3)^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding the given vector triple product:&lt;br/&gt;\[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{\sqrt{3}}{2}\vec{b} - \frac{1}{2}\vec{c}\]Since \(\vec{b}\) and \(\vec{c}\) are linearly independent, equating coefficients gives:&lt;br/&gt;\[\vec{a} \cdot \vec{c} = \frac{\sqrt{3}}{2} \quad \text{and} \quad \vec{a} \cdot \vec{b} = \frac{1}{2}\]&lt;br/&gt;Now, using the orthonormal basis \(\{\vec{b}, \vec{c}, \vec{b} \times \vec{c}\}\):&lt;br/&gt;\[|\vec{a}|^2 = (\vec{a} \cdot \vec{b})^2 + (\vec{a} \cdot \vec{c})^2 + \big(\vec{a} \cdot (\vec{b} \times \vec{c})\big)^2\]Substituting \(|\vec{a}| = 1\), \(\vec{a}\cdot\vec{b} = \frac{1}{2}\), and \(\vec{a}\cdot\vec{c} = \frac{\sqrt{3}}{2}\):&lt;br/&gt;\[1 = \left(\frac{1}{2}\right)^2 + \left(\frac{\sqrt{3}}{2}\right)^2 + [\vec{a}\;\vec{b}\;\vec{c}]^2 = \frac{1}{4} + \frac{3}{4} + [\vec{a}\;\vec{b}\;\vec{c}]^2 \implies [\vec{a}\;\vec{b}\;\vec{c}] = 0\]Thus, the scalar triple product \([\vec{a}\;\vec{b}\;\vec{c}] = 0\) is correct.&lt;br/&gt;&lt;br/&gt;Next, the angle \(\theta\) between \(\vec{a}\) and \(\vec{b}\) satisfies \(\cos\theta = \vec{a} \cdot \vec{b} = \frac{1}{2}\), so \(\theta = \frac{\pi}{3}\) (not \(\frac{\pi}{6}\)).&lt;br/&gt;&lt;br/&gt;Next, compute \(|\vec{a} + \vec{b} + \vec{c}|^2\):&lt;br/&gt;\[|\vec{a} + \vec{b} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a}) = 1 + 1 + 1 + 2\left(\frac{1}{2} + 0 + \frac{\sqrt{3}}{2}\right) = 4 + \sqrt{3}\]Hence \(|\vec{a} + \vec{b} + \vec{c}| = \sqrt{4 + \sqrt{3}}\), not \(\sqrt{3 + \sqrt{3}}\).&lt;br/&gt;&lt;br/&gt;Finally, evaluate \(|(\vec{a} \times \vec{b}) \times \vec{c}|\):&lt;br/&gt;\[(\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{\sqrt{3}}{2}\vec{b} - 0\cdot\vec{a} = \frac{\sqrt{3}}{2}\vec{b}\]Taking the magnitude gives \(|(\vec{a} \times \vec{b}) \times \vec{c}| = \frac{\sqrt{3}}{2}|\vec{b}| = \frac{\sqrt{3}}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking coplanarity: \(\vec{a} = \frac{1}{2}\vec{b} + \frac{\sqrt{3}}{2}\vec{c}\) is a unit vector orthogonal to \(\vec{b}\times\vec{c}\), confirming all conditions hold. Therefore, the correct statements are that \([\vec{a}\;\vec{b}\;\vec{c}] = 0\) and \(|(\vec{a} \times \vec{b}) \times \vec{c}| = \dfrac{\sqrt{3}}{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The scalar triple product \([\vec{a}\;\vec{b}\;\vec{c}] = 0\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{a}\) and \(\vec{b}\) is \(\dfrac{\pi}{6}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{a} + \vec{b} + \vec{c}| = \sqrt{3 + \sqrt{3}}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|(\vec{a} \times \vec{b}) \times \vec{c}| = \dfrac{\sqrt{3}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICAL_Q03 - Definite integral using trigonometric substitution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \[I = \int_{0}^{\pi/4} \frac{\sin x + \cos x}{9 + 16\sin 2x} \, dx.\] Compute the value of \(100I\), truncated to two decimal places. (Take \(\ln 3 \approx 1.0986\).)&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the definite integral \(I = \int_{0}^{\pi/4} \dfrac{\sin x + \cos x}{9 + 16\sin 2x}\,dx\) and need to evaluate \(100I\), truncated to two decimal places, using \(\ln 3 \approx 1.0986\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \([0, \pi/4]\), \(\sin 2x \ge 0\), so the denominator \(9 + 16\sin 2x \ge 9 &gt; 0\) is continuous and strictly positive. Thus, the integral is proper and well-defined.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Trigonometric identity: \((\sin x - \cos x)^2 = 1 - \sin 2x \implies \sin 2x = 1 - (\sin x - \cos x)^2\).&lt;br/&gt;2. Derivative: \(\frac{d}{dx}(\sin x - \cos x) = \cos x + \sin x\).&lt;br/&gt;3. Standard integral: \(\int \frac{dt}{a^2 - t^2} = \frac{1}{2a}\ln\left|\frac{a + t}{a - t}\right| + C\) for \(a &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(t = \sin x - \cos x\). Then \(dt = (\sin x + \cos x)\,dx\) and \(\sin 2x = 1 - t^2\).&lt;br/&gt;Changing the limits of integration:&lt;br/&gt;- When \(x = 0\), \(t = \sin 0 - \cos 0 = -1\).&lt;br/&gt;- When \(x = \frac{\pi}{4}\), \(t = \sin\frac{\pi}{4} - \cos\frac{\pi}{4} = 0\).&lt;br/&gt;&lt;br/&gt;Substituting into the integral:&lt;br/&gt;\[I = \int_{-1}^{0} \frac{dt}{9 + 16(1 - t^2)} = \int_{-1}^{0} \frac{dt}{25 - 16t^2} = \frac{1}{16} \int_{-1}^{0} \frac{dt}{\left(\frac{5}{4}\right)^2 - t^2}\]Using the standard integral formula with \(a = \frac{5}{4}\):&lt;br/&gt;\[I = \frac{1}{16} \cdot \frac{1}{2 \cdot \frac{5}{4}} \left[ \ln\left|\frac{\frac{5}{4} + t}{\frac{5}{4} - t}\right| \right]_{-1}^{0} = \frac{1}{40} \left( \ln(1) - \ln\left|\frac{\frac{5}{4} - 1}{\frac{5}{4} + 1}\right| \right) = \frac{1}{40} \left( 0 - \ln\left(\frac{1}{9}\right) \right) = \frac{\ln 9}{40} = \frac{2\ln 3}{40} = \frac{\ln 3}{20}\]Therefore:&lt;br/&gt;\[100I = 100 \cdot \frac{\ln 3}{20} = 5\ln 3 \approx 5 \times 1.0986 = 5.493\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([0, \pi/4]\), the integrand lies between \(\frac{1}{25}\) and \(\frac{\sqrt{2}}{9}\), so \(I\) is bounded between \(\frac{\pi}{100} \approx 0.0314\) and \(\frac{\pi\sqrt{2}}{36} \approx 0.1234\), and \(I = \frac{\ln 3}{20} \approx 0.05493\) lies well within this range. Truncating \(5.493\) to two decimal places gives \(5.49\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5.49</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

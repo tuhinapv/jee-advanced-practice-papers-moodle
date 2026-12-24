@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral from linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Let \(y = f(x)\) be a differentiable function for \(x &amp;gt; 0\) satisfying the differential equation&lt;/p&gt;
+      &lt;p&gt;\[x \frac{dy}{dx} + 2y = x^2 \ln x\]&lt;/p&gt;
+      &lt;p&gt;with the initial condition \(f(1) = -\frac{1}{16}\). The value of \(\displaystyle \int_{1}^{e} x f(x)\, dx\) is:&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;मान लीजिए \(x &amp;gt; 0\) के लिए \(y = f(x)\) एक अवकलनीय फलन है जो अवकल समीकरण&lt;/p&gt;
+      &lt;p&gt;\[x \frac{dy}{dx} + 2y = x^2 \ln x\]&lt;/p&gt;
+      &lt;p&gt;तथा प्रारंभिक प्रतिबंध \(f(1) = -\frac{1}{16}\) को संतुष्ट करता है। \(\displaystyle \int_{1}^{e} x f(x)\, dx\) का मान है:&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x \frac{dy}{dx} + 2y = x^2 \ln x\) for \(x &amp;gt; 0\), with \(y = f(x)\) and \(f(1) = -\frac{1}{16}\). We need to evaluate \(\int_{1}^{e} x f(x)\, dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 0\), we can divide the differential equation by \(x\) without losing any solutions or encountering division by zero. All logarithms are natural logarithms with base \(e\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A linear first-order differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its solution is given by \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\, dx + C\). Also, integration by parts states \(\int u\, dv = uv - \int v\, du\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given equation by \(x\) gives:\[\frac{dy}{dx} + \frac{2}{x} y = x \ln x\]The integrating factor is:\[\text{IF} = e^{\int \frac{2}{x}\, dx} = e^{2 \ln x} = x^2\]Multiplying the linear equation by \(x^2\), we obtain:\[\frac{d}{dx}(x^2 y) = x^3 \ln x\]Integrating both sides with respect to \(x\) using integration by parts (taking \(u = \ln x\) and \(dv = x^3\, dx\)):\[x^2 y = \int x^3 \ln x\, dx = \frac{x^4}{4} \ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\, dx = \frac{x^4}{4} \ln x - \frac{x^4}{16} + C\]Applying the initial condition \(f(1) = -\frac{1}{16}\):\[1^2 \left(-\frac{1}{16}\right) = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies -\frac{1}{16} = -\frac{1}{16} + C \implies C = 0\]Thus, \(x^2 f(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16}\), which gives:\[f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]Now, we evaluate the required definite integral:\[\int_{1}^{e} x f(x)\, dx = \int_{1}^{e} \left(\frac{x^3}{4}\ln x - \frac{x^3}{16}\right) dx\]Using the antiderivative of \(x^3 \ln x\) obtained above:\[\int_{1}^{e} \frac{x^3}{4}\ln x\, dx = \frac{1}{4}\left[\frac{x^4}{4}\ln x - \frac{x^4}{16}\right]_{1}^{e} = \frac{1}{4}\left(\left(\frac{e^4}{4} - \frac{e^4}{16}\right) - \left(0 - \frac{1}{16}\right)\right) = \frac{1}{4}\left(\frac{3e^4 + 1}{16}\right) = \frac{3e^4 + 1}{64}\]For the second term:\[\int_{1}^{e} \frac{x^3}{16}\, dx = \frac{1}{16}\left[\frac{x^4}{4}\right]_{1}^{e} = \frac{e^4 - 1}{64}\]Subtracting the second result from the first:\[\int_{1}^{e} x f(x)\, dx = \frac{3e^4 + 1}{64} - \frac{e^4 - 1}{64} = \frac{2e^4 + 2}{64} = \frac{e^4 + 1}{32}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) gives \(f'(x) = \frac{x}{2}\ln x + \frac{x}{4} - \frac{x}{8} = \frac{x}{2}\ln x + \frac{x}{8}\), so \(x f'(x) + 2 f(x) = \frac{x^2}{2}\ln x + \frac{x^2}{8} + \frac{x^2}{2}\ln x - \frac{x^2}{8} = x^2 \ln x\), which matches the given differential equation. Hence, the value of the definite integral is \(\frac{e^4 + 1}{32}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x &amp;gt; 0\) के लिए प्रथम-कोटि का अवकल समीकरण \(x \frac{dy}{dx} + 2y = x^2 \ln x\) दिया गया है, जहाँ \(y = f(x)\) और \(f(1) = -\frac{1}{16}\) है। हमें \(\int_{1}^{e} x f(x)\, dx\) का मान ज्ञात करना है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &amp;gt; 0\) है, हम शून्य से भाग की समस्या के बिना अवकल समीकरण को \(x\) से विभाजित कर सकते हैं। सभी लघुगणक आधार \(e\) पर प्राकृतिक लघुगणक हैं।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;रूप \(\frac{dy}{dx} + P(x)y = Q(x)\) के रैखिक प्रथम-कोटि अवकल समीकरण का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका हल \(y \cdot (\text{IF}) = \int Q(x) \cdot (\text{IF})\, dx + C\) द्वारा दिया जाता है। साथ ही, खंडशः समाकलन का सूत्र \(\int u\, dv = uv - \int v\, du\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;दिए गए समीकरण को \(x\) से विभाजित करने पर:\[\frac{dy}{dx} + \frac{2}{x} y = x \ln x\]समाकलन गुणक है:\[\text{IF} = e^{\int \frac{2}{x}\, dx} = e^{2 \ln x} = x^2\]रैखिक समीकरण को \(x^2\) से गुणा करने पर प्राप्त होता है:\[\frac{d}{dx}(x^2 y) = x^3 \ln x\]\(u = \ln x\) और \(dv = x^3\, dx\) लेकर खंडशः समाकलन द्वारा दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:\[x^2 y = \int x^3 \ln x\, dx = \frac{x^4}{4} \ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\, dx = \frac{x^4}{4} \ln x - \frac{x^4}{16} + C\]प्रारंभिक प्रतिबंध \(f(1) = -\frac{1}{16}\) लागू करने पर:\[1^2 \left(-\frac{1}{16}\right) = \frac{1}{4}\ln(1) - \frac{1}{16} + C \implies -\frac{1}{16} = -\frac{1}{16} + C \implies C = 0\]इस प्रकार, \(x^2 f(x) = \frac{x^4}{4}\ln x - \frac{x^4}{16}\), जिससे प्राप्त होता है:\[f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\]अब, वांछित निश्चित समाकल का मूल्यांकन करने पर:\[\int_{1}^{e} x f(x)\, dx = \int_{1}^{e} \left(\frac{x^3}{4}\ln x - \frac{x^3}{16}\right) dx\]ऊपर प्राप्त \(x^3 \ln x\) के प्रतिअवकलज का उपयोग करने पर:\[\int_{1}^{e} \frac{x^3}{4}\ln x\, dx = \frac{1}{4}\left[\frac{x^4}{4}\ln x - \frac{x^4}{16}\right]_{1}^{e} = \frac{1}{4}\left(\left(\frac{e^4}{4} - \frac{e^4}{16}\right) - \left(0 - \frac{1}{16}\right)\right) = \frac{1}{4}\left(\frac{3e^4 + 1}{16}\right) = \frac{3e^4 + 1}{64}\]दूसरे पद के लिए:\[\int_{1}^{e} \frac{x^3}{16}\, dx = \frac{1}{16}\left[\frac{x^4}{4}\right]_{1}^{e} = \frac{e^4 - 1}{64}\]पहले परिणाम से दूसरे को घटाने पर:\[\int_{1}^{e} x f(x)\, dx = \frac{3e^4 + 1}{64} - \frac{e^4 - 1}{64} = \frac{2e^4 + 2}{64} = \frac{e^4 + 1}{32}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(f(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) का अवकलन करने पर \(f'(x) = \frac{x}{2}\ln x + \frac{x}{8}\) मिलता है, जिससे \(x f'(x) + 2 f(x) = x^2 \ln x\) प्राप्त होता है, जो दिए गए अवकल समीकरण से मेल खाता है। अतः निश्चित समाकल का मान \(\frac{e^4 + 1}{32}\) है।&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{e^4 - 1}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{3e^4 + 1}{64}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{e^4 + 1}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{e^4 + 3}{64}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector triple products and parallelepiped volume</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), and \(\vec{a} \cdot \vec{b} = 0\). Suppose the angle between \(\vec{a}\) and \(\vec{c}\) is \(\frac{\pi}{3}\), and \(\vec{b} \cdot \vec{c} = 3\). If \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\), then which of the following statements is/are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;मान लीजिए \(\mathbb{R}^3\) में \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\) तीन सदिश इस प्रकार हैं कि \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), तथा \(\vec{a} \cdot \vec{b} = 0\) है। मान लीजिए \(\vec{a}\) और \(\vec{c}\) के बीच का कोण \(\frac{\pi}{3}\) है, और \(\vec{b} \cdot \vec{c} = 3\) है। यदि \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) और \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\) है, तो निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{b} = 0\), \(\vec{b} \cdot \vec{c} = 3\), and the angle between \(\vec{a}\) and \(\vec{c}\) is \(\frac{\pi}{3}\). Also, \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in three-dimensional Euclidean space \(\mathbb{R}^3\) with the standard dot and cross products. The volume of a parallelepiped is non-negative, given by \(|[\vec{a}\ \vec{b}\ \vec{c}]|\), and the angle \(\theta\) between two non-zero vectors satisfies \(0 \le \theta \le \pi\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identities: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\), and \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;2. Dot product: \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).&lt;br/&gt;3. Gram determinant for scalar triple product: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} |\vec{a}|^2 &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; |\vec{b}|^2 &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; |\vec{c}|^2 \end{vmatrix}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{a} \cdot \vec{c}\):\[\vec{a} \cdot \vec{c} = |\vec{a}||\vec{c}|\cos\frac{\pi}{3} = 1 \cdot 3 \cdot \frac{1}{2} = \frac{3}{2}\]Now expand \(\vec{p}\) and \(\vec{q}\):\[\vec{p} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{3}{2}\vec{b} - 0 = \frac{3}{2}\vec{b}\]\[\vec{q} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{3}{2}\vec{b} - 3\vec{a}\]Let us evaluate each property:&lt;br/&gt;(i) Volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\):\[V^2 = [\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 0 &amp;amp; \frac{3}{2} \\ 0 &amp;amp; 4 &amp;amp; 3 \\ \frac{3}{2} &amp;amp; 3 &amp;amp; 9 \end{vmatrix} = 1(36 - 9) + \frac{3}{2}(0 - 6) = 27 - 9 = 18\]Hence \(V = \sqrt{18} = 3\sqrt{2}\). Therefore, the statement that the volume of the parallelepiped is \(3\sqrt{2}\) is correct.&lt;br/&gt;(ii) Angle between \(\vec{p}\) and \(\vec{q}\):&lt;br/&gt;Since \(\vec{a} \cdot \vec{b} = 0\), we have:\[|\vec{p}| = \frac{3}{2}|\vec{b}| = \frac{3}{2}(2) = 3\]\[|\vec{q}|^2 = \left|\frac{3}{2}\vec{b} - 3\vec{a}\right|^2 = \frac{9}{4}|\vec{b}|^2 + 9|\vec{a}|^2 - 9(\vec{a}\cdot\vec{b}) = \frac{9}{4}(4) + 9(1) - 0 = 18 \implies |\vec{q}| = 3\sqrt{2}\]\[\vec{p} \cdot \vec{q} = \left(\frac{3}{2}\vec{b}\right) \cdot \left(\frac{3}{2}\vec{b} - 3\vec{a}\right) = \frac{9}{4}|\vec{b}|^2 - 0 = 9\]Thus, \(\cos\theta = \frac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} = \frac{9}{3 \cdot 3\sqrt{2}} = \frac{1}{\sqrt{2}}\), which gives \(\theta = \frac{\pi}{4}\). Therefore, the statement that the angle between \(\vec{p}\) and \(\vec{q}\) is \(\frac{\pi}{4}\) is correct.&lt;br/&gt;(iii) Magnitude of \(\vec{p} + \vec{q}\):\[\vec{p} + \vec{q} = 3\vec{b} - 3\vec{a} \implies |\vec{p} + \vec{q}|^2 = 9|\vec{b}|^2 + 9|\vec{a}|^2 = 9(4) + 9(1) = 45 \implies |\vec{p} + \vec{q}| = 3\sqrt{5}\]Thus, \(|\vec{p} + \vec{q}| = 3\sqrt{3}\) is incorrect.&lt;br/&gt;(iv) Direction of \(\vec{p} - \vec{q}\):\[\vec{p} - \vec{q} = \frac{3}{2}\vec{b} - \left(\frac{3}{2}\vec{b} - 3\vec{a}\right) = 3\vec{a}\]Since \(\vec{a} \cdot \vec{b} = 0\), \(\vec{p} - \vec{q}\) is parallel to \(\vec{a}\) and perpendicular to \(\vec{b}\), not parallel to \(\vec{b}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can verify with explicit coordinates \(\vec{a} = (1, 0, 0)\), \(\vec{b} = (0, 2, 0)\), and \(\vec{c} = \left(\frac{3}{2}, \frac{3}{2}, \frac{3}{\sqrt{2}}\right)\), which satisfy all given conditions and yield \(V = 3\sqrt{2}\), \(\vec{p} = (0, 3, 0)\), \(\vec{q} = (-3, 3, 0)\), angle \(\frac{\pi}{4}\), \(|\vec{p} + \vec{q}| = 3\sqrt{5}\), and \(\vec{p} - \vec{q} = (3, 0, 0)\). Hence, the correct statements are that the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(3\sqrt{2}\) and that the angle between \(\vec{p}\) and \(\vec{q}\) is \(\frac{\pi}{4}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{b} = 0\), \(\vec{b} \cdot \vec{c} = 3\) दिया गया है, और \(\vec{a}\) तथा \(\vec{c}\) के बीच का कोण \(\frac{\pi}{3}\) है। साथ ही, \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) और \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी सदिश मानक अदिश और सदिश गुणनफल के साथ त्रि-विमीय यूक्लिडियन समष्टि \(\mathbb{R}^3\) में स्थित हैं। समांतर षट्फलक का आयतन ऋणेतर होता है जिसे \(|[\vec{a}\ \vec{b}\ \vec{c}]|\) से दिया जाता है, और दो शून्येतर सदिशों के बीच का कोण \(\theta\), \(0 \le \theta \le \pi\) को संतुष्ट करता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणनफल सर्वसमिकाएँ: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\), और \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\)।&lt;br/&gt;2. अदिश गुणनफल: \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\)।&lt;br/&gt;3. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक: \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} |\vec{a}|^2 &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; |\vec{b}|^2 &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; |\vec{c}|^2 \end{vmatrix}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \(\vec{a} \cdot \vec{c}\) की गणना करें:\[\vec{a} \cdot \vec{c} = |\vec{a}||\vec{c}|\cos\frac{\pi}{3} = 1 \cdot 3 \cdot \frac{1}{2} = \frac{3}{2}\]अब \(\vec{p}\) और \(\vec{q}\) का प्रसार करें:\[\vec{p} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{3}{2}\vec{b} - 0 = \frac{3}{2}\vec{b}\]\[\vec{q} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{3}{2}\vec{b} - 3\vec{a}\]आइए प्रत्येक गुण की जाँच करें:&lt;br/&gt;(i) संलग्न कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले समांतर षट्फलक का आयतन:\[V^2 = [\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 0 &amp;amp; \frac{3}{2} \\ 0 &amp;amp; 4 &amp;amp; 3 \\ \frac{3}{2} &amp;amp; 3 &amp;amp; 9 \end{vmatrix} = 1(36 - 9) + \frac{3}{2}(0 - 6) = 27 - 9 = 18\]अतः \(V = \sqrt{18} = 3\sqrt{2}\)। इसलिए, समांतर षट्फलक का आयतन \(3\sqrt{2}\) होने का कथन सही है।&lt;br/&gt;(ii) \(\vec{p}\) और \(\vec{q}\) के बीच का कोण:&lt;br/&gt;चूँकि \(\vec{a} \cdot \vec{b} = 0\) है, हमारे पास है:\[|\vec{p}| = \frac{3}{2}|\vec{b}| = \frac{3}{2}(2) = 3\]\[|\vec{q}|^2 = \left|\frac{3}{2}\vec{b} - 3\vec{a}\right|^2 = \frac{9}{4}|\vec{b}|^2 + 9|\vec{a}|^2 - 9(\vec{a}\cdot\vec{b}) = \frac{9}{4}(4) + 9(1) - 0 = 18 \implies |\vec{q}| = 3\sqrt{2}\]\[\vec{p} \cdot \vec{q} = \left(\frac{3}{2}\vec{b}\right) \cdot \left(\frac{3}{2}\vec{b} - 3\vec{a}\right) = \frac{9}{4}|\vec{b}|^2 - 0 = 9\]इस प्रकार, \(\cos\theta = \frac{\vec{p} \cdot \vec{q}}{|\vec{p}||\vec{q}|} = \frac{9}{3 \cdot 3\sqrt{2}} = \frac{1}{\sqrt{2}}\), जिससे \(\theta = \frac{\pi}{4}\) प्राप्त होता है। इसलिए, \(\vec{p}\) और \(\vec{q}\) के बीच का कोण \(\frac{\pi}{4}\) होने का कथन सही है।&lt;br/&gt;(iii) \(\vec{p} + \vec{q}\) का परिमाण:\[\vec{p} + \vec{q} = 3\vec{b} - 3\vec{a} \implies |\vec{p} + \vec{q}|^2 = 9|\vec{b}|^2 + 9|\vec{a}|^2 = 9(4) + 9(1) = 45 \implies |\vec{p} + \vec{q}| = 3\sqrt{5}\]अतः \(|\vec{p} + \vec{q}| = 3\sqrt{3}\) गलत है।&lt;br/&gt;(iv) \(\vec{p} - \vec{q}\) की दिशा:\[\vec{p} - \vec{q} = \frac{3}{2}\vec{b} - \left(\frac{3}{2}\vec{b} - 3\vec{a}\right) = 3\vec{a}\]चूँकि \(\vec{a} \cdot \vec{b} = 0\) है, \(\vec{p} - \vec{q}\) सदिश \(\vec{a}\) के समांतर और \(\vec{b}\) के लंबवत है, न कि \(\vec{b}\) के समांतर।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;हम स्पष्ट निर्देशांकों \(\vec{a} = (1, 0, 0)\), \(\vec{b} = (0, 2, 0)\), और \(\vec{c} = \left(\frac{3}{2}, \frac{3}{2}, \frac{3}{\sqrt{2}}\right)\) से सत्यापित कर सकते हैं, जो सभी दी गई शर्तों को संतुष्ट करते हैं और \(V = 3\sqrt{2}\), \(\vec{p} = (0, 3, 0)\), \(\vec{q} = (-3, 3, 0)\), कोण \(\frac{\pi}{4}\), \(|\vec{p} + \vec{q}| = 3\sqrt{5}\), तथा \(\vec{p} - \vec{q} = (3, 0, 0)\) देते हैं। अतः सही कथन हैं कि संलग्न कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले समांतर षट्फलक का आयतन \(3\sqrt{2}\) है और \(\vec{p}\) तथा \(\vec{q}\) के बीच का कोण \(\frac{\pi}{4}\) है।&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{a}\), \(\vec{b}\), \(\vec{c}\) is \(3\sqrt{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{p} + \vec{q}| = 3\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The vector \(\vec{p} - \vec{q}\) is parallel to \(\vec{b}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{p}\) and \(\vec{q}\) is \(\frac{\pi}{4}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by modulus quadratic curve</text>
+    </name>
+    <questiontext format="html">
+      <text>
+      &lt;p&gt;Find the area (in square units) of the region bounded by the curve \(y = |x^2 - 2x|\) and the line \(y = 3\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;वक्र \(y = |x^2 - 2x|\) और रेखा \(y = 3\) से घिरे क्षेत्र का क्षेत्रफल (वर्ग इकाई में) ज्ञात कीजिए।&lt;/p&gt;
+    </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the area of the closed region bounded by the curve \(y = |x^2 - 2x|\) and the horizontal line \(y = 3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the Cartesian \(xy\)-plane. The area between two curves \(y = f_1(x)\) and \(y = f_2(x)\) over an interval \([a, b]\) where \(f_1(x) \ge f_2(x)\) is non-negative and given by \(\int_a^b (f_1(x) - f_2(x))\, dx\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Definition of absolute value: \(|u| = u\) for \(u \ge 0\), and \(|u| = -u\) for \(u &amp;lt; 0\).&lt;br/&gt;2. Fundamental theorem of calculus and symmetry of even functions: if \(g(t)\) is even, \(\int_{-c}^{c} g(t)\, dt = 2 \int_{0}^{c} g(t)\, dt\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find the points of intersection of \(y = |x^2 - 2x|\) and \(y = 3\):\[|x^2 - 2x| = 3 \implies x^2 - 2x = 3 \quad \text{or} \quad x^2 - 2x = -3\]Since \(x^2 - 2x + 3 = (x - 1)^2 + 2 &amp;gt; 0\) has no real roots, the only real intersections come from:\[x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0 \implies x = -1, \ 3\]For all \(x \in [-1, 3]\), we have \(|x^2 - 2x| \le 3\), so the line \(y = 3\) is the upper boundary and \(y = |x^2 - 2x|\) is the lower boundary. Thus, the area \(A\) is:\[A = \int_{-1}^{3} \left(3 - |x^2 - 2x|\right) dx\]Notice that \(x^2 - 2x = (x - 1)^2 - 1\). Substituting \(u = x - 1\) (so \(du = dx\), and as \(x\) goes from \(-1\) to \(3\), \(u\) goes from \(-2\) to \(2\)):\[A = \int_{-2}^{2} \left(3 - |u^2 - 1|\right) du\]Since the integrand \(3 - |u^2 - 1|\) is an even function of \(u\):\[A = 2 \int_{0}^{2} \left(3 - |u^2 - 1|\right) du\]Splitting the integral at \(u = 1\):&lt;br/&gt;- For \(u \in [0, 1]\), \(u^2 - 1 \le 0\), so \(|u^2 - 1| = 1 - u^2\), and \(3 - |u^2 - 1| = 2 + u^2\).&lt;br/&gt;- For \(u \in [1, 2]\), \(u^2 - 1 \ge 0\), so \(|u^2 - 1| = u^2 - 1\), and \(3 - |u^2 - 1| = 4 - u^2\).&lt;br/&gt;Therefore:\[A = 2 \left( \int_{0}^{1} (2 + u^2)\, du + \int_{1}^{2} (4 - u^2)\, du \right)\]Evaluating each integral:\[\int_{0}^{1} (2 + u^2)\, du = \left[2u + \frac{u^3}{3}\right]_{0}^{1} = 2 + \frac{1}{3} = \frac{7}{3}\]\[\int_{1}^{2} (4 - u^2)\, du = \left[4u - \frac{u^3}{3}\right]_{1}^{2} = \left(8 - \frac{8}{3}\right) - \left(4 - \frac{1}{3}\right) = 4 - \frac{7}{3} = \frac{5}{3}\]Adding these and multiplying by \(2\):\[A = 2\left(\frac{7}{3} + \frac{5}{3}\right) = 2 \cdot \frac{12}{3} = 8\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, the region from \(x = -1\) to \(x = 3\) below \(y = 3\) is a rectangle of width \(4\) and height \(3\) (area \(12\)), minus the area under \(y = |x^2 - 2x|\) over \([-1, 3]\). The area under \(y = |x^2 - 2x|\) over \([0, 2]\) is \(\frac{4}{3}\), and over \([-1, 0] \cup [2, 3]\) is \(2 \cdot \frac{4}{3} = \frac{8}{3}\), giving \(12 - \frac{12}{3} = 8\). Hence, the required area is \(8\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिया गया डेटा और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें वक्र \(y = |x^2 - 2x|\) और क्षैतिज रेखा \(y = 3\) से घिरे बंद क्षेत्र का क्षेत्रफल ज्ञात करना है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम कार्तीय \(xy\)-तल में कार्य करते हैं। अंतराल \([a, b]\) पर दो वक्रों \(y = f_1(x)\) और \(y = f_2(x)\) के बीच का क्षेत्रफल, जहाँ \(f_1(x) \ge f_2(x)\) है, ऋणेतर होता है और \(\int_a^b (f_1(x) - f_2(x))\, dx\) द्वारा दिया जाता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. निरपेक्ष मान की परिभाषा: \(u \ge 0\) के लिए \(|u| = u\), और \(u &amp;lt; 0\) के लिए \(|u| = -u\)।&lt;br/&gt;2. कलन का मूलभूत प्रमेय और सम फलनों की सममिति: यदि \(g(t)\) सम फलन है, तो \(\int_{-c}^{c} g(t)\, dt = 2 \int_{0}^{c} g(t)\, dt\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \(y = |x^2 - 2x|\) और \(y = 3\) के प्रतिच्छेदन बिंदु ज्ञात करें:\[|x^2 - 2x| = 3 \implies x^2 - 2x = 3 \quad \text{या} \quad x^2 - 2x = -3\]चूँकि \(x^2 - 2x + 3 = (x - 1)^2 + 2 &amp;gt; 0\) का कोई वास्तविक मूल नहीं है, इसलिए केवल वास्तविक प्रतिच्छेदन प्राप्त होते हैं:\[x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0 \implies x = -1, \ 3\]सभी \(x \in [-1, 3]\) के लिए, \(|x^2 - 2x| \le 3\) है, इसलिए रेखा \(y = 3\) ऊपरी सीमा है और \(y = |x^2 - 2x|\) निचली सीमा है। अतः क्षेत्रफल \(A\) है:\[A = \int_{-1}^{3} \left(3 - |x^2 - 2x|\right) dx\]ध्यान दें कि \(x^2 - 2x = (x - 1)^2 - 1\) है। \(u = x - 1\) प्रतिस्थापित करने पर (जिससे \(du = dx\), और जब \(x\), \(-1\) से \(3\) तक जाता है, तो \(u\), \(-2\) से \(2\) तक जाता है):\[A = \int_{-2}^{2} \left(3 - |u^2 - 1|\right) du\]चूँकि समाकल्य \(3 - |u^2 - 1|\), \(u\) का एक सम फलन है:\[A = 2 \int_{0}^{2} \left(3 - |u^2 - 1|\right) du\]समाकल को \(u = 1\) पर विभाजित करने पर:&lt;br/&gt;- \(u \in [0, 1]\) के लिए, \(u^2 - 1 \le 0\), इसलिए \(|u^2 - 1| = 1 - u^2\), और \(3 - |u^2 - 1| = 2 + u^2\)।&lt;br/&gt;- \(u \in [1, 2]\) के लिए, \(u^2 - 1 \ge 0\), इसलिए \(|u^2 - 1| = u^2 - 1\), और \(3 - |u^2 - 1| = 4 - u^2\)।&lt;br/&gt;अतः:\[A = 2 \left( \int_{0}^{1} (2 + u^2)\, du + \int_{1}^{2} (4 - u^2)\, du \right)\]प्रत्येक समाकल का मान निकालने पर:\[\int_{0}^{1} (2 + u^2)\, du = \left[2u + \frac{u^3}{3}\right]_{0}^{1} = 2 + \frac{1}{3} = \frac{7}{3}\]\[\int_{1}^{2} (4 - u^2)\, du = \left[4u - \frac{u^3}{3}\right]_{1}^{2} = \left(8 - \frac{8}{3}\right) - \left(4 - \frac{1}{3}\right) = 4 - \frac{7}{3} = \frac{5}{3}\]इन्हें जोड़कर \(2\) से गुणा करने पर:\[A = 2\left(\frac{7}{3} + \frac{5}{3}\right) = 2 \cdot \frac{12}{3} = 8\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;वैकल्पिक रूप से, \(x = -1\) से \(x = 3\) तक \(y = 3\) के नीचे का क्षेत्र चौड़ाई \(4\) और ऊँचाई \(3\) का एक आयत (क्षेत्रफल \(12\)) है, जिसमें से \([-1, 3]\) पर \(y = |x^2 - 2x|\) के नीचे का क्षेत्रफल घटाया जाता है। \([0, 2]\) पर \(y = |x^2 - 2x|\) के नीचे का क्षेत्रफल \(\frac{4}{3}\) है, और \([-1, 0] \cup [2, 3]\) पर \(2 \cdot \frac{4}{3} = \frac{8}{3}\) है, जिससे \(12 - \frac{12}{3} = 8\) प्राप्त होता है। अतः वांछित क्षेत्रफल \(8\) है।&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

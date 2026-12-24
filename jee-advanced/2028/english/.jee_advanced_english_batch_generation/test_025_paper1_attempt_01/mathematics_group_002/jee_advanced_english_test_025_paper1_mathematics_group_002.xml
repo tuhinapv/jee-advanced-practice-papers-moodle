@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Volume of tetrahedron from vector equations</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = 2\hat{i} - \hat{j} - \hat{k}\), and \(\vec{c} = \hat{i} + 2\hat{j} - \hat{k}\) be three vectors in \(\mathbb{R}^3\). If a vector \(\vec{r}\) satisfies the equations&lt;/p&gt;
+      \[
+      \vec{r} \times \vec{a} = \vec{b} \quad \text{and} \quad \vec{r} \cdot \vec{c} = 7,
+      \]
+      &lt;p&gt;then the volume (in cubic units) of the tetrahedron whose three coterminous edges are represented by the vectors \(\vec{r}\), \(\vec{b}\), and \(\vec{c}\) is&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors in \(\mathbb{R}^3\):
+      \[
+      \vec{a} = \hat{i} + \hat{j} + \hat{k}, \quad \vec{b} = 2\hat{i} - \hat{j} - \hat{k}, \quad \vec{c} = \hat{i} + 2\hat{j} - \hat{k}.
+      \]
+      The unknown vector \(\vec{r}\) satisfies the vector cross-product equation \(\vec{r} \times \vec{a} = \vec{b}\) and the scalar dot-product condition \(\vec{r} \cdot \vec{c} = 7\). We need to find the volume \(V\) of the tetrahedron with coterminous edges \(\vec{r}\), \(\vec{b}\), and \(\vec{c}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the standard right-handed Cartesian coordinate system with orthonormal basis \(\{\hat{i}, \hat{j}, \hat{k}\}\). Notice that \(\vec{a} \cdot \vec{b} = (1)(2) + (1)(-1) + (1)(-1) = 0\), so \(\vec{a} \perp \vec{b}\), which ensures that the equation \(\vec{r} \times \vec{a} = \vec{b}\) is consistent and admits a family of solutions.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \((\vec{r} \times \vec{a}) \times \vec{a} = (\vec{r} \cdot \vec{a})\vec{a} - |\vec{a}|^2 \vec{r}\).&lt;br/&gt;2. Volume of a tetrahedron with coterminous edges \(\vec{r}, \vec{b}, \vec{c}\):
+      \[
+      V = \frac{1}{6}\left|\left[\vec{r}\ \vec{b}\ \vec{c}\right]\right|,
+      \]
+      where \(\left[\vec{r}\ \vec{b}\ \vec{c}\right] = \vec{r} \cdot (\vec{b} \times \vec{c})\) is the scalar triple product.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the cross product of \(\vec{r} \times \vec{a} = \vec{b}\) with \(\vec{a}\) on the right gives:
+      \[
+      (\vec{r} \times \vec{a}) \times \vec{a} = \vec{b} \times \vec{a}
+      \]
+      \[
+      (\vec{r} \cdot \vec{a})\vec{a} - |\vec{a}|^2 \vec{r} = -(\vec{a} \times \vec{b}).
+      \]
+      Since \(|\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3\), we can write \(\vec{r}\) as:
+      \[
+      \vec{r} = \lambda \vec{a} + \frac{1}{3}(\vec{a} \times \vec{b}), \quad \text{where } \lambda = \frac{\vec{r} \cdot \vec{a}}{3} \in \mathbb{R}.
+      \]
+      Now compute \(\vec{a} \times \vec{b}\):
+      \[
+      \vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 1 &amp; 1 \\ 2 &amp; -1 &amp; -1 \end{vmatrix} = (-1 + 1)\hat{i} - (-1 - 2)\hat{j} + (-1 - 2)\hat{k} = 3\hat{j} - 3\hat{k}.
+      \]
+      Substituting this back into the expression for \(\vec{r}\):
+      \[
+      \vec{r} = \lambda(\hat{i} + \hat{j} + \hat{k}) + (\hat{j} - \hat{k}) = \lambda\hat{i} + (\lambda + 1)\hat{j} + (\lambda - 1)\hat{k}.
+      \]
+      Using the condition \(\vec{r} \cdot \vec{c} = 7\):
+      \[
+      \lambda(1) + (\lambda + 1)(2) + (\lambda - 1)(-1) = 7
+      \]
+      \[
+      \lambda + 2\lambda + 2 - \lambda + 1 = 7 \implies 2\lambda + 3 = 7 \implies \lambda = 2.
+      \]
+      Thus, \(\vec{r} = 2\hat{i} + 3\hat{j} + \hat{k}\).&lt;br/&gt;Next, compute the scalar triple product \(\left[\vec{r}\ \vec{b}\ \vec{c}\right]\):
+      \[
+      \left[\vec{r}\ \vec{b}\ \vec{c}\right] = \begin{vmatrix} 2 &amp; 3 &amp; 1 \\ 2 &amp; -1 &amp; -1 \\ 1 &amp; 2 &amp; -1 \end{vmatrix}
+      \]
+      \[
+      = 2\big((-1)(-1) - (-1)(2)\big) - 3\big((2)(-1) - (-1)(1)\big) + 1\big((2)(2) - (-1)(1)\big)
+      \]
+      \[
+      = 2(1 + 2) - 3(-2 + 1) + 1(4 + 1) = 6 + 3 + 5 = 14.
+      \]
+      Therefore, the volume of the tetrahedron is:
+      \[
+      V = \frac{1}{6}|14| = \frac{7}{3}\text{ cubic units}.
+      \]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verifying \(\vec{r} = 2\hat{i} + 3\hat{j} + \hat{k}\):
+      \[
+      \vec{r} \times \vec{a} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 3 &amp; 1 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = (3 - 1)\hat{i} - (2 - 1)\hat{j} + (2 - 3)\hat{k} = 2\hat{i} - \hat{j} - \hat{k} = \vec{b},
+      \]
+      and \(\vec{r} \cdot \vec{c} = 2(1) + 3(2) + 1(-1) = 7\). Both conditions hold, and the volume is positive and finite. The volume of the tetrahedron is \(\dfrac{7}{3}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{4}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{7}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{14}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(7\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

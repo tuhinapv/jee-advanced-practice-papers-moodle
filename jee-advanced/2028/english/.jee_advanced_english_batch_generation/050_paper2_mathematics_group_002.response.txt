@@ -1,0 +1,160 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Area bounded by absolute quadratic and line</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the bounded region enclosed between the curves \(y = |x^2 - 4x + 3|\) and \(y = 3 - x\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two curves in the Cartesian plane: \(y_1 = |x^2 - 4x + 3|\) and \(y_2 = 3 - x\). We need to find the total area of the bounded region enclosed between these two curves.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let the standard Cartesian coordinate system be used. The area between two continuous curves \(y_1(x)\) and \(y_2(x)\) over an interval \([a, b]\) is given by \(\int_a^b |y_1(x) - y_2(x)|\,dx\). Note that \(x^2 - 4x + 3 = (x - 1)(x - 3)\), so:
+\[ |x^2 - 4x + 3| = \begin{cases} x^2 - 4x + 3, &amp; x \le 1 \text{ or } x \ge 3, \\ -(x^2 - 4x + 3), &amp; 1 &lt; x &lt; 3. \end{cases} \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;To find the points of intersection, solve \(|x^2 - 4x + 3| = 3 - x\) on each piecewise domain. Then integrate the upper curve minus the lower curve over each sub-interval between consecutive intersection points.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Case 1: For \(x \le 1\) or \(x \ge 3\), we solve \(x^2 - 4x + 3 = 3 - x\), which simplifies to \(x^2 - 3x = 0\), giving \(x = 0\) and \(x = 3\). Both values satisfy the domain condition.&lt;br/&gt;Case 2: For \(1 &lt; x &lt; 3\), we solve \(-x^2 + 4x - 3 = 3 - x\), which simplifies to \(x^2 - 5x + 6 = 0\), or \((x - 2)(x - 3) = 0\). Within \((1, 3)\), the valid root is \(x = 2\).&lt;br/&gt;Thus, the curves intersect at \(x = 0\), \(x = 2\), and \(x = 3\), and the bounded region lies over \([0, 3]\).&lt;br/&gt;Now determine which curve lies above the other in each sub-interval:&lt;br/&gt;1. On \([0, 1]\): \((3 - x) - (x^2 - 4x + 3) = 3x - x^2 \ge 0\). The area is:
+\[ A_1 = \int_0^1 (3x - x^2)\,dx = \left[\frac{3x^2}{2} - \frac{x^3}{3}\right]_0^1 = \frac{3}{2} - \frac{1}{3} = \frac{7}{6}. \]
+2. On \([1, 2]\): \((3 - x) - (-x^2 + 4x - 3) = x^2 - 5x + 6 = (x - 2)(x - 3) \ge 0\). The area is:
+\[ A_2 = \int_1^2 (x^2 - 5x + 6)\,dx = \left[\frac{x^3}{3} - \frac{5x^2}{2} + 6x\right]_1^2 = \left(\frac{8}{3} - 10 + 12\right) - \left(\frac{1}{3} - \frac{5}{2} + 6\right) = \frac{14}{3} - \frac{23}{6} = \frac{5}{6}. \]
+3. On \([2, 3]\): \((-x^2 + 4x - 3) - (3 - x) = -x^2 + 5x - 6 \ge 0\). The area is:
+\[ A_3 = \int_2^3 (-x^2 + 5x - 6)\,dx = \left[-\frac{x^3}{3} + \frac{5x^2}{2} - 6x\right]_2^3 = \left(-9 + \frac{45}{2} - 18\right) - \left(-\frac{8}{3} + 10 - 12\right) = -\frac{9}{2} + \frac{14}{3} = \frac{1}{6}. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each sub-area \(A_1, A_2, A_3\) is strictly positive, confirming the sign choices on every sub-interval. Summing the three parts gives the total enclosed area:
+\[ A = A_1 + A_2 + A_3 = \frac{7}{6} + \frac{5}{6} + \frac{1}{6} = \frac{13}{6}\text{ square units.} \]&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{11}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{13}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{9}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector equation with cross and dot products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}\) and \(\vec{v}\) be two unit vectors in \(\mathbb{R}^3\) inclined at an angle \(\dfrac{\pi}{3}\) to each other. Suppose \(\vec{w}\) is a vector in \(\mathbb{R}^3\) satisfying \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{u}| = 1\), \(|\vec{v}| = 1\), and the angle between \(\vec{u}\) and \(\vec{v}\) is \(\frac{\pi}{3}\). The vector \(\vec{w}\) satisfies \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\), which can be rewritten as \(\vec{w} \times \vec{u} + \vec{w} = \vec{v}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed three-dimensional vector algebra in \(\mathbb{R}^3\) is used. Since \(\vec{u}\) and \(\vec{v}\) are non-collinear, the vectors \(\vec{u}\), \(\vec{v}\), and \(\vec{u} \times \vec{v}\) form a linearly independent basis for \(\mathbb{R}^3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\frac{\pi}{3} = \frac{1}{2}\), and \(|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\).&lt;br/&gt;2. Vector triple product identity: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;3. Scalar triple product: \([\vec{u}\ \vec{v}\ \vec{w}] = (\vec{u} \times \vec{v}) \cdot \vec{w}\).&lt;br/&gt;4. Volume of a tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(\frac{1}{6}|[\vec{u}\ \vec{v}\ \vec{w}]|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, take the dot product of \(\vec{w} \times \vec{u} + \vec{w} = \vec{v}\) with \(\vec{u}\):
+\[ (\vec{w} \times \vec{u}) \cdot \vec{u} + \vec{w} \cdot \vec{u} = \vec{v} \cdot \vec{u} \implies \vec{w} \cdot \vec{u} = \frac{1}{2}. \]
+Next, take the cross product of \(\vec{w} \times \vec{u} + \vec{w} = \vec{v}\) on the right with \(\vec{u}\):
+\[ (\vec{w} \times \vec{u}) \times \vec{u} + \vec{w} \times \vec{u} = \vec{v} \times \vec{u}. \]
+Using the vector triple product identity:
+\[ (\vec{w} \times \vec{u}) \times \vec{u} = (\vec{w} \cdot \vec{u})\vec{u} - (\vec{u} \cdot \vec{u})\vec{w} = \frac{1}{2}\vec{u} - \vec{w}. \]
+Substituting \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\) and \(\vec{v} \times \vec{u} = -(\vec{u} \times \vec{v})\) gives:
+\[ \frac{1}{2}\vec{u} - \vec{w} + \vec{v} - \vec{w} = -(\vec{u} \times \vec{v}) \implies 2\vec{w} = \frac{1}{2}\vec{u} + \vec{v} + (\vec{u} \times \vec{v}). \]
+Hence:
+\[ \vec{w} = \frac{1}{4}\vec{u} + \frac{1}{2}\vec{v} + \frac{1}{2}(\vec{u} \times \vec{v}). \]
+Now evaluate each quantity:&lt;br/&gt;1. Dot product \(\vec{v} \cdot \vec{w}\):
+\[ \vec{v} \cdot \vec{w} = \frac{1}{4}(\vec{v} \cdot \vec{u}) + \frac{1}{2}(\vec{v} \cdot \vec{v}) + \frac{1}{2}\vec{v} \cdot (\vec{u} \times \vec{v}) = \frac{1}{4}\left(\frac{1}{2}\right) + \frac{1}{2}(1) + 0 = \frac{5}{8}. \]
+2. Magnitude \(|\vec{w}|\): Since \(\vec{u} \times \vec{v}\) is orthogonal to both \(\vec{u}\) and \(\vec{v}\),
+\[ |\vec{w}|^2 = \left|\frac{1}{4}\vec{u} + \frac{1}{2}\vec{v}\right|^2 + \frac{1}{4}|\vec{u} \times \vec{v}|^2 = \left(\frac{1}{16} + \frac{1}{4} + 2\cdot\frac{1}{4}\cdot\frac{1}{2}\cdot\frac{1}{2}\right) + \frac{1}{4}\left(\frac{3}{4}\right) = \frac{7}{16} + \frac{3}{16} = \frac{5}{8}, \]
+so \(|\vec{w}| = \sqrt{\frac{5}{8}} = \frac{\sqrt{10}}{4}\).&lt;br/&gt;3. Scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}]\):
+\[ [\vec{u}\ \vec{v}\ \vec{w}] = (\vec{u} \times \vec{v}) \cdot \vec{w} = \frac{1}{2}|\vec{u} \times \vec{v}|^2 = \frac{1}{2}\left(\frac{3}{4}\right) = \frac{3}{8}. \]
+4. Volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\):
+\[ V_{\text{tetra}} = \frac{1}{6}|[\vec{u}\ \vec{v}\ \vec{w}]| = \frac{1}{6} \cdot \frac{3}{8} = \frac{1}{16} \ne \frac{3}{8}. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We can independently check \(|\vec{w}|\) and \(\vec{v} \cdot \vec{w}\) using Lagrange's identity \(|\vec{w} \times \vec{u}|^2 + (\vec{w} \cdot \vec{u})^2 = |\vec{w}|^2|\vec{u}|^2\): substituting \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\) and \(\vec{w} \cdot \vec{u} = \frac{1}{2}\) yields \(|\vec{v}|^2 - 2\vec{v}\cdot\vec{w} + |\vec{w}|^2 + \frac{1}{4} = |\vec{w}|^2\), which immediately gives \(\vec{v}\cdot\vec{w} = \frac{5}{8}\). Thus, the three correct results are \(\vec{v} \cdot \vec{w} = \frac{5}{8}\), \(|\vec{w}| = \frac{\sqrt{10}}{4}\), and \([\vec{u}\ \vec{v}\ \vec{w}] = \frac{3}{8}\), while the volume of the tetrahedron is \(\frac{1}{16}\) (not \(\frac{3}{8}\)).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(\vec{v} \cdot \vec{w} = \dfrac{5}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{u}, \vec{v}, \vec{w}\) is \(\dfrac{3}{8}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(|\vec{w}| = \dfrac{\sqrt{10}}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\([\vec{u}\ \vec{v}\ \vec{w}] = \dfrac{3}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Definite integral of squared inverse function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : [0, \infty) \to [0, \infty)\) be defined by \(f(x) = x^3 + 2x + \sin\left(\dfrac{\pi x}{2}\right)\), and let \(g\) be the inverse function of \(f\). Find the value of the definite integral
+\[ I = \int_{0}^{12} \left(g(y)\right)^2 \, dy \]
+(truncated to two decimal places).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = x^3 + 2x + \sin\left(\frac{\pi x}{2}\right)\) for \(x \ge 0\), and \(g = f^{-1}\). We need to evaluate \(I = \int_{0}^{12} (g(y))^2 \, dy\) and truncate the result to two decimal places.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;First, verify that \(f\) is strictly increasing and hence invertible on \([0, \infty)\). Differentiating gives:
+\[ f'(x) = 3x^2 + 2 + \frac{\pi}{2}\cos\left(\frac{\pi x}{2}\right). \]
+Since \(\cos\left(\frac{\pi x}{2}\right) \ge -1\) and \(3x^2 \ge 0\), we have \(f'(x) \ge 2 - \frac{\pi}{2} &gt; 0\) for all \(x \ge 0\). Thus \(f\) is strictly increasing, continuous, and \(f(0) = 0\), so \(g : [0, \infty) \to [0, \infty)\) is well-defined and differentiable.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Substitution rule for definite integrals: \(y = f(x) \implies g(y) = x\) and \(dy = f'(x)\,dx\).&lt;br/&gt;2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the limits of \(x\) corresponding to \(y = 0\) and \(y = 12\):&lt;br/&gt;At \(x = 0\): \(f(0) = 0\).&lt;br/&gt;At \(x = 2\): \(f(2) = 2^3 + 2(2) + \sin(\pi) = 8 + 4 + 0 = 12\).&lt;br/&gt;Since \(f\) is strictly increasing, \(g(0) = 0\) and \(g(12) = 2\).&lt;br/&gt;Applying the substitution \(y = f(x)\):
+\[ I = \int_{0}^{12} (g(y))^2 \, dy = \int_{0}^{2} x^2 f'(x) \, dx. \]
+Integrate by parts with \(u = x^2\) and \(dv = f'(x)\,dx\) (so \(du = 2x\,dx\) and \(v = f(x)\)):
+\[ I = \left[ x^2 f(x) \right]_{0}^{2} - \int_{0}^{2} 2x f(x) \, dx = 4 f(2) - 0 - \int_{0}^{2} 2x\left(x^3 + 2x + \sin\left(\frac{\pi x}{2}\right)\right) dx. \]
+Since \(f(2) = 12\), we have \(4f(2) = 48\). Now split the remaining integral:
+\[ J_1 = \int_{0}^{2} (2x^4 + 4x^2)\,dx = \left[\frac{2x^5}{5} + \frac{4x^3}{3}\right]_{0}^{2} = \frac{64}{5} + \frac{32}{3} = \frac{192 + 160}{15} = \frac{352}{15}. \]
+For the second part, integrate by parts with \(u = 2x\) and \(dv = \sin\left(\frac{\pi x}{2}\right)dx\) (so \(du = 2\,dx\) and \(v = -\frac{2}{\pi}\cos\left(\frac{\pi x}{2}\right)\)):
+\[ J_2 = \int_{0}^{2} 2x\sin\left(\frac{\pi x}{2}\right)dx = \left[-\frac{4x}{\pi}\cos\left(\frac{\pi x}{2}\right)\right]_{0}^{2} + \int_{0}^{2} \frac{4}{\pi}\cos\left(\frac{\pi x}{2}\right)dx. \]
+At \(x = 2\), \(\cos(\pi) = -1\), so the boundary term is \(-\frac{8}{\pi}(-1) - 0 = \frac{8}{\pi}\). The remaining integral is:
+\[ \int_{0}^{2} \frac{4}{\pi}\cos\left(\frac{\pi x}{2}\right)dx = \left[\frac{8}{\pi^2}\sin\left(\frac{\pi x}{2}\right)\right]_{0}^{2} = 0 - 0 = 0. \]
+Therefore, \(J_2 = \frac{8}{\pi}\), and:
+\[ I = 48 - \frac{352}{15} - \frac{8}{\pi} = \frac{368}{15} - \frac{8}{\pi}. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Compute the numerical values: \(\frac{368}{15} = 24.53333\ldots\) and \(\frac{8}{\pi} \approx \frac{8}{3.14159265} \approx 2.54648\). Thus:
+\[ I \approx 24.53333 - 2.54648 = 21.98685\ldots \]
+Truncating to two decimal places gives \(21.98\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>21.98</text>
+      <tolerance>0.005</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

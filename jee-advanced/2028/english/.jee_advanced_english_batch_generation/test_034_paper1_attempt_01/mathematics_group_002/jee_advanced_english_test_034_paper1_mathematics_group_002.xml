@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Magnitude and scalar triple product</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}\) and \(\vec{v}\) be two unit vectors in \(\mathbb{R}^3\) such that \(\vec{u} \cdot \vec{v} = \frac{1}{2}\). If a vector \(\vec{w} \in \mathbb{R}^3\) satisfies the equation&lt;/p&gt;
+\[ \vec{w} \times \vec{u} = \vec{v} - \vec{w}, \]
+&lt;p&gt;then what is the value of \(|\vec{w}|^2 + 2[\vec{u}\;\vec{v}\;\vec{w}]\), where \([\vec{u}\;\vec{v}\;\vec{w}] = (\vec{u} \times \vec{v}) \cdot \vec{w}\) denotes the scalar triple product?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+We are given two unit vectors \(\vec{u}, \vec{v} \in \mathbb{R}^3\), so \(|\vec{u}| = 1\) and \(|\vec{v}| = 1\). Their dot product is \(\vec{u} \cdot \vec{v} = \frac{1}{2}\). The vector \(\vec{w} \in \mathbb{R}^3\) satisfies \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\). We need to evaluate \(|\vec{w}|^2 + 2[\vec{u}\;\vec{v}\;\vec{w}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+The cross product follows the standard right-hand orientation in \(\mathbb{R}^3\), so \(\vec{a} \times \vec{b} = -(\vec{b} \times \vec{a})\), and the scalar triple product \([\vec{u}\;\vec{v}\;\vec{w}] = (\vec{u} \times \vec{v}) \cdot \vec{w}\) is invariant under cyclic permutations of the three vectors.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+1. Orthogonality of the cross product: \((\vec{w} \times \vec{u}) \cdot \vec{u} = 0\) and \((\vec{w} \times \vec{u}) \cdot \vec{w} = 0\).&lt;br/&gt;
+2. Vector triple product identity: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).&lt;br/&gt;
+3. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+First, take the dot product of \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\) with \(\vec{u}\):
+\[ (\vec{w} \times \vec{u}) \cdot \vec{u} = (\vec{v} - \vec{w}) \cdot \vec{u} \implies 0 = \vec{v} \cdot \vec{u} - \vec{w} \cdot \vec{u}. \]
+Hence,
+\[ \vec{w} \cdot \vec{u} = \vec{u} \cdot \vec{v} = \frac{1}{2}. \]
+Next, take the cross product of \(\vec{w} \times \vec{u} + \vec{w} = \vec{v}\) with \(\vec{u}\) on the right:
+\[ (\vec{w} \times \vec{u}) \times \vec{u} + \vec{w} \times \vec{u} = \vec{v} \times \vec{u}. \]
+Using the vector triple product identity,
+\[ (\vec{w} \times \vec{u}) \times \vec{u} = (\vec{w} \cdot \vec{u})\vec{u} - (\vec{u} \cdot \vec{u})\vec{w} = \frac{1}{2}\vec{u} - \vec{w}. \]
+Substituting this and \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\) into the equation gives:
+\[ \left(\frac{1}{2}\vec{u} - \vec{w}\right) + (\vec{v} - \vec{w}) = \vec{v} \times \vec{u} = -(\vec{u} \times \vec{v}). \]
+Rearranging for \(\vec{w}\):
+\[ 2\vec{w} = \frac{1}{2}\vec{u} + \vec{v} + (\vec{u} \times \vec{v}) \implies \vec{w} = \frac{1}{4}\vec{u} + \frac{1}{2}\vec{v} + \frac{1}{2}(\vec{u} \times \vec{v}). \]
+Now compute \(|\vec{u} \times \vec{v}|^2\) using Lagrange's identity:
+\[ |\vec{u} \times \vec{v}|^2 = |\vec{u}|^2|\vec{v}|^2 - (\vec{u} \cdot \vec{v})^2 = 1(1) - \left(\frac{1}{2}\right)^2 = \frac{3}{4}. \]
+Since \(\vec{u} \times \vec{v}\) is orthogonal to both \(\vec{u}\) and \(\vec{v}\), we can compute \(|\vec{w}|^2\) by separating the in-plane and orthogonal components:
+\[ |\vec{w}|^2 = \left|\frac{1}{4}\vec{u} + \frac{1}{2}\vec{v}\right|^2 + \left|\frac{1}{2}(\vec{u} \times \vec{v})\right|^2. \]
+Evaluating each term:
+\[ \left|\frac{1}{4}\vec{u} + \frac{1}{2}\vec{v}\right|^2 = \frac{1}{16}|\vec{u}|^2 + \frac{1}{4}|\vec{v}|^2 + 2\left(\frac{1}{4}\right)\left(\frac{1}{2}\right)(\vec{u} \cdot \vec{v}) = \frac{1}{16} + \frac{1}{4} + \frac{1}{4}\left(\frac{1}{2}\right) = \frac{1 + 4 + 2}{16} = \frac{7}{16}, \]
+and
+\[ \left|\frac{1}{2}(\vec{u} \times \vec{v})\right|^2 = \frac{1}{4} \cdot \frac{3}{4} = \frac{3}{16}. \]
+Thus,
+\[ |\vec{w}|^2 = \frac{7}{16} + \frac{3}{16} = \frac{10}{16} = \frac{5}{8}. \]
+Next, compute the scalar triple product \([\vec{u}\;\vec{v}\;\vec{w}]\):
+\[ [\vec{u}\;\vec{v}\;\vec{w}] = (\vec{u} \times \vec{v}) \cdot \left(\frac{1}{4}\vec{u} + \frac{1}{2}\vec{v} + \frac{1}{2}(\vec{u} \times \vec{v})\right) = \frac{1}{2}|\vec{u} \times \vec{v}|^2 = \frac{1}{2} \cdot \frac{3}{4} = \frac{3}{8}. \]
+Finally,
+\[ |\vec{w}|^2 + 2[\vec{u}\;\vec{v}\;\vec{w}] = \frac{5}{8} + 2\left(\frac{3}{8}\right) = \frac{5 + 6}{8} = \frac{11}{8}. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+We can independently verify \(|\vec{w}|^2\) directly from \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\). Dotting with \(\vec{w}\) yields \(0 = \vec{v} \cdot \vec{w} - |\vec{w}|^2\), so \(\vec{v} \cdot \vec{w} = |\vec{w}|^2\). Taking the squared magnitude of \(\vec{w} \times \vec{u} = \vec{v} - \vec{w}\) gives \(|\vec{w}|^2|\vec{u}|^2 - (\vec{w} \cdot \vec{u})^2 = |\vec{v}|^2 + |\vec{w}|^2 - 2(\vec{v} \cdot \vec{w})\), which simplifies to \(|\vec{w}|^2 - \frac{1}{4} = 1 + |\vec{w}|^2 - 2|\vec{w}|^2\), confirming \(2|\vec{w}|^2 = \frac{5}{4}\) and \(|\vec{w}|^2 = \frac{5}{8}\). Therefore, the required value is \(\frac{11}{8}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{9}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{11}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{13}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{15}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

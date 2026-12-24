@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q01 - Solution of linear differential equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation \[(x^2 + 1)\frac{dy}{dx} + 2xy = \frac{1}{x^2 + 1}, \quad x \in \mathbb{R}\] satisfying \(y(0) = 0\). Then the value of the definite integral \(\int_{0}^{1} y(x)\,dx\) is:&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(y = y(x)\) अवकल समीकरण \[(x^2 + 1)\frac{dy}{dx} + 2xy = \frac{1}{x^2 + 1}, \quad x \in \mathbb{R}\] का हल है, जो \(y(0) = 0\) को संतुष्ट करता है। तब निश्चित समाकल \(\int_{0}^{1} y(x)\,dx\) का मान है:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((x^2 + 1)\frac{dy}{dx} + 2xy = \frac{1}{x^2 + 1}\) for \(x \in \mathbb{R}\), with the initial condition \(y(0) = 0\). We need to evaluate \(\int_{0}^{1} y(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x^2 + 1 \ge 1 &gt; 0\) for all \(x \in \mathbb{R}\), we can divide the entire equation by \(x^2 + 1\) without introducing any singularities. We use the principal branch of \(\tan^{-1} x\) on \([0, 1]\), where \(\tan^{-1} 0 = 0\) and \(\tan^{-1} 1 = \frac{\pi}{4}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A linear first-order differential equation of the form \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\text{IF} = e^{\int P(x)\,dx}\), and its general solution is given by \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\). Also, \(\int \frac{1}{x^2+1}\,dx = \tan^{-1} x + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing by \(x^2 + 1\), the differential equation becomes:
+\[\frac{dy}{dx} + \frac{2x}{x^2 + 1}y = \frac{1}{(x^2 + 1)^2}\]
+Here \(P(x) = \frac{2x}{x^2 + 1}\) and \(Q(x) = \frac{1}{(x^2 + 1)^2}\).
+The integrating factor is:
+\[\text{IF} = \exp\left(\int \frac{2x}{x^2 + 1}\,dx\right) = \exp\left(\ln(x^2 + 1)\right) = x^2 + 1\]
+Multiplying through by \(x^2 + 1\):
+\[\frac{d}{dx}\left(y(x^2 + 1)\right) = \frac{1}{x^2 + 1}\]
+Integrating both sides with respect to \(x\):
+\[y(x^2 + 1) = \int \frac{1}{x^2 + 1}\,dx = \tan^{-1} x + C\]
+Applying the initial condition \(y(0) = 0\):
+\[0 \cdot (0 + 1) = \tan^{-1}(0) + C \implies C = 0\]
+Thus, the particular solution is:
+\[y(x) = \frac{\tan^{-1} x}{x^2 + 1}\]
+Now we evaluate the definite integral:
+\[I = \int_{0}^{1} \frac{\tan^{-1} x}{x^2 + 1}\,dx\]
+Substitute \(t = \tan^{-1} x\), so that \(dt = \frac{dx}{x^2 + 1}\). When \(x = 0\), \(t = 0\); when \(x = 1\), \(t = \frac{\pi}{4}\).
+\[I = \int_{0}^{\pi/4} t\,dt = \left[\frac{t^2}{2}\right]_{0}^{\pi/4} = \frac{1}{2}\left(\frac{\pi}{4}\right)^2 - 0 = \frac{\pi^2}{32}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(x \in [0, 1]\), \(y(x) \ge 0\) and \(\frac{\tan^{-1} x}{x^2 + 1} \le \frac{\pi}{4}\), so \(0 &lt; I &lt; \frac{\pi}{4} \approx 0.785\). The value \(\frac{\pi^2}{32} \approx 0.308\) is positive and well within these bounds. Therefore, the value of the definite integral is \(\frac{\pi^2}{32}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in \mathbb{R}\) के लिए प्रथम-कोटि का अवकल समीकरण \((x^2 + 1)\frac{dy}{dx} + 2xy = \frac{1}{x^2 + 1}\) दिया गया है, जिसमें प्रारंभिक शर्त \(y(0) = 0\) है। हमें \(\int_{0}^{1} y(x)\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि सभी \(x \in \mathbb{R}\) के लिए \(x^2 + 1 \ge 1 &gt; 0\) है, इसलिए हम बिना किसी विचित्रता के पूरे समीकरण को \(x^2 + 1\) से भाग दे सकते हैं। हम \([0, 1]\) पर \(\tan^{-1} x\) की मुख्य शाखा का उपयोग करते हैं, जहाँ \(\tan^{-1} 0 = 0\) और \(\tan^{-1} 1 = \frac{\pi}{4}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;रैखिक प्रथम-कोटि अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, और इसका व्यापक हल \(y \cdot \text{IF} = \int Q(x) \cdot \text{IF}\,dx + C\) द्वारा दिया जाता है। साथ ही, \(\int \frac{1}{x^2+1}\,dx = \tan^{-1} x + C\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(x^2 + 1\) से भाग देने पर अवकल समीकरण बन जाता है:
+\[\frac{dy}{dx} + \frac{2x}{x^2 + 1}y = \frac{1}{(x^2 + 1)^2}\]
+यहाँ \(P(x) = \frac{2x}{x^2 + 1}\) और \(Q(x) = \frac{1}{(x^2 + 1)^2}\) है।
+समाकलन गुणक है:
+\[\text{IF} = \exp\left(\int \frac{2x}{x^2 + 1}\,dx\right) = \exp\left(\ln(x^2 + 1)\right) = x^2 + 1\]
+दोनों पक्षों को \(x^2 + 1\) से गुणा करने पर:
+\[\frac{d}{dx}\left(y(x^2 + 1)\right) = \frac{1}{x^2 + 1}\]
+\(x\) के सापेक्ष दोनों पक्षों का समाकलन करने पर:
+\[y(x^2 + 1) = \int \frac{1}{x^2 + 1}\,dx = \tan^{-1} x + C\]
+प्रारंभिक शर्त \(y(0) = 0\) लगाने पर:
+\[0 \cdot (0 + 1) = \tan^{-1}(0) + C \implies C = 0\]
+अतः विशिष्ट हल है:
+\[y(x) = \frac{\tan^{-1} x}{x^2 + 1}\]
+अब हम निश्चित समाकल का मान ज्ञात करते हैं:
+\[I = \int_{0}^{1} \frac{\tan^{-1} x}{x^2 + 1}\,dx\]
+\(t = \tan^{-1} x\) प्रतिस्थापित करने पर \(dt = \frac{dx}{x^2 + 1}\) प्राप्त होता है। जब \(x = 0\), तब \(t = 0\); और जब \(x = 1\), तब \(t = \frac{\pi}{4}\)।
+\[I = \int_{0}^{\pi/4} t\,dt = \left[\frac{t^2}{2}\right]_{0}^{\pi/4} = \frac{1}{2}\left(\frac{\pi}{4}\right)^2 - 0 = \frac{\pi^2}{32}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(x \in [0, 1]\) के लिए \(y(x) \ge 0\) और \(\frac{\tan^{-1} x}{x^2 + 1} \le \frac{\pi}{4}\) है, अतः \(0 &lt; I &lt; \frac{\pi}{4} \approx 0.785\) होना चाहिए। मान \(\frac{\pi^2}{32} \approx 0.308\) धनात्मक है और इन सीमाओं के भीतर है। इसलिए, निश्चित समाकल का सही मान \(\frac{\pi^2}{32}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{32}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{64}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_Q02 - Vector triple product and parallelepiped volume</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three non-coplanar unit vectors such that the angle between any two of them is \(\frac{\pi}{3}\). Define \(\vec{u} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{v} = (\vec{a} \times \vec{b}) \times \vec{c}\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\) तीन असमतलीय इकाई सदिश हैं इस प्रकार कि उनमें से किन्हीं दो के बीच का कोण \(\frac{\pi}{3}\) है। मान लीजिए \(\vec{u} = \vec{a} \times (\vec{b} \times \vec{c})\) तथा \(\vec{v} = (\vec{a} \times \vec{b}) \times \vec{c}\) है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar unit vectors \(\vec{a}, \vec{b}, \vec{c}\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), and the angle between any pair of them is \(\frac{\pi}{3}\). Also, \(\vec{u} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{v} = (\vec{a} \times \vec{b}) \times \vec{c}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The scalar products are \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = (1)(1)\cos\frac{\pi}{3} = \frac{1}{2}\). Volume of a parallelepiped is non-negative and equals \(|[\vec{a}\;\vec{b}\;\vec{c}]|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identities: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\) and \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\).
+2. Gram determinant for scalar triple product:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+3. Magnitude of cross product: \(|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\sin\theta = \sqrt{|\vec{u}|^2|\vec{v}|^2 - (\vec{u}\cdot\vec{v})^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding \(\vec{u}\) and \(\vec{v}\):
+\[\vec{u} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c})\]
+\[\vec{v} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{2}(\vec{b} - \vec{a})\]
+First, compute \(|\vec{u} + \vec{v}|\):
+\[\vec{u} + \vec{v} = \frac{1}{2}(2\vec{b} - \vec{a} - \vec{c})\]
+\[|2\vec{b} - \vec{a} - \vec{c}|^2 = 4|\vec{b}|^2 + |\vec{a}|^2 + |\vec{c}|^2 - 4(\vec{b}\cdot\vec{a}) - 4(\vec{b}\cdot\vec{c}) + 2(\vec{a}\cdot\vec{c})\]
+\[= 4 + 1 + 1 - 4\left(\frac{1}{2}\right) - 4\left(\frac{1}{2}\right) + 2\left(\frac{1}{2}\right) = 6 - 2 - 2 + 1 = 3\]
+Therefore, \(|\vec{u} + \vec{v}| = \frac{\sqrt{3}}{2}\).
+
+Next, compute the volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\):
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]
+Hence, the volume is \(|[\vec{a}\;\vec{b}\;\vec{c}]| = \frac{1}{\sqrt{2}}\), not \(\frac{1}{2}\).
+
+Next, find the magnitudes of \(\vec{u}\) and \(\vec{v}\) and the angle \(\theta\) between them:
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b}\cdot\vec{c}) = 1 + 1 - 1 = 1 \implies |\vec{u}| = \frac{1}{2}\]
+Similarly, \(|\vec{b} - \vec{a}| = 1 \implies |\vec{v}| = \frac{1}{2}\).
+Their dot product is:
+\[\vec{u} \cdot \vec{v} = \frac{1}{4}(\vec{b} - \vec{c}) \cdot (\vec{b} - \vec{a}) = \frac{1}{4}\left(|\vec{b}|^2 - \vec{b}\cdot\vec{a} - \vec{c}\cdot\vec{b} + \vec{c}\cdot\vec{a}\right) = \frac{1}{4}\left(1 - \frac{1}{2} - \frac{1}{2} + \frac{1}{2}\right) = \frac{1}{8}\]
+Thus,
+\[\cos\theta = \frac{\vec{u}\cdot\vec{v}}{|\vec{u}||\vec{v}|} = \frac{1/8}{(1/2)(1/2)} = \frac{1}{2} \implies \theta = \frac{\pi}{3}\]
+So the angle between \(\vec{u}\) and \(\vec{v}\) is \(\frac{\pi}{3}\), not \(\frac{2\pi}{3}\).
+
+Finally, compute \(|\vec{u} \times \vec{v}|\):
+\[|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\sin\frac{\pi}{3} = \left(\frac{1}{2}\right)\left(\frac{1}{2}\right)\left(\frac{\sqrt{3}}{2}\right) = \frac{\sqrt{3}}{8}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;By the triangle inequality, \(|\vec{u} + \vec{v}| \le |\vec{u}| + |\vec{v}| = 1\), which holds for \(\frac{\sqrt{3}}{2} \approx 0.866\). Also, \(|\vec{u} \times \vec{v}| \le |\vec{u}||\vec{v}| = \frac{1}{4}\), which holds for \(\frac{\sqrt{3}}{8} \approx 0.2165\). Thus, the correct statements are \(|\vec{u} + \vec{v}| = \frac{\sqrt{3}}{2}\) and \(|\vec{u} \times \vec{v}| = \frac{\sqrt{3}}{8}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें तीन असमतलीय इकाई सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जहाँ \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\) है, और उनमें से किसी भी युग्म के बीच का कोण \(\frac{\pi}{3}\) है। साथ ही, \(\vec{u} = \vec{a} \times (\vec{b} \times \vec{c})\) और \(\vec{v} = (\vec{a} \times \vec{b}) \times \vec{c}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;अदिश गुणनफल \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = (1)(1)\cos\frac{\pi}{3} = \frac{1}{2}\) हैं। समांतर षट्फलक का आयतन ऋणेतर होता है और \(|[\vec{a}\;\vec{b}\;\vec{c}]|\) के बराबर होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. सदिश त्रिक गुणनफल सर्वसमिकाएँ: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\) और \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a}\)।
+2. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}\]
+3. सदिश गुणनफल का परिमाण: \(|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\sin\theta = \sqrt{|\vec{u}|^2|\vec{v}|^2 - (\vec{u}\cdot\vec{v})^2}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(\vec{u}\) और \(\vec{v}\) का प्रसार करने पर:
+\[\vec{u} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c})\]
+\[\vec{v} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{2}(\vec{b} - \vec{a})\]
+सबसे पहले, \(|\vec{u} + \vec{v}|\) की गणना करते हैं:
+\[\vec{u} + \vec{v} = \frac{1}{2}(2\vec{b} - \vec{a} - \vec{c})\]
+\[|2\vec{b} - \vec{a} - \vec{c}|^2 = 4|\vec{b}|^2 + |\vec{a}|^2 + |\vec{c}|^2 - 4(\vec{b}\cdot\vec{a}) - 4(\vec{b}\cdot\vec{c}) + 2(\vec{a}\cdot\vec{c})\]
+\[= 4 + 1 + 1 - 4\left(\frac{1}{2}\right) - 4\left(\frac{1}{2}\right) + 2\left(\frac{1}{2}\right) = 6 - 2 - 2 + 1 = 3\]
+अतः, \(|\vec{u} + \vec{v}| = \frac{\sqrt{3}}{2}\) है।
+
+अब, \(\vec{a}, \vec{b}, \vec{c}\) को संगामी भुजाओं वाले समांतर षट्फलक का आयतन निकालते हैं:
+\[[\vec{a}\;\vec{b}\;\vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]
+इसलिए, आयतन \(|[\vec{a}\;\vec{b}\;\vec{c}]| = \frac{1}{\sqrt{2}}\) है, न कि \(\frac{1}{2}\)।
+
+अब \(\vec{u}\) और \(\vec{v}\) के परिमाण तथा उनके बीच का कोण \(\theta\) ज्ञात करते हैं:
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b}\cdot\vec{c}) = 1 + 1 - 1 = 1 \implies |\vec{u}| = \frac{1}{2}\]
+इसी प्रकार, \(|\vec{b} - \vec{a}| = 1 \implies |\vec{v}| = \frac{1}{2}\)।
+इनका अदिश गुणनफल है:
+\[\vec{u} \cdot \vec{v} = \frac{1}{4}(\vec{b} - \vec{c}) \cdot (\vec{b} - \vec{a}) = \frac{1}{4}\left(|\vec{b}|^2 - \vec{b}\cdot\vec{a} - \vec{c}\cdot\vec{b} + \vec{c}\cdot\vec{a}\right) = \frac{1}{4}\left(1 - \frac{1}{2} - \frac{1}{2} + \frac{1}{2}\right) = \frac{1}{8}\]
+अतः,
+\[\cos\theta = \frac{\vec{u}\cdot\vec{v}}{|\vec{u}||\vec{v}|} = \frac{1/8}{(1/2)(1/2)} = \frac{1}{2} \implies \theta = \frac{\pi}{3}\]
+अतः \(\vec{u}\) और \(\vec{v}\) के बीच का कोण \(\frac{\pi}{3}\) है, न कि \(\frac{2\pi}{3}\)।
+
+अंततः, \(|\vec{u} \times \vec{v}|\) की गणना करते हैं:
+\[|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\sin\frac{\pi}{3} = \left(\frac{1}{2}\right)\left(\frac{1}{2}\right)\left(\frac{\sqrt{3}}{2}\right) = \frac{\sqrt{3}}{8}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;त्रिभुज असमिका से, \(|\vec{u} + \vec{v}| \le |\vec{u}| + |\vec{v}| = 1\), जो \(\frac{\sqrt{3}}{2} \approx 0.866\) के लिए सत्य है। साथ ही, \(|\vec{u} \times \vec{v}| \le |\vec{u}||\vec{v}| = \frac{1}{4}\), जो \(\frac{\sqrt{3}}{8} \approx 0.2165\) के लिए सत्य है। इस प्रकार, सही कथन \(|\vec{u} + \vec{v}| = \frac{\sqrt{3}}{2}\) और \(|\vec{u} \times \vec{v}| = \frac{\sqrt{3}}{8}\) हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{u} + \vec{v}| = \frac{\sqrt{3}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{1}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{u}\) and \(\vec{v}\) is \(\frac{2\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{u} \times \vec{v}| = \frac{\sqrt{3}}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_Q03 - Definite integral of modulus function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let the function \(f : [0, 2] \to \mathbb{R}\) be defined by \[f(x) = \int_{0}^{x} |t^2 - 1|\,dt.\] Find the value of \(\int_{0}^{2} f(x)\,dx\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए फलन \(f : [0, 2] \to \mathbb{R}\) निम्न प्रकार परिभाषित है: \[f(x) = \int_{0}^{x} |t^2 - 1|\,dt.\] \(\int_{0}^{2} f(x)\,dx\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a function \(f(x) = \int_{0}^{x} |t^2 - 1|\,dt\) for \(x \in [0, 2]\). We need to find the numerical value of \(\int_{0}^{2} f(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(t \in [0, 2]\), the expression \(t^2 - 1\) changes sign at \(t = 1\). Specifically, \(|t^2 - 1| = 1 - t^2\) for \(0 \le t \le 1\), and \(|t^2 - 1| = t^2 - 1\) for \(1 &lt; t \le 2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the additivity property of definite integrals: \(\int_{0}^{x} g(t)\,dt = \int_{0}^{1} g(t)\,dt + \int_{1}^{x} g(t)\,dt\) for \(x &gt; 1\), along with the power rule of integration \(\int t^n\,dt = \frac{t^{n+1}}{n+1} + C\) (\(n \ne -1\)).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine the piecewise expression for \(f(x)\) on \([0, 2]\).
+
+For \(0 \le x \le 1\):
+\[f(x) = \int_{0}^{x} (1 - t^2)\,dt = \left[t - \frac{t^3}{3}\right]_{0}^{x} = x - \frac{x^3}{3}\]
+In particular, at \(x = 1\), \(f(1) = 1 - \frac{1}{3} = \frac{2}{3}\).
+
+For \(1 &lt; x \le 2\):
+\[f(x) = \int_{0}^{1} (1 - t^2)\,dt + \int_{1}^{x} (t^2 - 1)\,dt = \frac{2}{3} + \left[\frac{t^3}{3} - t\right]_{1}^{x}\]
+\[= \frac{2}{3} + \left(\frac{x^3}{3} - x\right) - \left(\frac{1}{3} - 1\right) = \frac{2}{3} + \frac{x^3}{3} - x + \frac{2}{3} = \frac{x^3}{3} - x + \frac{4}{3}\]
+
+Now, integrate \(f(x)\) from \(0\) to \(2\) by splitting the integral at \(x = 1\):
+\[\int_{0}^{2} f(x)\,dx = \int_{0}^{1} \left(x - \frac{x^3}{3}\right)dx + \int_{1}^{2} \left(\frac{x^3}{3} - x + \frac{4}{3}\right)dx\]
+Evaluate the first integral:
+\[\int_{0}^{1} \left(x - \frac{x^3}{3}\right)dx = \left[\frac{x^2}{2} - \frac{x^4}{12}\right]_{0}^{1} = \frac{1}{2} - \frac{1}{12} = \frac{5}{12}\]
+Evaluate the second integral:
+\[\int_{1}^{2} \left(\frac{x^3}{3} - x + \frac{4}{3}\right)dx = \left[\frac{x^4}{12} - \frac{x^2}{2} + \frac{4x}{3}\right]_{1}^{2}\]
+\[= \left(\frac{16}{12} - \frac{4}{2} + \frac{8}{3}\right) - \left(\frac{1}{12} - \frac{1}{2} + \frac{4}{3}\right)\]
+\[= \left(\frac{4}{3} - 2 + \frac{8}{3}\right) - \left(\frac{1 - 6 + 16}{12}\right) = (4 - 2) - \frac{11}{12} = 2 - \frac{11}{12} = \frac{13}{12}\]
+Adding the two parts:
+\[\int_{0}^{2} f(x)\,dx = \frac{5}{12} + \frac{13}{12} = \frac{18}{12} = 1.5\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, reversing the order of integration gives \(\int_{0}^{2} f(x)\,dx = \int_{0}^{2} (2 - t)|t^2 - 1|\,dt = \int_{0}^{1} (2 - t)(1 - t^2)\,dt + \int_{1}^{2} (2 - t)(t^2 - 1)\,dt = \frac{11}{12} + \frac{7}{12} = \frac{18}{12} = 1.5\), confirming the calculation. The final answer is \(1.5\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in [0, 2]\) के लिए एक फलन \(f(x) = \int_{0}^{x} |t^2 - 1|\,dt\) दिया गया है। हमें \(\int_{0}^{2} f(x)\,dx\) का संख्यात्मक मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;अंतराल \(t \in [0, 2]\) पर व्यंजक \(t^2 - 1\) बिंदु \(t = 1\) पर चिह्न बदलता है। विशेष रूप से, \(0 \le t \le 1\) के लिए \(|t^2 - 1| = 1 - t^2\) और \(1 &lt; t \le 2\) के लिए \(|t^2 - 1| = t^2 - 1\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;हम निश्चित समाकलों के योगशीलता गुणधर्म \(\int_{0}^{x} g(t)\,dt = \int_{0}^{1} g(t)\,dt + \int_{1}^{x} g(t)\,dt\) (\(x &gt; 1\) के लिए) तथा समाकलन के घात नियम \(\int t^n\,dt = \frac{t^{n+1}}{n+1} + C\) (\(n \ne -1\)) का उपयोग करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \([0, 2]\) पर \(f(x)\) का खंडशः व्यंजक ज्ञात करते हैं।
+
+\(0 \le x \le 1\) के लिए:
+\[f(x) = \int_{0}^{x} (1 - t^2)\,dt = \left[t - \frac{t^3}{3}\right]_{0}^{x} = x - \frac{x^3}{3}\]
+विशेष रूप से, \(x = 1\) पर \(f(1) = 1 - \frac{1}{3} = \frac{2}{3}\) है।
+
+\(1 &lt; x \le 2\) के लिए:
+\[f(x) = \int_{0}^{1} (1 - t^2)\,dt + \int_{1}^{x} (t^2 - 1)\,dt = \frac{2}{3} + \left[\frac{t^3}{3} - t\right]_{1}^{x}\]
+\[= \frac{2}{3} + \left(\frac{x^3}{3} - x\right) - \left(\frac{1}{3} - 1\right) = \frac{2}{3} + \frac{x^3}{3} - x + \frac{2}{3} = \frac{x^3}{3} - x + \frac{4}{3}\]
+
+अब, समाकल को \(x = 1\) पर विभाजित करके \(0\) से \(2\) तक \(f(x)\) का समाकलन करते हैं:
+\[\int_{0}^{2} f(x)\,dx = \int_{0}^{1} \left(x - \frac{x^3}{3}\right)dx + \int_{1}^{2} \left(\frac{x^3}{3} - x + \frac{4}{3}\right)dx\]
+पहले समाकल का मान:
+\[\int_{0}^{1} \left(x - \frac{x^3}{3}\right)dx = \left[\frac{x^2}{2} - \frac{x^4}{12}\right]_{0}^{1} = \frac{1}{2} - \frac{1}{12} = \frac{5}{12}\]
+दूसरे समाकल का मान:
+\[\int_{1}^{2} \left(\frac{x^3}{3} - x + \frac{4}{3}\right)dx = \left[\frac{x^4}{12} - \frac{x^2}{2} + \frac{4x}{3}\right]_{1}^{2}\]
+\[= \left(\frac{16}{12} - \frac{4}{2} + \frac{8}{3}\right) - \left(\frac{1}{12} - \frac{1}{2} + \frac{4}{3}\right)\]
+\[= \left(\frac{4}{3} - 2 + \frac{8}{3}\right) - \left(\frac{1 - 6 + 16}{12}\right) = (4 - 2) - \frac{11}{12} = 2 - \frac{11}{12} = \frac{13}{12}\]
+दोनों भागों को जोड़ने पर:
+\[\int_{0}^{2} f(x)\,dx = \frac{5}{12} + \frac{13}{12} = \frac{18}{12} = 1.5\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;वैकल्पिक रूप से, समाकलन के क्रम को बदलने पर \(\int_{0}^{2} f(x)\,dx = \int_{0}^{2} (2 - t)|t^2 - 1|\,dt = \int_{0}^{1} (2 - t)(1 - t^2)\,dt + \int_{1}^{2} (2 - t)(t^2 - 1)\,dt = \frac{11}{12} + \frac{7}{12} = \frac{18}{12} = 1.5\) प्राप्त होता है, जो गणना की पुष्टि करता है। अंतिम उत्तर \(1.5\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

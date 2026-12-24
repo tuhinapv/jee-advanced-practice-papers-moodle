@@ -1,0 +1,169 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q01 - Definite integral of ODE solution</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation&lt;/p&gt;
+&lt;p&gt;\[(1 + x^2)\frac{dy}{dx} + 2xy = \frac{4x^2}{1 + x^2}\]&lt;/p&gt;
+&lt;p&gt;satisfying the initial condition \(y(0) = 0\). What is the value of the definite integral \(\displaystyle \int_{0}^{1} y(x)\,dx\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((1 + x^2)\frac{dy}{dx} + 2xy = \frac{4x^2}{1 + x^2}\) with the initial condition \(y(0) = 0\), and we need to evaluate \(\int_{0}^{1} y(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the interval \(x \in [0, 1]\), \(1 + x^2 \ge 1 &gt; 0\), so the differential equation is well-defined and linear, and \(\tan^{-1} x\) takes its principal value in \([0, \frac{\pi}{4}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product rule for differentiation: \(\frac{d}{dx}\big[(1 + x^2)y\big] = (1 + x^2)\frac{dy}{dx} + 2xy\).&lt;br/&gt;2. Standard integrals: \(\int \frac{1}{1+x^2}\,dx = \tan^{-1} x + C\) and \(\int \frac{2x}{1+x^2}\,dx = \ln(1+x^2) + C\).&lt;br/&gt;3. Integration by substitution: if \(u = \tan^{-1} x\), then \(du = \frac{dx}{1+x^2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Observe that the left-hand side of the differential equation is the exact derivative of \((1 + x^2)y(x)\):
+\[\frac{d}{dx}\big[(1 + x^2)y(x)\big] = \frac{4x^2}{1 + x^2} = 4 - \frac{4}{1 + x^2}\]
+Integrating both sides with respect to \(x\):
+\[(1 + x^2)y(x) = \int \left(4 - \frac{4}{1 + x^2}\right) dx = 4x - 4\tan^{-1} x + C\]
+Applying the initial condition \(y(0) = 0\):
+\[(1 + 0)(0) = 4(0) - 4\tan^{-1}(0) + C \implies C = 0\]
+Thus, the explicit solution is:
+\[y(x) = \frac{4x - 4\tan^{-1} x}{1 + x^2}\]
+Now, evaluate the definite integral:
+\[\int_{0}^{1} y(x)\,dx = \int_{0}^{1} \frac{4x}{1 + x^2}\,dx - \int_{0}^{1} \frac{4\tan^{-1} x}{1 + x^2}\,dx\]
+For the first integral:
+\[\int_{0}^{1} \frac{4x}{1 + x^2}\,dx = \Big[2\ln(1 + x^2)\Big]_{0}^{1} = 2\ln 2 - 2\ln 1 = 2\ln 2\]
+For the second integral, substitute \(u = \tan^{-1} x\), so \(du = \frac{dx}{1 + x^2}\). As \(x\) varies from \(0\) to \(1\), \(u\) varies from \(0\) to \(\frac{\pi}{4}\):
+\[\int_{0}^{1} \frac{4\tan^{-1} x}{1 + x^2}\,dx = 4\int_{0}^{\pi/4} u\,du = 4\left[\frac{u^2}{2}\right]_{0}^{\pi/4} = 2\left(\frac{\pi}{4}\right)^2 = \frac{\pi^2}{8}\]
+Subtracting the second integral from the first gives:
+\[\int_{0}^{1} y(x)\,dx = 2\ln 2 - \frac{\pi^2}{8}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \([0, 1]\), \(x \ge \tan^{-1} x\) (since \(\tan u \ge u\) for \(u \in [0, \frac{\pi}{4}]\)), so \(y(x) \ge 0\) and the definite integral must be positive. Numerically, \(2\ln 2 - \frac{\pi^2}{8} \approx 1.3863 - 1.2337 = 0.1526 &gt; 0\), which is consistent. Therefore, the value of the definite integral is \(2\ln 2 - \frac{\pi^2}{8}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\ln 2 + \dfrac{\pi^2}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(2\ln 2 - \dfrac{\pi^2}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\ln 2 - \dfrac{\pi^2}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(4\ln 2 - \dfrac{\pi^2}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_Q02 - Triple products and vector projections</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three unit vectors in \(\mathbb{R}^3\) such that \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \dfrac{1}{2}\) and the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] &amp;gt; 0\). Define the vectors&lt;/p&gt;
+&lt;p&gt;\[\vec{p} = \vec{a} \times (\vec{b} \times \vec{c}), \qquad \vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\]&lt;/p&gt;
+&lt;p&gt;and let \(\vec{r}\) be a vector satisfying \(\vec{r}\cdot\vec{a} = 1\), \(\vec{r}\cdot\vec{b} = 2\), and \(\vec{r}\cdot\vec{c} = 3\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\) with pairwise dot products \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\), and \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\). Further, \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\), \(\vec{q} = (\vec{a} \times \vec{b}) \times \vec{c}\), and \(\vec{r}\cdot\vec{a} = 1\), \(\vec{r}\cdot\vec{b} = 2\), \(\vec{r}\cdot\vec{c} = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the pairwise dot products of unit vectors equal \(\frac{1}{2}\), the angle between any two of \(\vec{a}, \vec{b}, \vec{c}\) is \(\frac{\pi}{3}\). The positive scalar triple product ensures \(\vec{a}, \vec{b}, \vec{c}\) form a linearly independent, right-handed basis in \(\mathbb{R}^3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identities: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c}\) and \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\).&lt;br/&gt;2. Gram determinant for scalar triple product: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;3. Projection magnitude of \(\vec{r}\) onto a nonzero vector \(\vec{n}\) is \(\frac{|\vec{r}\cdot\vec{n}|}{|\vec{n}|}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \([\vec{a}\ \vec{b}\ \vec{c}]\):
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{pmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]
+Since \([\vec{a}\ \vec{b}\ \vec{c}] &gt; 0\), we obtain \([\vec{a}\ \vec{b}\ \vec{c}] = \frac{1}{\sqrt{2}}\).&lt;br/&gt;Next, evaluate \(\vec{p}\) and \(\vec{q}\):
+\[\vec{p} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot\vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c}), \qquad \vec{q} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a} = \frac{1}{2}(\vec{b} - \vec{a})\]
+Computing their magnitudes:
+\[|\vec{b} - \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 - 2(\vec{b}\cdot\vec{c}) = 1 + 1 - 1 = 1 \implies |\vec{p}| = \frac{1}{2}\]
+Similarly, \(|\vec{b} - \vec{a}| = 1 \implies |\vec{q}| = \frac{1}{2}\). Their dot product is:
+\[\vec{p}\cdot\vec{q} = \frac{1}{4}(\vec{b} - \vec{c})\cdot(\vec{b} - \vec{a}) = \frac{1}{4}\left(1 - \frac{1}{2} - \frac{1}{2} + \frac{1}{2}\right) = \frac{1}{8}\]
+Hence, if \(\theta\) is the angle between \(\vec{p}\) and \(\vec{q}\), then \(\cos\theta = \frac{\vec{p}\cdot\vec{q}}{|\vec{p}||\vec{q}|} = \frac{1/8}{(1/2)(1/2)} = \frac{1}{2}\), so \(\theta = \frac{\pi}{3}\) (not \(\frac{\pi}{6}\)).&lt;br/&gt;Next, express \(\vec{r}\) in the basis \(\{\vec{a}, \vec{b}, \vec{c}\}\) as \(\vec{r} = x\vec{a} + y\vec{b} + z\vec{c}\). Taking dot products with \(\vec{a}, \vec{b}, \vec{c}\) yields:
+\[x + \frac{y}{2} + \frac{z}{2} = 1, \qquad \frac{x}{2} + y + \frac{z}{2} = 2, \qquad \frac{x}{2} + \frac{y}{2} + z = 3\]
+Adding all three equations gives \(2(x + y + z) = 6\), so \(x + y + z = 3\). Substituting \(y + z = 3 - x\) into the first equation gives \(x + \frac{3 - x}{2} = 1 \implies x = -1\). Similarly, \(y + \frac{3 - y}{2} = 2 \implies y = 1\), and \(z + \frac{3 - z}{2} = 3 \implies z = 3\). Thus:
+\[\vec{r} = -\vec{a} + \vec{b} + 3\vec{c}\]
+Computing \(|\vec{r}|^2\):
+\[|\vec{r}|^2 = \vec{r}\cdot(-\vec{a} + \vec{b} + 3\vec{c}) = -(\vec{r}\cdot\vec{a}) + (\vec{r}\cdot\vec{b}) + 3(\vec{r}\cdot\vec{c}) = -1 + 2 + 9 = 10 \implies |\vec{r}| = \sqrt{10}\]
+Now compute \([\vec{p}\ \vec{q}\ \vec{r}]\):
+\[[\vec{p}\ \vec{q}\ \vec{r}] = \frac{1}{4}[\vec{b}-\vec{c},\ \vec{b}-\vec{a},\ -\vec{a}+\vec{b}+3\vec{c}] = \frac{1}{4}\det\begin{pmatrix} 0 &amp;amp; 1 &amp;amp; -1 \\ -1 &amp;amp; 1 &amp;amp; 0 \\ -1 &amp;amp; 1 &amp;amp; 3 \end{pmatrix}[\vec{a}\ \vec{b}\ \vec{c}]\]
+Evaluating the determinant: \(0 - 1(-3 - 0) - 1(-1 + 1) = 3\). Therefore:
+\[[\vec{p}\ \vec{q}\ \vec{r}] = \frac{3}{4}[\vec{a}\ \vec{b}\ \vec{c}] = \frac{3}{4\sqrt{2}}\]
+Finally, for the projection of \(\vec{r}\) onto \(\vec{a} \times \vec{b}\), note that \(\vec{r}\cdot(\vec{a}\times\vec{b}) = (-\vec{a} + \vec{b} + 3\vec{c})\cdot(\vec{a}\times\vec{b}) = 3[\vec{a}\ \vec{b}\ \vec{c}] = \frac{3}{\sqrt{2}}\), while \(|\vec{a}\times\vec{b}| = |\vec{a}||\vec{b}|\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\). Thus, the magnitude of the projection is:
+\[\frac{|\vec{r}\cdot(\vec{a}\times\vec{b})|}{|\vec{a}\times\vec{b}|} = \frac{3/\sqrt{2}}{\sqrt{3}/2} = \sqrt{6} \neq \frac{3}{\sqrt{2}}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Direct substitution confirms that \(\vec{r} = -\vec{a} + \vec{b} + 3\vec{c}\) satisfies \(\vec{r}\cdot\vec{a} = -1 + \frac{1}{2} + \frac{3}{2} = 1\), \(\vec{r}\cdot\vec{b} = -\frac{1}{2} + 1 + \frac{3}{2} = 2\), and \(\vec{r}\cdot\vec{c} = -\frac{1}{2} + \frac{1}{2} + 3 = 3\). Therefore, the correct statements are \(|\vec{r}| = \sqrt{10}\) and \([\vec{p}\ \vec{q}\ \vec{r}] = \dfrac{3}{4\sqrt{2}}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{p}\) and \(\vec{q}\) is \(\dfrac{\pi}{6}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The magnitude of the projection of \(\vec{r}\) onto \(\vec{a} \times \vec{b}\) is \(\dfrac{3}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = \sqrt{10}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\([\vec{p}\ \vec{q}\ \vec{r}] = \dfrac{3}{4\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_Q03 - Area bounded by parabola and lines</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the region \(R\) in the \(xy\)-plane defined by&lt;/p&gt;
+&lt;p&gt;\[R = \{(x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(2x + 3, 6 - x)\}\]&lt;/p&gt;
+&lt;p&gt;Find the area (in square units) of the region \(R\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(R\) consists of all points \((x, y)\) satisfying \(x^2 \le y \le \min(2x + 3, 6 - x)\). We need to compute the area of \(R\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a point \((x, y)\) to belong to \(R\), the lower boundary \(y = x^2\) must lie at or below the upper boundary \(y = \min(2x + 3, 6 - x)\). Area is computed by integrating the vertical height (upper curve minus lower curve) over the \(x\)-intervals where the region is nonempty.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The area between two continuous curves \(y_{\text{upper}}(x) \ge y_{\text{lower}}(x)\) on \([a, b]\) is \(A = \int_{a}^{b} \big(y_{\text{upper}}(x) - y_{\text{lower}}(x)\big)\,dx\).&lt;br/&gt;2. Power rule for integration: \(\int x^n\,dx = \frac{x^{n+1}}{n+1} + C\) for \(n \neq -1\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine where the two upper bounding lines intersect:
+\[2x + 3 = 6 - x \implies 3x = 3 \implies x = 1\]
+For \(x \le 1\), \(2x + 3 \le 6 - x\), so \(\min(2x + 3, 6 - x) = 2x + 3\).&lt;br/&gt;For \(x \ge 1\), \(6 - x \le 2x + 3\), so \(\min(2x + 3, 6 - x) = 6 - x\).&lt;br/&gt;Next, find the intersection of the parabola \(y = x^2\) with the upper boundary in each domain:&lt;br/&gt;For \(x \le 1\):
+\[x^2 = 2x + 3 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0\]
+Since \(x \le 1\), the valid intersection is \(x = -1\). On \([-1, 1]\), \(2x + 3 - x^2 = 4 - (x - 1)^2 \ge 0\).&lt;br/&gt;For \(x \ge 1\):
+\[x^2 = 6 - x \implies x^2 + x - 6 = 0 \implies (x + 3)(x - 2) = 0\]
+Since \(x \ge 1\), the valid intersection is \(x = 2\). On \([1, 2]\), \(6 - x - x^2 = (2 - x)(x + 3) \ge 0\).&lt;br/&gt;Therefore, the area of \(R\) is the sum of two definite integrals:
+\[A = \int_{-1}^{1} (2x + 3 - x^2)\,dx + \int_{1}^{2} (6 - x - x^2)\,dx\]
+Evaluating the first integral (using even/odd symmetry on \([-1, 1]\)):
+\[\int_{-1}^{1} (2x + 3 - x^2)\,dx = \int_{-1}^{1} (3 - x^2)\,dx + \int_{-1}^{1} 2x\,dx = 2\left[3x - \frac{x^3}{3}\right]_{0}^{1} + 0 = 2\left(3 - \frac{1}{3}\right) = \frac{16}{3}\]
+Evaluating the second integral:
+\[\int_{1}^{2} (6 - x - x^2)\,dx = \left[6x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{13}{6}\]
+Adding the two parts gives the total area:
+\[A = \frac{16}{3} + \frac{13}{6} = \frac{32 + 13}{6} = \frac{45}{6} = \frac{15}{2} = 7.5\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Geometrically, the triangle with vertices \((-1, 1)\), \((1, 5)\), and \((2, 4)\) lies inside \(R\) and has area \(\frac{1}{2}|(-1)(5-4) + 1(4-1) + 2(1-5)| = \frac{1}{2}|-1 + 3 - 8| = 3\), while the parabolic segments below the two chords add positive area, making \(7.5\) physically and geometrically reasonable. Thus, the area of the region \(R\) is \(7.5\) square units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

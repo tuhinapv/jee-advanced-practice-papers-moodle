@@ -1,0 +1,582 @@
+<quiz>
+  
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q01 - Bijectivity of composite functions on sets</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A, B,\) and \(C\) be non-empty sets, and let \(f: A \to B\) and \(g: B \to C\) be two functions such that the composite function \(g \circ f: A \to C\) is a bijection. Which of the following statements is necessarily true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(h: A \to C\) is a bijection if and only if it is both injective (one-to-one) and surjective (onto). For a composite function \(g \circ f\) defined by \((g \circ f)(x) = g(f(x))\), injectivity and surjectivity impose distinct necessary conditions on the inner function \(f\) and the outer function \(g\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Injectivity&lt;/strong&gt;&lt;br/&gt;Suppose \(g \circ f\) is injective. Let \(x_1, x_2 \in A\) be such that \(f(x_1) = f(x_2)\). Applying \(g\) to both sides gives \(g(f(x_1)) = g(f(x_2))\), which means \((g \circ f)(x_1) = (g \circ f)(x_2)\). Since \(g \circ f\) is injective, it follows that \(x_1 = x_2\). Therefore, \(f\) must be injective. However, \(g\) need not be injective on the entire set \(B\), because elements of \(B\) outside the range \(f(A)\) can map to the same element in \(C\) without affecting the injectivity of \(g \circ f\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Surjectivity&lt;/strong&gt;&lt;br/&gt;Suppose \(g \circ f\) is surjective. For any \(z \in C\), there exists \(x \in A\) such that \((g \circ f)(x) = z\), which implies \(g(f(x)) = z\). Taking \(y = f(x) \in B\), we have \(g(y) = z\). Therefore, \(g\) must be surjective. However, \(f\) need not be surjective, because \(g\) can map \(f(A)\) onto \(C\) even if \(f(A)\) is a proper subset of \(B\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Counterexample Verification and Final Conclusion&lt;/strong&gt;&lt;br/&gt;Consider \(A = \{1\}\), \(B = \{1, 2\}\), \(C = \{1\}\), with \(f(1) = 1\) and \(g(1) = g(2) = 1\). Here \(g \circ f\) is bijective, \(f\) is not surjective, and \(g\) is not injective. Thus, the only statement that is necessarily true is that \(f\) is injective and \(g\) is surjective.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is surjective and \(g\) is injective.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f\) is injective and \(g\) is surjective.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both \(f\) and \(g\) are bijective.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is bijective, while \(g\) need not be surjective.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEE_ADVANCED_MATHEMATICS_Q02 - Sum of solutions of trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;The sum of all distinct real solutions of the trigonometric equation \[\cos 3x + \cos 2x = \sin \frac{3x}{2} + \sin \frac{x}{2}\] in the interval \([0, 2\pi]\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the equation \(\cos 3x + \cos 2x = \sin \frac{3x}{2} + \sin \frac{x}{2}\) and the domain restriction \(x \in [0, 2\pi]\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All angles are in radians, and only distinct real values of \(x\) lying in the closed interval \([0, 2\pi]\) are to be included in the sum.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use the sum-to-product identities:
+      \[\cos A + \cos B = 2 \cos\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\]
+      \[\sin A + \sin B = 2 \sin\left(\frac{A+B}{2}\right)\cos\left(\frac{A-B}{2}\right)\]
+      Also use \(\sin \theta = \cos\left(\frac{\pi}{2} - \theta\right)\) and the general solution \(\cos \alpha = \cos \beta \implies \alpha = 2k\pi \pm \beta\) for \(k \in \mathbb{Z}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the sum-to-product identities to both sides gives:
+      \[2 \cos\frac{5x}{2} \cos\frac{x}{2} = 2 \sin x \cos\frac{x}{2}\]
+      Rearranging terms:
+      \[\cos\frac{x}{2}\left(\cos\frac{5x}{2} - \sin x\right) = 0\]
+      Case 1: \(\cos\frac{x}{2} = 0\). Since \(x \in [0, 2\pi]\), we have \(\frac{x}{2} \in [0, \pi]\), which gives \(\frac{x}{2} = \frac{\pi}{2}\), so \(x = \pi\).
+      Case 2: \(\cos\frac{5x}{2} = \sin x = \cos\left(\frac{\pi}{2} - x\right)\). Thus, for \(k \in \mathbb{Z}\):
+      \[\frac{5x}{2} = 2k\pi + \left(\frac{\pi}{2} - x\right) \quad \text{or} \quad \frac{5x}{2} = 2k\pi - \left(\frac{\pi}{2} - x\right)\]
+      From the first branch: \(\frac{7x}{2} = \frac{(4k+1)\pi}{2} \implies x = \frac{(4k+1)\pi}{7}\). For \(x \in [0, 2\pi]\), \(k = 0, 1, 2, 3\) yield \(x = \frac{\pi}{7}, \frac{5\pi}{7}, \frac{9\pi}{7}, \frac{13\pi}{7}\).
+      From the second branch: \(\frac{3x}{2} = \frac{(4k-1)\pi}{2} \implies x = \frac{(4k-1)\pi}{3}\). For \(x \in [0, 2\pi]\), \(k = 1\) yields \(x = \pi\) (already obtained in Case 1), while \(k = 0\) gives \(-\frac{\pi}{3} &lt; 0\) and \(k = 2\) gives \(\frac{7\pi}{3} &gt; 2\pi\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The distinct solutions in \([0, 2\pi]\) are \(\pi, \frac{\pi}{7}, \frac{5\pi}{7}, \frac{9\pi}{7}, \frac{13\pi}{7}\). Their sum is:
+      \[\pi + \frac{\pi + 5\pi + 9\pi + 13\pi}{7} = \pi + \frac{28\pi}{7} = \pi + 4\pi = 5\pi\]
+      Hence, the sum of all distinct solutions is \(5\pi\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(4\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(5\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(7\pi\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q03 - Maximum modulus for equilateral triangle complex locus</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1, z_2, z_3\) be the vertices of an equilateral triangle inscribed in the circle \(|w - (1 + 2i)| = 2\) in the Argand plane. If a complex number \(z\) satisfies \[|z - z_1|^2 + |z - z_2|^2 + |z - z_3|^2 = 39,\] then the maximum possible value of \(|z - (4 + 6i)|\) is:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The complex numbers \(z_1, z_2, z_3\) form an equilateral triangle inscribed in the circle centered at \(w_0 = 1 + 2i\) with radius \(R = 2\). Also, \(z\) satisfies \(|z - z_1|^2 + |z - z_2|^2 + |z - z_3|^2 = 39\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(u_k = z_k - w_0\) for \(k = 1, 2, 3\). Since \(z_1, z_2, z_3\) are vertices of an equilateral triangle centered at \(w_0\), the vectors \(u_1, u_2, u_3\) satisfy \(|u_1| = |u_2| = |u_3| = 2\) and \(u_1 + u_2 + u_3 = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any complex numbers \(\alpha, \beta\), \(|\alpha - \beta|^2 = |\alpha|^2 + |\beta|^2 - 2\operatorname{Re}(\alpha \overline{\beta})\). Furthermore, by the triangle inequality, \(|\alpha + \beta| \le |\alpha| + |\beta|\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(\zeta = z - w_0\). Then \(z - z_k = \zeta - u_k\) for \(k = 1, 2, 3\). Summing the squared moduli:
+      \[\sum_{k=1}^{3} |z - z_k|^2 = \sum_{k=1}^{3} |\zeta - u_k|^2 = 3|\zeta|^2 - 2\operatorname{Re}\left(\zeta \sum_{k=1}^{3} \overline{u_k}\right) + \sum_{k=1}^{3} |u_k|^2\]
+      Since \(u_1 + u_2 + u_3 = 0\), we have \(\sum_{k=1}^3 \overline{u_k} = 0\), and \(\sum_{k=1}^3 |u_k|^2 = 3(2^2) = 12\). Substituting into the given equation:
+      \[3|\zeta|^2 + 12 = 39 \implies 3|\zeta|^2 = 27 \implies |\zeta| = 3\]
+      Thus, \(|z - (1 + 2i)| = 3\). Now rewrite \(z - (4 + 6i)\) in terms of \(\zeta\):
+      \[z - (4 + 6i) = (z - (1 + 2i)) - (3 + 4i) = \zeta - (3 + 4i)\]
+      By the triangle inequality:
+      \[|z - (4 + 6i)| = |\zeta - (3 + 4i)| \le |\zeta| + |3 + 4i| = 3 + \sqrt{3^2 + 4^2} = 3 + 5 = 8\]
+      Equality is achieved when \(\zeta\) is in the opposite direction to \(3 + 4i\), i.e., \(\zeta = -\frac{3}{5}(3 + 4i)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The distance between the center \(1 + 2i\) of the locus circle of \(z\) (radius \(3\)) and the point \(4 + 6i\) is \(5\), so the maximum distance from \(4 + 6i\) to a point on the circle is \(3 + 5 = 8\). Thus, the maximum possible value of \(|z - (4 + 6i)|\) is \(8\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(8\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(5\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(6\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(10\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] JEE_ADVANCED_MATHEMATICS_Q04 - Properties of a functional equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f: \mathbb{R} \to \mathbb{R}\) be a function satisfying \[f(x + y) + f(x - y) = 2f(x)\cos y\] for all \(x, y \in \mathbb{R}\), with \(f(0) = 1\) and \(f\left(\frac{\pi}{2}\right) = 2\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f: \mathbb{R} \to \mathbb{R}\) such that \(f(x + y) + f(x - y) = 2f(x)\cos y\) for all \(x, y \in \mathbb{R}\), along with \(f(0) = 1\) and \(f\left(\frac{\pi}{2}\right) = 2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;No continuity or differentiability of \(f\) is assumed; all conclusions must follow strictly from the algebraic functional equation.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(h: \mathbb{R} \to \mathbb{R}\) is even if \(h(-x) = h(x)\) for all \(x \in \mathbb{R}\), and odd if \(h(-x) = -h(x)\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, substitute \(y = \frac{\pi}{2}\) into the functional equation:
+      \[f\left(x + \frac{\pi}{2}\right) + f\left(x - \frac{\pi}{2}\right) = 2f(x)\cos\frac{\pi}{2} = 0\]
+      Replacing \(x\) by \(x + \frac{\pi}{2}\) gives:
+      \[f(x + \pi) + f(x) = 0 \implies f(x + \pi) = -f(x) \quad \forall x \in \mathbb{R}\]
+      Next, substitute \(x = 0\) into the original equation:
+      \[f(y) + f(-y) = 2f(0)\cos y = 2\cos y \quad \forall y \in \mathbb{R}\]
+      Let \(g(x) = f(x) - \cos x\). Then:
+      \[g(x) + g(-x) = (f(x) + f(-x)) - (\cos x + \cos(-x)) = 2\cos x - 2\cos x = 0\]
+      Hence \(g(-x) = -g(x)\) for all \(x \in \mathbb{R}\), so \(g(x) = f(x) - \cos x\) is an odd function.
+      Substituting \(y = \frac{\pi}{2}\) into \(f(y) + f(-y) = 2\cos y\) yields:
+      \[f\left(\frac{\pi}{2}\right) + f\left(-\frac{\pi}{2}\right) = 2\cos\frac{\pi}{2} = 0 \implies f\left(-\frac{\pi}{2}\right) = -f\left(\frac{\pi}{2}\right) = -2\]
+      Since \(f\left(-\frac{\pi}{2}\right) = -2 \ne 2 = f\left(\frac{\pi}{2}\right)\), \(f\) is not an even function.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking with the particular solution \(f(x) = \cos x + 2\sin x\), we see \(f(x + \pi) = -f(x)\) holds, \(f(x) - \cos x = 2\sin x\) is odd, \(f(-\pi/2) = -2\), and \(f\) is not even. Therefore, the correct statements are \(f(x + \pi) = -f(x)\) for all \(x \in \mathbb{R}\) and \(g(x) = f(x) - \cos x\) is an odd function.&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(f(x + \pi) = -f(x)\) for all \(x \in \mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The function \(g(x) = f(x) - \cos x\) is an odd function.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\left(-\frac{\pi}{2}\right) = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is an even function on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q05 - Properties of a matrix satisfying a quadratic equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix such that \(A^2 - 3A + 2I = O\), where \(I\) is the \(3 \times 3\) identity matrix and \(O\) is the \(3 \times 3\) zero matrix. If \(\det(A) = 4\), which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A^2 - 3A + 2I = O\) and \(\det(A) = 4\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a \(3 \times 3\) matrix \(A\), \(\det(\operatorname{adj}(A)) = (\det(A))^{3-1} = (\det(A))^2\), and the trace \(\operatorname{tr}(A)\) is the sum of the eigenvalues of \(A\) (counted with algebraic multiplicity).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(A^2 - 3A + 2I = O\), then \((A - I)(A - 2I) = O\). Any eigenvalue \(\lambda\) of \(A\) must satisfy \(\lambda^2 - 3\lambda + 2 = 0\), so \(\lambda \in \{1, 2\}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. From \(A^2 - 3A + 2I = O\), we can write \(A(3I - A) = 2I\), or \(A \cdot \left[\frac{1}{2}(3I - A)\right] = I\). Since \(\det(A) = 4 \ne 0\), \(A\) is invertible and \(A^{-1} = \frac{1}{2}(3I - A)\).
+      2. For a \(3 \times 3\) matrix, \(\det(\operatorname{adj}(A)) = (\det(A))^2 = 4^2 = 16\).
+      3. Suppose \(A - 2I\) were invertible. Multiplying \((A - I)(A - 2I) = O\) on the right by \((A - 2I)^{-1}\) would give \(A - I = O\), i.e., \(A = I\), which implies \(\det(A) = 1 \ne 4\), a contradiction. Hence \(A - 2I\) is singular, so \(\det(A - 2I) = 0\).
+      4. The three eigenvalues of \(A\) belong to \(\{1, 2\}\) and their product is \(\det(A) = 4\). The only combination of three numbers from \(\{1, 2\}\) whose product is \(4\) is \(1, 2, 2\). Thus \(\operatorname{tr}(A) = 1 + 2 + 2 = 5 \ne 6\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Testing with \(A = \operatorname{diag}(1, 2, 2)\) confirms \(A^2 - 3A + 2I = O\), \(\det(A) = 4\), \(A^{-1} = \operatorname{diag}(1, 1/2, 1/2) = \frac{1}{2}(3I - A)\), \(\det(\operatorname{adj}(A)) = 16\), \(\det(A - 2I) = 0\), and \(\operatorname{tr}(A) = 5\). Therefore, the correct statements are \(A^{-1} = \frac{1}{2}(3I - A)\), \(\det(\operatorname{adj}(A)) = 16\), and \(\det(A - 2I) = 0\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(A^{-1} = \frac{1}{2}(3I - A)\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(\operatorname{adj}(A)) = 16\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(A - 2I) = 0\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(\operatorname{tr}(A) = 6\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q06 - Tangent to an ellipse and intercept properties</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(E\) be the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\). A tangent to \(E\) at a point \(P\) in the first quadrant meets the \(x\)-axis at \(A\) and the \(y\)-axis at \(B\), and \(O\) is the origin. Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The ellipse \(E\) has equation \(\frac{x^2}{9} + \frac{y^2}{4} = 1\), so \(a = 3\) and \(b = 2\). The point of tangency \(P\) lies in the first quadrant, and the tangent meets the coordinate axes at \(A\) and \(B\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Parametrize \(P\) as \((3\cos\theta, 2\sin\theta)\) where \(\theta \in \left(0, \frac{\pi}{2}\right)\), so \(\sin\theta &gt; 0\) and \(\cos\theta &gt; 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((a\cos\theta, b\sin\theta)\) is \(\frac{x\cos\theta}{a} + \frac{y\sin\theta}{b} = 1\). Also, the product of perpendicular distances from the two foci of an ellipse to any tangent equals \(b^2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The tangent at \(P(3\cos\theta, 2\sin\theta)\) is:
+      \[\frac{x\cos\theta}{3} + \frac{y\sin\theta}{2} = 1\]
+      Setting \(y = 0\) gives \(A(3\sec\theta, 0)\), and setting \(x = 0\) gives \(B(0, 2\csc\theta)\).
+      1. Length of \(AB\):
+      \[AB^2 = 9\sec^2\theta + 4\csc^2\theta = 9(1 + \tan^2\theta) + 4(1 + \cot^2\theta) = 13 + 9\tan^2\theta + 4\cot^2\theta\]
+      By the AM-GM inequality, \(9\tan^2\theta + 4\cot^2\theta \ge 2\sqrt{36} = 12\), with equality when \(\tan^2\theta = \frac{2}{3}\). Thus \(AB^2 \ge 25\), so the minimum length of \(AB\) is \(5\).
+      2. Area of \(\triangle OAB\):
+      \[\operatorname{Area}(\triangle OAB) = \frac{1}{2}(3\sec\theta)(2\csc\theta) = \frac{3}{\sin\theta\cos\theta} = \frac{6}{\sin 2\theta}\]
+      Since \(\sin 2\theta \le 1\) for \(\theta \in (0, \pi/2)\), the minimum area of \(\triangle OAB\) is \(6\) (attained at \(\theta = \frac{\pi}{4}\)).
+      3. Locus of the midpoint \(M(h, k)\) of \(AB\):
+      \(h = \frac{3}{2}\sec\theta\) and \(k = \csc\theta\), so \(\cos\theta = \frac{3}{2h}\) and \(\sin\theta = \frac{1}{k}\). Using \(\cos^2\theta + \sin^2\theta = 1\) gives:
+      \[\frac{9}{4x^2} + \frac{1}{y^2} = 1 \quad \left(x &gt; \frac{3}{2},\; y &gt; 1\right)\]
+      4. The product of the perpendicular distances from the two foci to any tangent of \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) is \(b^2 = 4\), not \(9\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, the minimum length of \(AB\) is \(5\), the minimum area of \(\triangle OAB\) is \(6\), and the locus of the midpoint of \(AB\) is \(\frac{9}{4x^2} + \frac{1}{y^2} = 1\) (\(x &gt; \frac{3}{2}, y &gt; 1\)).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The minimum possible length of the intercept \(AB\) is \(5\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The minimum possible area of \(\triangle OAB\) is \(6\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The locus of the midpoint of \(AB\) is \(\frac{9}{4x^2} + \frac{1}{y^2} = 1\) with \(x &gt; \frac{3}{2}\) and \(y &gt; 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The product of the perpendicular distances from the two foci of \(E\) to the tangent \(AB\) is \(9\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q07 - Differentiability and extrema of exponential function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f: \mathbb{R} \to \mathbb{R}\) defined by \(f(x) = x^2 e^{-|x|}\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = x^2 e^{-|x|}\) for all \(x \in \mathbb{R}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write \(f(x)\) piecewise: \(f(x) = x^2 e^{-x}\) for \(x \ge 0\), and \(f(x) = x^2 e^{x}\) for \(x &lt; 0\). Since \(f(-x) = (-x)^2 e^{-|-x|} = f(x)\), \(f\) is an even function.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function is differentiable at \(x = 0\) if the left-hand derivative and right-hand derivative at \(0\) exist and are equal. Local and global extrema on \(\mathbb{R}\) are found by examining critical points and limiting behavior as \(x \to \pm\infty\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Differentiability at \(x = 0\):
+      \[f'(0^+) = \lim_{h \to 0^+} \frac{h^2 e^{-h} - 0}{h} = \lim_{h \to 0^+} h e^{-h} = 0\]
+      \[f'(0^-) = \lim_{h \to 0^-} \frac{h^2 e^{h} - 0}{h} = \lim_{h \to 0^-} h e^{h} = 0\]
+      Since \(f'(0^+) = f'(0^-) = 0\), \(f\) is differentiable at \(x = 0\) with \(f'(0) = 0\).
+      2. Monotonicity and extrema for \(x &gt; 0\):
+      \[f'(x) = (2x - x^2)e^{-x} = x(2 - x)e^{-x}\]
+      For \(x \in (0, 2)\), \(f'(x) &gt; 0\) (strictly increasing); for \(x \in (2, \infty)\), \(f'(x) &lt; 0\) (strictly decreasing). Thus, \(f\) is not strictly increasing on \((0, \infty)\), and \(x = 2\) is a local maximum with \(f(2) = 4e^{-2}\).
+      3. Global maximum and range:
+      By evenness, \(x = -2\) is also a local maximum with \(f(-2) = 4e^{-2}\). Moreover, \(f(x) \ge 0\) for all \(x \in \mathbb{R}\), \(f(0) = 0\), and \(\lim_{x \to \pm\infty} x^2 e^{-|x|} = 0\). Since \(f\) is continuous on \(\mathbb{R}\), its range is \([0, 4e^{-2}]\), and it attains its global maximum \(4e^{-2}\) at exactly two points, \(x = 2\) and \(x = -2\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, \(f\) is differentiable at \(x = 0\), \(f\) attains its global maximum at exactly two points in \(\mathbb{R}\), and the range of \(f\) is \([0, 4e^{-2}]\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is differentiable at \(x = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) attains its global maximum at exactly two points in \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The range of \(f\) is \([0, 4e^{-2}]\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is strictly increasing on \((0, \infty)\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q08 - Counting n-digit numbers with restricted digits</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(a_n\) denote the number of \(n\)-digit positive integers formed using only the digits \(1, 2,\) and \(3\) such that no two \(1\)'s are adjacent. Find the value of \(a_5\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need the count \(a_5\) of \(5\)-digit positive integers composed exclusively of the digits \(\{1, 2, 3\}\) in which no two \(1\)'s appear consecutively.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Digits may repeat freely except that the substring \(11\) is forbidden. Any valid \(n\)-digit number can begin with \(1\), \(2\), or \(3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We establish a linear recurrence relation for \(a_n\) by conditioning on the leading digit(s) of a valid \(n\)-digit integer.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For \(n = 1\): the valid \(1\)-digit integers are \(1, 2, 3\), so \(a_1 = 3\).
+      For \(n = 2\): out of \(3^2 = 9\) total \(2\)-digit strings from \(\{1, 2, 3\}\), only \(11\) is invalid, so \(a_2 = 9 - 1 = 8\).
+      For \(n \ge 3\):
+      - If the first digit is \(2\) or \(3\) (\(2\) choices), the remaining \(n - 1\) digits can be any valid \((n - 1)\)-digit string, giving \(2a_{n-1}\) integers.
+      - If the first digit is \(1\), the second digit must be \(2\) or \(3\) (\(2\) choices), and the remaining \(n - 2\) digits can be any valid \((n - 2)\)-digit string, giving \(2a_{n-2}\) integers.
+      Hence, \(a_n = 2a_{n-1} + 2a_{n-2}\) for all \(n \ge 3\).
+      Computing sequentially:
+      \[a_3 = 2a_2 + 2a_1 = 2(8) + 2(3) = 16 + 6 = 22\]
+      \[a_4 = 2a_3 + 2a_2 = 2(22) + 2(8) = 44 + 16 = 60\]
+      \[a_5 = 2a_4 + 2a_3 = 2(60) + 2(22) = 120 + 44 = 164\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, counting by the number \(k\) of \(1\)'s in a \(5\)-digit string (\(k \in \{0, 1, 2, 3\}\)):
+      - \(k = 0\): \(2^5 = 32\)
+      - \(k = 1\): \(\binom{5}{1} 2^4 = 80\)
+      - \(k = 2\): \(\binom{4}{2} 2^3 = 48\)
+      - \(k = 3\): \(\binom{3}{3} 2^2 = 4\)
+      Total \(= 32 + 80 + 48 + 4 = 164\). Thus, \(a_5 = 164\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>164</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEE_ADVANCED_MATHEMATICS_Q09 - Sum of entries of a matrix power</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \begin{pmatrix} 2 &amp; 1 &amp; 0 \\ 0 &amp; 2 &amp; 1 \\ 0 &amp; 0 &amp; 2 \end{pmatrix}\). Find the sum of all entries of the matrix \(A^5\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the \(3 \times 3\) upper-triangular matrix \(A = \begin{pmatrix} 2 &amp; 1 &amp; 0 \\ 0 &amp; 2 &amp; 1 \\ 0 &amp; 0 &amp; 2 \end{pmatrix}\) and need the sum of all \(9\) entries of \(A^5\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write \(A = 2I + N\), where \(I\) is the \(3 \times 3\) identity matrix and \(N = \begin{pmatrix} 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\). Since \(2I\) and \(N\) commute, the binomial theorem applies to \((2I + N)^5\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For commuting matrices \(X\) and \(Y\), \((X + Y)^n = \sum_{k=0}^{n} \binom{n}{k} X^{n-k} Y^k\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute powers of \(N\):
+      \[N^2 = \begin{pmatrix} 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}\begin{pmatrix} 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \end{pmatrix} = \begin{pmatrix} 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}, \qquad N^3 = O\]
+      Therefore, \(N^k = O\) for all \(k \ge 3\). Expanding \(A^5 = (2I + N)^5\):
+      \[A^5 = \binom{5}{0}(2I)^5 + \binom{5}{1}(2I)^4 N + \binom{5}{2}(2I)^3 N^2 = 32I + 80N + 80N^2\]
+      Writing \(A^5\) explicitly:
+      \[A^5 = \begin{pmatrix} 32 &amp; 80 &amp; 80 \\ 0 &amp; 32 &amp; 80 \\ 0 &amp; 0 &amp; 32 \end{pmatrix}\]
+      The sum of all entries of \(A^5\) is:
+      \[3(32) + 2(80) + 80 = 96 + 160 + 80 = 336\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that for \(v = (1, 1, 1)^T\), the sum of all entries of \(A^5\) is \(v^T A^5 v\). Here \(A v = (3, 3, 2)^T\), \(A^2 v = (9, 8, 4)^T\), \(A^3 v = (26, 20, 8)^T\), \(A^4 v = (72, 48, 16)^T\), and \(A^5 v = (192, 112, 32)^T\), whose sum is \(192 + 112 + 32 = 336\). Thus, the sum of all entries of \(A^5\) is \(336\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>336</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q10 - Distance from a point to a plane in 3D</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be the plane passing through the point \(Q(2, 2, 3)\) and containing the line \(\frac{x - 2}{3} = \frac{y}{0} = \frac{z - 4}{-1}\). Find the perpendicular distance from the point \(R(5, 4, 5)\) to the plane \(P\) (truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The plane \(P\) passes through \(Q(2, 2, 3)\) and contains the line \(\frac{x - 2}{3} = \frac{y}{0} = \frac{z - 4}{-1}\). We want the perpendicular distance \(d\) from \(R(5, 4, 5)\) to \(P\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The symmetric form \(\frac{x - 2}{3} = \frac{y}{0} = \frac{z - 4}{-1}\) represents a line passing through \(A(2, 0, 4)\) with direction vector \(\vec{b} = 3\hat{i} + 0\hat{j} - \hat{k}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A normal vector to the plane containing a point \(Q\) and a line through \(A\) with direction \(\vec{b}\) is \(\vec{n} = \vec{b} \times \overrightarrow{AQ}\). The perpendicular distance from \(R(x_0, y_0, z_0)\) to the plane \(ax + by + cz + D = 0\) is \(\frac{|ax_0 + by_0 + cz_0 + D|}{\sqrt{a^2 + b^2 + c^2}}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\overrightarrow{AQ} = (2 - 2)\hat{i} + (2 - 0)\hat{j} + (3 - 4)\hat{k} = 2\hat{j} - \hat{k}\).
+      Now compute the normal vector \(\vec{n}\):
+      \[\vec{n} = \vec{b} \times \overrightarrow{AQ} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 3 &amp; 0 &amp; -1 \\ 0 &amp; 2 &amp; -1 \end{vmatrix} = (0 - (-2))\hat{i} - (-3 - 0)\hat{j} + (6 - 0)\hat{k} = 2\hat{i} + 3\hat{j} + 6\hat{k}\]
+      The equation of plane \(P\) passing through \(Q(2, 2, 3)\) is:
+      \[2(x - 2) + 3(y - 2) + 6(z - 3) = 0 \implies 2x + 3y + 6z - 28 = 0\]
+      Check that \(A(2, 0, 4)\) lies on \(P\): \(2(2) + 3(0) + 6(4) - 28 = 4 + 0 + 24 - 28 = 0\).
+      Now compute the perpendicular distance \(d\) from \(R(5, 4, 5)\) to \(P\):
+      \[d = \frac{|2(5) + 3(4) + 6(5) - 28|}{\sqrt{2^2 + 3^2 + 6^2}} = \frac{|10 + 12 + 30 - 28|}{\sqrt{4 + 9 + 36}} = \frac{24}{7}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Evaluating \(\frac{24}{7} = 3.42857...\), which truncated to two decimal places is \(3.42\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.42</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEE_ADVANCED_MATHEMATICS_Q11 - Finite non-zero limit with unknown parameters</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(a\) and \(b\) are real numbers such that \[\lim_{x \to 0} \frac{a \sin x - \sin(2x) + b x^3}{x^5} = L,\] where \(L\) is a finite non-zero real number, find the value of \(a^2 + b^2 + 16L^2\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(\lim_{x \to 0} \frac{a \sin x - \sin(2x) + b x^3}{x^5} = L\), where \(a, b \in \mathbb{R}\) and \(L \in \mathbb{R} \setminus \{0\}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the denominator \(x^5 \to 0\) as \(x \to 0\), for the limit to be finite, the coefficients of all powers of \(x\) less than \(5\) in the Maclaurin expansion of the numerator must vanish.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Use the standard Maclaurin series expansion:
+      \[\sin u = u - \frac{u^3}{6} + \frac{u^5}{120} + O(u^7)\]
+      (Equivalently, apply L'Hospital's rule repeatedly.)&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expand the numerator up to \(x^5\):
+      \[a\sin x - \sin(2x) + bx^3 = a\left(x - \frac{x^3}{6} + \frac{x^5}{120} - \dots\right) - \left(2x - \frac{8x^3}{6} + \frac{32x^5}{120} - \dots\right) + bx^3\]
+      Grouping like powers of \(x\):
+      \[= (a - 2)x + \left(-\frac{a}{6} + \frac{8}{6} + b\right)x^3 + \left(\frac{a}{120} - \frac{32}{120}\right)x^5 + O(x^7)\]
+      For the limit as \(x \to 0\) to be finite:
+      1. Coefficient of \(x\) must be \(0\): \(a - 2 = 0 \implies a = 2\).
+      2. Coefficient of \(x^3\) must be \(0\): \(-\frac{2}{6} + \frac{8}{6} + b = 0 \implies 1 + b = 0 \implies b = -1\).
+      With \(a = 2\) and \(b = -1\), the limit \(L\) equals the coefficient of \(x^5\):
+      \[L = \frac{2 - 32}{120} = -\frac{30}{120} = -\frac{1}{4}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(L = -\frac{1}{4} \ne 0\), the condition that \(L\) is finite and non-zero is satisfied. Therefore:
+      \[a^2 + b^2 + 16L^2 = 2^2 + (-1)^2 + 16\left(-\frac{1}{4}\right)^2 = 4 + 1 + 1 = 6\]&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q12 - Expected number of tosses in biased coin game</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; A biased coin has probability \(\frac{1}{3}\) of landing Heads (\(H\)) and \(\frac{2}{3}\) of landing Tails (\(T\)). A player tosses this coin repeatedly until either two consecutive Heads appear or a total of \(3\) tosses are completed, whichever happens first. Let \(X\) be the total number of tosses performed, and let \(E\) be the event that the game ends with two consecutive Heads.&lt;/p&gt;&lt;p&gt;Find the expected value \(E[X]\) (truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P(H) = \frac{1}{3}\), \(P(T) = \frac{2}{3}\), and tosses are independent. The game stops as soon as \(HH\) occurs or \(3\) tosses are completed. \(X\) is the total number of tosses.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(X\) can only take the values \(2\) or \(3\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a discrete random variable \(X\), \(E[X] = \sum_{x} x \, P(X = x)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The game ends in \(X = 2\) tosses if and only if the first two tosses are \(HH\):
+      \[P(X = 2) = \frac{1}{3} \cdot \frac{1}{3} = \frac{1}{9}\]
+      In all other cases, the game continues to the third toss and terminates at \(X = 3\):
+      \[P(X = 3) = 1 - P(X = 2) = 1 - \frac{1}{9} = \frac{8}{9}\]
+      Therefore, the expected value of \(X\) is:
+      \[E[X] = 2 \cdot \frac{1}{9} + 3 \cdot \frac{8}{9} = \frac{2 + 24}{9} = \frac{26}{9}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(2 &lt; \frac{26}{9} &lt; 3\), the expectation lies within the range of \(X\). Evaluating \(\frac{26}{9} = 2.8888...\), truncated to two decimal places, the answer is \(2.88\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.88</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEE_ADVANCED_MATHEMATICS_Q13 - Conditional probability given two consecutive heads</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 1:&lt;/strong&gt; A biased coin has probability \(\frac{1}{3}\) of landing Heads (\(H\)) and \(\frac{2}{3}\) of landing Tails (\(T\)). A player tosses this coin repeatedly until either two consecutive Heads appear or a total of \(3\) tosses are completed, whichever happens first. Let \(X\) be the total number of tosses performed, and let \(E\) be the event that the game ends with two consecutive Heads.&lt;/p&gt;&lt;p&gt;Find the conditional probability \(P(X = 3 \mid E)\) (truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(P(H) = \frac{1}{3}\), \(P(T) = \frac{2}{3}\), tosses are independent, and \(E\) is the event that the game ends with two consecutive Heads (\(HH\)).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The event \(E\) can occur either on toss \(2\) (outcome \(HH\)) or on toss \(3\) (outcome \(THH\)).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By definition of conditional probability:
+      \[P(X = 3 \mid E) = \frac{P(\{X = 3\} \cap E)}{P(E)}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The only outcome in \(\{X = 2\} \cap E\) is \(HH\), which has probability:
+      \[P(\{X = 2\} \cap E) = \frac{1}{3} \cdot \frac{1}{3} = \frac{1}{9} = \frac{3}{27}\]
+      The only outcome in \(\{X = 3\} \cap E\) is \(THH\), which has probability:
+      \[P(\{X = 3\} \cap E) = \frac{2}{3} \cdot \frac{1}{3} \cdot \frac{1}{3} = \frac{2}{27}\]
+      Since \(\{X = 2\} \cap E\) and \(\{X = 3\} \cap E\) are mutually exclusive and partition \(E\):
+      \[P(E) = \frac{3}{27} + \frac{2}{27} = \frac{5}{27}\]
+      Therefore:
+      \[P(X = 3 \mid E) = \frac{2/27}{5/27} = \frac{2}{5} = 0.4\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The conditional probability lies in \([0, 1]\), and \(\frac{2}{5} = 0.4\) is exact. Thus, \(P(X = 3 \mid E) = 0.4\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEE_ADVANCED_MATHEMATICS_Q14 - Quadratic equation from intercepts of family of lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; Consider the family of straight lines given by \((1 + 2\lambda)x + (1 - \lambda)y + (1 - 4\lambda) = 0\), where \(\lambda \in \mathbb{R}\). Let \(L\) be the line in this family that is at the maximum perpendicular distance from the origin \(O(0, 0)\), and suppose \(L\) intersects the \(x\)-axis at \(A(a, 0)\) and the \(y\)-axis at \(B(0, b)\).&lt;/p&gt;&lt;p&gt;If \(a\) and \(b\) are the roots of the quadratic equation \(2x^2 + px + q = 0\), find the value of \(|p + q|\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The family of lines is \((x + y + 1) + \lambda(2x - y - 4) = 0\) for \(\lambda \in \mathbb{R}\). \(L\) is the line in this family farthest from \(O(0, 0)\), with intercepts \(a\) and \(b\) on the \(x\)- and \(y\)-axes, respectively. Also, \(a, b\) are the roots of \(2x^2 + px + q = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Every line in the family passes through the fixed intersection point \(P(x_0, y_0)\) of \(x + y + 1 = 0\) and \(2x - y - 4 = 0\). Among all lines through \(P\), the perpendicular distance from \(O\) is at most \(OP\), with equality when the line is perpendicular to \(OP\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(2x^2 + px + q = 0\) with roots \(a\) and \(b\), Vieta's formulas give \(a + b = -\frac{p}{2}\) and \(ab = \frac{q}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Find the fixed point \(P\): adding \(x + y + 1 = 0\) and \(2x - y - 4 = 0\) gives \(3x - 3 = 0 \implies x_0 = 1\), and \(y_0 = -1 - 1 = -2\). Thus \(P = (1, -2)\).
+      The slope of \(OP\) is \(\frac{-2 - 0}{1 - 0} = -2\), so the line \(L\) perpendicular to \(OP\) has slope \(\frac{1}{2}\).
+      The equation of \(L\) through \(P(1, -2)\) is:
+      \[y + 2 = \frac{1}{2}(x - 1) \implies x - 2y - 5 = 0\]
+      (This corresponds to \(\lambda = -1\) in the family.)
+      Setting \(y = 0\) gives \(a = 5\), and setting \(x = 0\) gives \(b = -\frac{5}{2}\).
+      By Vieta's formulas for \(2x^2 + px + q = 0\):
+      \[-\frac{p}{2} = a + b = 5 - \frac{5}{2} = \frac{5}{2} \implies p = -5\]
+      \[\frac{q}{2} = ab = 5\left(-\frac{5}{2}\right) = -\frac{25}{2} \implies q = -25\]
+      Therefore, \(|p + q| = |-5 + (-25)| = 30\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The quadratic \(2x^2 - 5x - 25 = (2x + 5)(x - 5) = 0\) indeed has roots \(5\) and \(-\frac{5}{2}\). Thus, \(|p + q| = 30\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEE_ADVANCED_MATHEMATICS_Q15 - Inradius of triangle formed by line and axes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Stem 2:&lt;/strong&gt; Consider the family of straight lines given by \((1 + 2\lambda)x + (1 - \lambda)y + (1 - 4\lambda) = 0\), where \(\lambda \in \mathbb{R}\). Let \(L\) be the line in this family that is at the maximum perpendicular distance from the origin \(O(0, 0)\), and suppose \(L\) intersects the \(x\)-axis at \(A(a, 0)\) and the \(y\)-axis at \(B(0, b)\).&lt;/p&gt;&lt;p&gt;Find the inradius of \(\triangle OAB\) (truncated to two decimal places).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the family \((x + y + 1) + \lambda(2x - y - 4) = 0\), \(L\) is the line through the fixed point \(P(1, -2)\) perpendicular to \(OP\), meeting the \(x\)-axis at \(A(a, 0)\) and the \(y\)-axis at \(B(0, b)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(\triangle OAB\) is a right-angled triangle with the right angle at the origin \(O(0, 0)\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a right-angled triangle with legs of lengths \(u, v\) and hypotenuse \(w = \sqrt{u^2 + v^2}\), the inradius is \(r = \frac{u + v - w}{2}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;As determined from the family of lines, \(P = (1, -2)\) and the line \(L\) perpendicular to \(OP\) has equation \(x - 2y - 5 = 0\).
+      Its intercepts give \(A(5, 0)\) and \(B\left(0, -\frac{5}{2}\right)\), so the side lengths of \(\triangle OAB\) are:
+      \[OA = 5, \qquad OB = \frac{5}{2} = 2.5\]
+      The length of the hypotenuse \(AB\) is:
+      \[AB = \sqrt{5^2 + \left(\frac{5}{2}\right)^2} = \frac{5\sqrt{5}}{2}\]
+      Using \(\sqrt{5} \approx 2.2360679\), we have \(AB \approx \frac{5(2.2360679)}{2} \approx 5.59017\).
+      The inradius \(r\) of \(\triangle OAB\) is:
+      \[r = \frac{OA + OB - AB}{2} = \frac{5 + 2.5 - 5.59017}{2} = \frac{1.90983}{2} \approx 0.954915\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, using \(r = \frac{\Delta}{s}\) where \(\Delta = \frac{1}{2}(5)(2.5) = 6.25\) and \(s = \frac{5 + 2.5 + 5.59017}{2} \approx 6.545085\), we obtain \(r = \frac{6.25}{6.545085} \approx 0.954915\). Truncated to two decimal places, the inradius is \(0.95\).&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.95</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

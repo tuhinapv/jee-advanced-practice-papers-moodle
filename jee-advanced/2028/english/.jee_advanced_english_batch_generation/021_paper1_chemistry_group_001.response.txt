@@ -1,0 +1,775 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-chemical-kinetics] JEE_ADVANCED_CHEMISTRY_Q01 - Reversible first-order reaction concentration profile</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Consider the reversible first-order reaction \(A \underset{k_{-1}}{\overset{k_1}{\rightleftharpoons}} B\) carried out in a closed vessel at constant temperature, starting with pure \(A\) at an initial concentration \([A]_0 = 1.00\text{ mol L}^{-1}\) and \([B]_0 = 0\). The variation of the concentrations of \(A\) and \(B\) with time \(t\) is shown in the diagram below.&lt;/p&gt;
+        &lt;p&gt;
+          &lt;svg viewBox="0 0 460 300" width="460" height="300" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family:Arial, sans-serif;"&gt;
+            &lt;defs&gt;
+              &lt;marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"&gt;
+                &lt;path d="M 0 1 L 10 5 L 0 9 z" fill="#222222"/&gt;
+              &lt;/marker&gt;
+            &lt;/defs&gt;
+            &lt;!-- Axes --&gt;
+            &lt;line x1="65" y1="250" x2="425" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/&gt;
+            &lt;line x1="65" y1="250" x2="65" y2="25" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/&gt;
+            &lt;!-- Labels --&gt;
+            &lt;text x="415" y="272" font-size="14" fill="#222222" font-style="italic"&gt;t&lt;/text&gt;
+            &lt;text x="15" y="25" font-size="13" fill="#222222"&gt;Conc. (mol L⁻¹)&lt;/text&gt;
+            &lt;!-- Y-axis ticks --&gt;
+            &lt;line x1="60" y1="50" x2="70" y2="50" stroke="#222222" stroke-width="1.5"/&gt;
+            &lt;text x="28" y="55" font-size="12" fill="#222222"&gt;1.00&lt;/text&gt;
+            &lt;line x1="60" y1="100" x2="70" y2="100" stroke="#222222" stroke-width="1.5"/&gt;
+            &lt;text x="28" y="105" font-size="12" fill="#222222"&gt;0.75&lt;/text&gt;
+            &lt;line x1="60" y1="150" x2="70" y2="150" stroke="#222222" stroke-width="1.5"/&gt;
+            &lt;text x="28" y="155" font-size="12" fill="#222222"&gt;0.50&lt;/text&gt;
+            &lt;line x1="60" y1="200" x2="70" y2="200" stroke="#222222" stroke-width="1.5"/&gt;
+            &lt;text x="28" y="205" font-size="12" fill="#222222"&gt;0.25&lt;/text&gt;
+            &lt;text x="48" y="255" font-size="12" fill="#222222"&gt;0&lt;/text&gt;
+            &lt;!-- Dashed equilibrium lines --&gt;
+            &lt;line x1="65" y1="100" x2="405" y2="100" stroke="#777777" stroke-width="1.2" stroke-dasharray="5,5"/&gt;
+            &lt;line x1="65" y1="200" x2="405" y2="200" stroke="#777777" stroke-width="1.2" stroke-dasharray="5,5"/&gt;
+            &lt;!-- Curve [A](t) = 0.25 + 0.75*exp(-0.2t) --&gt;
+            &lt;path d="M 65 50 Q 125 140 164 150 T 400 198" fill="none" stroke="#0055aa" stroke-width="2.5"/&gt;
+            &lt;text x="355" y="188" font-size="13" fill="#0055aa" font-weight="bold"&gt;[A]&lt;/text&gt;
+            &lt;!-- Curve [B](t) = 0.75 - 0.75*exp(-0.2t) --&gt;
+            &lt;path d="M 65 250 Q 125 160 164 150 T 400 102" fill="none" stroke="#cc3300" stroke-width="2.5"/&gt;
+            &lt;text x="355" y="120" font-size="13" fill="#cc3300" font-weight="bold"&gt;[B]&lt;/text&gt;
+            &lt;!-- Crossover point --&gt;
+            &lt;circle cx="164" cy="150" r="4" fill="#222222"/&gt;
+            &lt;line x1="164" y1="150" x2="164" y2="250" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/&gt;
+            &lt;text x="158" y="270" font-size="13" fill="#222222" font-style="italic"&gt;t&lt;tspan dy="3" font-size="10"&gt;c&lt;/tspan&gt;&lt;/text&gt;
+          &lt;/svg&gt;
+        &lt;/p&gt;
+        &lt;p&gt;If the sum of the forward and reverse rate constants is \(k_1 + k_{-1} = 0.20\text{ min}^{-1}\), what is the time \(t_c\) (in minutes) at which \([A] = [B]\)?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the concentration-time diagram, at \(t = 0\), \([A]_0 = 1.00\text{ mol L}^{-1}\) and \([B]_0 = 0\). As \(t \to \infty\), the curves approach horizontal asymptotes corresponding to equilibrium concentrations \([A]_{\text{eq}} = 0.25\text{ mol L}^{-1}\) and \([B]_{\text{eq}} = 0.75\text{ mol L}^{-1}\). At time \(t = t_c\), the two curves intersect at \([A] = [B] = 0.50\text{ mol L}^{-1}\). We are also given \(k_1 + k_{-1} = 0.20\text{ min}^{-1}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The reaction is reversible and first-order in both directions with constant volume and temperature, so mass balance gives \([A](t) + [B](t) = [A]_0 = 1.00\text{ mol L}^{-1}\) at all times.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a reversible first-order reaction starting with pure \(A\), the integrated rate expression is:
+        \[[A](t) = [A]_{\text{eq}} + \left([A]_0 - [A]_{\text{eq}}\right)e^{-(k_1 + k_{-1})t}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \([A]_0 = 1.00\text{ mol L}^{-1}\), \([A]_{\text{eq}} = 0.25\text{ mol L}^{-1}\), and \(k_1 + k_{-1} = 0.20\text{ min}^{-1}\):
+        \[[A](t) = 0.25 + (1.00 - 0.25)e^{-0.20t} = 0.25 + 0.75\,e^{-0.20t}\]
+        At the intersection time \(t = t_c\), \([A](t_c) = [B](t_c) = 0.50\text{ mol L}^{-1}\). Setting \([A](t_c) = 0.50\):
+        \[0.50 = 0.25 + 0.75\,e^{-0.20t_c}\]
+        \[0.25 = 0.75\,e^{-0.20t_c} \implies e^{-0.20t_c} = \frac{1}{3}\]
+        Taking the natural logarithm on both sides:
+        \[-0.20\,t_c = -\ln 3 \implies t_c = \frac{\ln 3}{0.20} = 5\ln 3\text{ min}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the units, \(\ln 3\) is dimensionless and \((k_1 + k_{-1})^{-1}\) has units of \(\text{min}\), so \(t_c = 5\ln 3\text{ min}\) is dimensionally consistent and physically positive. Thus, the crossover time is \(5\ln 3\text{ min}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(5\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(5\ln 3\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(10\ln 2\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(10\ln 3\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:ch008-chemical-kinetics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch004-chemical-bonding-and-molecular-structure] JEE_ADVANCED_CHEMISTRY_Q02 - Molecular orbital theory and dipole moments</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Consider the following two statements regarding molecular orbital theory and dipole moments:&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; Upon ionization of \(\text{O}_2\) to \(\text{O}_2^+\), the \(\text{O}-\text{O}\) bond length decreases and the species remains paramagnetic, whereas upon reduction of \(\text{N}_2\) to \(\text{N}_2^-\), the \(\text{N}-\text{N}\) bond length increases and the species becomes paramagnetic.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Between \(\text{NF}_3\) and \(\text{NH}_3\), \(\text{NF}_3\) has a larger net dipole moment than \(\text{NH}_3\) because fluorine is more electronegative than hydrogen.&lt;/p&gt;
+        &lt;p&gt;Which of the following is correct?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;In molecular orbital theory, bond order is given by \(\frac{1}{2}(N_b - N_a)\), where \(N_b\) and \(N_a\) are the numbers of electrons in bonding and antibonding molecular orbitals, respectively. Higher bond order corresponds to a shorter bond length, and unpaired electrons result in paramagnetism. Net molecular dipole moment is the vector sum of individual bond dipoles and the lone-pair orbital dipole.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the First Claim&lt;/strong&gt;&lt;br/&gt;For \(\text{O}_2\) (\(16\) electrons), the configuration ends with \((\pi^*_{2p_x})^1(\pi^*_{2p_y})^1\), giving a bond order of \(2.0\) and \(2\) unpaired electrons. Removing an electron from the antibonding \(\pi^*_{2p}\) orbital yields \(\text{O}_2^+\) (\(15\) electrons) with a bond order of \(2.5\) and \(1\) unpaired electron; hence the \(\text{O}-\text{O}\) bond becomes shorter and \(\text{O}_2^+\) remains paramagnetic. For \(\text{N}_2\) (\(14\) electrons), the highest occupied orbital is \(\sigma_{2p_z}\), giving a bond order of \(3.0\) and \(0\) unpaired electrons (diamagnetic). Adding an electron places it into the antibonding \(\pi^*_{2p}\) orbital to form \(\text{N}_2^-\) (\(15\) electrons), lowering the bond order to \(2.5\) and introducing \(1\) unpaired electron; hence the \(\text{N}-\text{N}\) bond lengthens and the ion becomes paramagnetic. Therefore, the first claim is correct.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Second Claim&lt;/strong&gt;&lt;br/&gt;Both \(\text{NH}_3\) and \(\text{NF}_3\) have trigonal pyramidal geometry with one lone pair on nitrogen. In \(\text{NH}_3\), nitrogen is more electronegative than hydrogen, so the three \(\text{N}-\text{H}\) bond dipoles point toward nitrogen and reinforce the lone-pair dipole, producing a large net dipole moment (\(\approx 1.47\text{ D}\)). In \(\text{NF}_3\), fluorine is more electronegative than nitrogen, so the three \(\text{N}-\text{F}\) bond dipoles point away from nitrogen and oppose the lone-pair dipole, resulting in a much smaller net dipole moment (\(\approx 0.24\text{ D}\)). Therefore, the second claim is incorrect.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The first claim regarding \(\text{O}_2/\text{O}_2^+\) and \(\text{N}_2/\text{N}_2^-\) is correct, while the second claim regarding the dipole moments of \(\text{NF}_3\) and \(\text{NH}_3\) is incorrect.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Both Statement I and Statement II are incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;Statement I is correct, but Statement II is incorrect.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Statement I is incorrect, but Statement II is correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:ch004-chemical-bonding-and-molecular-structure</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch015-p-block-elements] JEE_ADVANCED_CHEMISTRY_Q03 - Reactions of chlorine, xenon fluorides, and diborane</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Consider the following three statements regarding \(p\)-block elements and their compounds:&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement I:&lt;/strong&gt; Reaction of \(\text{Cl}_2\) gas with hot concentrated aqueous \(\text{NaOH}\) yields \(\text{NaCl}\) and \(\text{NaClO}_3\) in a \(5:1\) molar ratio.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement II:&lt;/strong&gt; Complete hydrolysis of \(\text{XeF}_4\) produces \(\text{Xe}\), \(\text{XeO}_3\), \(\text{HF}\), and \(\text{O}_2\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Statement III:&lt;/strong&gt; Diborane (\(\text{B}_2\text{H}_6\)) reacts with \(\text{NH}_3\) in a \(1:2\) molar ratio at \(473\text{ K}\) to form borazine (\(\text{B}_3\text{N}_3\text{H}_6\)), in which both boron and nitrogen atoms are \(sp^2\)-hybridized.&lt;/p&gt;
+        &lt;p&gt;Which of the following is correct?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Disproportionation of halogens in alkali, redox hydrolysis of noble-gas fluorides, and thermal reaction of diborane with ammonia follow characteristic stoichiometric pathways governed by oxidation states and bonding.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of the Disproportionation of Chlorine&lt;/strong&gt;&lt;br/&gt;In hot concentrated aqueous \(\text{NaOH}\), \(\text{Cl}_2\) undergoes disproportionation to chloride (\(-1\)) and chlorate (\(+5\)):
+        \[3\text{Cl}_2 + 6\text{NaOH} \longrightarrow 5\text{NaCl} + \text{NaClO}_3 + 3\text{H}_2\text{O}\]
+        Thus, \(\text{NaCl}\) and \(\text{NaClO}_3\) are indeed formed in a \(5:1\) molar ratio, making the first claim correct.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of the Hydrolysis of Xenon Tetrafluoride&lt;/strong&gt;&lt;br/&gt;Complete hydrolysis of \(\text{XeF}_4\) is a disproportionation reaction yielding xenon, xenon trioxide, hydrofluoric acid, and dioxygen:
+        \[6\text{XeF}_4 + 12\text{H}_2\text{O} \longrightarrow 4\text{Xe} + 2\text{XeO}_3 + 24\text{HF} + 3\text{O}_2\]
+        Thus, the second claim is also correct.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Evaluation of the Synthesis of Borazine&lt;/strong&gt;&lt;br/&gt;Diborane reacts with ammonia in a \(1:2\) molar ratio at \(473\text{ K}\) to form the cyclic compound borazine (\(\text{B}_3\text{N}_3\text{H}_6\)):
+        \[3\text{B}_2\text{H}_6 + 6\text{NH}_3 \xrightarrow{473\text{ K}} 2\text{B}_3\text{N}_3\text{H}_6 + 12\text{H}_2\]
+        Borazine is planar and isostructural with benzene, with alternating boron and nitrogen atoms in a six-membered ring where every \(\text{B}\) and \(\text{N}\) atom is \(sp^2\)-hybridized. Thus, the third claim is correct.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Final Conclusion&lt;/strong&gt;&lt;br/&gt;All three statements are scientifically accurate and correct.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Only Statement I and Statement II are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Only Statement II and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;Only Statement I and Statement III are correct.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;All three statements (Statement I, Statement II, and Statement III) are correct.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:ch015-p-block-elements</text></tag>
+      <tag><text>typology:statement-based-3</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch003-atomic-structure] JEE_ADVANCED_CHEMISTRY_Q04 - Quantum mechanical orbitals and de Broglie wavelength</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Which of the following statements regarding hydrogenic atoms and atomic orbitals is/are correct?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;For an orbital with principal quantum number \(n\) and azimuthal quantum number \(l\), the number of radial nodes is \(n - l - 1\) and the number of angular nodes is \(l\). In single-electron (hydrogenic) species, orbital energy depends solely on \(n\). The de Broglie wavelength of an electron in the \(n\)-th Bohr orbit is \(\lambda = \frac{2\pi r_n}{n}\), where \(r_n \propto \frac{n^2}{Z}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Orbital Nodes and Energies&lt;/strong&gt;&lt;br/&gt;For the \(4d_{z^2}\) orbital, \(n = 4\) and \(l = 2\), so it has \(4 - 2 - 1 = 1\) radial node and \(2\) angular nodes (two conical surfaces satisfying \(3\cos^2\theta - 1 = 0\)). For the \(3p_z\) orbital, \(n = 3\) and \(l = 1\), so it has \(3 - 1 - 1 = 1\) radial node and \(1\) planar angular node (the \(xy\)-plane). In a hydrogen atom (a one-electron system), all subshells within the same principal shell are degenerate, meaning \(E_{4d} = E_{4p} = E_{4s}\); hence the claim that \(4d\) is strictly higher in energy than \(4p\) in a hydrogen atom is false.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of de Broglie Wavelength&lt;/strong&gt;&lt;br/&gt;Using the Bohr model, \(r_n = \frac{a_0 n^2}{Z}\), so \(\lambda_n = \frac{2\pi a_0 n}{Z} \propto \frac{n}{Z}\). For \(\text{He}^+\) (\(Z = 2\)) in \(n = 3\), \(\lambda_{\text{He}^+, 3} \propto \frac{3}{2}\). For \(\text{H}\) (\(Z = 1\)) in \(n = 1\), \(\lambda_{\text{H}, 1} \propto \frac{1}{1} = 1\). Therefore, the ratio \(\frac{\lambda_{\text{He}^+, 3}}{\lambda_{\text{H}, 1}} = \frac{3}{2}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements concerning the nodes of \(4d_{z^2}\), the nodes of \(3p_z\), and the de Broglie wavelength ratio of \(\frac{3}{2}\) are correct, whereas the statement claiming non-degeneracy of \(4d\) and \(4p\) in the hydrogen atom is incorrect.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The \(4d_{z^2}\) orbital has \(1\) radial node and \(2\) conical angular nodes.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The \(3p_z\) orbital has \(1\) radial node and \(1\) planar angular node.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;In a hydrogen atom, the energy of the \(4d\) orbital is strictly greater than that of the \(4p\) orbital.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The de Broglie wavelength of an electron in the \(n = 3\) Bohr orbit of \(\text{He}^+\) is \(\frac{3}{2}\) times that in the \(n = 1\) Bohr orbit of \(\text{H}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:ch003-atomic-structure</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch022-basic-principles-of-organic-chemistry] JEE_ADVANCED_CHEMISTRY_Q05 - Stereochemistry of disubstituted cyclohexanes</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Which of the following statements regarding the stereochemistry and conformational behaviour of dimethylcyclohexanes at \(298\text{ K}\) is/are correct?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Optical activity in solution requires that a molecule be chiral and not exist as a racemic mixture of rapidly interconverting enantiomeric conformers.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Isomer&lt;/strong&gt;&lt;br/&gt;For &lt;em&gt;cis&lt;/em&gt;-1,2-dimethylcyclohexane, each chair conformation (\(a,e\) and \(e,a\)) is chiral, and ring flip converts one conformer into its non-superimposable mirror image (enantiomer) of equal energy. Because interconversion is rapid at \(298\text{ K}\), it exists as a \(1:1\) racemic mixture of conformers and is optically inactive.
+        For &lt;em&gt;trans&lt;/em&gt;-1,3-dimethylcyclohexane, each chair conformation has one axial and one equatorial methyl group (\(a,e\)), and ring flip produces an identical (homomeric) chiral conformation (\(e,a\)) lacking any plane or center of symmetry; hence a single resolved enantiomer is optically active.
+        For &lt;em&gt;cis&lt;/em&gt;-1,4-dimethylcyclohexane, both chair conformations possess a plane of symmetry passing through \(\text{C}1\) and \(\text{C}4\), making the molecule achiral and optically inactive.
+        For &lt;em&gt;trans&lt;/em&gt;-1,4-dimethylcyclohexane, both the \(e,e\) and \(a,a\) chair conformations possess a plane of symmetry passing through \(\text{C}1\) and \(\text{C}4\) (as well as a center of inversion), so it is achiral and optically inactive, not an enantiomeric pair.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements describing &lt;em&gt;cis&lt;/em&gt;-1,2-dimethylcyclohexane as an optically inactive conformational racemate, &lt;em&gt;trans&lt;/em&gt;-1,3-dimethylcyclohexane as having identical chiral chair conformers, and &lt;em&gt;cis&lt;/em&gt;-1,4-dimethylcyclohexane as achiral due to a plane of symmetry are correct.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;&lt;em&gt;cis&lt;/em&gt;-1,2-Dimethylcyclohexane exists as an equimolar mixture of two rapidly interconverting enantiomeric chair conformers and is optically inactive.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;&lt;em&gt;trans&lt;/em&gt;-1,3-Dimethylcyclohexane has two identical (homomeric) chiral chair conformers, each with one axial and one equatorial methyl group.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;&lt;em&gt;cis&lt;/em&gt;-1,4-Dimethylcyclohexane is optically inactive because it possesses a plane of symmetry passing through \(\text{C}1\) and \(\text{C}4\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;&lt;em&gt;trans&lt;/em&gt;-1,4-Dimethylcyclohexane is optically active because its \(e,e\) and \(a,a\) chair conformers are non-superimposable mirror images.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:ch022-basic-principles-of-organic-chemistry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch030-aldehydes-and-ketones] JEE_ADVANCED_CHEMISTRY_Q06 - Ozonolysis and intramolecular aldol condensation</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;1-Methylcyclopentene is treated with \(\text{O}_3\) followed by \(\text{Zn}/\text{H}_2\text{O}\) to give a dicarbonyl compound \(\mathbf{P}\). Treatment of \(\mathbf{P}\) with dilute aqueous \(\text{NaOH}\) followed by heating gives a major \(\alpha,\beta\)-unsaturated carbonyl product \(\mathbf{Q}\). Which of the following statements is/are correct?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Reductive ozonolysis cleaves a carbon-carbon double bond to yield carbonyl groups. Subsequent base-catalyzed intramolecular aldol condensation preferentially forms unstrained five- or six-membered rings over strained four-membered rings.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Identification of \(\mathbf{P}\) and \(\mathbf{Q}\)&lt;/strong&gt;&lt;br/&gt;Reductive ozonolysis of 1-methylcyclopentene cleaves the trisubstituted \(\text{C}=\text{C}\) bond to afford 5-oxohexanal (\(\text{CH}_3\text{COCH}_2\text{CH}_2\text{CH}_2\text{CHO}\)) as compound \(\mathbf{P}\).
+        Upon treatment with dilute \(\text{NaOH}\) and heat, enolization at the terminal methyl group (\(\text{C}6\)) followed by nucleophilic attack on the more electrophilic aldehyde carbon (\(\text{C}1\)) and subsequent dehydration yields the unstrained six-membered \(\alpha,\beta\)-unsaturated ketone, cyclohex-2-en-1-one, as the major product \(\mathbf{Q}\) (alternative enolizations would yield strained four-membered rings).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Evaluation of Chemical Tests and Reduction&lt;/strong&gt;&lt;br/&gt;Compound \(\mathbf{P}\) (5-oxohexanal) contains both an aldehyde (\(-\text{CHO}\)) group, which gives a positive Tollens' test, and a methyl ketone (\(\text{CH}_3\text{CO}-\)) group, which gives a positive iodoform test.
+        Compound \(\mathbf{Q}\) (cyclohex-2-en-1-one) lacks a \(\text{CH}_3\text{CO}-\) or \(\text{CH}_3\text{CH(OH)}-\) unit, so it does not give a positive iodoform test.
+        Treatment of cyclohex-2-en-1-one with \(\text{NaBH}_4\) in methanol selectively reduces the carbonyl group over the alkene, yielding cyclohex-2-en-1-ol as the major product.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements that \(\mathbf{P}\) gives positive Tollens' and iodoform tests, that \(\mathbf{Q}\) is cyclohex-2-en-1-one, and that \(\text{NaBH}_4/\text{MeOH}\) reduction of \(\mathbf{Q}\) gives cyclohex-2-en-1-ol are correct.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Compound \(\mathbf{P}\) gives both a positive Tollens' test and a positive iodoform test.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Compound \(\mathbf{Q}\) is cyclohex-2-en-1-one.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;Compound \(\mathbf{Q}\) gives a positive iodoform test.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Reduction of \(\mathbf{Q}\) with \(\text{NaBH}_4\) in \(\text{CH}_3\text{OH}\) yields cyclohex-2-en-1-ol as the major product.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:ch030-aldehydes-and-ketones</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch032-amines] JEE_ADVANCED_CHEMISTRY_Q07 - Reactions and chemical tests of amines</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Which of the following statements regarding the preparation and reactions of amines is/are correct?&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Amines undergo characteristic degradations, sulfonamide formations (Hinsberg test), diazotization-reduction sequences, and isocyanide (carbylamine) reactions depending on whether they are primary, secondary, or tertiary.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Reaction&lt;/strong&gt;&lt;br/&gt;In the Hoffmann bromamide degradation, propanamide (\(\text{CH}_3\text{CH}_2\text{CONH}_2\)) reacts with \(\text{Br}_2\) and aqueous \(\text{KOH}\) to lose the carbonyl carbon as carbonate, yielding ethanamine (\(\text{CH}_3\text{CH}_2\text{NH}_2\)) via a concerted migration that proceeds with retention of configuration at a migrating chiral center.
+        In the Hinsberg test, a secondary amine such as \(N\)-methylaniline reacts with benzenesulfonyl chloride (\(\text{C}_6\text{H}_5\text{SO}_2\text{Cl}\)) to form \(N\)-methyl-\(N\)-phenylbenzenesulfonamide, which lacks an acidic \(\text{N}-\text{H}\) proton and is therefore insoluble in aqueous \(\text{KOH}\).
+        Diazotization of \(p\)-toluidine with \(\text{NaNO}_2/\text{HCl}\) at \(273\text{--}278\text{ K}\) forms \(p\)-toluenediazonium chloride, which is reduced by hypophosphorous acid (\(\text{H}_3\text{PO}_2\)) to toluene.
+        The carbylamine test (\(\text{CHCl}_3\)/alc. \(\text{KOH}\)) is positive exclusively for primary aliphatic and aromatic amines; \(N,N\)-dimethylaniline is a tertiary amine and does not give a positive carbylamine test.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The statements concerning the Hoffmann bromamide degradation of propanamide, the Hinsberg test of \(N\)-methylaniline, and the deamination of \(p\)-toluidine via \(\text{H}_3\text{PO}_2\) are correct.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Hoffmann bromamide degradation of propanamide with \(\text{Br}_2\) and aqueous \(\text{KOH}\) yields ethanamine as the major product.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;In the Hinsberg test, \(N\)-methylaniline reacts with benzenesulfonyl chloride to form a sulfonamide that is insoluble in aqueous \(\text{KOH}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;Treating \(p\)-toluidine with \(\text{NaNO}_2/\text{HCl}\) at \(273\text{--}278\text{ K}\) followed by \(\text{H}_3\text{PO}_2\) yields toluene.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(N,N\)-Dimethylaniline gives a positive carbylamine test when warmed with \(\text{CHCl}_3\) and alcoholic \(\text{KOH}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:ch032-amines</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch001-general-topics] JEE_ADVANCED_CHEMISTRY_Q08 - Iodometric estimation of copper sulfate pentahydrate</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;A \(1.20\text{ g}\) sample of impure \(\text{CuSO}_4\cdot 5\text{H}_2\text{O}\) (molar mass \(= 249.5\text{ g mol}^{-1}\)) containing inert impurities is dissolved in water and treated with excess \(\text{KI}\). The liberated \(\text{I}_2\) requires \(24.0\text{ mL}\) of \(0.15\text{ M}\) aqueous \(\text{Na}_2\text{S}_2\text{O}_3\) solution for complete titration. Calculate the percentage purity of \(\text{CuSO}_4\cdot 5\text{H}_2\text{O}\) in the sample (truncated to two decimal places).&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of impure sample \(= 1.20\text{ g}\); molar mass of \(\text{CuSO}_4\cdot 5\text{H}_2\text{O} = 249.5\text{ g mol}^{-1}\); volume of \(\text{Na}_2\text{S}_2\text{O}_3\) solution \(= 24.0\text{ mL} = 0.024\text{ L}\); molarity of \(\text{Na}_2\text{S}_2\text{O}_3 = 0.15\text{ mol L}^{-1}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Impurities are chemically inert toward \(\text{KI}\) and \(\text{Na}_2\text{S}_2\text{O}_3\), and all \(\text{Cu}^{2+}\) ions react quantitatively.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The balanced redox equations are:
+        \[2\text{Cu}^{2+} + 4\text{I}^- \longrightarrow \text{Cu}_2\text{I}_2(s) + \text{I}_2\]
+        \[\text{I}_2 + 2\text{S}_2\text{O}_3^{2-} \longrightarrow \text{S}_4\text{O}_6^{2-} + 2\text{I}^-\]
+        From stoichiometry, \(2\text{ mol }\text{Cu}^{2+} \equiv 1\text{ mol }\text{I}_2 \equiv 2\text{ mol }\text{S}_2\text{O}_3^{2-}\), so \(n(\text{Cu}^{2+}) = n(\text{S}_2\text{O}_3^{2-})\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Moles of \(\text{Na}_2\text{S}_2\text{O}_3\) consumed:
+        \[n(\text{S}_2\text{O}_3^{2-}) = 0.15\text{ mol L}^{-1} \times 0.024\text{ L} = 3.60 \times 10^{-3}\text{ mol}\]
+        Therefore, \(n(\text{CuSO}_4\cdot 5\text{H}_2\text{O}) = 3.60 \times 10^{-3}\text{ mol}\).
+        Mass of pure \(\text{CuSO}_4\cdot 5\text{H}_2\text{O}\):
+        \[m = 3.60 \times 10^{-3}\text{ mol} \times 249.5\text{ g mol}^{-1} = 0.8982\text{ g}\]
+        Percentage purity:
+        \[\%\text{ purity} = \frac{0.8982}{1.20} \times 100 = 74.85\%\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The mass of pure salt (\(0.8982\text{ g}\)) is less than the sample mass (\(1.20\text{ g}\)), so the percentage purity is between \(0\%\) and \(100\%\). The final answer is \(74.85\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>74.85</text>
+      <tolerance>0.1</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:ch001-general-topics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch005-chemical-thermodynamics] JEE_ADVANCED_CHEMISTRY_Q09 - Two-step reversible gas compression work</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;\(2.0\text{ mol}\) of an ideal monatomic gas (\(C_{V,m} = \frac{3}{2}R\)) initially at \(300\text{ K}\) and \(1.0\text{ bar}\) is compressed reversibly and adiabatically until its temperature reaches \(600\text{ K}\). Thereafter, it is compressed reversibly and isothermally at \(600\text{ K}\) until its volume becomes one-fourth of its volume at the end of the adiabatic step. Calculate the total work done on the gas (in \(\text{kJ}\), truncated to two decimal places). [Given: \(R = 8.314\text{ J mol}^{-1}\text{ K}^{-1}\), \(\ln 2 = 0.693\)]&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Number of moles \(n = 2.0\text{ mol}\); \(C_{V,m} = \frac{3}{2}R\); \(R = 8.314\text{ J mol}^{-1}\text{ K}^{-1}\); initial temperature \(T_1 = 300\text{ K}\); intermediate temperature \(T_2 = 600\text{ K}\); isothermal compression volume ratio \(\frac{V_3}{V_2} = \frac{1}{4}\); \(\ln 2 = 0.693\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using the IUPAC sign convention, work done on the system is positive (\(w &gt; 0\) for compression). The gas behaves ideally and both steps are reversible.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a reversible adiabatic process, \(q_1 = 0\), so by the first law of thermodynamics:
+        \[w_1 = \Delta U_1 = n C_{V,m} (T_2 - T_1)\]
+        For a reversible isothermal compression of an ideal gas at temperature \(T_2\):
+        \[w_2 = -n R T_2 \ln\left(\frac{V_3}{V_2}\right)\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Work done in the adiabatic compression:
+        \[w_1 = 2.0 \times \frac{3}{2} \times 8.314 \times (600 - 300) = 3 \times 8.314 \times 300 = 7482.6\text{ J} = 7.4826\text{ kJ}\]
+        Work done in the isothermal compression:
+        \[w_2 = -2.0 \times 8.314 \times 600 \times \ln\left(\frac{1}{4}\right) = 9976.8 \times 2\ln 2 = 9976.8 \times 1.386 = 13827.8448\text{ J} = 13.8278448\text{ kJ}\]
+        Total work done on the gas:
+        \[w = w_1 + w_2 = 7.4826 + 13.8278448 = 21.3104448\text{ kJ}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both steps are compressions, so both \(w_1\) and \(w_2\) are positive and sum to a positive total work. Truncated to two decimal places, the total work done on the gas is \(21.31\text{ kJ}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>21.31</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:ch005-chemical-thermodynamics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-electrochemistry] JEE_ADVANCED_CHEMISTRY_Q10 - Solubility product of silver chromate from conductivity</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;At \(298\text{ K}\), the specific conductance of a saturated aqueous solution of \(\text{Ag}_2\text{CrO}_4\) is \(2.25 \times 10^{-5}\text{ S cm}^{-1}\), while that of the pure water used is \(0.45 \times 10^{-5}\text{ S cm}^{-1}\). Given that the limiting molar ionic conductivities are \(\Lambda_m^\circ(\text{Ag}^+) = 62.0\text{ S cm}^2\text{ mol}^{-1}\) and \(\Lambda_m^\circ(\text{CrO}_4^{2-}) = 176.0\text{ S cm}^2\text{ mol}^{-1}\), if the solubility product \(K_{sp}\) of \(\text{Ag}_2\text{CrO}_4\) at \(298\text{ K}\) is expressed as \(x \times 10^{-13}\), find the value of \(x\).&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(\kappa_{\text{solution}} = 2.25 \times 10^{-5}\text{ S cm}^{-1}\); \(\kappa_{\text{water}} = 0.45 \times 10^{-5}\text{ S cm}^{-1}\); \(\Lambda_m^\circ(\text{Ag}^+) = 62.0\text{ S cm}^2\text{ mol}^{-1}\); \(\Lambda_m^\circ(\text{CrO}_4^{2-}) = 176.0\text{ S cm}^2\text{ mol}^{-1}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Because \(\text{Ag}_2\text{CrO}_4\) is sparingly soluble, its saturated solution is sufficiently dilute that \(\Lambda_m \approx \Lambda_m^\circ\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Kohlrausch's law of independent migration of ions:
+        \[\Lambda_m^\circ(\text{Ag}_2\text{CrO}_4) = 2\Lambda_m^\circ(\text{Ag}^+) + \Lambda_m^\circ(\text{CrO}_4^{2-})\]
+        The molar solubility \(s\) (in \(\text{mol L}^{-1}\)) is related to the salt conductivity \(\kappa_{\text{salt}} = \kappa_{\text{solution}} - \kappa_{\text{water}}\) by:
+        \[s = \frac{1000\,\kappa_{\text{salt}}}{\Lambda_m^\circ}\]
+        For \(\text{Ag}_2\text{CrO}_4(s) \rightleftharpoons 2\text{Ag}^+(aq) + \text{CrO}_4^{2-}(aq)\), \(K_{sp} = (2s)^2(s) = 4s^3\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Net conductivity of \(\text{Ag}_2\text{CrO}_4\):
+        \[\kappa_{\text{salt}} = (2.25 - 0.45) \times 10^{-5} = 1.80 \times 10^{-5}\text{ S cm}^{-1}\]
+        Limiting molar conductivity of \(\text{Ag}_2\text{CrO}_4\):
+        \[\Lambda_m^\circ(\text{Ag}_2\text{CrO}_4) = 2(62.0) + 176.0 = 300.0\text{ S cm}^2\text{ mol}^{-1}\]
+        Molar solubility:
+        \[s = \frac{1000 \times 1.80 \times 10^{-5}}{300.0} = 6.0 \times 10^{-5}\text{ mol L}^{-1}\]
+        Solubility product:
+        \[K_{sp} = 4s^3 = 4 \times (6.0 \times 10^{-5})^3 = 4 \times 216 \times 10^{-15} = 8.64 \times 10^{-13}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Matching \(8.64 \times 10^{-13}\) with \(x \times 10^{-13}\), we obtain \(x = 8.64\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8.64</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:ch007-electrochemistry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch010-solutions] JEE_ADVANCED_CHEMISTRY_Q11 - Vapour phase composition of an ideal binary mixture</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;At \(300\text{ K}\), two volatile liquids \(A\) (molar mass \(= 80\text{ g mol}^{-1}\)) and \(B\) (molar mass \(= 120\text{ g mol}^{-1}\)) form an ideal solution. The vapour pressures of pure \(A\) and pure \(B\) at \(300\text{ K}\) are \(480\text{ mmHg}\) and \(180\text{ mmHg}\), respectively. A liquid mixture is prepared by mixing \(40\text{ g}\) of \(A\) and \(120\text{ g}\) of \(B\). Calculate the mole fraction of \(A\) in the vapour in equilibrium with this solution at \(300\text{ K}\) (truncated to two decimal places).&lt;/p&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Mass of \(A = 40\text{ g}\), molar mass \(M_A = 80\text{ g mol}^{-1}\); mass of \(B = 120\text{ g}\), molar mass \(M_B = 120\text{ g mol}^{-1}\); \(P_A^\circ = 480\text{ mmHg}\); \(P_B^\circ = 180\text{ mmHg}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The solution obeys Raoult's law ideally and the vapour behaves as an ideal gas mixture obeying Dalton's law of partial pressures.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Partial pressures are \(P_A = x_A P_A^\circ\) and \(P_B = x_B P_B^\circ\), where \(x_A\) and \(x_B\) are liquid-phase mole fractions. The vapour-phase mole fraction of \(A\) is:
+        \[y_A = \frac{P_A}{P_A + P_B}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Moles of each component:
+        \[n_A = \frac{40}{80} = 0.5\text{ mol}, \qquad n_B = \frac{120}{120} = 1.0\text{ mol}\]
+        Liquid-phase mole fractions:
+        \[x_A = \frac{0.5}{0.5 + 1.0} = \frac{1}{3}, \qquad x_B = \frac{2}{3}\]
+        Partial pressures:
+        \[P_A = \frac{1}{3} \times 480 = 160\text{ mmHg}, \qquad P_B = \frac{2}{3} \times 180 = 120\text{ mmHg}\]
+        Total pressure \(P_{\text{total}} = 160 + 120 = 280\text{ mmHg}\).
+        Vapour-phase mole fraction of \(A\):
+        \[y_A = \frac{160}{280} = \frac{4}{7} \approx 0.5714\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(A\) is the more volatile component, \(y_A &gt; x_A\) (\(0.57 &gt; 0.33\)), which is physically consistent. Truncated to two decimal places, \(y_A = 0.57\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.57</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:ch010-solutions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch006-chemical-and-ionic-equilibrium] JEE_ADVANCED_CHEMISTRY_Q12 - Matching aqueous solutions with pH values</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Match the aqueous solutions at \(298\text{ K}\) in &lt;strong&gt;List-I&lt;/strong&gt; with their corresponding \(\text{pH}\) values in &lt;strong&gt;List-II&lt;/strong&gt;. [Given: \(pK_a(\text{CH}_3\text{COOH}) = 4.74\), \(pK_b(\text{NH}_4\text{OH}) = 4.74\), \(pK_w = 14.00\)]&lt;/p&gt;
+        &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;List-I (Aqueous Solution)&lt;/th&gt;
+              &lt;th&gt;List-II (\(\text{pH}\) at \(298\text{ K}\))&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;P.&lt;/strong&gt; \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{CH}_3\text{COOH}\) + \(50\text{ mL}\) of \(0.10\text{ M}\) \(\text{NaOH}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;1.&lt;/strong&gt; \(5.13\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;Q.&lt;/strong&gt; \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{CH}_3\text{COOH}\) + \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{NH}_4\text{OH}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;2.&lt;/strong&gt; \(4.74\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;R.&lt;/strong&gt; \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{CH}_3\text{COONa}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;3.&lt;/strong&gt; \(8.87\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;S.&lt;/strong&gt; \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{NH}_4\text{Cl}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;4.&lt;/strong&gt; \(7.00\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;5.&lt;/strong&gt; \(9.26\)&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;The \(\text{pH}\) of a weak acid buffer follows the Henderson-Hasselbalch equation, while the \(\text{pH}\) of salt solutions depends on the hydrolysis of the weak conjugate ions.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Solution&lt;/strong&gt;&lt;br/&gt;Mixing \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{CH}_3\text{COOH}\) (\(10\text{ mmol}\)) with \(50\text{ mL}\) of \(0.10\text{ M}\) \(\text{NaOH}\) (\(5\text{ mmol}\)) produces an equimolar acidic buffer containing \(5\text{ mmol}\) \(\text{CH}_3\text{COOH}\) and \(5\text{ mmol}\) \(\text{CH}_3\text{COONa}\), so \(\text{pH} = pK_a = 4.74\).
+        Mixing \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{CH}_3\text{COOH}\) with \(100\text{ mL}\) of \(0.10\text{ M}\) \(\text{NH}_4\text{OH}\) yields a solution of \(\text{CH}_3\text{COONH}_4\) (a salt of a weak acid and weak base), for which \(\text{pH} = 7 + \frac{1}{2}(pK_a - pK_b) = 7 + \frac{1}{2}(4.74 - 4.74) = 7.00\).
+        For \(0.10\text{ M}\) \(\text{CH}_3\text{COONa}\) (a salt of a weak acid and strong base), \(\text{pH} = 7 + \frac{1}{2}(pK_a + \log C) = 7 + \frac{1}{2}(4.74 - 1.00) = 8.87\).
+        For \(0.10\text{ M}\) \(\text{NH}_4\text{Cl}\) (a salt of a strong acid and weak base), \(\text{pH} = 7 - \frac{1}{2}(pK_b + \log C) = 7 - \frac{1}{2}(4.74 - 1.00) = 5.13\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The half-neutralized acetic acid buffer corresponds to \(\text{pH } 4.74\), the ammonium acetate solution corresponds to \(\text{pH } 7.00\), the sodium acetate solution corresponds to \(\text{pH } 8.87\), and the ammonium chloride solution corresponds to \(\text{pH } 5.13\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-2, Q-4, R-3, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-4, R-5, S-1&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-1, Q-4, R-3, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-3, R-5, S-4&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:ch006-chemical-and-ionic-equilibrium</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch018-coordination-compounds] JEE_ADVANCED_CHEMISTRY_Q13 - Matching coordination complexes with hybridization and magnetic moment</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Match the coordination complexes in &lt;strong&gt;List-I&lt;/strong&gt; with their central metal hybridization and spin-only magnetic moment in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;
+        &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;List-I (Complex)&lt;/th&gt;
+              &lt;th&gt;List-II (Hybridization, \(\mu_{\text{spin-only}}\))&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;P.&lt;/strong&gt; \([\text{Ni(CN)}_4]^{2-}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;1.&lt;/strong&gt; \(sp^3\), \(2.83\text{ B.M.}\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;Q.&lt;/strong&gt; \([\text{NiCl}_4]^{2-}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;2.&lt;/strong&gt; \(d^2sp^3\), \(0\text{ B.M.}\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;R.&lt;/strong&gt; \([\text{Co(NH}_3)_6]^{3+}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;3.&lt;/strong&gt; \(sp^3d^2\), \(5.92\text{ B.M.}\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;S.&lt;/strong&gt; \([\text{FeF}_6]^{3-}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;4.&lt;/strong&gt; \(dsp^2\), \(0\text{ B.M.}\)&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;5.&lt;/strong&gt; \(sp^3d^2\), \(4.90\text{ B.M.}\)&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Valence bond theory and crystal field theory relate ligand field strength to electron pairing, inner vs. outer orbital hybridization, and the spin-only magnetic moment \(\mu = \sqrt{n(n+2)}\text{ B.M.}\), where \(n\) is the number of unpaired electrons.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Complex&lt;/strong&gt;&lt;br/&gt;In \([\text{Ni(CN)}_4]^{2-}\), \(\text{Ni}^{2+}\) (\(3d^8\)) experiences strong-field \(\text{CN}^-\) ligands that pair all \(d\) electrons, leaving one \(3d\) orbital vacant for \(dsp^2\) square-planar hybridization and \(n = 0\) (\(\mu = 0\text{ B.M.}\)).
+        In \([\text{NiCl}_4]^{2-}\), \(\text{Ni}^{2+}\) (\(3d^8\)) is surrounded by weak-field \(\text{Cl}^-\) ligands, resulting in \(sp^3\) tetrahedral hybridization with \(n = 2\) unpaired electrons (\(\mu = \sqrt{8} = 2.83\text{ B.M.}\)).
+        In \([\text{Co(NH}_3)_6]^{3+}\), \(\text{Co}^{3+}\) (\(3d^6\)) pairs its electrons under the influence of \(\text{NH}_3\), giving low-spin \(d^2sp^3\) inner-orbital octahedral hybridization and \(n = 0\) (\(\mu = 0\text{ B.M.}\)).
+        In \([\text{FeF}_6]^{3-}\), \(\text{Fe}^{3+}\) (\(3d^5\)) with weak-field \(\text{F}^-\) ligands remains high-spin with \(sp^3d^2\) outer-orbital octahedral hybridization and \(n = 5\) unpaired electrons (\(\mu = \sqrt{35} = 5.92\text{ B.M.}\)).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Thus, \([\text{Ni(CN)}_4]^{2-}\) pairs with \(dsp^2, 0\text{ B.M.}\); \([\text{NiCl}_4]^{2-}\) pairs with \(sp^3, 2.83\text{ B.M.}\); \([\text{Co(NH}_3)_6]^{3+}\) pairs with \(d^2sp^3, 0\text{ B.M.}\); and \([\text{FeF}_6]^{3-}\) pairs with \(sp^3d^2, 5.92\text{ B.M.}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-1, Q-4, R-2, S-3&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-2, S-3&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-5, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-1, R-4, S-5&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:ch018-coordination-compounds</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch031-carboxylic-acids] JEE_ADVANCED_CHEMISTRY_Q14 - Matching carboxylic acid reactions with major products</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Match the reactions of carboxylic acids and their salts in &lt;strong&gt;List-I&lt;/strong&gt; with the major organic products formed in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;
+        &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;List-I (Reaction)&lt;/th&gt;
+              &lt;th&gt;List-II (Major Organic Product)&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;P.&lt;/strong&gt; \(\text{CH}_3\text{CH}_2\text{COOK}(aq) \xrightarrow{\text{electrolysis}}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;1.&lt;/strong&gt; 2-Bromopropanoic acid&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;Q.&lt;/strong&gt; \(\text{CH}_3\text{CH}_2\text{COOH} \xrightarrow{\text{(i) Br}_2/\text{red P},\ \text{(ii) H}_2\text{O}}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;2.&lt;/strong&gt; Cyclopentanone&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;R.&lt;/strong&gt; \(\text{HOOC}-\text{CH}_2-\text{COOH} \xrightarrow{\Delta}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;3.&lt;/strong&gt; Ethanoic acid&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;S.&lt;/strong&gt; \(\text{HOOC}-(\text{CH}_2)_4-\text{COOH} \xrightarrow{\Delta}\)&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;4.&lt;/strong&gt; \(n\)-Butane&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;5.&lt;/strong&gt; Succinic anhydride&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Carboxylic acids and their salts undergo Kolbe's electrolysis (radical coupling), Hell-Volhard-Zelinsky \(\alpha\)-halogenation, and chain-length-dependent thermal decarboxylation or cyclization.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Reaction&lt;/strong&gt;&lt;br/&gt;Electrolysis of aqueous potassium propanoate (\(\text{CH}_3\text{CH}_2\text{COOK}\)) proceeds via Kolbe's electrolysis to generate ethyl radicals at the anode, which couple to give \(n\)-butane.
+        Treatment of propanoic acid with \(\text{Br}_2\) in the presence of red phosphorus followed by water is the Hell-Volhard-Zelinsky reaction, selectively brominating the \(\alpha\)-carbon to form 2-bromopropanoic acid.
+        Heating malonic acid (\(\text{HOOC}-\text{CH}_2-\text{COOH}\)) induces thermal decarboxylation via a cyclic six-membered transition state to yield ethanoic acid (acetic acid) and \(\text{CO}_2\).
+        Heating adipic acid (\(\text{HOOC}-(\text{CH}_2)_4-\text{COOH}\)) leads to intramolecular cyclization with loss of \(\text{CO}_2\) and \(\text{H}_2\text{O}\) to form cyclopentanone.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Kolbe's electrolysis of potassium propanoate yields \(n\)-butane; HVZ bromination of propanoic acid yields 2-bromopropanoic acid; heating malonic acid yields ethanoic acid; and heating adipic acid yields cyclopentanone.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-5, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-3, Q-1, R-4, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-3, S-2&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-3, R-5, S-1&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:ch031-carboxylic-acids</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch034-biomolecules] JEE_ADVANCED_CHEMISTRY_Q15 - Matching biomolecules with structural features</text></name>
+    <questiontext format="html">
+      <text>
+        &lt;p&gt;Match the biomolecules or structural motifs in &lt;strong&gt;List-I&lt;/strong&gt; with their correct structural descriptions in &lt;strong&gt;List-II&lt;/strong&gt;.&lt;/p&gt;
+        &lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;List-I (Biomolecule / Motif)&lt;/th&gt;
+              &lt;th&gt;List-II (Structural Description)&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;P.&lt;/strong&gt; Maltose&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;1.&lt;/strong&gt; Non-reducing disaccharide with an \(\alpha\)-1,2-glycosidic linkage&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;Q.&lt;/strong&gt; Lactose&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;2.&lt;/strong&gt; Reducing disaccharide composed of \(\beta\)-D-galactose and \(\beta\)-D-glucose&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;R.&lt;/strong&gt; \(\alpha\)-Helix of proteins&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;3.&lt;/strong&gt; Secondary protein structure stabilized by intramolecular hydrogen bonds&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;strong&gt;S.&lt;/strong&gt; RNA&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;4.&lt;/strong&gt; Reducing disaccharide composed of two \(\alpha\)-D-glucose units&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;&lt;/td&gt;
+              &lt;td&gt;&lt;strong&gt;5.&lt;/strong&gt; Polynucleotide containing D-ribose and uracil&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      </text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;Disaccharides are classified as reducing or non-reducing based on the presence of a free hemiacetal group, proteins adopt secondary structures stabilized by hydrogen bonding along the peptide backbone, and nucleic acids differ in their pentose sugar and pyrimidine bases.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Evaluation of Each Biomolecule&lt;/strong&gt;&lt;br/&gt;Maltose consists of two \(\alpha\)-D-glucose units joined by a \(\text{C}1\text{--}\text{C}4\) \(\alpha\)-glycosidic linkage, leaving one free anomeric hemiacetal carbon; hence it is a reducing disaccharide.
+        Lactose consists of \(\beta\)-D-galactose and \(\beta\)-D-glucose linked through a \(\text{C}1\text{--}\text{C}4\) \(\beta\)-glycosidic bond, also leaving a free hemiacetal group on the glucose unit, making it a reducing disaccharide.
+        The \(\alpha\)-helix is a secondary protein structure in which the polypeptide chain coils into a right-handed helix stabilized by intramolecular hydrogen bonds between the \(\text{C}=\text{O}\) and \(\text{N}-\text{H}\) groups of the backbone.
+        RNA is a polynucleotide built from \(\beta\)-D-ribose sugar units and the nitrogenous bases adenine, guanine, cytosine, and uracil (in place of thymine).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Maltose matches the reducing disaccharide of two \(\alpha\)-D-glucose units; lactose matches the reducing disaccharide of \(\beta\)-D-galactose and \(\beta\)-D-glucose; the \(\alpha\)-helix matches the secondary protein structure stabilized by intramolecular hydrogen bonds; and RNA matches the polynucleotide containing D-ribose and uracil.&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-1, Q-2, R-3, S-5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-4, Q-1, R-3, S-5&lt;/p&gt;</text></answer>
+    <answer fraction="-25.0000000" format="html"><text>&lt;p&gt;P-2, Q-4, R-3, S-5&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;P-4, Q-2, R-3, S-5&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:matching-list-sets</text></tag>
+      <tag><text>chapter:ch034-biomolecules</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

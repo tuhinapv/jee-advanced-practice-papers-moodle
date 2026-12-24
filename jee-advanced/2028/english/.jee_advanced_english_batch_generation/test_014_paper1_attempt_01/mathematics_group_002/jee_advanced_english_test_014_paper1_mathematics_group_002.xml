@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Volume of tetrahedron from triple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\) such that the angle between every pair of vectors among \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) is \(\dfrac{\pi}{3}\). If \(\vec{u} = \vec{a} + \vec{b}\), \(\vec{v} = \vec{b} \times \vec{c}\), and \(\vec{w} = \vec{c} \times \vec{a}\), then the volume of the tetrahedron whose coterminous edges are \(\vec{u}\), \(\vec{v}\), and \(\vec{w}\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 4\). The angle between each pair of these vectors is \(\theta = \dfrac{\pi}{3}\). Three derived vectors forming the coterminous edges of a tetrahedron are \(\vec{u} = \vec{a} + \vec{b}\), \(\vec{v} = \vec{b} \times \vec{c}\), and \(\vec{w} = \vec{c} \times \vec{a}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the right-handed orientation for the cross product. Volume is a non-negative scalar quantity, so we take the absolute value of the scalar triple product.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The dot product of two vectors is \(\vec{x} \cdot \vec{y} = |\vec{x}||\vec{y}|\cos\theta\).&lt;br/&gt;2. The volume \(V\) of a tetrahedron with coterminous edges \(\vec{u}\), \(\vec{v}\), and \(\vec{w}\) is \(V = \dfrac{1}{6}\left|[\vec{u}\ \vec{v}\ \vec{w}]\right| = \dfrac{1}{6}\left|\vec{u} \cdot (\vec{v} \times \vec{w})\right|\).&lt;br/&gt;3. Vector triple product identity: \(\vec{p} \times (\vec{c} \times \vec{a}) = (\vec{p} \cdot \vec{a})\vec{c} - (\vec{p} \cdot \vec{c})\vec{a}\).&lt;br/&gt;4. Square of the scalar triple product via the Gram determinant:
+      \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute all pairwise dot products using \(\cos\left(\dfrac{\pi}{3}\right) = \dfrac{1}{2}\):
+      \[\vec{a} \cdot \vec{a} = 4, \quad \vec{b} \cdot \vec{b} = 9, \quad \vec{c} \cdot \vec{c} = 16,\]
+      \[\vec{a} \cdot \vec{b} = 2 \cdot 3 \cdot \frac{1}{2} = 3, \quad \vec{b} \cdot \vec{c} = 3 \cdot 4 \cdot \frac{1}{2} = 6, \quad \vec{c} \cdot \vec{a} = 4 \cdot 2 \cdot \frac{1}{2} = 4.\]
+      Next, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\) from the Gram determinant:
+      \[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp; 3 &amp; 4 \\ 3 &amp; 9 &amp; 6 \\ 4 &amp; 6 &amp; 16 \end{vmatrix} = 4(144 - 36) - 3(48 - 24) + 4(18 - 36) = 4(108) - 3(24) + 4(-18) = 432 - 72 - 72 = 288.\]
+      Taking the square root gives \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \sqrt{288} = 12\sqrt{2}\).&lt;br/&gt;
+      Now, evaluate \(\vec{v} \times \vec{w} = (\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a})\). Letting \(\vec{p} = \vec{b} \times \vec{c}\), we apply the vector triple product identity:
+      \[\vec{v} \times \vec{w} = \vec{p} \times (\vec{c} \times \vec{a}) = (\vec{p} \cdot \vec{a})\vec{c} - (\vec{p} \cdot \vec{c})\vec{a}.\]
+      Since \(\vec{p} \cdot \vec{a} = (\vec{b} \times \vec{c}) \cdot \vec{a} = [\vec{a}\ \vec{b}\ \vec{c}]\) and \(\vec{p} \cdot \vec{c} = (\vec{b} \times \vec{c}) \cdot \vec{c} = 0\), this simplifies to:
+      \[\vec{v} \times \vec{w} = [\vec{a}\ \vec{b}\ \vec{c}]\vec{c}.\]
+      Therefore, the scalar triple product \([\vec{u}\ \vec{v}\ \vec{w}]\) is:
+      \[[\vec{u}\ \vec{v}\ \vec{w}] = (\vec{a} + \vec{b}) \cdot \bigl([\vec{a}\ \vec{b}\ \vec{c}]\vec{c}\bigr) = [\vec{a}\ \vec{b}\ \vec{c}](\vec{a} \cdot \vec{c} + \vec{b} \cdot \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}](4 + 6) = 10[\vec{a}\ \vec{b}\ \vec{c}].\]
+      Taking the magnitude, we obtain \(\left|[\vec{u}\ \vec{v}\ \vec{w}]\right| = 10 \times 12\sqrt{2} = 120\sqrt{2}\).&lt;br/&gt;
+      Finally, the volume of the tetrahedron is:
+      \[V = \frac{1}{6}\left|[\vec{u}\ \vec{v}\ \vec{w}]\right| = \frac{120\sqrt{2}}{6} = 20\sqrt{2}.\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram matrix has positive leading principal minors (\(4 &gt; 0\), \(4 \times 9 - 3^2 = 27 &gt; 0\), and \(288 &gt; 0\)), confirming that the vectors form a valid non-coplanar triad in \(\mathbb{R}^3\). The volume is positive and properly scaled by \(\frac{1}{6}\). Thus, the volume of the tetrahedron is \(20\sqrt{2}\).&lt;/p&gt;
+    </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(10\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(20\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(40\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(120\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

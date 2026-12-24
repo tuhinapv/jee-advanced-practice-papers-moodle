@@ -1,0 +1,45 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q01 - Volume of tetrahedron from vector equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two vectors in \(\mathbb{R}^3\) such that \(\lvert \vec{a} \rvert = 2\), \(\lvert \vec{b} \rvert = 5\), and \(\vec{a} \cdot \vec{b} = 5\). If a vector \(\vec{r}\) satisfies the equation \[\vec{r} + (\vec{r} \times \vec{a}) = \vec{b},\] then what is the volume (in cubic units) of the tetrahedron whose coterminous edges are \(\vec{r}\), \(\vec{a}\), and \(\vec{b}\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{a}, \vec{b} \in \mathbb{R}^3\) with magnitudes \(\lvert \vec{a} \rvert = 2\) and \(\lvert \vec{b} \rvert = 5\), and dot product \(\vec{a} \cdot \vec{b} = 5\). A third vector \(\vec{r} \in \mathbb{R}^3\) satisfies the vector equation \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\). We need to find the volume of the tetrahedron formed by \(\vec{r}\), \(\vec{a}\), and \(\vec{b}\) as coterminous edges.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the right-handed cross product convention. Volume is a non-negative scalar quantity, so we take the absolute value of the scalar triple product.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \((\vec{u} \times \vec{v}) \times \vec{w} = (\vec{u} \cdot \vec{w})\vec{v} - (\vec{v} \cdot \vec{w})\vec{u}\).&lt;br/&gt;2. Lagrange's identity for two vectors: \(\lvert \vec{a} \times \vec{b} \rvert^2 = \lvert \vec{a} \rvert^2 \lvert \vec{b} \rvert^2 - (\vec{a} \cdot \vec{b})^2\).&lt;br/&gt;3. Volume of a tetrahedron with coterminous edges \(\vec{r}\), \(\vec{a}\), and \(\vec{b}\): \[V = \frac{1}{6} \left\lvert [\vec{r}\ \vec{a}\ \vec{b}] \right\rvert = \frac{1}{6} \left\lvert \vec{r} \cdot (\vec{a} \times \vec{b}) \right\rvert.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, take the dot product of the given equation \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) with \(\vec{a}\): \[\vec{r} \cdot \vec{a} + (\vec{r} \times \vec{a}) \cdot \vec{a} = \vec{b} \cdot \vec{a}.\] Since \((\vec{r} \times \vec{a})\) is orthogonal to \(\vec{a}\), we have \((\vec{r} \times \vec{a}) \cdot \vec{a} = 0\). Thus, \[\vec{r} \cdot \vec{a} = \vec{a} \cdot \vec{b} = 5.\] Next, take the cross product of the given equation with \(\vec{a}\) on the right: \[\vec{r} \times \vec{a} + (\vec{r} \times \vec{a}) \times \vec{a} = \vec{b} \times \vec{a}.\] Applying the vector triple product identity to \((\vec{r} \times \vec{a}) \times \vec{a}\): \[(\vec{r} \times \vec{a}) \times \vec{a} = (\vec{r} \cdot \vec{a})\vec{a} - (\vec{a} \cdot \vec{a})\vec{r} = (\vec{a} \cdot \vec{b})\vec{a} - \lvert \vec{a} \rvert^2 \vec{r}.\] Also, from the given equation, \(\vec{r} \times \vec{a} = \vec{b} - \vec{r}\). Substituting both expressions into the cross-product equation gives: \[(\vec{b} - \vec{r}) + (\vec{a} \cdot \vec{b})\vec{a} - \lvert \vec{a} \rvert^2 \vec{r} = \vec{b} \times \vec{a}.\] Rearranging terms and using \(\vec{b} \times \vec{a} = -(\vec{a} \times \vec{b})\): \[\left(1 + \lvert \vec{a} \rvert^2\right)\vec{r} = \vec{b} + (\vec{a} \cdot \vec{b})\vec{a} + (\vec{a} \times \vec{b}).\] Substituting \(\lvert \vec{a} \rvert^2 = 2^2 = 4\) and \(\vec{a} \cdot \vec{b} = 5\): \[5\vec{r} = \vec{b} + 5\vec{a} + (\vec{a} \times \vec{b}) \implies \vec{r} = \frac{1}{5}\left(\vec{b} + 5\vec{a} + \vec{a} \times \vec{b}\right).\] Now, compute the scalar triple product \([\vec{r}\ \vec{a}\ \vec{b}] = \vec{r} \cdot (\vec{a} \times \vec{b})\). Since \(\vec{b}\) and \(\vec{a}\) are each orthogonal to \(\vec{a} \times \vec{b}\), we obtain: \[[\vec{r}\ \vec{a}\ \vec{b}] = \frac{1}{5}(\vec{a} \times \vec{b}) \cdot (\vec{a} \times \vec{b}) = \frac{1}{5}\lvert \vec{a} \times \vec{b} \rvert^2.\] Using Lagrange's identity: \[\lvert \vec{a} \times \vec{b} \rvert^2 = \lvert \vec{a} \rvert^2 \lvert \vec{b} \rvert^2 - (\vec{a} \cdot \vec{b})^2 = (2^2)(5^2) - 5^2 = 100 - 25 = 75.\] Therefore, \[[\vec{r}\ \vec{a}\ \vec{b}] = \frac{75}{5} = 15.\] Finally, the volume of the tetrahedron is: \[V = \frac{1}{6}\left\lvert [\vec{r}\ \vec{a}\ \vec{b}] \right\rvert = \frac{15}{6} = \frac{5}{2}\text{ cubic units}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As an independent check, dotting \(\vec{r} + (\vec{r} \times \vec{a}) = \vec{b}\) with \(\vec{b}\) gives \(\vec{r} \cdot \vec{b} + [\vec{r}\ \vec{a}\ \vec{b}] = \lvert \vec{b} \rvert^2 = 25\). Dotting the same equation with \(\vec{a} \times \vec{b}\) gives \([\vec{r}\ \vec{a}\ \vec{b}] + (\vec{r} \cdot \vec{a})(\vec{a} \cdot \vec{b}) - (\vec{r} \cdot \vec{b})\lvert \vec{a} \rvert^2 = 0\), so \([\vec{r}\ \vec{a}\ \vec{b}] + 25 - 4(25 - [\vec{r}\ \vec{a}\ \vec{b}]) = 0\), yielding \(5[\vec{r}\ \vec{a}\ \vec{b}] = 75 \implies [\vec{r}\ \vec{a}\ \vec{b}] = 15\). The volume is positive and equals \(\frac{5}{2}\) cubic units.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{25}{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(5\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{5}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(15\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

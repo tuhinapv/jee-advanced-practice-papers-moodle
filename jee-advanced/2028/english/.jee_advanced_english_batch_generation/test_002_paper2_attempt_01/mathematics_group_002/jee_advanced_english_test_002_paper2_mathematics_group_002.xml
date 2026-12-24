@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral using symmetry and trigonometric substitution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral:&lt;/p&gt;&lt;p&gt;\[I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{(\sin x + \cos x)^4} \, dx\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi/2} \frac{x \sin x \cos x}{(\sin x + \cos x)^4} \, dx\) over the interval \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;On the open interval \(\left(0, \frac{\pi}{2}\right)\), \(\sin x &amp;gt; 0\), \(\cos x &amp;gt; 0\), and \(\sin x + \cos x \ge 1 &amp;gt; 0\), so the integrand is continuous, positive, and well-defined everywhere on \(\left[0, \frac{\pi}{2}\right]\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Symmetry property of definite integrals: \(\int_{0}^{a} f(x) \, dx = \int_{0}^{a} f(a - x) \, dx\).&lt;br/&gt;2. Complementary angle identities: \(\sin\left(\frac{\pi}{2} - x\right) = \cos x\) and \(\cos\left(\frac{\pi}{2} - x\right) = \sin x\).&lt;br/&gt;3. Standard substitution \(\tan x = u\) with \(\sec^2 x \, dx = du\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the symmetry property \(x \mapsto \frac{\pi}{2} - x\) to \(I\):\[I = \int_{0}^{\pi/2} \frac{\left(\frac{\pi}{2} - x\right) \cos x \sin x}{(\cos x + \sin x)^4} \, dx\]Adding this expression to the original integral gives:\[2I = \frac{\pi}{2} \int_{0}^{\pi/2} \frac{\sin x \cos x}{(\sin x + \cos x)^4} \, dx \implies I = \frac{\pi}{4} \int_{0}^{\pi/2} \frac{\sin x \cos x}{(\sin x + \cos x)^4} \, dx\]Dividing both the numerator and the denominator of the integrand by \(\cos^4 x\):\[I = \frac{\pi}{4} \int_{0}^{\pi/2} \frac{\tan x \sec^2 x}{(1 + \tan x)^4} \, dx\]Let \(t = 1 + \tan x\), so that \(dt = \sec^2 x \, dx\) and \(\tan x = t - 1\). As \(x\) varies from \(0\) to \(\frac{\pi}{2}\), \(t\) varies from \(1\) to \(\infty\). Substituting these gives:\[I = \frac{\pi}{4} \int_{1}^{\infty} \frac{t - 1}{t^4} \, dt = \frac{\pi}{4} \int_{1}^{\infty} \left(t^{-3} - t^{-4}\right) dt\]Evaluating the improper integral:\[\int_{1}^{\infty} \left(t^{-3} - t^{-4}\right) dt = \left[ -\frac{1}{2t^2} + \frac{1}{3t^3} \right]_{1}^{\infty} = 0 - \left(-\frac{1}{2} + \frac{1}{3}\right) = \frac{1}{6}\]Multiplying by \(\frac{\pi}{4}\):\[I = \frac{\pi}{4} \cdot \frac{1}{6} = \frac{\pi}{24}\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the integrand is strictly positive on \(\left(0, \frac{\pi}{2}\right)\), the integral must be positive. Also, \(\sin x + \cos x \ge 1\) implies \(\frac{x\sin x \cos x}{(\sin x+\cos x)^4} \le \frac{x}{2}\), so \(I &amp;lt; \int_0^{\pi/2} \frac{x}{2} \, dx = \frac{\pi^2}{16} \approx 0.617\), which is consistent with \(\frac{\pi}{24} \approx 0.131\). Therefore, the exact value of the integral is \(\frac{\pi}{24}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{12}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{16}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{24}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{8}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector triple products and parallelepiped volume</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three non-coplanar unit vectors in \(\mathbb{R}^3\) such that the angle between any two of them is \(\frac{\pi}{3}\). Suppose a vector \(\vec{r} \in \mathbb{R}^3\) satisfies the equations:&lt;/p&gt;&lt;p&gt;\[\vec{r} \times \vec{b} = \vec{c} \times \vec{b} \quad \text{and} \quad \vec{r} \cdot \vec{a} = 0\]&lt;/p&gt;&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar unit vectors \(\vec{a}, \vec{b}, \vec{c}\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), and pairwise angles equal to \(\frac{\pi}{3}\), so \(\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = \vec{c} \cdot \vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\). The vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in \(\mathbb{R}^3\) with the standard Euclidean inner product and right-handed cross product. Volume of a parallelepiped is non-negative and equals the absolute value of the scalar triple product.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \(\vec{p} \times (\vec{q} \times \vec{s}) = (\vec{p} \cdot \vec{s})\vec{q} - (\vec{p} \cdot \vec{q})\vec{s}\) and \((\vec{p} \times \vec{q}) \times \vec{s} = (\vec{p} \cdot \vec{s})\vec{q} - (\vec{q} \cdot \vec{s})\vec{p}\).&lt;br/&gt;2. Gram determinant for scalar triple product: \([\vec{a}\ \vec{b}\ \vec{c}]^2 = \det\begin{pmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{pmatrix}\).&lt;br/&gt;3. If \(\vec{w} \times \vec{b} = \vec{0}\) and \(\vec{b} \neq \vec{0}\), then \(\vec{w} = \lambda \vec{b}\) for some scalar \(\lambda \in \mathbb{R}\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine \(\vec{r}\) explicitly. From \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\), we have \((\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\). Since \(\vec{b} \neq \vec{0}\), there exists a scalar \(\lambda \in \mathbb{R}\) such that \(\vec{r} = \vec{c} + \lambda \vec{b}\).&lt;br/&gt;Taking the dot product with \(\vec{a}\) and using \(\vec{r} \cdot \vec{a} = 0\):\[\vec{c} \cdot \vec{a} + \lambda (\vec{b} \cdot \vec{a}) = 0 \implies \frac{1}{2} + \frac{1}{2}\lambda = 0 \implies \lambda = -1\]Thus, \(\vec{r} = \vec{c} - \vec{b}\).&lt;br/&gt;&lt;br/&gt;Now evaluate each property:&lt;br/&gt;1. Magnitude of \(\vec{r}\):\[|\vec{r}|^2 = |\vec{c} - \vec{b}|^2 = |\vec{c}|^2 + |\vec{b}|^2 - 2(\vec{c} \cdot \vec{b}) = 1 + 1 - 2\left(\frac{1}{2}\right) = 1 \implies |\vec{r}| = 1\]Hence, the claim that \(|\vec{r}| = \sqrt{3}\) is false.&lt;br/&gt;&lt;br/&gt;2. Evaluation of \(\vec{r} \times (\vec{a} \times \vec{b})\):\[\vec{r} \times (\vec{a} \times \vec{b}) = (\vec{r} \cdot \vec{b})\vec{a} - (\vec{r} \cdot \vec{a})\vec{b}\]Here, \(\vec{r} \cdot \vec{b} = (\vec{c} - \vec{b}) \cdot \vec{b} = \frac{1}{2} - 1 = -\frac{1}{2}\), and \(\vec{r} \cdot \vec{a} = 0\). Therefore:\[\vec{r} \times (\vec{a} \times \vec{b}) = -\frac{1}{2}\vec{a}\]Hence, the statement \(\vec{r} \times (\vec{a} \times \vec{b}) = -\frac{1}{2}\vec{a}\) is true.&lt;br/&gt;&lt;br/&gt;3. Angle between \(\vec{u} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{v} = (\vec{a} \times \vec{b}) \times \vec{c}\):\[\vec{u} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = \frac{1}{2}(\vec{b} - \vec{c})\]\[\vec{v} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{1}{2}(\vec{b} - \vec{a})\]Their magnitudes are \(|\vec{u}| = \frac{1}{2}|\vec{b} - \vec{c}| = \frac{1}{2}\) and \(|\vec{v}| = \frac{1}{2}|\vec{b} - \vec{a}| = \frac{1}{2}\). Their dot product is:\[\vec{u} \cdot \vec{v} = \frac{1}{4}(\vec{b} - \vec{c}) \cdot (\vec{b} - \vec{a}) = \frac{1}{4}\left(|\vec{b}|^2 - \vec{b}\cdot\vec{a} - \vec{c}\cdot\vec{b} + \vec{c}\cdot\vec{a}\right) = \frac{1}{4}\left(1 - \frac{1}{2} - \frac{1}{2} + \frac{1}{2}\right) = \frac{1}{8}\]If \(\theta\) is the angle between \(\vec{u}\) and \(\vec{v}\), then \(\cos\theta = \frac{1/8}{(1/2)(1/2)} = \frac{1}{2}\), so \(\theta = \frac{\pi}{3}\), not \(\frac{\pi}{6}\). Hence, the claim that the angle is \(\frac{\pi}{6}\) is false.&lt;br/&gt;&lt;br/&gt;4. Volume of the parallelepiped determined by \(\vec{r}, \vec{a}, \vec{b}\):&lt;br/&gt;Using linearity of the scalar triple product:\[[\vec{r}\ \vec{a}\ \vec{b}] = [(\vec{c} - \vec{b})\ \vec{a}\ \vec{b}] = [\vec{c}\ \vec{a}\ \vec{b}] - [\vec{b}\ \vec{a}\ \vec{b}] = [\vec{a}\ \vec{b}\ \vec{c}]\]Using the Gram determinant:\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp;amp; 1/2 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1 &amp;amp; 1/2 \\ 1/2 &amp;amp; 1/2 &amp;amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}\]Thus, the volume is \(|[\vec{r}\ \vec{a}\ \vec{b}]| = |[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{1}{\sqrt{2}}\). Hence, this statement is true.&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking consistency: \(\vec{r} = \vec{c} - \vec{b}\) satisfies \(\vec{r}\cdot\vec{a} = \frac{1}{2} - \frac{1}{2} = 0\) and \(\vec{r}\times\vec{b} = \vec{c}\times\vec{b}\). Therefore, the correct statements are that \(\vec{r} \times (\vec{a} \times \vec{b}) = -\frac{1}{2}\vec{a}\) and that the volume of the parallelepiped determined by \(\vec{r}\), \(\vec{a}\), and \(\vec{b}\) is \(\frac{1}{\sqrt{2}}\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = \sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{r} \times (\vec{a} \times \vec{b}) = -\frac{1}{2}\vec{a}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{a} \times (\vec{b} \times \vec{c})\) and \((\vec{a} \times \vec{b}) \times \vec{c}\) is \(\frac{\pi}{6}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the parallelepiped determined by \(\vec{r}\), \(\vec{a}\), and \(\vec{b}\) is \(\frac{1}{\sqrt{2}}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by parabola and piecewise linear curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area of the bounded region in the \(xy\)-plane defined by:&lt;/p&gt;&lt;p&gt;\[\mathcal{R} = \left\{(x, y) \in \mathbb{R}^2 : x^2 \le y \le \min(2x + 3, 6 - x)\right\}\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>
+        &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The region \(\mathcal{R}\) is bounded below by the parabola \(y = x^2\) and above by the piecewise linear function \(y = \min(2x + 3, 6 - x)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the standard Cartesian \(xy\)-plane. The area of a region bounded by \(y_{\text{lower}}(x) \le y \le y_{\text{upper}}(x)\) over \([a, b]\) is given by \(\int_{a}^{b} \left(y_{\text{upper}}(x) - y_{\text{lower}}(x)\right) dx \ge 0\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Switching point of \(\min(f(x), g(x))\) occurs where \(f(x) = g(x)\).&lt;br/&gt;2. Fundamental Theorem of Calculus: \(\int_{a}^{b} p(x) \, dx = P(b) - P(a)\), where \(P'(x) = p(x)\).&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, find where the two linear functions intersect:\[2x + 3 = 6 - x \implies 3x = 3 \implies x = 1\]At \(x = 1\), both lines give \(y = 5\), whereas the parabola gives \(y = 1^2 = 1 &amp;lt; 5\). Thus, the intersection point \((1, 5)\) lies strictly above the parabola.&lt;br/&gt;&lt;br/&gt;For \(x \le 1\), \(2x + 3 \le 6 - x\), so the upper boundary is \(y = 2x + 3\). Its intersections with \(y = x^2\) satisfy:\[x^2 = 2x + 3 \implies x^2 - 2x - 3 = 0 \implies (x - 3)(x + 1) = 0\]Since we require \(x \le 1\), the left boundary of \(\mathcal{R}\) is at \(x = -1\).&lt;br/&gt;&lt;br/&gt;For \(x \ge 1\), \(6 - x \le 2x + 3\), so the upper boundary is \(y = 6 - x\). Its intersections with \(y = x^2\) satisfy:\[x^2 = 6 - x \implies x^2 + x - 6 = 0 \implies (x + 3)(x - 2) = 0\]Since we require \(x \ge 1\), the right boundary of \(\mathcal{R}\) is at \(x = 2\).&lt;br/&gt;&lt;br/&gt;Therefore, the total area \(A\) is the sum of two definite integrals:\[A = \int_{-1}^{1} \left(2x + 3 - x^2\right) dx + \int_{1}^{2} \left(6 - x - x^2\right) dx\]Evaluating the first integral (noting that \(2x\) is odd on \([-1, 1]\) and integrates to \(0\)): \[A_1 = \int_{-1}^{1} (3 - x^2) \, dx = 2\left[3x - \frac{x^3}{3}\right]_{0}^{1} = 2\left(3 - \frac{1}{3}\right) = \frac{16}{3}\]Evaluating the second integral:\[A_2 = \left[6x - \frac{x^2}{2} - \frac{x^3}{3}\right]_{1}^{2} = \left(12 - 2 - \frac{8}{3}\right) - \left(6 - \frac{1}{2} - \frac{1}{3}\right) = \frac{22}{3} - \frac{31}{6} = \frac{44 - 31}{6} = \frac{13}{6}\]Adding the two parts:\[A = \frac{16}{3} + \frac{13}{6} = \frac{32 + 13}{6} = \frac{45}{6} = \frac{15}{2} = 7.5\]&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both \(A_1 = \frac{16}{3} &amp;gt; 0\) and \(A_2 = \frac{13}{6} &amp;gt; 0\) are positive, and the total width is \(2 - (-1) = 3\) with maximum height \(5 - 1 = 4\) at \(x = 1\), so an area of \(7.5\) is geometrically reasonable (roughly half of the \(3 \times 4\) bounding rectangle plus curvature). Thus, the required area is \(7.5\).&lt;/p&gt;
+      </text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

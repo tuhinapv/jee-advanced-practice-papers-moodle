@@ -1,0 +1,82 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATION_MCQ_Q01 - Volume of tetrahedron from coplanar vector</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\), and \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\). A vector \(\vec{v}\) is coplanar with \(\vec{a}\) and \(\vec{b}\), is perpendicular to \(\vec{c}\), and satisfies \(\vec{v} \cdot (\vec{a} + \vec{b}) = 42\). What is the volume (in cubic units) of the tetrahedron whose coterminous edges are \(\vec{v}\), \(\vec{b}\), and \(\vec{c}\)?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\), तथा \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\) हैं। एक सदिश \(\vec{v}\), सदिशों \(\vec{a}\) और \(\vec{b}\) के साथ समतलीय है, \(\vec{c}\) के लंबवत है, तथा \(\vec{v} \cdot (\vec{a} + \vec{b}) = 42\) को संतुष्ट करता है। उस चतुष्फलक का आयतन (घन इकाइयों में) क्या है जिसकी सह-अंत्य (coterminous) कोरें \(\vec{v}\), \(\vec{b}\), और \(\vec{c}\) हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors in three-dimensional Cartesian space: \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\), and \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\). The unknown vector \(\vec{v}\) satisfies three conditions: (i) \(\vec{v}\) is coplanar with \(\vec{a}\) and \(\vec{b}\), (ii) \(\vec{v} \perp \vec{c}\) (so \(\vec{v} \cdot \vec{c} = 0\)), and (iii) \(\vec{v} \cdot (\vec{a} + \vec{b}) = 42\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We use the standard right-handed orthonormal basis \(\{\hat{i}, \hat{j}, \hat{k}\}\). Since \(\vec{a}\) and \(\vec{b}\) are non-collinear, any vector coplanar with \(\vec{a}\) and \(\vec{b}\) can be expressed as a linear combination of \(\vec{a}\) and \(\vec{b}\). Volume is a non-negative scalar quantity, so the absolute value of the scalar triple product is taken.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. A vector coplanar with \(\vec{a}\) and \(\vec{b}\) and perpendicular to \(\vec{c}\) is parallel to the vector triple product \(\vec{c} \times (\vec{a} \times \vec{b})\), where:
+\[\vec{c} \times (\vec{a} \times \vec{b}) = (\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b}\]
+2. Equivalently, \(\vec{v} = \alpha \vec{a} + \beta \vec{b}\) for scalars \(\alpha, \beta \in \mathbb{R}\).&lt;br/&gt;3. The volume \(V\) of a tetrahedron with coterminous edges \(\vec{v}\), \(\vec{b}\), and \(\vec{c}\) is:
+\[V = \frac{1}{6} \left| [\vec{v}\ \vec{b}\ \vec{c}] \right|\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the dot products \(\vec{c} \cdot \vec{b}\) and \(\vec{c} \cdot \vec{a}\):
+\[\vec{c} \cdot \vec{b} = (2)(1) + (1)(-1) + (-1)(2) = 2 - 1 - 2 = -1\]
+\[\vec{c} \cdot \vec{a} = (2)(1) + (1)(1) + (-1)(1) = 2 + 1 - 1 = 2\]
+Using the vector triple product identity, let \(\vec{w} = \vec{c} \times (\vec{a} \times \vec{b})\):
+\[\vec{w} = (-1)\vec{a} - (2)\vec{b} = -(\hat{i} + \hat{j} + \hat{k}) - 2(\hat{i} - \hat{j} + 2\hat{k}) = -3\hat{i} + \hat{j} - 5\hat{k}\]
+Since \(\vec{v}\) is parallel to \(\vec{w}\), we write \(\vec{v} = \lambda \vec{w} = \lambda(-3\hat{i} + \hat{j} - 5\hat{k})\) for some scalar \(\lambda \in \mathbb{R}\).&lt;br/&gt;Next, compute \(\vec{a} + \vec{b}\):
+\[\vec{a} + \vec{b} = (1 + 1)\hat{i} + (1 - 1)\hat{j} + (1 + 2)\hat{k} = 2\hat{i} + 3\hat{k}\]
+Applying the condition \(\vec{v} \cdot (\vec{a} + \vec{b}) = 42\):
+\[\lambda(-3\hat{i} + \hat{j} - 5\hat{k}) \cdot (2\hat{i} + 3\hat{k}) = 42\]
+\[\lambda(-6 + 0 - 15) = 42 \implies -21\lambda = 42 \implies \lambda = -2\]
+Thus, \(\vec{v} = -2(-3\hat{i} + \hat{j} - 5\hat{k}) = 6\hat{i} - 2\hat{j} + 10\hat{k}\).&lt;br/&gt;Now compute the scalar triple product \([\vec{v}\ \vec{b}\ \vec{c}]\):
+\[[\vec{v}\ \vec{b}\ \vec{c}] = \begin{vmatrix} 6 &amp; -2 &amp; 10 \\ 1 &amp; -1 &amp; 2 \\ 2 &amp; 1 &amp; -1 \end{vmatrix} = 6(1 - 2) - (-2)(-1 - 4) + 10(1 + 2) = 6(-1) + 2(-5) + 10(3) = -6 - 10 + 30 = 14\]
+Therefore, the volume of the tetrahedron is:
+\[V = \frac{1}{6} |14| = \frac{7}{3}\text{ cubic units}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verification: \(\vec{v} \cdot \vec{c} = 6(2) + (-2)(1) + 10(-1) = 12 - 2 - 10 = 0\), confirming perpendicularity. Also, \(\vec{v} = 2\vec{a} + 4\vec{b}\), confirming coplanarity with \(\vec{a}\) and \(\vec{b}\), and \(\vec{v} \cdot (\vec{a} + \vec{b}) = 6(2) + 10(3) = 42\). The volume of the tetrahedron is \(\frac{7}{3}\) cubic units.&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें त्रिविमीय कार्तीय समष्टि में तीन सदिश दिए गए हैं: \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + 2\hat{k}\), और \(\vec{c} = 2\hat{i} + \hat{j} - \hat{k}\)। अज्ञात सदिश \(\vec{v}\) तीन शर्तों को संतुष्ट करता है: (i) \(\vec{v}\), सदिशों \(\vec{a}\) और \(\vec{b}\) के साथ समतलीय है, (ii) \(\vec{v} \perp \vec{c}\) (अर्थात् \(\vec{v} \cdot \vec{c} = 0\)), और (iii) \(\vec{v} \cdot (\vec{a} + \vec{b}) = 42\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम मानक दक्षिणावर्ती प्रसामान्य लांबिक आधार \(\{\hat{i}, \hat{j}, \hat{k}\}\) का उपयोग करते हैं। चूँकि \(\vec{a}\) और \(\vec{b}\) असंरेख हैं, इसलिए \(\vec{a}\) और \(\vec{b}\) के समतलीय कोई भी सदिश इनके रैखिक संयोजन के रूप में लिखा जा सकता है। आयतन एक ऋणेतर अदिश राशि है, इसलिए अदिश त्रिक गुणनफल का निरपेक्ष मान लिया जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: प्रासंगिक सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. \(\vec{a}\) और \(\vec{b}\) के समतलीय तथा \(\vec{c}\) के लंबवत सदिश, सदिश त्रिक गुणनफल \(\vec{c} \times (\vec{a} \times \vec{b})\) के समांतर होता है, जहाँ:
+\[\vec{c} \times (\vec{a} \times \vec{b}) = (\vec{c} \cdot \vec{b})\vec{a} - (\vec{c} \cdot \vec{a})\vec{b}\]
+2. सह-अंत्य कोरों \(\vec{v}\), \(\vec{b}\), और \(\vec{c}\) वाले चतुष्फलक का आयतन \(V\) होता है:
+\[V = \frac{1}{6} \left| [\vec{v}\ \vec{b}\ \vec{c}] \right|\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, बिंदु गुणनफल \(\vec{c} \cdot \vec{b}\) और \(\vec{c} \cdot \vec{a}\) की गणना करते हैं:
+\[\vec{c} \cdot \vec{b} = (2)(1) + (1)(-1) + (-1)(2) = 2 - 1 - 2 = -1\]
+\[\vec{c} \cdot \vec{a} = (2)(1) + (1)(1) + (-1)(1) = 2 + 1 - 1 = 2\]
+सदिश त्रिक गुणनफल सर्वसमिका का उपयोग करते हुए, मान लीजिए \(\vec{w} = \vec{c} \times (\vec{a} \times \vec{b})\):
+\[\vec{w} = (-1)\vec{a} - (2)\vec{b} = -(\hat{i} + \hat{j} + \hat{k}) - 2(\hat{i} - \hat{j} + 2\hat{k}) = -3\hat{i} + \hat{j} - 5\hat{k}\]
+चूँकि \(\vec{v}\), \(\vec{w}\) के समांतर है, हम किसी अदिश \(\lambda \in \mathbb{R}\) के लिए \(\vec{v} = \lambda \vec{w} = \lambda(-3\hat{i} + \hat{j} - 5\hat{k})\) लिखते हैं।&lt;br/&gt;अब, \(\vec{a} + \vec{b}\) की गणना करते हैं:
+\[\vec{a} + \vec{b} = (1 + 1)\hat{i} + (1 - 1)\hat{j} + (1 + 2)\hat{k} = 2\hat{i} + 3\hat{k}\]
+शर्त \(\vec{v} \cdot (\vec{a} + \vec{b}) = 42\) लागू करने पर:
+\[\lambda(-3\hat{i} + \hat{j} - 5\hat{k}) \cdot (2\hat{i} + 3\hat{k}) = 42\]
+\[\lambda(-6 + 0 - 15) = 42 \implies -21\lambda = 42 \implies \lambda = -2\]
+अतः, \(\vec{v} = -2(-3\hat{i} + \hat{j} - 5\hat{k}) = 6\hat{i} - 2\hat{j} + 10\hat{k}\) है।&lt;br/&gt;अब अदिश त्रिक गुणनफल \([\vec{v}\ \vec{b}\ \vec{c}]\) की गणना करते हैं:
+\[[\vec{v}\ \vec{b}\ \vec{c}] = \begin{vmatrix} 6 &amp; -2 &amp; 10 \\ 1 &amp; -1 &amp; 2 \\ 2 &amp; 1 &amp; -1 \end{vmatrix} = 6(1 - 2) - (-2)(-1 - 4) + 10(1 + 2) = 6(-1) + 2(-5) + 10(3) = -6 - 10 + 30 = 14\]
+इसलिए, चतुष्फलक का आयतन है:
+\[V = \frac{1}{6} |14| = \frac{7}{3}\text{ घन इकाइयाँ}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सत्यापन: \(\vec{v} \cdot \vec{c} = 6(2) + (-2)(1) + 10(-1) = 12 - 2 - 10 = 0\), जो लंबवतता की पुष्टि करता है। साथ ही, \(\vec{v} = 2\vec{a} + 4\vec{b}\), जो \(\vec{a}\) और \(\vec{b}\) के साथ समतलीयता की पुष्टि करता है, और \(\vec{v} \cdot (\vec{a} + \vec{b}) = 6(2) + 10(3) = 42\) है। चतुष्फलक का आयतन \(\frac{7}{3}\) घन इकाइयाँ है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{14}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{7}{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(7\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(14\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

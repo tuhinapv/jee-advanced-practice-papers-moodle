@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english_hindi</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Definite integral involving modulus of logarithm</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral
+\[I = \int_{1/e}^{e} \frac{|\ln x|\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx.\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;निश्चित समाकल
+\[I = \int_{1/e}^{e} \frac{|\ln x|\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx\]
+का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to evaluate the definite integral
+\[I = \int_{1/e}^{e} \frac{|\ln x|\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx\]
+over the interval \(\left[\frac{1}{e}, e\right]\), where \(e\) is the base of the natural logarithm.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For \(x \in \left[\frac{1}{e}, 1\right)\), we have \(\ln x &amp;lt; 0\), so \(|\ln x| = -\ln x\). For \(x \in [1, e]\), we have \(\ln x \ge 0\), so \(|\ln x| = \ln x\). Splitting the integral at \(x = 1\) removes the absolute value.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Substitution rule for definite integrals: \(x = \frac{1}{t} \implies dx = -\frac{1}{t^2}\,dt\).&lt;br/&gt;2. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;br/&gt;3. Standard integrals: \(\int \ln t\,dt = t\ln t - t + C\), \(\int \frac{\ln t}{t}\,dt = \frac{(\ln t)^2}{2} + C\), and \(\int \frac{\ln t}{t^2}\,dt = -\frac{\ln t}{t} - \frac{1}{t} + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Split \(I\) at \(x = 1\):
+\[I = \int_{1/e}^{1} \frac{-\ln x\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx + \int_{1}^{e} \frac{\ln x\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx = I_1 + I_2.\]
+In \(I_1\), substitute \(x = \frac{1}{t}\), so \(dx = -\frac{dt}{t^2}\), \(\ln x = -\ln t\), and as \(x\) goes from \(\frac{1}{e}\) to \(1\), \(t\) goes from \(e\) to \(1\):
+\[I_1 = \int_{e}^{1} \frac{\ln t\,\left(\frac{1}{t^2} + \frac{4}{t} + 1\right)}{\frac{1}{t^2}\left(1 + \frac{1}{t^2}\right)} \left(-\frac{dt}{t^2}\right) = \int_{1}^{e} \frac{\ln t\,(t^2 + 4t + 1)}{t^2 + 1} \, dt.\]
+Now combine \(I_1\) and \(I_2\) (using \(t\) as the dummy variable in \(I_2\) as well):
+\[I = \int_{1}^{e} \ln t \left( \frac{t^2 + 4t + 1}{t^2 + 1} + \frac{t^2 + 4t + 1}{t^2(t^2 + 1)} \right) dt = \int_{1}^{e} \ln t \cdot \frac{(t^2 + 1)(t^2 + 4t + 1)}{t^2(t^2 + 1)} \, dt.\]
+Cancelling \((t^2 + 1)\) gives
+\[I = \int_{1}^{e} \left(1 + \frac{4}{t} + \frac{1}{t^2}\right) \ln t \, dt.\]
+Evaluate each term separately:&lt;br/&gt;
+1. \(\int_{1}^{e} \ln t \, dt = \big[t\ln t - t\big]_{1}^{e} = (e - e) - (0 - 1) = 1.\)&lt;br/&gt;
+2. \(\int_{1}^{e} \frac{4\ln t}{t} \, dt = 4\left[\frac{(\ln t)^2}{2}\right]_{1}^{e} = 2(1 - 0) = 2.\)&lt;br/&gt;
+3. Using integration by parts with \(u = \ln t\) and \(dv = t^{-2}\,dt\):
+\[\int_{1}^{e} \frac{\ln t}{t^2} \, dt = \left[-\frac{\ln t}{t} - \frac{1}{t}\right]_{1}^{e} = \left(-\frac{1}{e} - \frac{1}{e}\right) - (0 - 1) = 1 - \frac{2}{e}.\]
+Summing the three parts yields
+\[I = 1 + 2 + 1 - \frac{2}{e} = 4 - \frac{2}{e}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;On \(\left[\frac{1}{e}, e\right]\), the integrand is non-negative, and \(4 - \frac{2}{e} \approx 4 - 0.736 = 3.264 &amp;gt; 0\), which is consistent. Therefore, the value of the definite integral is \(4 - \frac{2}{e}\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें अंतराल \(\left[\frac{1}{e}, e\right]\) पर निश्चित समाकल
+\[I = \int_{1/e}^{e} \frac{|\ln x|\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx\]
+का मान ज्ञात करना है, जहाँ \(e\) प्राकृतिक लघुगणक का आधार है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;\(x \in \left[\frac{1}{e}, 1\right)\) के लिए \(\ln x &amp;lt; 0\) है, अतः \(|\ln x| = -\ln x\)। \(x \in [1, e]\) के लिए \(\ln x \ge 0\) है, अतः \(|\ln x| = \ln x\)। \(x = 1\) पर समाकल को विभाजित करने से निरपेक्ष मान हट जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. निश्चित समाकलों के लिए प्रतिस्थापन नियम: \(x = \frac{1}{t} \implies dx = -\frac{1}{t^2}\,dt\)।&lt;br/&gt;2. खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)।&lt;br/&gt;3. मानक समाकल: \(\int \ln t\,dt = t\ln t - t + C\), \(\int \frac{\ln t}{t}\,dt = \frac{(\ln t)^2}{2} + C\), तथा \(\int \frac{\ln t}{t^2}\,dt = -\frac{\ln t}{t} - \frac{1}{t} + C\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(x = 1\) पर \(I\) को विभाजित करने पर:
+\[I = \int_{1/e}^{1} \frac{-\ln x\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx + \int_{1}^{e} \frac{\ln x\,(x^2 + 4x + 1)}{x^2(1 + x^2)} \, dx = I_1 + I_2.\]
+\(I_1\) में \(x = \frac{1}{t}\) प्रतिस्थापित करने पर, \(dx = -\frac{dt}{t^2}\), \(\ln x = -\ln t\), और जब \(x\) का मान \(\frac{1}{e}\) से \(1\) तक जाता है, तब \(t\) का मान \(e\) से \(1\) तक जाता है:
+\[I_1 = \int_{e}^{1} \frac{\ln t\,\left(\frac{1}{t^2} + \frac{4}{t} + 1\right)}{\frac{1}{t^2}\left(1 + \frac{1}{t^2}\right)} \left(-\frac{dt}{t^2}\right) = \int_{1}^{e} \frac{\ln t\,(t^2 + 4t + 1)}{t^2 + 1} \, dt.\]
+अब \(I_1\) और \(I_2\) को जोड़ने पर (\(I_2\) में भी चर \(t\) लेने पर):
+\[I = \int_{1}^{e} \ln t \left( \frac{t^2 + 4t + 1}{t^2 + 1} + \frac{t^2 + 4t + 1}{t^2(t^2 + 1)} \right) dt = \int_{1}^{e} \ln t \cdot \frac{(t^2 + 1)(t^2 + 4t + 1)}{t^2(t^2 + 1)} \, dt.\]
+\((t^2 + 1)\) को निरस्त करने पर प्राप्त होता है:
+\[I = \int_{1}^{e} \left(1 + \frac{4}{t} + \frac{1}{t^2}\right) \ln t \, dt.\]
+प्रत्येक पद का अलग-अलग समाकलन करने पर:&lt;br/&gt;
+1. \(\int_{1}^{e} \ln t \, dt = \big[t\ln t - t\big]_{1}^{e} = (e - e) - (0 - 1) = 1\)&lt;br/&gt;
+2. \(\int_{1}^{e} \frac{4\ln t}{t} \, dt = 4\left[\frac{(\ln t)^2}{2}\right]_{1}^{e} = 2(1 - 0) = 2\)&lt;br/&gt;
+3. \(u = \ln t\) और \(dv = t^{-2}\,dt\) लेकर खंडशः समाकलन करने पर:
+\[\int_{1}^{e} \frac{\ln t}{t^2} \, dt = \left[-\frac{\ln t}{t} - \frac{1}{t}\right]_{1}^{e} = \left(-\frac{1}{e} - \frac{1}{e}\right) - (0 - 1) = 1 - \frac{2}{e}.\]
+तीनों मानों को जोड़ने पर:
+\[I = 1 + 2 + 1 - \frac{2}{e} = 4 - \frac{2}{e}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अंतराल \(\left[\frac{1}{e}, e\right]\) पर समाकल्य ऋणेतर है, और \(4 - \frac{2}{e} \approx 4 - 0.736 = 3.264 &amp;gt; 0\) है, जो संगत है। अतः निश्चित समाकल का मान \(4 - \frac{2}{e}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(4 + \frac{2}{e}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(3 - \frac{2}{e}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(4 - \frac{2}{e}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(6 - \frac{2}{e}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Vector triple products and tetrahedron volume</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three non-coplanar vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{b} = 2\), \(\vec{b} \cdot \vec{c} = 0\), and \(\vec{c} \cdot \vec{a} = 4\). Suppose \(\vec{r}\) is a vector satisfying \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}\), \(\vec{b}\) और \(\vec{c}\), \(\mathbb{R}^3\) में तीन असमतलीय सदिश हैं इस प्रकार कि \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{b} = 2\), \(\vec{b} \cdot \vec{c} = 0\), तथा \(\vec{c} \cdot \vec{a} = 4\) है। मान लीजिए एक सदिश \(\vec{r}\) समीकरणों \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) तथा \(\vec{r} \cdot \vec{a} = 0\) को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three non-coplanar vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{b} = 2\), \(\vec{b} \cdot \vec{c} = 0\), and \(\vec{c} \cdot \vec{a} = 4\). The vector \(\vec{r}\) satisfies \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{b} \ne \vec{0}\), the condition \((\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\) implies that \(\vec{r} - \vec{c}\) is parallel to \(\vec{b}\). Volume is taken as a non-negative scalar quantity using the absolute value of the scalar triple product.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Gram determinant for scalar triple product:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. Volume of a tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\): \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\).&lt;br/&gt;
+3. Vector triple product identities: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\) and \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine \(\vec{r}\): since \((\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\), we can write \(\vec{r} = \vec{c} + \lambda \vec{b}\) for some scalar \(\lambda\). Taking the dot product with \(\vec{a}\):
+\[\vec{r} \cdot \vec{a} = \vec{c} \cdot \vec{a} + \lambda(\vec{b} \cdot \vec{a}) = 0 \implies 4 + 2\lambda = 0 \implies \lambda = -2.\]
+Thus, \(\vec{r} = \vec{c} - 2\vec{b}\). Since \(\vec{b} \cdot \vec{c} = 0\), we have
+\[|\vec{r}|^2 = |\vec{c}|^2 - 4(\vec{b} \cdot \vec{c}) + 4|\vec{b}|^2 = 3^2 - 0 + 4(3^2) = 9 + 36 = 45 \implies |\vec{r}| = 3\sqrt{5}.\]
+Next, compute \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp;amp; 2 &amp;amp; 4 \\ 2 &amp;amp; 9 &amp;amp; 0 \\ 4 &amp;amp; 0 &amp;amp; 9 \end{vmatrix} = 4(81 - 0) - 2(18 - 0) + 4(0 - 36) = 324 - 36 - 144 = 144.\]
+Hence, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = 12\).&lt;br/&gt;
+Therefore, the volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is
+\[V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{12}{6} = 2\text{ cubic units},\]
+so the claim that the volume is \(4\) cubic units is false.&lt;br/&gt;
+Next, evaluate \(|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})|\):
+\[(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b} \implies |(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = |[\vec{a}\ \vec{b}\ \vec{c}]|\cdot|\vec{b}| = 12 \times 3 = 36.\]
+Finally, evaluate \(|\vec{a} \times (\vec{b} \times \vec{c})|\):
+\[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 4\vec{b} - 2\vec{c}.\]
+Since \(\vec{b} \cdot \vec{c} = 0\),
+\[|\vec{a} \times (\vec{b} \times \vec{c})|^2 = 16|\vec{b}|^2 + 4|\vec{c}|^2 = 16(9) + 4(9) = 180 \implies |\vec{a} \times (\vec{b} \times \vec{c})| = 6\sqrt{5} \ne 12.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram determinant is strictly positive (\(144 &amp;gt; 0\)), confirming that the given magnitudes and dot products form a valid non-coplanar triple. Thus, the correct statements are \(|\vec{r}| = 3\sqrt{5}\) and \(|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = 36\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें तीन असमतलीय सदिश \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) दिए गए हैं जहाँ \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 3\), \(\vec{a} \cdot \vec{b} = 2\), \(\vec{b} \cdot \vec{c} = 0\), तथा \(\vec{c} \cdot \vec{a} = 4\) है। सदिश \(\vec{r}\) समीकरणों \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) तथा \(\vec{r} \cdot \vec{a} = 0\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(\vec{b} \ne \vec{0}\), शर्त \((\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\) का अर्थ है कि \(\vec{r} - \vec{c}\), सदिश \(\vec{b}\) के समांतर है। आयतन को अदिश त्रिक गुणनफल के निरपेक्ष मान से प्राप्त एक ऋणेतर अदिश राशि के रूप में लिया गया है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अदिश त्रिक गुणनफल के लिए ग्राम सारणिक (Gram determinant):
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp;amp; \vec{a}\cdot\vec{b} &amp;amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp;amp; \vec{b}\cdot\vec{b} &amp;amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp;amp; \vec{c}\cdot\vec{b} &amp;amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]
+2. संगामी कोरों \(\vec{a}, \vec{b}, \vec{c}\) वाले चतुष्फलक का आयतन: \(V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]|\)।&lt;br/&gt;
+3. सदिश त्रिक गुणनफल सर्वसमिकाएँ: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\) तथा \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम \(\vec{r}\) ज्ञात करते हैं: चूँकि \((\vec{r} - \vec{c}) \times \vec{b} = \vec{0}\), हम किसी अदिश \(\lambda\) के लिए \(\vec{r} = \vec{c} + \lambda \vec{b}\) लिख सकते हैं। \(\vec{a}\) के साथ अदिश गुणनफल लेने पर:
+\[\vec{r} \cdot \vec{a} = \vec{c} \cdot \vec{a} + \lambda(\vec{b} \cdot \vec{a}) = 0 \implies 4 + 2\lambda = 0 \implies \lambda = -2.\]
+अतः \(\vec{r} = \vec{c} - 2\vec{b}\)। चूँकि \(\vec{b} \cdot \vec{c} = 0\), इसलिए
+\[|\vec{r}|^2 = |\vec{c}|^2 - 4(\vec{b} \cdot \vec{c}) + 4|\vec{b}|^2 = 3^2 - 0 + 4(3^2) = 9 + 36 = 45 \implies |\vec{r}| = 3\sqrt{5}.\]
+अब ग्राम सारणिक से \([\vec{a}\ \vec{b}\ \vec{c}]^2\) की गणना करते हैं:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 4 &amp;amp; 2 &amp;amp; 4 \\ 2 &amp;amp; 9 &amp;amp; 0 \\ 4 &amp;amp; 0 &amp;amp; 9 \end{vmatrix} = 4(81 - 0) - 2(18 - 0) + 4(0 - 36) = 324 - 36 - 144 = 144.\]
+अतः \(|[\vec{a}\ \vec{b}\ \vec{c}]| = 12\)।&lt;br/&gt;
+इसलिए, \(\vec{a}, \vec{b}, \vec{c}\) संगामी कोरों वाले चतुष्फलक का आयतन
+\[V = \frac{1}{6}|[\vec{a}\ \vec{b}\ \vec{c}]| = \frac{12}{6} = 2\text{ घन इकाई}\]
+है, अतः आयतन \(4\) घन इकाई होने का कथन असत्य है।&lt;br/&gt;
+अगले, \(|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})|\) का मान ज्ञात करने पर:
+\[(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b} \implies |(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = |[\vec{a}\ \vec{b}\ \vec{c}]|\cdot|\vec{b}| = 12 \times 3 = 36.\]
+अंत में, \(|\vec{a} \times (\vec{b} \times \vec{c})|\) का मान ज्ञात करने पर:
+\[\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = 4\vec{b} - 2\vec{c}.\]
+चूँकि \(\vec{b} \cdot \vec{c} = 0\),
+\[|\vec{a} \times (\vec{b} \times \vec{c})|^2 = 16|\vec{b}|^2 + 4|\vec{c}|^2 = 16(9) + 4(9) = 180 \implies |\vec{a} \times (\vec{b} \times \vec{c})| = 6\sqrt{5} \ne 12.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;ग्राम सारणिक धनात्मक (\(144 &amp;gt; 0\)) है, जो पुष्टि करता है कि दिए गए परिमाण और अदिश गुणनफल एक वैध असमतलीय त्रिक बनाते हैं। अतः सही कथन \(|\vec{r}| = 3\sqrt{5}\) तथा \(|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = 36\) हैं।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r}| = 3\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron with coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is \(4\) cubic units.&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})| = 36\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{a} \times (\vec{b} \times \vec{c})| = 12\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - First-order linear differential equation with logarithm</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = y(x)\) be the solution of the differential equation
+\[(x \ln x)\frac{dy}{dx} + y = \frac{3(\ln x)^2}{2}, \quad x &amp;gt; 1,\]
+satisfying the initial condition \(y(e) = 2\). Find the value of \(y(e^2)\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(y = y(x)\) अवकल समीकरण
+\[(x \ln x)\frac{dy}{dx} + y = \frac{3(\ln x)^2}{2}, \quad x &amp;gt; 1,\]
+का हल है, जो प्रारंभिक शर्त \(y(e) = 2\) को संतुष्ट करता है। \(y(e^2)\) का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation
+\[(x \ln x)\frac{dy}{dx} + y = \frac{3(\ln x)^2}{2}\]
+for \(x &amp;gt; 1\), along with the initial condition \(y(e) = 2\). We need to find \(y(e^2)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &amp;gt; 1\), both \(x &amp;gt; 0\) and \(\ln x &amp;gt; 0\). Therefore, dividing by \(x \ln x\) is valid and \(\ln(\ln x)\) is well-defined without needing absolute value bars around \(\ln x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Standard form of a first-order linear differential equation: \(\frac{dy}{dx} + P(x)y = Q(x)\).&lt;br/&gt;
+2. Integrating factor (IF): \(\mu(x) = e^{\int P(x)\,dx}\).&lt;br/&gt;
+3. General solution: \(y \cdot \mu(x) = \int Q(x)\mu(x)\,dx + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Divide both sides of the differential equation by \(x \ln x\):
+\[\frac{dy}{dx} + \frac{1}{x \ln x} y = \frac{3 \ln x}{2x}.\]
+This is a linear differential equation with \(P(x) = \frac{1}{x \ln x}\) and \(Q(x) = \frac{3\ln x}{2x}\). Compute the integrating factor:
+\[\mu(x) = \exp\left(\int \frac{dx}{x \ln x}\right) = \exp\big(\ln(\ln x)\big) = \ln x.\]
+Multiplying the standard form by \(\mu(x) = \ln x\):
+\[\frac{d}{dx}(y \ln x) = \frac{3(\ln x)^2}{2x}.\]
+Integrate both sides with respect to \(x\) using the substitution \(u = \ln x\), \(du = \frac{dx}{x}\):
+\[y \ln x = \frac{3}{2} \int u^2 \, du = \frac{3}{2} \cdot \frac{u^3}{3} + C = \frac{(\ln x)^3}{2} + C.\]
+Apply the initial condition \(y(e) = 2\) (where \(\ln e = 1\)):
+\[2 \cdot 1 = \frac{1^3}{2} + C \implies C = 2 - \frac{1}{2} = \frac{3}{2}.\]
+Thus, the particular solution is
+\[y(x) = \frac{(\ln x)^2}{2} + \frac{3}{2\ln x}, \quad x &amp;gt; 1.\]
+Substitute \(x = e^2\) (so \(\ln(e^2) = 2\)):
+\[y(e^2) = \frac{2^2}{2} + \frac{3}{2(2)} = 2 + \frac{3}{4} = 2.75.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{(\ln x)^2}{2} + \frac{3}{2\ln x}\) gives \(y'(x) = \frac{\ln x}{x} - \frac{3}{2x(\ln x)^2}\), so \((x\ln x)y'(x) + y(x) = (\ln x)^2 - \frac{3}{2\ln x} + \frac{(\ln x)^2}{2} + \frac{3}{2\ln x} = \frac{3(\ln x)^2}{2}\), which matches the original differential equation. Also \(y(e) = \frac{1}{2} + \frac{3}{2} = 2\). Hence, the final answer is \(2.75\).&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x &amp;gt; 1\) के लिए प्रथम कोटि का अवकल समीकरण
+\[(x \ln x)\frac{dy}{dx} + y = \frac{3(\ln x)^2}{2}\]
+तथा प्रारंभिक शर्त \(y(e) = 2\) दी गई है। हमें \(y(e^2)\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(x &amp;gt; 1\) है, इसलिए \(x &amp;gt; 0\) और \(\ln x &amp;gt; 0\) दोनों सत्य हैं। अतः \(x \ln x\) से भाग देना वैध है और \(\ln(\ln x)\) बिना निरपेक्ष मान चिह्न के सुपरिभाषित है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. प्रथम कोटि रैखिक अवकल समीकरण का मानक रूप: \(\frac{dy}{dx} + P(x)y = Q(x)\)&lt;br/&gt;
+2. समाकलन गुणक (IF): \(\mu(x) = e^{\int P(x)\,dx}\)&lt;br/&gt;
+3. व्यापक हल: \(y \cdot \mu(x) = \int Q(x)\mu(x)\,dx + C\)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;अवकल समीकरण के दोनों पक्षों को \(x \ln x\) से विभाजित करने पर:
+\[\frac{dy}{dx} + \frac{1}{x \ln x} y = \frac{3 \ln x}{2x}.\]
+यह \(P(x) = \frac{1}{x \ln x}\) और \(Q(x) = \frac{3\ln x}{2x}\) वाला एक रैखिक अवकल समीकरण है। समाकलन गुणक ज्ञात करने पर:
+\[\mu(x) = \exp\left(\int \frac{dx}{x \ln x}\right) = \exp\big(\ln(\ln x)\big) = \ln x.\]
+मानक रूप को \(\mu(x) = \ln x\) से गुणा करने पर:
+\[\frac{d}{dx}(y \ln x) = \frac{3(\ln x)^2}{2x}.\]
+प्रतिस्थापन \(u = \ln x\), \(du = \frac{dx}{x}\) का उपयोग करके दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[y \ln x = \frac{3}{2} \int u^2 \, du = \frac{3}{2} \cdot \frac{u^3}{3} + C = \frac{(\ln x)^3}{2} + C.\]
+प्रारंभिक शर्त \(y(e) = 2\) (जहाँ \(\ln e = 1\)) लगाने पर:
+\[2 \cdot 1 = \frac{1^3}{2} + C \implies C = 2 - \frac{1}{2} = \frac{3}{2}.\]
+अतः विशिष्ट हल है:
+\[y(x) = \frac{(\ln x)^2}{2} + \frac{3}{2\ln x}, \quad x &amp;gt; 1.\]
+\(x = e^2\) रखने पर (\(\ln(e^2) = 2\)):
+\[y(e^2) = \frac{2^2}{2} + \frac{3}{2(2)} = 2 + \frac{3}{4} = 2.75.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\(y(x) = \frac{(\ln x)^2}{2} + \frac{3}{2\ln x}\) का अवकलन करने पर \(y'(x) = \frac{\ln x}{x} - \frac{3}{2x(\ln x)^2}\) प्राप्त होता है, जिससे \((x\ln x)y'(x) + y(x) = (\ln x)^2 - \frac{3}{2\ln x} + \frac{(\ln x)^2}{2} + \frac{3}{2\ln x} = \frac{3(\ln x)^2}{2}\), जो मूल अवकल समीकरण से मेल खाता है। साथ ही \(y(e) = \frac{1}{2} + \frac{3}{2} = 2\) है। अतः अंतिम उत्तर \(2.75\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>lang:hi</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

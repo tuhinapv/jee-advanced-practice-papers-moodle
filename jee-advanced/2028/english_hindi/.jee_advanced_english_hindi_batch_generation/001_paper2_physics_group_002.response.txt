@@ -1,0 +1,455 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch006-optics] JEEADVANCED_PHYSICS_OPTICS_DIAGRAM_Q01 - Final image position in silvered glass hemisphere</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A point object \(O\) is placed in air on the principal axis at a distance of \(45\text{ cm}\) from the curved surface of a solid glass hemisphere of radius of curvature \(R = 15\text{ cm}\) and refractive index \(\mu = 1.5\), as shown in the diagram. The flat face of the hemisphere is silvered to act as a plane mirror. Find the position of the final image formed after refraction, reflection, and re-refraction.&lt;/p&gt;
+      &lt;p&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" style="background:#ffffff;border:1px solid #e0e0e0;border-radius:4px;"&gt;
+        &lt;defs&gt;
+          &lt;pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"&gt;
+            &lt;line x1="0" y1="0" x2="0" y2="8" stroke="#555555" stroke-width="1.5"/&gt;
+          &lt;/pattern&gt;
+        &lt;/defs&gt;
+        &lt;!-- Principal axis --&gt;
+        &lt;line x1="20" y1="120" x2="500" y2="120" stroke="#444444" stroke-width="1.2" stroke-dasharray="6,4"/&gt;
+        &lt;!-- Glass hemisphere (curved left face, flat silvered right face) --&gt;
+        &lt;!-- Center C at (410, 120), radius = 90 px representing 15 cm --&gt;
+        &lt;path d="M 410 30 A 90 90 0 0 0 410 210 Z" fill="#d9eefc" stroke="#1b4f72" stroke-width="2"/&gt;
+        &lt;!-- Silvered flat face --&gt;
+        &lt;line x1="410" y1="30" x2="410" y2="210" stroke="#1b4f72" stroke-width="2.5"/&gt;
+        &lt;rect x="410" y="30" width="10" height="180" fill="url(#hatch)"/&gt;
+        &lt;!-- Object O at x = 50 (distance 45 cm -&gt; 270 px from V at 320) --&gt;
+        &lt;circle cx="50" cy="120" r="4" fill="#c0392b"/&gt;
+        &lt;text x="44" y="106" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#c0392b"&gt;O&lt;/text&gt;
+        &lt;!-- Pole V at (320, 120) and Center C at (410, 120) --&gt;
+        &lt;circle cx="320" cy="120" r="3" fill="#1b4f72"/&gt;
+        &lt;text x="308" y="138" font-family="Arial, sans-serif" font-size="13" fill="#1b4f72"&gt;V&lt;/text&gt;
+        &lt;circle cx="410" cy="120" r="3" fill="#1b4f72"/&gt;
+        &lt;text x="415" y="138" font-family="Arial, sans-serif" font-size="13" fill="#1b4f72"&gt;C&lt;/text&gt;
+        &lt;!-- Dimension lines --&gt;
+        &lt;line x1="50" y1="165" x2="320" y2="165" stroke="#333333" stroke-width="1"/&gt;
+        &lt;line x1="50" y1="158" x2="50" y2="172" stroke="#333333" stroke-width="1"/&gt;
+        &lt;line x1="320" y1="158" x2="320" y2="172" stroke="#333333" stroke-width="1"/&gt;
+        &lt;text x="165" y="182" font-family="Arial, sans-serif" font-size="13" fill="#333333"&gt;45 cm&lt;/text&gt;
+        &lt;line x1="320" y1="195" x2="410" y2="195" stroke="#333333" stroke-width="1"/&gt;
+        &lt;line x1="320" y1="188" x2="320" y2="202" stroke="#333333" stroke-width="1"/&gt;
+        &lt;line x1="410" y1="188" x2="410" y2="202" stroke="#333333" stroke-width="1"/&gt;
+        &lt;text x="336" y="213" font-family="Arial, sans-serif" font-size="13" fill="#333333"&gt;R = 15 cm&lt;/text&gt;
+        &lt;!-- Labels --&gt;
+        &lt;text x="342" y="90" font-family="Arial, sans-serif" font-size="13" fill="#1b4f72"&gt;μ = 1.5&lt;/text&gt;
+        &lt;text x="426" y="55" font-family="Arial, sans-serif" font-size="12" fill="#333333"&gt;Silvered&lt;/text&gt;
+        &lt;text x="426" y="70" font-family="Arial, sans-serif" font-size="12" fill="#333333"&gt;face&lt;/text&gt;
+        &lt;text x="150" y="50" font-family="Arial, sans-serif" font-size="13" fill="#333333"&gt;Air (μ = 1)&lt;/text&gt;
+      &lt;/svg&gt;&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;एक बिंदु वस्तु \(O\) को हवा में मुख्य अक्ष पर \(R = 15\text{ cm}\) वक्रता त्रिज्या और \(\mu = 1.5\) अपवर्तनांक वाले एक ठोस कांच के अर्धगोले के वक्र पृष्ठ से \(45\text{ cm}\) की दूरी पर रखा गया है, जैसा कि आरेख में दिखाया गया है। अर्धगोले के समतल पृष्ठ को समतल दर्पण की तरह कार्य करने के लिए रजतित (silvered) किया गया है। अपवर्तन, परावर्तन और पुनः अपवर्तन के बाद बनने वाले अंतिम प्रतिबिंब की स्थिति ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      The diagram shows a solid glass hemisphere of refractive index \(\mu = 1.5\) and radius of curvature \(R = 15\text{ cm}\) placed in air (\(\mu_0 = 1\)). The curved surface faces the object \(O\), and the flat vertical face at the center of curvature \(C\) is silvered. The point object \(O\) is located on the principal axis at a distance of \(45\text{ cm}\) to the left of the pole \(V\) of the curved surface.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Paraxial approximation is assumed. We use the standard Cartesian sign convention where the pole \(V\) of the curved surface is the origin, and the direction of incident light at each interaction is taken as positive. Because the hemisphere has thickness \(R = 15\text{ cm}\), it cannot be treated as a thin lens; each surface must be analyzed sequentially.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      For refraction at a spherical surface separating media of refractive indices \(\mu_1\) and \(\mu_2\):
+      \[\frac{\mu_2}{v} - \frac{\mu_1}{u} = \frac{\mu_2 - \mu_1}{R}\]
+      For reflection at a plane mirror, the image distance equals the object distance on the opposite side of the mirror.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;First refraction (air to glass at the curved surface, light moving left to right):&lt;/em&gt;&lt;br/&gt;
+      Here \(\mu_1 = 1\), \(\mu_2 = 1.5\), \(u_1 = -45\text{ cm}\), and \(R_1 = +15\text{ cm}\). Substituting into the spherical refraction formula:
+      \[\frac{1.5}{v_1} - \frac{1}{-45} = \frac{1.5 - 1}{+15} = \frac{0.5}{15} = \frac{1}{30}\]
+      \[\frac{1.5}{v_1} = \frac{1}{30} - \frac{1}{45} = \frac{3 - 2}{90} = \frac{1}{90} \implies v_1 = +135\text{ cm}\]
+      Thus, the first image \(I_1\) is formed at \(135\text{ cm}\) to the right of \(V\).&lt;br/&gt;
+      &lt;em&gt;Reflection at the silvered flat face:&lt;/em&gt;&lt;br/&gt;
+      The flat mirror is located at \(15\text{ cm}\) to the right of \(V\). Therefore, \(I_1\) acts as a virtual object at a distance of \(135 - 15 = 120\text{ cm}\) behind the mirror. The plane mirror forms a real image \(I_2\) at \(120\text{ cm}\) in front (to the left) of the mirror, which is at a distance of \(120 - 15 = 105\text{ cm}\) to the left of \(V\).&lt;br/&gt;
+      &lt;em&gt;Second refraction (glass to air at the curved surface, light moving right to left):&lt;/em&gt;&lt;br/&gt;
+      Taking right-to-left as the positive direction, the converging rays are directed toward \(I_2\), which lies \(105\text{ cm}\) ahead of \(V\), so \(u_2 = +105\text{ cm}\). The center of curvature \(C\) lies behind the surface, so \(R_2 = -15\text{ cm}\). Here \(\mu_1 = 1.5\) and \(\mu_2 = 1\):
+      \[\frac{1}{v_2} - \frac{1.5}{+105} = \frac{1 - 1.5}{-15} = \frac{-0.5}{-15} = \frac{1}{30}\]
+      \[\frac{1}{v_2} = \frac{1}{30} + \frac{1}{70} = \frac{7 + 3}{210} = \frac{10}{210} = \frac{1}{21} \implies v_2 = +21\text{ cm}\]
+      Since the positive direction for this step is right-to-left, \(v_2 = +21\text{ cm}\) means the final image is formed \(21\text{ cm}\) to the left of \(V\), i.e., in front of the curved surface in air.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The final image is real and lies in air on the same side as the object. Note that applying the thin-lens silvered formula would erroneously neglect the \(15\text{ cm}\) thickness of the hemisphere and yield \(22.5\text{ cm}\). Therefore, the final image is formed at \(21\text{ cm}\) in front of the curved surface.&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+      आरेख में हवा (\(\mu_0 = 1\)) में रखा \(\mu = 1.5\) अपवर्तनांक और \(R = 15\text{ cm}\) वक्रता त्रिज्या वाला एक ठोस कांच का अर्धगोला दर्शाया गया है। वक्र पृष्ठ वस्तु \(O\) की ओर है, और वक्रता केंद्र \(C\) पर स्थित समतल ऊर्ध्वाधर पृष्ठ रजतित है। बिंदु वस्तु \(O\) मुख्य अक्ष पर वक्र पृष्ठ के ध्रुव \(V\) के बाईं ओर \(45\text{ cm}\) की दूरी पर स्थित है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      उपाक्षीय (paraxial) सन्निकटन माना गया है। हम मानक कार्तीय चिह्न परिपाटी का उपयोग करते हैं जहाँ वक्र पृष्ठ का ध्रुव \(V\) मूल बिंदु है, और प्रत्येक चरण में आपतित प्रकाश की दिशा को धनात्मक लिया जाता है। चूँकि अर्धगोले की मोटाई \(R = 15\text{ cm}\) है, इसे पतला लेंस नहीं माना जा सकता; प्रत्येक पृष्ठ का क्रमशः विश्लेषण करना होगा।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      \(\mu_1\) और \(\mu_2\) अपवर्तनांक वाले माध्यमों को पृथक करने वाले गोलीय पृष्ठ पर अपवर्तन के लिए:
+      \[\frac{\mu_2}{v} - \frac{\mu_1}{u} = \frac{\mu_2 - \mu_1}{R}\]
+      समतल दर्पण पर परावर्तन के लिए, प्रतिबिंब की दूरी दर्पण के दूसरी ओर वस्तु की दूरी के बराबर होती है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;
+      &lt;em&gt;प्रथम अपवर्तन (वक्र पृष्ठ पर हवा से कांच में, प्रकाश बाएँ से दाएँ जाता हुआ):&lt;/em&gt;&lt;br/&gt;
+      यहाँ \(\mu_1 = 1\), \(\mu_2 = 1.5\), \(u_1 = -45\text{ cm}\), और \(R_1 = +15\text{ cm}\) है। गोलीय अपवर्तन सूत्र में रखने पर:
+      \[\frac{1.5}{v_1} - \frac{1}{-45} = \frac{1.5 - 1}{+15} = \frac{0.5}{15} = \frac{1}{30}\]
+      \[\frac{1.5}{v_1} = \frac{1}{30} - \frac{1}{45} = \frac{3 - 2}{90} = \frac{1}{90} \implies v_1 = +135\text{ cm}\]
+      अतः, प्रथम प्रतिबिंब \(I_1\), \(V\) के दाईं ओर \(135\text{ cm}\) पर बनता है।&lt;br/&gt;
+      &lt;em&gt;रजतित समतल पृष्ठ पर परावर्तन:&lt;/em&gt;&lt;br/&gt;
+      समतल दर्पण \(V\) के दाईं ओर \(15\text{ cm}\) पर स्थित है। इसलिए, \(I_1\) दर्पण के पीछे \(135 - 15 = 120\text{ cm}\) की दूरी पर एक आभासी वस्तु के रूप में कार्य करता है। समतल दर्पण दर्पण के सामने (बाईं ओर) \(120\text{ cm}\) पर एक वास्तविक प्रतिबिंब \(I_2\) बनाता है, जो \(V\) के बाईं ओर \(120 - 15 = 105\text{ cm}\) की दूरी पर है।&lt;br/&gt;
+      &lt;em&gt;द्वितीय अपवर्तन (वक्र पृष्ठ पर कांच से हवा में, प्रकाश दाएँ से बाएँ जाता हुआ):&lt;/em&gt;&lt;br/&gt;
+      दाएँ-से-बाएँ को धनात्मक दिशा लेने पर, अभिसारी किरणें \(I_2\) की ओर निर्देशित हैं, जो \(V\) से \(105\text{ cm}\) आगे स्थित है, अतः \(u_2 = +105\text{ cm}\)। वक्रता केंद्र \(C\) पृष्ठ के पीछे स्थित है, इसलिए \(R_2 = -15\text{ cm}\)। यहाँ \(\mu_1 = 1.5\) और \(\mu_2 = 1\) है:
+      \[\frac{1}{v_2} - \frac{1.5}{+105} = \frac{1 - 1.5}{-15} = \frac{-0.5}{-15} = \frac{1}{30}\]
+      \[\frac{1}{v_2} = \frac{1}{30} + \frac{1}{70} = \frac{7 + 3}{210} = \frac{10}{210} = \frac{1}{21} \implies v_2 = +21\text{ cm}\]
+      चूँकि इस चरण में धनात्मक दिशा दाएँ-से-बाएँ है, \(v_2 = +21\text{ cm}\) का अर्थ है कि अंतिम प्रतिबिंब \(V\) के बाईं ओर \(21\text{ cm}\) पर, अर्थात वक्र पृष्ठ के सामने हवा में बनता है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      अंतिम प्रतिबिंब वास्तविक है और वस्तु की ही ओर हवा में स्थित है। ध्यान दें कि पतले रजतित लेंस का सूत्र लगाने पर अर्धगोले की \(15\text{ cm}\) मोटाई की उपेक्षा हो जाती और गलत उत्तर \(22.5\text{ cm}\) प्राप्त होता। अतः, अंतिम प्रतिबिंब वक्र पृष्ठ के सामने \(21\text{ cm}\) की दूरी पर बनता है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(22.5\text{ cm}\) in front of the curved surface&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(18\text{ cm}\) in front of the curved surface&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(21\text{ cm}\) in front of the curved surface&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(30\text{ cm}\) in front of the curved surface&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch006-optics] JEEADVANCED_PHYSICS_OPTICS_MULTICORRECT_Q02 - YDSE with unequal slit intensities and thin film</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;In a Young's double-slit experiment using monochromatic light of wavelength \(\lambda = 600\text{ nm}\), the slit separation is \(d\) and the screen is placed at a distance \(D \gg d\) from the slits \(S_1\) and \(S_2\). The intensity on the screen due to slit \(S_1\) alone is \(I_0\) and due to slit \(S_2\) alone is \(4I_0\). A thin transparent film of thickness \(t = 1.5\ \mu\text{m}\) and refractive index \(\mu = 1.5\) is placed in front of slit \(S_1\). Let \(O\) be the geometric center of the screen (equidistant from \(S_1\) and \(S_2\)), and let \(\beta = \frac{\lambda D}{d}\) denote the fringe width. Which of the following statements is/are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;\(\lambda = 600\text{ nm}\) तरंगदैर्घ्य के एकवर्णी प्रकाश का उपयोग करते हुए यंग के द्वि-झिरी प्रयोग में, झिरियों के बीच की दूरी \(d\) है और पर्दे को झिरियों \(S_1\) और \(S_2\) से \(D \gg d\) दूरी पर रखा गया है। पर्दे पर अकेले झिरी \(S_1\) के कारण तीव्रता \(I_0\) है और अकेले झिरी \(S_2\) के कारण तीव्रता \(4I_0\) है। झिरी \(S_1\) के सामने \(t = 1.5\ \mu\text{m}\) मोटाई और \(\mu = 1.5\) अपवर्तनांक की एक पतली पारदर्शी फिल्म रखी गई है। माना \(O\) पर्दे का ज्यामितीय केंद्र है (\(S_1\) और \(S_2\) से समान दूरी पर), और \(\beta = \frac{\lambda D}{d}\) फ्रिंज की चौड़ाई को दर्शाता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Wavelength \(\lambda = 600\text{ nm} = 0.6\ \mu\text{m}\). Intensities from the two slits are \(I_1 = I_0\) and \(I_2 = 4I_0\). The thin film placed in front of \(S_1\) has thickness \(t = 1.5\ \mu\text{m}\) and refractive index \(\mu = 1.5\). Fringe width is \(\beta = \frac{\lambda D}{d}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      We take \(y\) as the coordinate along the screen measured from the geometric center \(O\), with \(y &amp;gt; 0\) toward the \(S_1\) side and \(y &amp;lt; 0\) toward the \(S_2\) side. Under \(D \gg d\), the geometric path difference between \(S_2\) and \(S_1\) at coordinate \(y\) is \(\Delta_{\text{geom}} = S_2P - S_1P = \frac{yd}{D}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      The additional optical path length introduced by the film in front of \(S_1\) is \(\Delta_{\text{film}} = (\mu - 1)t\).&lt;br/&gt;
+      The net optical path difference is:
+      \[\Delta = \frac{yd}{D} - (\mu - 1)t\]
+      The phase difference is \(\phi = \frac{2\pi}{\lambda}\Delta\), and the resultant intensity is:
+      \[I = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\phi\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      First, calculate the optical path difference introduced by the film:
+      \[\Delta_{\text{film}} = (1.5 - 1)(1.5\ \mu\text{m}) = 0.75\ \mu\text{m} = 750\text{ nm} = \frac{750}{600}\lambda = \frac{5}{4}\lambda\]
+      1. &lt;em&gt;Shift of the central maximum:&lt;/em&gt; The central maximum corresponds to zero net optical path difference (\(\Delta = 0\)):
+      \[\frac{yd}{D} = \frac{5}{4}\lambda \implies y = \frac{5}{4}\frac{\lambda D}{d} = \frac{5}{4}\beta\]
+      Since \(y &amp;gt; 0\), the central maximum shifts toward slit \(S_1\) by a distance \(\frac{5}{4}\beta\).&lt;br/&gt;
+      2. &lt;em&gt;Intensity at the geometric center \(O\) (\(y = 0\)):&lt;/em&gt; At \(y = 0\), \(|\Delta| = \frac{5}{4}\lambda\), so the phase difference is:
+      \[\phi_O = \frac{2\pi}{\lambda}\left(\frac{5}{4}\lambda\right) = \frac{5\pi}{2} = 2\pi + \frac{\pi}{2}\]
+      Thus \(\cos\phi_O = \cos\left(\frac{\pi}{2}\right) = 0\), and the intensity at \(O\) is:
+      \[I_O = I_0 + 4I_0 + 2\sqrt{I_0 \cdot 4I_0}(0) = 5I_0\]
+      3. &lt;em&gt;Nearest dark fringe (minimum intensity) to \(O\):&lt;/em&gt; Minima occur when \(\Delta = \left(n + \frac{1}{2}\right)\lambda\) for integer \(n\):
+      \[\frac{yd}{D} - \frac{5}{4}\lambda = \left(n + \frac{1}{2}\right)\lambda \implies y = \left(n + \frac{7}{4}\right)\beta\]
+      For \(n = -2\), \(y = -\frac{1}{4}\beta\) (distance \(\frac{\beta}{4}\) toward the \(S_2\) side). For \(n = -1\), \(y = +\frac{3}{4}\beta\) (distance \(\frac{3\beta}{4}\) toward the \(S_1\) side). Hence the dark fringe nearest to \(O\) is at a distance \(\frac{\beta}{4}\) from \(O\), not \(\frac{3\beta}{4}\).&lt;br/&gt;
+      4. &lt;em&gt;Ratio of maximum to minimum intensity:&lt;/em&gt;
+      \[I_{\max} = (\sqrt{4I_0} + \sqrt{I_0})^2 = 9I_0, \quad I_{\min} = (\sqrt{4I_0} - \sqrt{I_0})^2 = I_0 \implies \frac{I_{\max}}{I_{\min}} = 9 : 1\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The intensity at \(O\) is \(5I_0\) and the central maximum shifts toward \(S_1\) by \(\frac{5}{4}\beta\). The nearest dark fringe is at \(\frac{\beta}{4}\) from \(O\), and the ratio of maximum to minimum intensity is \(9:1\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+      तरंगदैर्घ्य \(\lambda = 600\text{ nm} = 0.6\ \mu\text{m}\) है। दोनों झिरियों से तीव्रताएँ \(I_1 = I_0\) और \(I_2 = 4I_0\) हैं। \(S_1\) के सामने रखी पतली फिल्म की मोटाई \(t = 1.5\ \mu\text{m}\) और अपवर्तनांक \(\mu = 1.5\) है। फ्रिंज की चौड़ाई \(\beta = \frac{\lambda D}{d}\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      हम पर्दे के अनुदिश ज्यामितीय केंद्र \(O\) से मापा गया निर्देशांक \(y\) लेते हैं, जहाँ \(y &amp;gt; 0\) झिरी \(S_1\) की ओर और \(y &amp;lt; 0\) झिरी \(S_2\) की ओर है। \(D \gg d\) के अंतर्गत, निर्देशांक \(y\) पर \(S_2\) और \(S_1\) के बीच ज्यामितीय पथांतर \(\Delta_{\text{geom}} = S_2P - S_1P = \frac{yd}{D}\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      \(S_1\) के सामने फिल्म द्वारा उत्पन्न अतिरिक्त प्रकाशिक पथांतर \(\Delta_{\text{film}} = (\mu - 1)t\) है।&lt;br/&gt;
+      शुद्ध प्रकाशिक पथांतर है:
+      \[\Delta = \frac{yd}{D} - (\mu - 1)t\]
+      कलांतर \(\phi = \frac{2\pi}{\lambda}\Delta\) है, और परिणामी तीव्रता है:
+      \[I = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\phi\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;
+      सबसे पहले, फिल्म द्वारा उत्पन्न प्रकाशिक पथांतर की गणना करते हैं:
+      \[\Delta_{\text{film}} = (1.5 - 1)(1.5\ \mu\text{m}) = 0.75\ \mu\text{m} = 750\text{ nm} = \frac{750}{600}\lambda = \frac{5}{4}\lambda\]
+      1. &lt;em&gt;केंद्रीय उच्चिष्ठ का विस्थापन:&lt;/em&gt; केंद्रीय उच्चिष्ठ शून्य शुद्ध प्रकाशिक पथांतर (\(\Delta = 0\)) के संगत होता है:
+      \[\frac{yd}{D} = \frac{5}{4}\lambda \implies y = \frac{5}{4}\frac{\lambda D}{d} = \frac{5}{4}\beta\]
+      चूँकि \(y &amp;gt; 0\) है, केंद्रीय उच्चिष्ठ झिरी \(S_1\) की ओर \(\frac{5}{4}\beta\) दूरी तक विस्थापित हो जाता है।&lt;br/&gt;
+      2. &lt;em&gt;ज्यामितीय केंद्र \(O\) (\(y = 0\)) पर तीव्रता:&lt;/em&gt; \(y = 0\) पर, \(|\Delta| = \frac{5}{4}\lambda\), अतः कलांतर है:
+      \[\phi_O = \frac{2\pi}{\lambda}\left(\frac{5}{4}\lambda\right) = \frac{5\pi}{2} = 2\pi + \frac{\pi}{2}\]
+      इस प्रकार \(\cos\phi_O = \cos\left(\frac{\pi}{2}\right) = 0\), और \(O\) पर तीव्रता है:
+      \[I_O = I_0 + 4I_0 + 2\sqrt{I_0 \cdot 4I_0}(0) = 5I_0\]
+      3. &lt;em&gt;\(O\) के सबसे निकटतम अदीप्त फ्रिंज (न्यूनतम तीव्रता):&lt;/em&gt; निम्निष्ठ तब प्राप्त होते हैं जब किसी पूर्णांक \(n\) के लिए \(\Delta = \left(n + \frac{1}{2}\right)\lambda\) हो:
+      \[\frac{yd}{D} - \frac{5}{4}\lambda = \left(n + \frac{1}{2}\right)\lambda \implies y = \left(n + \frac{7}{4}\right)\beta\]
+      \(n = -2\) के लिए, \(y = -\frac{1}{4}\beta\) (\(S_2\) की ओर \(\frac{\beta}{4}\) दूरी)। \(n = -1\) के लिए, \(y = +\frac{3}{4}\beta\) (\(S_1\) की ओर \(\frac{3\beta}{4}\) दूरी)। अतः \(O\) के सबसे निकटतम अदीप्त फ्रिंज की \(O\) से दूरी \(\frac{\beta}{4}\) है, न कि \(\frac{3\beta}{4}\)।&lt;br/&gt;
+      4. &lt;em&gt;अधिकतम और न्यूनतम तीव्रता का अनुपात:&lt;/em&gt;
+      \[I_{\max} = (\sqrt{4I_0} + \sqrt{I_0})^2 = 9I_0, \quad I_{\min} = (\sqrt{4I_0} - \sqrt{I_0})^2 = I_0 \implies \frac{I_{\max}}{I_{\min}} = 9 : 1\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      \(O\) पर तीव्रता \(5I_0\) है और केंद्रीय उच्चिष्ठ \(S_1\) की ओर \(\frac{5}{4}\beta\) दूरी तक विस्थापित होता है। निकटतम अदीप्त फ्रिंज \(O\) से \(\frac{\beta}{4}\) दूरी पर है, और अधिकतम से न्यूनतम तीव्रता का अनुपात \(9:1\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The dark fringe nearest to \(O\) is located at a distance \(\frac{3}{4}\beta\) from \(O\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The intensity at the geometric center \(O\) of the screen is \(5I_0\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The ratio of maximum intensity to minimum intensity in the interference pattern is \(5 : 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The central maximum shifts toward slit \(S_1\) by a distance \(\frac{5}{4}\beta\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:wave-optics</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-modern-physics] JEEADVANCED_PHYSICS_MODERNPHYSICS_MULTICORRECT_Q03 - Bohr transitions in He+ and photoelectric emission</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A gas of singly ionized helium ions (\(\text{He}^+\), atomic number \(Z = 2\)) is excited to the \(n = 4\) state. All photons emitted during the possible electronic transitions from \(n = 4\) down to the ground state (\(n = 1\)) are directed onto a metal plate of work function \(\phi = 11.0\text{ eV}\). Take the ionization energy of the hydrogen atom in its ground state as \(13.6\text{ eV}\). Which of the following statements is/are correct?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;एकल आयनित हीलियम आयनों (\(\text{He}^+\), परमाणु क्रमांक \(Z = 2\)) की एक गैस को \(n = 4\) अवस्था तक उत्तेजित किया जाता है। \(n = 4\) से मूल अवस्था (\(n = 1\)) तक सभी संभावित इलेक्ट्रॉनिक संक्रमणों के दौरान उत्सर्जित सभी फोटॉनों को \(\phi = 11.0\text{ eV}\) कार्यफलन वाली एक धातु की प्लेट पर आपतित किया जाता है। मूल अवस्था में हाइड्रोजन परमाणु की आयनन ऊर्जा \(13.6\text{ eV}\) लीजिए। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      For \(\text{He}^+\), \(Z = 2\), and the ions are initially in the \(n = 4\) excited state. The metal plate has work function \(\phi = 11.0\text{ eV}\). The ground-state energy of hydrogen is \(-13.6\text{ eV}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      All transitions follow Bohr's model for hydrogen-like ions. Photoelectric emission occurs if and only if the incident photon energy \(E_{\text{ph}} \ge \phi\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Energy of the \(n\)-th level in a hydrogen-like ion is:
+      \[E_n = -\frac{13.6\,Z^2}{n^2}\text{ eV}\]
+      The maximum number of distinct spectral lines from level \(n\) to \(1\) is \(\frac{n(n-1)}{2}\).&lt;br/&gt;
+      By Einstein's photoelectric equation:
+      \[K_{\max} = eV_s = E_{\text{ph}} - \phi\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      For \(\text{He}^+\) (\(Z = 2\)), \(13.6\,Z^2 = 54.4\text{ eV}\). The energy levels are:
+      \[E_1 = -54.4\text{ eV}, \quad E_2 = -\frac{54.4}{4} = -13.6\text{ eV}, \quad E_3 = -\frac{54.4}{9} \approx -6.04\text{ eV}, \quad E_4 = -\frac{54.4}{16} = -3.4\text{ eV}\]
+      Total number of possible emission lines from \(n = 4\) is \(\frac{4 \times 3}{2} = 6\). Their photon energies are:
+      &lt;ul&gt;
+        &lt;li&gt;\(4 \to 1\): \(54.4 - 3.4 = 51.0\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(3 \to 1\): \(54.4 - 6.04 = 48.36\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(2 \to 1\): \(54.4 - 13.6 = 40.8\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(4 \to 2\): \(13.6 - 3.4 = 10.2\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(3 \to 2\): \(13.6 - 6.04 = 7.56\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(4 \to 3\): \(6.04 - 3.4 = 2.64\text{ eV}\)&lt;/li&gt;
+      &lt;/ul&gt;
+      Comparing each photon energy with \(\phi = 11.0\text{ eV}\):&lt;br/&gt;
+      Only the three transitions terminating at \(n = 1\) (\(4 \to 1\), \(3 \to 1\), and \(2 \to 1\)) have energy greater than \(11.0\text{ eV}\) and can cause photoelectric emission. The \(4 \to 2\) transition has energy \(10.2\text{ eV} &amp;lt; 11.0\text{ eV}\), so it cannot eject photoelectrons.&lt;br/&gt;
+      The maximum kinetic energy corresponds to the most energetic photon (\(4 \to 1\)):
+      \[K_{\max} = 51.0\text{ eV} - 11.0\text{ eV} = 40.0\text{ eV}\]
+      Therefore, the stopping potential is:
+      \[V_s = \frac{K_{\max}}{e} = 40.0\text{ V}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      Exactly three of the six emitted spectral lines cause photoelectric emission, and the stopping potential required to stop the photoelectric current is \(40.0\text{ V}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+      \(\text{He}^+\) के लिए, \(Z = 2\) है, और आयन प्रारंभ में \(n = 4\) उत्तेजित अवस्था में हैं। धातु की प्लेट का कार्यफलन \(\phi = 11.0\text{ eV}\) है। हाइड्रोजन की मूल अवस्था की ऊर्जा \(-13.6\text{ eV}\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      सभी संक्रमण हाइड्रोजन-सदृश आयनों के लिए बोर के मॉडल का पालन करते हैं। प्रकाश-विद्युत उत्सर्जन तभी होता है जब आपतित फोटॉन की ऊर्जा \(E_{\text{ph}} \ge \phi\) हो।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      हाइड्रोजन-सदृश आयन में \(n\)-वीं कक्षा की ऊर्जा है:
+      \[E_n = -\frac{13.6\,Z^2}{n^2}\text{ eV}\]
+      स्तर \(n\) से \(1\) तक विभिन्न स्पेक्ट्रमी रेखाओं की अधिकतम संख्या \(\frac{n(n-1)}{2}\) होती है।&lt;br/&gt;
+      आइंस्टीन के प्रकाश-विद्युत समीकरण द्वारा:
+      \[K_{\max} = eV_s = E_{\text{ph}} - \phi\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;
+      \(\text{He}^+\) (\(Z = 2\)) के लिए, \(13.6\,Z^2 = 54.4\text{ eV}\) है। ऊर्जा स्तर हैं:
+      \[E_1 = -54.4\text{ eV}, \quad E_2 = -\frac{54.4}{4} = -13.6\text{ eV}, \quad E_3 = -\frac{54.4}{9} \approx -6.04\text{ eV}, \quad E_4 = -\frac{54.4}{16} = -3.4\text{ eV}\]
+      \(n = 4\) से संभावित उत्सर्जन रेखाओं की कुल संख्या \(\frac{4 \times 3}{2} = 6\) है। इनकी फोटॉन ऊर्जाएँ हैं:
+      &lt;ul&gt;
+        &lt;li&gt;\(4 \to 1\): \(54.4 - 3.4 = 51.0\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(3 \to 1\): \(54.4 - 6.04 = 48.36\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(2 \to 1\): \(54.4 - 13.6 = 40.8\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(4 \to 2\): \(13.6 - 3.4 = 10.2\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(3 \to 2\): \(13.6 - 6.04 = 7.56\text{ eV}\)&lt;/li&gt;
+        &lt;li&gt;\(4 \to 3\): \(6.04 - 3.4 = 2.64\text{ eV}\)&lt;/li&gt;
+      &lt;/ul&gt;
+      प्रत्येक फोटॉन ऊर्जा की तुलना \(\phi = 11.0\text{ eV}\) से करने पर:&lt;br/&gt;
+      केवल \(n = 1\) पर समाप्त होने वाले तीन संक्रमणों (\(4 \to 1\), \(3 \to 1\), और \(2 \to 1\)) की ऊर्जा \(11.0\text{ eV}\) से अधिक है और वे प्रकाश-विद्युत उत्सर्जन कर सकते हैं। \(4 \to 2\) संक्रमण की ऊर्जा \(10.2\text{ eV} &amp;lt; 11.0\text{ eV}\) है, इसलिए यह प्रकाश-इलेक्ट्रॉन उत्सर्जित नहीं कर सकता।&lt;br/&gt;
+      अधिकतम गतिज ऊर्जा सबसे अधिक ऊर्जा वाले फोटॉन (\(4 \to 1\)) के संगत होती है:
+      \[K_{\max} = 51.0\text{ eV} - 11.0\text{ eV} = 40.0\text{ eV}\]
+      अतः, निरोधी विभव है:
+      \[V_s = \frac{K_{\max}}{e} = 40.0\text{ V}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      छह उत्सर्जित स्पेक्ट्रमी रेखाओं में से ठीक तीन प्रकाश-विद्युत उत्सर्जन करती हैं, और प्रकाश-विद्युत धारा को रोकने के लिए आवश्यक निरोधी विभव \(40.0\text{ V}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;Exactly three out of the six possible emitted spectral lines can cause photoelectric emission from the metal plate.&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The maximum kinetic energy of the emitted photoelectrons is \(37.36\text{ eV}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;The stopping potential required to completely stop the photoelectric current is \(40.0\text{ V}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;Photons emitted in the \(n = 4 \to n = 2\) transition can eject photoelectrons with a maximum kinetic energy of \(2.6\text{ eV}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:atomic-physics</text></tag>
+      <tag><text>chapter:modern-physics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch006-optics] JEEADVANCED_PHYSICS_OPTICS_NUMERICAL_Q04 - Self-coincidence with plano-convex lens, liquid, and concave mirror</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A thin plano-convex glass lens (refractive index \(\mu_g = 1.6\), radius of curvature of the curved face \(R_1 = 15\text{ cm}\)) is placed horizontally with its curved face downward, in contact at its center with a concave mirror of radius of curvature \(R_m = 60\text{ cm}\) facing upward. The small space between the lens and the mirror is completely filled with a transparent liquid of refractive index \(\mu_L = 1.4\). A point object is placed on the common principal axis above the lens at a distance \(d\) (in \(\text{cm}\)) such that its final image coincides with the object itself. Find the value of \(d\) (truncated to two decimal places).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;एक पतले समतलोत्तल कांच के लेंस (अपवर्तनांक \(\mu_g = 1.6\), वक्र पृष्ठ की वक्रता त्रिज्या \(R_1 = 15\text{ cm}\)) को क्षैतिज रूप से इस प्रकार रखा गया है कि उसका वक्र पृष्ठ नीचे की ओर है और केंद्र पर ऊपर की ओर मुख किए हुए \(R_m = 60\text{ cm}\) वक्रता त्रिज्या वाले एक अवतल दर्पण के संपर्क में है। लेंस और दर्पण के बीच के छोटे स्थान को \(\mu_L = 1.4\) अपवर्तनांक वाले एक पारदर्शी द्रव से पूरी तरह भर दिया जाता है। लेंस के ऊपर उभयनिष्ठ मुख्य अक्ष पर एक बिंदु वस्तु को \(d\) (सेमी में) दूरी पर इस प्रकार रखा जाता है कि उसका अंतिम प्रतिबिंब स्वयं वस्तु के संपाती हो जाता है। \(d\) का मान (दो दशमलव स्थानों तक) ज्ञात कीजिए।&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Plano-convex glass lens: \(\mu_g = 1.6\), flat upper face (\(R = \infty\)), convex lower face of radius \(R_1 = 15\text{ cm}\).&lt;br/&gt;
+      Concave mirror: radius of curvature \(R_m = 60\text{ cm}\).&lt;br/&gt;
+      Liquid layer between the lens and the mirror: \(\mu_L = 1.4\), bounded above by the lens surface (\(R_1 = 15\text{ cm}\)) and below by the concave mirror (\(R_m = 60\text{ cm}\)).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      The lens and liquid layer are thin and in close contact with the mirror at the principal axis. For downward-traveling light, downward is taken as the positive direction.&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      Lensmaker's formula for a thin lens in air:
+      \[\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_{\text{first}}} - \frac{1}{R_{\text{second}}}\right)\]
+      The equivalent mirror power of a combination of thin lenses placed in contact with a mirror is:
+      \[\frac{1}{F} = \frac{2}{f_g} + \frac{2}{f_L} + \frac{1}{f_m}\]
+      For a point object to coincide with its own image formed by an equivalent concave mirror, the object must be placed at its center of curvature, so \(d = 2F\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      1. &lt;em&gt;Focal length of the plano-convex glass lens (\(f_g\)):&lt;/em&gt;&lt;br/&gt;
+      For downward light, \(R_{\text{first}} = \infty\) and \(R_{\text{second}} = -15\text{ cm}\):
+      \[\frac{1}{f_g} = (1.6 - 1)\left(\frac{1}{\infty} - \frac{1}{-15}\right) = \frac{0.6}{15} = \frac{1}{25}\text{ cm}^{-1}\]
+      2. &lt;em&gt;Focal length of the liquid lens (\(f_L\)):&lt;/em&gt;&lt;br/&gt;
+      For downward light, the upper surface of the liquid has center of curvature above it (\(R_{\text{first}} = -15\text{ cm}\)) and the lower surface matching the concave mirror also has center of curvature above it (\(R_{\text{second}} = -60\text{ cm}\)):
+      \[\frac{1}{f_L} = (1.4 - 1)\left(\frac{1}{-15} - \frac{1}{-60}\right) = 0.4\left(-\frac{4 - 1}{60}\right) = 0.4\left(-\frac{3}{60}\right) = -0.02 = -\frac{1}{50}\text{ cm}^{-1}\]
+      3. &lt;em&gt;Focal length of the concave mirror (\(f_m\)):&lt;/em&gt;&lt;br/&gt;
+      \[f_m = \frac{R_m}{2} = \frac{60}{2} = 30\text{ cm} \implies \frac{1}{f_m} = \frac{1}{30}\text{ cm}^{-1}\]
+      4. &lt;em&gt;Equivalent focal length (\(F\)) and object distance (\(d\)):&lt;/em&gt;&lt;br/&gt;
+      \[\frac{1}{F} = 2\left(\frac{1}{25}\right) + 2\left(-\frac{1}{50}\right) + \frac{1}{30} = \frac{2}{25} - \frac{1}{25} + \frac{1}{30} = \frac{1}{25} + \frac{1}{30} = \frac{6 + 5}{150} = \frac{11}{150}\text{ cm}^{-1}\]
+      Thus \(F = \frac{150}{11}\text{ cm}\). For self-coincidence, the object is at the center of curvature:
+      \[d = 2F = \frac{300}{11} = 27.2727\ldots\text{ cm}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      The equivalent system behaves as a converging mirror of focal length \(\frac{150}{11}\text{ cm}\), so a real self-coincident position exists at \(2F\). Truncating to two decimal places, \(d = 27.27\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+      समतलोत्तल कांच का लेंस: \(\mu_g = 1.6\), समतल ऊपरी पृष्ठ (\(R = \infty\)), \(R_1 = 15\text{ cm}\) त्रिज्या का उत्तल निचला पृष्ठ।&lt;br/&gt;
+      अवतल दर्पण: वक्रता त्रिज्या \(R_m = 60\text{ cm}\)।&lt;br/&gt;
+      लेंस और दर्पण के बीच द्रव की परत: \(\mu_L = 1.4\), जो ऊपर से लेंस के पृष्ठ (\(R_1 = 15\text{ cm}\)) और नीचे से अवतल दर्पण (\(R_m = 60\text{ cm}\)) से घिरी है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      लेंस और द्रव की परत पतले हैं तथा मुख्य अक्ष पर दर्पण के निकट संपर्क में हैं। नीचे की ओर जाने वाले प्रकाश के लिए, नीचे की दिशा को धनात्मक माना गया है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      हवा में पतले लेंस के लिए लेंस निर्माता सूत्र:
+      \[\frac{1}{f} = (\mu - 1)\left(\frac{1}{R_{\text{प्रथम}}} - \frac{1}{R_{\text{द्वितीय}}}\right)\]
+      दर्पण के संपर्क में रखे पतले लेंसों के संयोजन की समतुल्य दर्पण क्षमता है:
+      \[\frac{1}{F} = \frac{2}{f_g} + \frac{2}{f_L} + \frac{1}{f_m}\]
+      समतुल्य अवतल दर्पण द्वारा बने प्रतिबिंब के स्वयं वस्तु के संपाती होने के लिए, वस्तु को उसके वक्रता केंद्र पर रखा जाना चाहिए, अतः \(d = 2F\)।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;
+      1. &lt;em&gt;समतलोत्तल कांच के लेंस की फोकस दूरी (\(f_g\)):&lt;/em&gt;&lt;br/&gt;
+      नीचे जाते प्रकाश के लिए, \(R_{\text{प्रथम}} = \infty\) और \(R_{\text{द्वितीय}} = -15\text{ cm}\):
+      \[\frac{1}{f_g} = (1.6 - 1)\left(\frac{1}{\infty} - \frac{1}{-15}\right) = \frac{0.6}{15} = \frac{1}{25}\text{ cm}^{-1}\]
+      2. &lt;em&gt;द्रव लेंस की फोकस दूरी (\(f_L\)):&lt;/em&gt;&lt;br/&gt;
+      नीचे जाते प्रकाश के लिए, द्रव के ऊपरी पृष्ठ का वक्रता केंद्र ऊपर की ओर है (\(R_{\text{प्रथम}} = -15\text{ cm}\)) और अवतल दर्पण से सटे निचले पृष्ठ का वक्रता केंद्र भी ऊपर की ओर है (\(R_{\text{द्वितीय}} = -60\text{ cm}\)):
+      \[\frac{1}{f_L} = (1.4 - 1)\left(\frac{1}{-15} - \frac{1}{-60}\right) = 0.4\left(-\frac{4 - 1}{60}\right) = 0.4\left(-\frac{3}{60}\right) = -0.02 = -\frac{1}{50}\text{ cm}^{-1}\]
+      3. &lt;em&gt;अवतल दर्पण की फोकस दूरी (\(f_m\)):&lt;/em&gt;&lt;br/&gt;
+      \[f_m = \frac{R_m}{2} = \frac{60}{2} = 30\text{ cm} \implies \frac{1}{f_m} = \frac{1}{30}\text{ cm}^{-1}\]
+      4. &lt;em&gt;समतुल्य फोकस दूरी (\(F\)) और वस्तु की दूरी (\(d\)):&lt;/em&gt;&lt;br/&gt;
+      \[\frac{1}{F} = 2\left(\frac{1}{25}\right) + 2\left(-\frac{1}{50}\right) + \frac{1}{30} = \frac{2}{25} - \frac{1}{25} + \frac{1}{30} = \frac{1}{25} + \frac{1}{30} = \frac{6 + 5}{150} = \frac{11}{150}\text{ cm}^{-1}\]
+      इस प्रकार \(F = \frac{150}{11}\text{ cm}\)। संपाती होने के लिए, वस्तु वक्रता केंद्र पर है:
+      \[d = 2F = \frac{300}{11} = 27.2727\ldots\text{ cm}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      समतुल्य निकाय \(\frac{150}{11}\text{ cm}\) फोकस दूरी के अभिसारी दर्पण की तरह व्यवहार करता है, अतः \(2F\) पर एक वास्तविक संपाती स्थिति विद्यमान है। दो दशमलव स्थानों तक मान लेने पर, \(d = 27.27\)।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>27.27</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>chapter:optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-modern-physics] JEEADVANCED_PHYSICS_MODERNPHYSICS_NUMERICAL_Q05 - Equal activities of a mixture of two radioisotopes</text></name>
+    <questiontext format="html"><text>
+      &lt;p&gt;A radioactive sample consists of a mixture of two independent isotopes \(A\) and \(B\) with half-lives \(T_A = 2\text{ hours}\) and \(T_B = 4\text{ hours}\), respectively. Initially at \(t = 0\), the ratio of the number of undecayed nuclei of \(A\) to that of \(B\) is \(N_{0A} : N_{0B} = 4 : 1\). After how many hours will the activities (rates of decay) of the two isotopes in the sample become equal?&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;एक रेडियोधर्मी नमूना दो स्वतंत्र समस्थानिकों \(A\) और \(B\) के मिश्रण से बना है, जिनकी अर्ध-आयु क्रमशः \(T_A = 2\text{ घंटे}\) और \(T_B = 4\text{ घंटे}\) है। प्रारंभ में \(t = 0\) पर, \(A\) और \(B\) के अविघटित नाभिकों की संख्या का अनुपात \(N_{0A} : N_{0B} = 4 : 1\) है। कितने घंटों के बाद नमूने में दोनों समस्थानिकों की सक्रियताएँ (क्षय की दरें) बराबर हो जाएँगी?&lt;/p&gt;
+    </text></questiontext>
+    <generalfeedback format="html"><text>
+      &lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;
+      Half-life of isotope \(A\), \(T_A = 2\text{ hours}\); half-life of isotope \(B\), \(T_B = 4\text{ hours}\). Initial ratio of undecayed nuclei at \(t = 0\) is \(\frac{N_{0A}}{N_{0B}} = 4\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;
+      Both isotopes decay independently without forming one another. Time \(t\) is measured in hours from \(t = 0\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;
+      According to the law of radioactive decay, the number of undecayed nuclei at time \(t\) is \(N(t) = N_0 e^{-\lambda t}\), and the activity is:
+      \[R(t) = \lambda N(t) = \lambda N_0 e^{-\lambda t}\]
+      where the decay constant is related to the half-life by \(\lambda = \frac{\ln 2}{T}\).&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;
+      The decay constants are:
+      \[\lambda_A = \frac{\ln 2}{2}\text{ h}^{-1}, \quad \lambda_B = \frac{\ln 2}{4}\text{ h}^{-1}\]
+      Thus \(\frac{\lambda_A}{\lambda_B} = 2\) and \(\lambda_A - \lambda_B = \frac{\ln 2}{2} - \frac{\ln 2}{4} = \frac{\ln 2}{4}\text{ h}^{-1}\).&lt;br/&gt;
+      Equating the activities \(R_A(t) = R_B(t)\) at time \(t\):
+      \[\lambda_A N_{0A} e^{-\lambda_A t} = \lambda_B N_{0B} e^{-\lambda_B t}\]
+      \[\frac{\lambda_A}{\lambda_B} \cdot \frac{N_{0A}}{N_{0B}} = e^{(\lambda_A - \lambda_B)t}\]
+      Substituting the known ratios:
+      \[2 \times 4 = e^{\left(\frac{\ln 2}{4}\right)t} \implies 8 = 2^{t/4}\]
+      Since \(8 = 2^3\):
+      \[\frac{t}{4} = 3 \implies t = 12\text{ hours}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;
+      At \(t = 12\text{ hours}\), \(A\) undergoes \(6\) half-lives so \(N_A = \frac{4N_{0B}}{64} = \frac{N_{0B}}{16}\) and \(R_A = (2\lambda_B)\frac{N_{0B}}{16} = \frac{\lambda_B N_{0B}}{8}\). Meanwhile, \(B\) undergoes \(3\) half-lives so \(N_B = \frac{N_{0B}}{8}\) and \(R_B = \frac{\lambda_B N_{0B}}{8}\). Both activities match. The required time is \(12\text{ hours}\).&lt;/p&gt;
+      &lt;hr/&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;
+      समस्थानिक \(A\) की अर्ध-आयु \(T_A = 2\text{ घंटे}\); समस्थानिक \(B\) की अर्ध-आयु \(T_B = 4\text{ घंटे}\)। \(t = 0\) पर अविघटित नाभिकों का प्रारंभिक अनुपात \(\frac{N_{0A}}{N_{0B}} = 4\) है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;
+      दोनों समस्थानिक एक-दूसरे को बनाए बिना स्वतंत्र रूप से क्षय होते हैं। समय \(t\) को \(t = 0\) से घंटों में मापा गया है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;
+      रेडियोधर्मी क्षय के नियम के अनुसार, समय \(t\) पर अविघटित नाभिकों की संख्या \(N(t) = N_0 e^{-\lambda t}\) होती है, और सक्रियता है:
+      \[R(t) = \lambda N(t) = \lambda N_0 e^{-\lambda t}\]
+      जहाँ क्षय नियतांक अर्ध-आयु से \(\lambda = \frac{\ln 2}{T}\) द्वारा संबंधित है।&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण गणना&lt;/strong&gt;&lt;br/&gt;
+      क्षय नियतांक हैं:
+      \[\lambda_A = \frac{\ln 2}{2}\text{ h}^{-1}, \quad \lambda_B = \frac{\ln 2}{4}\text{ h}^{-1}\]
+      अतः \(\frac{\lambda_A}{\lambda_B} = 2\) और \(\lambda_A - \lambda_B = \frac{\ln 2}{2} - \frac{\ln 2}{4} = \frac{\ln 2}{4}\text{ h}^{-1}\)।&lt;br/&gt;
+      समय \(t\) पर सक्रियताओं \(R_A(t) = R_B(t)\) को बराबर करने पर:
+      \[\lambda_A N_{0A} e^{-\lambda_A t} = \lambda_B N_{0B} e^{-\lambda_B t}\]
+      \[\frac{\lambda_A}{\lambda_B} \cdot \frac{N_{0A}}{N_{0B}} = e^{(\lambda_A - \lambda_B)t}\]
+      ज्ञात अनुपातों को रखने पर:
+      \[2 \times 4 = e^{\left(\frac{\ln 2}{4}\right)t} \implies 8 = 2^{t/4}\]
+      चूँकि \(8 = 2^3\) है:
+      \[\frac{t}{4} = 3 \implies t = 12\text{ घंटे}\]&lt;/p&gt;
+      &lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;
+      \(t = 12\text{ घंटे}\) पर, \(A\) के \(6\) अर्ध-आयु काल पूरे होते हैं जिससे \(N_A = \frac{4N_{0B}}{64} = \frac{N_{0B}}{16}\) और \(R_A = (2\lambda_B)\frac{N_{0B}}{16} = \frac{\lambda_B N_{0B}}{8}\) होता है। वहीं, \(B\) के \(3\) अर्ध-आयु काल पूरे होते हैं जिससे \(N_B = \frac{N_{0B}}{8}\) और \(R_B = \frac{\lambda_B N_{0B}}{8}\) होता है। दोनों सक्रियताएँ समान हैं। अभीष्ट समय \(12\text{ घंटे}\) है।&lt;/p&gt;
+    </text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>chapter:modern-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

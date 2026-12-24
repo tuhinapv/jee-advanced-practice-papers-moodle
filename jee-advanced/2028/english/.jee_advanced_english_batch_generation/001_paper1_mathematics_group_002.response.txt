@@ -1,0 +1,45 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Magnitude of cross product of vector triple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\), with pairwise dot products \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), and \(\vec{c} \cdot \vec{a} = 1\). If \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\), then the value of \(|\vec{q} \times \vec{p}|\) is:&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 1\), \(|\vec{b}| = 2\), and \(|\vec{c}| = 3\). Their pairwise dot products are \(\vec{a} \cdot \vec{b} = 1\), \(\vec{b} \cdot \vec{c} = 3\), and \(\vec{c} \cdot \vec{a} = 1\). Two derived vectors are defined as \(\vec{p} = \vec{a} \times (\vec{b} \times \vec{c})\) and \(\vec{q} = (\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c})\). We need to evaluate \(|\vec{q} \times \vec{p}|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard Euclidean vector algebra in \(\mathbb{R}^3\) with the right-handed cross product convention is used. Because the final quantity \(|\vec{q} \times \vec{p}|\) is a non-negative magnitude, it is independent of the orientation (sign) of the scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \(\vec{x} \times (\vec{y} \times \vec{z}) = (\vec{x} \cdot \vec{z})\vec{y} - (\vec{x} \cdot \vec{y})\vec{z}\).&lt;br/&gt;2. Cross product of two cross products: \((\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\,\vec{b}\).&lt;br/&gt;3. Lagrange's identity for the magnitude of a cross product: \(|\vec{b} \times \vec{c}|^2 = |\vec{b}|^2 |\vec{c}|^2 - (\vec{b} \cdot \vec{c})^2\).&lt;br/&gt;4. Gram determinant identity for the square of the scalar triple product:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} |\vec{a}|^2 &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; |\vec{b}|^2 &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; |\vec{c}|^2 \end{vmatrix}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, expand \(\vec{p}\) using the vector triple product identity:&lt;br/&gt;\[\vec{p} = \vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c} = (1)\vec{b} - (1)\vec{c} = \vec{b} - \vec{c}\]&lt;br/&gt;Next, simplify \(\vec{q}\) by treating \(\vec{a} \times \vec{b}\) as a single vector in a vector triple product:&lt;br/&gt;\[\vec{q} = (\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = \big((\vec{a} \times \vec{b}) \cdot \vec{c}\big)\vec{b} - \big((\vec{a} \times \vec{b}) \cdot \vec{b}\big)\vec{c} = [\vec{a}\ \vec{b}\ \vec{c}]\,\vec{b} - 0 = [\vec{a}\ \vec{b}\ \vec{c}]\,\vec{b}\]&lt;br/&gt;Now compute the cross product \(\vec{q} \times \vec{p}\):&lt;br/&gt;\[\vec{q} \times \vec{p} = \big([\vec{a}\ \vec{b}\ \vec{c}]\,\vec{b}\big) \times (\vec{b} - \vec{c}) = [\vec{a}\ \vec{b}\ \vec{c}]\,(\vec{b} \times \vec{b} - \vec{b} \times \vec{c}) = -[\vec{a}\ \vec{b}\ \vec{c}]\,(\vec{b} \times \vec{c})\]&lt;br/&gt;Taking the magnitude on both sides gives:&lt;br/&gt;\[|\vec{q} \times \vec{p}| = |[\vec{a}\ \vec{b}\ \vec{c}]| \cdot |\vec{b} \times \vec{c}|\]&lt;br/&gt;Calculate \(|\vec{b} \times \vec{c}|\) using Lagrange's identity:&lt;br/&gt;\[|\vec{b} \times \vec{c}|^2 = (2)^2(3)^2 - (3)^2 = 36 - 9 = 27 \implies |\vec{b} \times \vec{c}| = \sqrt{27} = 3\sqrt{3}\]&lt;br/&gt;Calculate \([\vec{a}\ \vec{b}\ \vec{c}]^2\) using the Gram determinant:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 4 &amp; 3 \\ 1 &amp; 3 &amp; 9 \end{vmatrix} = 1(36 - 9) - 1(9 - 3) + 1(3 - 4) = 27 - 6 - 1 = 20\]&lt;br/&gt;Thus, \(|[\vec{a}\ \vec{b}\ \vec{c}]| = \sqrt{20} = 2\sqrt{5}\).&lt;br/&gt;Multiplying the two magnitudes together yields:&lt;br/&gt;\[|\vec{q} \times \vec{p}| = (2\sqrt{5})(3\sqrt{3}) = 6\sqrt{15}\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since the Gram determinant is strictly positive (\(20 &gt; 0\)) and all \(2 \times 2\) and \(1 \times 1\) principal minors are positive (\(1 &gt; 0\) and \(1\cdot 4 - 1^2 = 3 &gt; 0\)), the configuration of vectors \(\vec{a}, \vec{b}, \vec{c}\) exists in \(\mathbb{R}^3\) and is non-coplanar. All algebraic steps are consistent and the magnitude is positive. Therefore, the value of \(|\vec{q} \times \vec{p}|\) is \(6\sqrt{15}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(12\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(3\sqrt{15}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(6\sqrt{15}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(12\sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

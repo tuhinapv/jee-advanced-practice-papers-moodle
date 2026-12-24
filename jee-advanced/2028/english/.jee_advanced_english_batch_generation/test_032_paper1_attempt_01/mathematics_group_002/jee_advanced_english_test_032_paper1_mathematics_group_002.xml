@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_CALCULATIONMCQ_Q01 - Magnitude of vector satisfying cross product equation</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{u}\) and \(\vec{v}\) be two unit vectors in \(\mathbb{R}^3\) inclined at an angle of \(\dfrac{\pi}{3}\) to each other. Suppose \(\vec{w}\) is a vector in \(\mathbb{R}^3\) satisfying&lt;/p&gt;
+\[ \vec{w} \times \vec{u} + \vec{w} \times \vec{v} = \vec{u} \times \vec{v} \qquad \text{and} \qquad \vec{w} \cdot (\vec{u} + \vec{v}) = 3. \]
+&lt;p&gt;What is the magnitude \(|\vec{w}|\) of the vector \(\vec{w}\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two unit vectors \(\vec{u}\) and \(\vec{v}\) in \(\mathbb{R}^3\), so \(|\vec{u}| = 1\) and \(|\vec{v}| = 1\). The angle between \(\vec{u}\) and \(\vec{v}\) is \(\theta = \dfrac{\pi}{3}\). A vector \(\vec{w} \in \mathbb{R}^3\) satisfies the vector equation \(\vec{w} \times \vec{u} + \vec{w} \times \vec{v} = \vec{u} \times \vec{v}\) and the scalar condition \(\vec{w} \cdot (\vec{u} + \vec{v}) = 3\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in standard three-dimensional Euclidean space \(\mathbb{R}^3\) with the right-hand orientation for the cross product. Since \(\vec{u}\) and \(\vec{v}\) are unit vectors at an angle \(\dfrac{\pi}{3}\), they are linearly independent, and \(\vec{u} + \vec{v} \neq \vec{0}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product definition: \(\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta\).&lt;br/&gt;2. Distributivity of the cross product over vector addition: \(\vec{w} \times \vec{u} + \vec{w} \times \vec{v} = \vec{w} \times (\vec{u} + \vec{v})\).&lt;br/&gt;3. Vector triple product identity: \(\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{a} \cdot \vec{b})\vec{c}\).&lt;br/&gt;4. Squared magnitude of a linear combination: \(|\alpha\vec{u} + \beta\vec{v}|^2 = \alpha^2|\vec{u}|^2 + \beta^2|\vec{v}|^2 + 2\alpha\beta(\vec{u}\cdot\vec{v})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute the dot product \(\vec{u} \cdot \vec{v}\):
+\[ \vec{u} \cdot \vec{v} = (1)(1)\cos\left(\frac{\pi}{3}\right) = \frac{1}{2}. \]
+Let \(\vec{s} = \vec{u} + \vec{v}\). Its squared magnitude is:
+\[ |\vec{s}|^2 = |\vec{u}|^2 + |\vec{v}|^2 + 2(\vec{u}\cdot\vec{v}) = 1 + 1 + 2\left(\frac{1}{2}\right) = 3. \]
+By distributivity, the given cross-product equation becomes:
+\[ \vec{w} \times \vec{s} = \vec{u} \times \vec{v}. \]
+Take the cross product on the left with \(\vec{s}\) on both sides:
+\[ \vec{s} \times (\vec{w} \times \vec{s}) = \vec{s} \times (\vec{u} \times \vec{v}). \]
+Expanding the left-hand side using the vector triple product identity and substituting \(|\vec{s}|^2 = 3\) and \(\vec{s} \cdot \vec{w} = 3\):
+\[ \vec{s} \times (\vec{w} \times \vec{s}) = (\vec{s} \cdot \vec{s})\vec{w} - (\vec{s} \cdot \vec{w})\vec{s} = 3\vec{w} - 3\vec{s} = 3(\vec{w} - \vec{s}). \]
+Expanding the right-hand side using \(\vec{s} = \vec{u} + \vec{v}\):
+\[ \begin{aligned}
+(\vec{u} + \vec{v}) \times (\vec{u} \times \vec{v}) &amp;= \vec{u} \times (\vec{u} \times \vec{v}) + \vec{v} \times (\vec{u} \times \vec{v}) \\
+&amp;= \big[(\vec{u}\cdot\vec{v})\vec{u} - (\vec{u}\cdot\vec{u})\vec{v}\big] + \big[(\vec{v}\cdot\vec{v})\vec{u} - (\vec{v}\cdot\vec{u})\vec{v}\big] \\
+&amp;= \left(\frac{1}{2}\vec{u} - \vec{v}\right) + \left(\vec{u} - \frac{1}{2}\vec{v}\right) \\
+&amp;= \frac{3}{2}\vec{u} - \frac{3}{2}\vec{v}.
+\end{aligned} \]
+Equating both sides gives:
+\[ 3(\vec{w} - \vec{s}) = \frac{3}{2}(\vec{u} - \vec{v}) \implies \vec{w} = \vec{s} + \frac{1}{2}(\vec{u} - \vec{v}) = (\vec{u} + \vec{v}) + \frac{1}{2}(\vec{u} - \vec{v}) = \frac{3}{2}\vec{u} + \frac{1}{2}\vec{v}. \]
+Now compute \(|\vec{w}|^2\):
+\[ |\vec{w}|^2 = \left(\frac{3}{2}\right)^2 |\vec{u}|^2 + \left(\frac{1}{2}\right)^2 |\vec{v}|^2 + 2\left(\frac{3}{2}\right)\left(\frac{1}{2}\right)(\vec{u}\cdot\vec{v}) = \frac{9}{4}(1) + \frac{1}{4}(1) + \frac{3}{2}\left(\frac{1}{2}\right) = \frac{9}{4} + \frac{1}{4} + \frac{3}{4} = \frac{13}{4}. \]
+Taking the positive square root yields:
+\[ |\vec{w}| = \frac{\sqrt{13}}{2}. \]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;We verify both conditions for \(\vec{w} = \frac{3}{2}\vec{u} + \frac{1}{2}\vec{v}\):
+\[ \vec{w} \times (\vec{u} + \vec{v}) = \frac{3}{2}(\vec{u}\times\vec{v}) + \frac{1}{2}(\vec{v}\times\vec{u}) = \vec{u}\times\vec{v}, \]
+and
+\[ \vec{w} \cdot (\vec{u} + \vec{v}) = \frac{3}{2}\left(1 + \frac{1}{2}\right) + \frac{1}{2}\left(\frac{1}{2} + 1\right) = \frac{9}{4} + \frac{3}{4} = 3. \]
+Both conditions hold, and \(|\vec{w}| &gt; 0\) is satisfied. Therefore, the magnitude of \(\vec{w}\) is \(\dfrac{\sqrt{13}}{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\sqrt{11}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\sqrt{15}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\dfrac{\sqrt{13}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\dfrac{\sqrt{17}}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

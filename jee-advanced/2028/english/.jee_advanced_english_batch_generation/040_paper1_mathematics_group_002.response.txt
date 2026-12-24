@@ -1,0 +1,64 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_PAPER1_VECTORS_CALCULATION_MCQ_Q01 - Magnitude of a vector from dot and triple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{p}\) and \(\vec{q}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{p}| = 2\), \(|\vec{q}| = 1\), and the angle between \(\vec{p}\) and \(\vec{q}\) is \(\dfrac{\pi}{3}\). If \(\vec{r}\) is a vector in \(\mathbb{R}^3\) satisfying \(\vec{r} \cdot \vec{p} = 2\), \(\vec{r} \cdot \vec{q} = -1\), and \([\vec{r}\ \vec{p}\ \vec{q}] = 6\), then \(|\vec{r}|\) is equal to&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given two vectors \(\vec{p}, \vec{q} \in \mathbb{R}^3\) with magnitudes \(|\vec{p}| = 2\) and \(|\vec{q}| = 1\), and the angle \(\theta = \dfrac{\pi}{3}\) between them. A third vector \(\vec{r} \in \mathbb{R}^3\) satisfies the conditions \(\vec{r} \cdot \vec{p} = 2\), \(\vec{r} \cdot \vec{q} = -1\), and the scalar triple product \([\vec{r}\ \vec{p}\ \vec{q}] = 6\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the angle between \(\vec{p}\) and \(\vec{q}\) is \(\dfrac{\pi}{3} \notin \{0, \pi\}\), the vectors \(\vec{p}\) and \(\vec{q}\) are non-collinear. Consequently, \(\vec{p} \times \vec{q} \neq \vec{0}\) and is orthogonal to both \(\vec{p}\) and \(\vec{q}\), so the set \(\{\vec{p}, \vec{q}, \vec{p} \times \vec{q}\}\) forms a linearly independent basis for \(\mathbb{R}^3\). Thus, \(\vec{r}\) can be uniquely expressed as a linear combination of these three basis vectors.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product: \(\vec{p} \cdot \vec{q} = |\vec{p}||\vec{q}|\cos\theta\).&lt;br/&gt;2. Magnitude of cross product: \(|\vec{p} \times \vec{q}| = |\vec{p}||\vec{q}|\sin\theta\).&lt;br/&gt;3. Basis expansion: \(\vec{r} = \alpha\vec{p} + \beta\vec{q} + \gamma(\vec{p} \times \vec{q})\) for unique scalars \(\alpha, \beta, \gamma \in \mathbb{R}\).&lt;br/&gt;4. Scalar triple product: \([\vec{r}\ \vec{p}\ \vec{q}] = \vec{r} \cdot (\vec{p} \times \vec{q})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(\vec{p} \cdot \vec{q}\) and \(|\vec{p} \times \vec{q}|^2\):
+\[\vec{p} \cdot \vec{q} = (2)(1)\cos\left(\frac{\pi}{3}\right) = 2 \cdot \frac{1}{2} = 1\]
+\[|\vec{p} \times \vec{q}| = (2)(1)\sin\left(\frac{\pi}{3}\right) = 2 \cdot \frac{\sqrt{3}}{2} = \sqrt{3} \implies |\vec{p} \times \vec{q}|^2 = 3\]
+Let \(\vec{r} = \alpha\vec{p} + \beta\vec{q} + \gamma(\vec{p} \times \vec{q})\). Taking the dot product with \(\vec{p}\) and using \((\vec{p} \times \vec{q}) \cdot \vec{p} = 0\):
+\[\vec{r} \cdot \vec{p} = \alpha|\vec{p}|^2 + \beta(\vec{q} \cdot \vec{p}) = 4\alpha + \beta = 2\]
+Taking the dot product with \(\vec{q}\) and using \((\vec{p} \times \vec{q}) \cdot \vec{q} = 0\):
+\[\vec{r} \cdot \vec{q} = \alpha(\vec{p} \cdot \vec{q}) + \beta|\vec{q}|^2 = \alpha + \beta = -1\]
+Subtracting the second equation from the first yields:
+\[3\alpha = 3 \implies \alpha = 1\]
+Substituting \(\alpha = 1\) into \(\alpha + \beta = -1\) gives \(\beta = -2\).&lt;br/&gt;Next, using the scalar triple product:
+\[[\vec{r}\ \vec{p}\ \vec{q}] = \vec{r} \cdot (\vec{p} \times \vec{q}) = \gamma|\vec{p} \times \vec{q}|^2 = 3\gamma\]
+Since \([\vec{r}\ \vec{p}\ \vec{q}] = 6\), we obtain \(3\gamma = 6 \implies \gamma = 2\).&lt;br/&gt;Hence, \(\vec{r} = \vec{p} - 2\vec{q} + 2(\vec{p} \times \vec{q})\).&lt;br/&gt;Because \(\vec{p} \times \vec{q}\) is orthogonal to both \(\vec{p}\) and \(\vec{q}\), it is orthogonal to \(\vec{p} - 2\vec{q}\). Therefore:
+\[|\vec{r}|^2 = |\vec{p} - 2\vec{q}|^2 + |2(\vec{p} \times \vec{q})|^2\]
+Evaluating each term:
+\[|\vec{p} - 2\vec{q}|^2 = |\vec{p}|^2 + 4|\vec{q}|^2 - 4(\vec{p} \cdot \vec{q}) = 4 + 4(1) - 4(1) = 4\]
+\[|2(\vec{p} \times \vec{q})|^2 = 4|\vec{p} \times \vec{q}|^2 = 4(3) = 12\]
+Thus, \(|\vec{r}|^2 = 4 + 12 = 16\), which gives \(|\vec{r}| = 4\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a consistency check, compute \(\vec{r} \cdot \vec{r}\) directly using the expansion:
+\[\vec{r} \cdot \vec{r} = \vec{r} \cdot \big(\vec{p} - 2\vec{q} + 2(\vec{p} \times \vec{q})\big) = (\vec{r} \cdot \vec{p}) - 2(\vec{r} \cdot \vec{q}) + 2[\vec{r}\ \vec{p}\ \vec{q}] = 2 - 2(-1) + 2(6) = 16\]
+Since \(|\vec{r}| \ge 0\), the magnitude of \(\vec{r}\) is \(4\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\sqrt{5}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(2\sqrt{10}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

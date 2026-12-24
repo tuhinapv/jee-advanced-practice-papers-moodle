@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Definite integral involving exponential and trigonometric functions</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral:&lt;/p&gt;&lt;p&gt;\[ I = \int_{-\pi/2}^{\pi/2} \frac{x^2 \cos x}{1 + e^x} \, dx \]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{-\pi/2}^{\pi/2} \frac{x^2 \cos x}{1 + e^x} \, dx\) over the symmetric interval \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand \(g(x) = \frac{x^2 \cos x}{1 + e^x}\) is continuous on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) because \(1 + e^x &gt; 0\) for all real \(x\). We use the standard symmetry property of definite integrals over \([-a, a]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Symmetry property: \(\int_{-a}^{a} g(x)\,dx = \int_{-a}^{a} g(-x)\,dx\).&lt;br/&gt;2. Even function property: If \(h(-x) = h(x)\), then \(\int_{-a}^{a} h(x)\,dx = 2\int_{0}^{a} h(x)\,dx\).&lt;br/&gt;3. Integration by parts: \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the substitution \(x \to -x\) (i.e., \(\int_{-a}^{a} g(x)\,dx = \int_{-a}^{a} g(-x)\,dx\)) to \(I\):&lt;br/&gt;\[ I = \int_{-\pi/2}^{\pi/2} \frac{(-x)^2 \cos(-x)}{1 + e^{-x}} \, dx = \int_{-\pi/2}^{\pi/2} \frac{x^2 \cos x}{1 + e^{-x}} \, dx = \int_{-\pi/2}^{\pi/2} \frac{e^x x^2 \cos x}{e^x + 1} \, dx \]&lt;br/&gt;Adding the original integral and this transformed expression gives:&lt;br/&gt;\[ 2I = \int_{-\pi/2}^{\pi/2} \frac{x^2 \cos x (1 + e^x)}{1 + e^x} \, dx = \int_{-\pi/2}^{\pi/2} x^2 \cos x \, dx \]&lt;br/&gt;Since \(h(x) = x^2 \cos x\) is an even function (\(h(-x) = (-x)^2 \cos(-x) = x^2 \cos x = h(x)\)), we get:&lt;br/&gt;\[ 2I = 2 \int_{0}^{\pi/2} x^2 \cos x \, dx \implies I = \int_{0}^{\pi/2} x^2 \cos x \, dx \]&lt;br/&gt;Now apply integration by parts with \(u = x^2\) and \(dv = \cos x\,dx\) (so \(du = 2x\,dx\) and \(v = \sin x\)):&lt;br/&gt;\[ I = \left[ x^2 \sin x \right]_{0}^{\pi/2} - 2 \int_{0}^{\pi/2} x \sin x \, dx = \frac{\pi^2}{4} \sin\left(\frac{\pi}{2}\right) - 0 - 2 \int_{0}^{\pi/2} x \sin x \, dx = \frac{\pi^2}{4} - 2 \int_{0}^{\pi/2} x \sin x \, dx \]&lt;br/&gt;Apply integration by parts again to \(\int_{0}^{\pi/2} x \sin x \, dx\) with \(u = x\) and \(dv = \sin x\,dx\) (so \(du = dx\) and \(v = -\cos x\)):&lt;br/&gt;\[ \int_{0}^{\pi/2} x \sin x \, dx = \left[ -x \cos x \right]_{0}^{\pi/2} + \int_{0}^{\pi/2} \cos x \, dx = 0 + \left[ \sin x \right]_{0}^{\pi/2} = 1 - 0 = 1 \]&lt;br/&gt;Substituting this back into the expression for \(I\):&lt;br/&gt;\[ I = \frac{\pi^2}{4} - 2(1) = \frac{\pi^2}{4} - 2 \]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking positivity: on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(x^2 \cos x \ge 0\) and \(1 + e^x &gt; 0\), so \(I &gt; 0\). Since \(\frac{\pi^2}{4} - 2 \approx \frac{9.8696}{4} - 2 \approx 0.4674 &gt; 0\), the result is consistent. Therefore, the value of the definite integral is \(\frac{\pi^2}{4} - 2\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{2} - 4\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{4} - 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{4} + 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi^2}{8} - 1\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q02 - Properties of three coplanar vectors summing to zero</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(\lvert \vec{a} \rvert = 3\), \(\lvert \vec{b} \rvert = 5\), \(\lvert \vec{c} \rvert = 7\), and \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(\lvert \vec{a} \rvert = 3\), \(\lvert \vec{b} \rvert = 5\), and \(\lvert \vec{c} \rvert = 7\), satisfying the vector equation \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\theta\) be the angle between \(\vec{a}\) and \(\vec{b}\), with \(0 \le \theta \le \pi\). Because \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\), the three vectors are coplanar and form a closed triangle.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Dot product identity: \(\lvert \vec{u} + \vec{v} \rvert^2 = \lvert \vec{u} \rvert^2 + \lvert \vec{v} \rvert^2 + 2(\vec{u} \cdot \vec{v})\).&lt;br/&gt;2. \(\vec{u} \cdot \vec{v} = \lvert \vec{u} \rvert \lvert \vec{v} \rvert \cos\theta\).&lt;br/&gt;3. Magnitude of cross product: \(\lvert \vec{u} \times \vec{v} \rvert = \lvert \vec{u} \rvert \lvert \vec{v} \rvert \sin\theta\).&lt;br/&gt;4. Cross product distributivity and anti-commutativity: \(\vec{u} \times \vec{u} = \vec{0}\) and \(\vec{v} \times \vec{u} = -(\vec{u} \times \vec{v})\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, from \(\vec{a} + \vec{b} = -\vec{c}\), taking the squared magnitude of both sides yields:&lt;br/&gt;\[ \lvert \vec{a} \rvert^2 + \lvert \vec{b} \rvert^2 + 2(\vec{a} \cdot \vec{b}) = \lvert \vec{c} \rvert^2 \]&lt;br/&gt;\[ 3^2 + 5^2 + 2(\vec{a} \cdot \vec{b}) = 7^2 \implies 9 + 25 + 2(\vec{a} \cdot \vec{b}) = 49 \implies \vec{a} \cdot \vec{b} = \frac{15}{2} \]&lt;br/&gt;Thus, the cosine of the angle \(\theta\) between \(\vec{a}\) and \(\vec{b}\) is:&lt;br/&gt;\[ \cos\theta = \frac{\vec{a} \cdot \vec{b}}{\lvert \vec{a} \rvert \lvert \vec{b} \rvert} = \frac{15/2}{3 \times 5} = \frac{1}{2} \implies \theta = \frac{\pi}{3} \]&lt;br/&gt;Next, taking the squared magnitude of \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\):&lt;br/&gt;\[ \lvert \vec{a} \rvert^2 + \lvert \vec{b} \rvert^2 + \lvert \vec{c} \rvert^2 + 2(\vec{a} \cdot \vec{b} + \vec{b} \cdot \vec{c} + \vec{c} \cdot \vec{a}) = 0 \]&lt;br/&gt;\[ 9 + 25 + 49 + 2(\vec{a} \cdot \vec{b} + \vec{b} \cdot \vec{c} + \vec{c} \cdot \vec{a}) = 0 \implies \vec{a} \cdot \vec{b} + \vec{b} \cdot \vec{c} + \vec{c} \cdot \vec{a} = -\frac{83}{2} \]&lt;br/&gt;Next, compute \(\lvert \vec{a} \times \vec{b} \rvert\):&lt;br/&gt;\[ \lvert \vec{a} \times \vec{b} \rvert = \lvert \vec{a} \rvert \lvert \vec{b} \rvert \sin\left(\frac{\pi}{3}\right) = 3 \times 5 \times \frac{\sqrt{3}}{2} = \frac{15\sqrt{3}}{2} \]&lt;br/&gt;Using \(\vec{c} = -(\vec{a} + \vec{b})\), we find:&lt;br/&gt;\[ \vec{b} \times \vec{c} = \vec{b} \times (-\vec{a} - \vec{b}) = -\vec{b} \times \vec{a} = \vec{a} \times \vec{b} \]&lt;br/&gt;\[ \vec{c} \times \vec{a} = (-\vec{a} - \vec{b}) \times \vec{a} = -\vec{b} \times \vec{a} = \vec{a} \times \vec{b} \]&lt;br/&gt;Therefore:&lt;br/&gt;\[ \lvert \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a} \rvert = \lvert 3(\vec{a} \times \vec{b}) \rvert = 3 \cdot \frac{15\sqrt{3}}{2} = \frac{45\sqrt{3}}{2} \]&lt;br/&gt;Finally, since \(\vec{b} \times \vec{c} = \vec{a} \times \vec{b}\) is perpendicular to the plane containing \(\vec{a}\) and \(\vec{b}\), the vector \(\vec{a}\) is perpendicular to \(\vec{b} \times \vec{c}\). Hence:&lt;br/&gt;\[ \lvert \vec{a} \times (\vec{b} \times \vec{c}) \rvert = \lvert \vec{a} \rvert \lvert \vec{b} \times \vec{c} \rvert \sin\left(\frac{\pi}{2}\right) = 3 \cdot \frac{15\sqrt{3}}{2} \cdot 1 = \frac{45\sqrt{3}}{2} \neq \frac{15\sqrt{3}}{2} \]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All triangle-inequality conditions hold (\(3 + 5 = 8 &gt; 7\)). The correct statements are that the angle between \(\vec{a}\) and \(\vec{b}\) is \(\frac{\pi}{3}\), \(\vec{a} \cdot \vec{b} + \vec{b} \cdot \vec{c} + \vec{c} \cdot \vec{a} = -\frac{83}{2}\), and \(\lvert \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a} \rvert = \frac{45\sqrt{3}}{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;The angle between \(\vec{a}\) and \(\vec{b}\) is \(\frac{\pi}{3}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\lvert \vec{a} \times (\vec{b} \times \vec{c}) \rvert = \frac{15\sqrt{3}}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(\vec{a} \cdot \vec{b} + \vec{b} \cdot \vec{c} + \vec{c} \cdot \vec{a} = -\frac{83}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="33.3333300" format="html">
+      <text>&lt;p&gt;\(\lvert \vec{a} \times \vec{b} + \vec{b} \times \vec{c} + \vec{c} \times \vec{a} \rvert = \frac{45\sqrt{3}}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Area bounded by homogeneous differential equation curve</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function for \(x &gt; 0\), with \(f(x) &gt; 0\), satisfying the differential equation&lt;/p&gt;&lt;p&gt;\[ (x^2 - y^2)\,dx + 2xy\,dy = 0 \]&lt;/p&gt;&lt;p&gt;and passing through the point \((1, \sqrt{3})\). Find the area (in square units) of the region bounded by the curve \(y = f(x)\) and the line \(y = x\) for \(0 \le x \le 2\), truncated to two decimal places. (Take \(\pi = 3.14159\)).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \((x^2 - y^2)\,dx + 2xy\,dy = 0\) for \(x &gt; 0\) and \(y = f(x) &gt; 0\), with the initial condition \(f(1) = \sqrt{3}\). We need the area \(A\) bounded by \(y = f(x)\) and \(y = x\) over \(0 \le x \le 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) and \(y &gt; 0\), we can rewrite the differential equation in homogeneous form \(\frac{dy}{dx} = \frac{y^2 - x^2}{2xy}\) and substitute \(y = vx\) where \(v &gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Homogeneous differential equation substitution: \(y = vx \implies \frac{dy}{dx} = v + x\frac{dv}{dx}\).&lt;br/&gt;2. Standard integral: \(\int \frac{2v}{v^2 + 1}\,dv = \ln(v^2 + 1) + C\).&lt;br/&gt;3. Area between two curves \(y_{\text{upper}}(x)\) and \(y_{\text{lower}}(x)\) on \([a, b]\): \(A = \int_{a}^{b} \left(y_{\text{upper}}(x) - y_{\text{lower}}(x)\right) dx\).&lt;br/&gt;4. Standard integral: \(\int \sqrt{r^2 - u^2}\,du = \frac{u}{2}\sqrt{r^2 - u^2} + \frac{r^2}{2}\arcsin\left(\frac{u}{r}\right) + C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substituting \(y = vx\) into \(\frac{dy}{dx} = \frac{y^2 - x^2}{2xy}\):&lt;br/&gt;\[ v + x\frac{dv}{dx} = \frac{v^2 - 1}{2v} \implies x\frac{dv}{dx} = \frac{v^2 - 1}{2v} - v = -\frac{v^2 + 1}{2v} \]&lt;br/&gt;Separating variables and integrating:&lt;br/&gt;\[ \int \frac{2v}{v^2 + 1}\,dv = -\int \frac{dx}{x} \implies \ln(v^2 + 1) = -\ln x + C \implies x(v^2 + 1) = k \]&lt;br/&gt;where \(k = e^C &gt; 0\). Substituting back \(v = \frac{y}{x}\):&lt;br/&gt;\[ x\left(\frac{y^2}{x^2} + 1\right) = k \implies x^2 + y^2 = kx \]&lt;br/&gt;Applying the initial condition \(x = 1\), \(y = \sqrt{3}\):&lt;br/&gt;\[ 1^2 + (\sqrt{3})^2 = k(1) \implies k = 4 \]&lt;br/&gt;Thus, the curve satisfies \(x^2 + y^2 = 4x\), or \((x - 2)^2 + y^2 = 4\). Since \(y &gt; 0\), we have \(f(x) = \sqrt{4x - x^2} = \sqrt{4 - (x - 2)^2}\).&lt;br/&gt;To verify which curve is upper on \([0, 2]\), observe that \((4x - x^2) - x^2 = 2x(2 - x) \ge 0\) for \(0 \le x \le 2\), so \(f(x) \ge x\) on \([0, 2]\), with intersections at \(x = 0\) and \(x = 2\).&lt;br/&gt;Therefore, the required area is:&lt;br/&gt;\[ A = \int_{0}^{2} \left(\sqrt{4 - (x - 2)^2} - x\right) dx \]&lt;br/&gt;For the first integral, substitute \(u = x - 2\) (\(du = dx\)):&lt;br/&gt;\[ \int_{0}^{2} \sqrt{4 - (x - 2)^2}\,dx = \int_{-2}^{0} \sqrt{4 - u^2}\,du = \left[ \frac{u}{2}\sqrt{4 - u^2} + 2\arcsin\left(\frac{u}{2}\right) \right]_{-2}^{0} = 0 - \left(0 + 2\left(-\frac{\pi}{2}\right)\right) = \pi \]&lt;br/&gt;For the second integral:&lt;br/&gt;\[ \int_{0}^{2} x\,dx = \left[ \frac{x^2}{2} \right]_{0}^{2} = 2 \]&lt;br/&gt;Hence, \(A = \pi - 2 \approx 3.14159 - 2 = 1.14159\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Geometrically, the curve is the upper semicircle of radius \(2\) centered at \((2, 0)\). The chord from \((0, 0)\) to \((2, 2)\) subtends an angle of \(\frac{\pi}{2}\) at the center, so the area of the circular segment above \(y = x\) is \(\frac{1}{4}\pi(2^2) - \frac{1}{2}(2)(2) = \pi - 2\), confirming the integration result. Truncated to two decimal places, the final answer is \(1.14\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.14</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:equation</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

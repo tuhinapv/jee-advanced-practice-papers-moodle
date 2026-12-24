@@ -1,0 +1,134 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q01 - Differential equation and definite integral</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y = f(x)\) be a differentiable function on \(\mathbb{R}\) satisfying the differential equation \[(x^2 + 1)\frac{dy}{dx} + 2xy = 4x^3 + 2x\] with \(f(0) = 2\). Find the value of the definite integral \[I = \int_{-1}^{1} \frac{f(x)}{1 + e^x} \, dx.\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(y = f(x)\), \(\mathbb{R}\) पर एक अवकलनीय फलन है जो अवकल समीकरण \[(x^2 + 1)\frac{dy}{dx} + 2xy = 4x^3 + 2x\] को संतुष्ट करता है, जहाँ \(f(0) = 2\) है। निश्चित समाकल \[I = \int_{-1}^{1} \frac{f(x)}{1 + e^x} \, dx\] का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a differentiable function \(y = f(x)\) on \(\mathbb{R}\) satisfying the first-order differential equation \((x^2 + 1)\frac{dy}{dx} + 2xy = 4x^3 + 2x\), with the initial condition \(f(0) = 2\). We need to evaluate \(I = \int_{-1}^{1} \frac{f(x)}{1 + e^x} \, dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x^2 + 1 &gt; 0\) for all \(x \in \mathbb{R}\), the differential equation is well-defined and linear on all of \(\mathbb{R}\). Standard real-valued calculus conventions apply.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Product rule for differentiation: \(\frac{d}{dx}\big[(x^2 + 1)y\big] = (x^2 + 1)\frac{dy}{dx} + 2xy\).&lt;br/&gt;2. Symmetry property of definite integrals: \(\int_{-a}^{a} g(x)\,dx = \int_{-a}^{a} g(-x)\,dx\).&lt;br/&gt;3. Standard integral: \(\int \frac{1}{x^2 + 1}\,dx = \tan^{-1} x + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Observe that the left-hand side of the differential equation is the exact derivative of \((x^2 + 1)y\): \[\frac{d}{dx}\big[(x^2 + 1)y\big] = 4x^3 + 2x.\] Integrating both sides with respect to \(x\), we obtain: \[(x^2 + 1)y = x^4 + x^2 + C.\] Substituting \(x = 0\) and \(y = f(0) = 2\): \[(0 + 1)(2) = 0 + 0 + C \implies C = 2.\] Thus, \[f(x) = \frac{x^4 + x^2 + 2}{x^2 + 1} = \frac{x^2(x^2 + 1) + 2}{x^2 + 1} = x^2 + \frac{2}{x^2 + 1}.\] Notice that \(f(-x) = (-x)^2 + \frac{2}{(-x)^2 + 1} = f(x)\), so \(f(x)\) is an even function.&lt;br/&gt;Now consider the integral: \[I = \int_{-1}^{1} \frac{f(x)}{1 + e^x} \, dx.\] Replacing \(x\) by \(-x\) (using \(\int_{-a}^{a} g(x)\,dx = \int_{-a}^{a} g(-x)\,dx\)): \[I = \int_{-1}^{1} \frac{f(-x)}{1 + e^{-x}} \, dx = \int_{-1}^{1} \frac{e^x f(x)}{1 + e^x} \, dx.\] Adding the two expressions for \(I\): \[2I = \int_{-1}^{1} \frac{(1 + e^x)f(x)}{1 + e^x} \, dx = \int_{-1}^{1} f(x) \, dx.\] Since \(f(x)\) is even, \(\int_{-1}^{1} f(x)\,dx = 2\int_{0}^{1} f(x)\,dx\), so: \[I = \int_{0}^{1} \left(x^2 + \frac{2}{x^2 + 1}\right) dx = \left[\frac{x^3}{3} + 2\tan^{-1} x\right]_{0}^{1} = \left(\frac{1}{3} + 2\cdot\frac{\pi}{4}\right) - 0 = \frac{1}{3} + \frac{\pi}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \((x^2 + 1)\left(x^2 + \frac{2}{x^2+1}\right) = x^4 + x^2 + 2\) yields \(4x^3 + 2x\), and at \(x = 0\), \(f(0) = 2\). Since \(f(x) &gt; 0\) on \([-1, 1]\) and \(1 + e^x &gt; 0\), \(I &gt; 0\), which matches \(\frac{1}{3} + \frac{\pi}{2} \approx 1.904\). The value of the integral is \(\frac{1}{3} + \frac{\pi}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(\mathbb{R}\) पर एक अवकलनीय फलन \(y = f(x)\) दिया गया है जो प्रथम कोटि के अवकल समीकरण \((x^2 + 1)\frac{dy}{dx} + 2xy = 4x^3 + 2x\) और प्रारंभिक शर्त \(f(0) = 2\) को संतुष्ट करता है। हमें \(I = \int_{-1}^{1} \frac{f(x)}{1 + e^x} \, dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि सभी \(x \in \mathbb{R}\) के लिए \(x^2 + 1 &gt; 0\) है, इसलिए अवकल समीकरण संपूर्ण \(\mathbb{R}\) पर सुपरिभाषित और रैखिक है। मानक वास्तविक कलन की परिपाटी लागू होती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. अवकलन का गुणनफल नियम: \(\frac{d}{dx}\big[(x^2 + 1)y\big] = (x^2 + 1)\frac{dy}{dx} + 2xy\)।&lt;br/&gt;2. निश्चित समाकल का सममिति गुणधर्म: \(\int_{-a}^{a} g(x)\,dx = \int_{-a}^{a} g(-x)\,dx\)।&lt;br/&gt;3. मानक समाकल: \(\int \frac{1}{x^2 + 1}\,dx = \tan^{-1} x + C\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;ध्यान दें कि अवकल समीकरण का बायाँ पक्ष \((x^2 + 1)y\) का सटीक अवकलज है: \[\frac{d}{dx}\big[(x^2 + 1)y\big] = 4x^3 + 2x.\] दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर: \[(x^2 + 1)y = x^4 + x^2 + C.\] \(x = 0\) तथा \(y = f(0) = 2\) रखने पर: \[(0 + 1)(2) = 0 + 0 + C \implies C = 2.\] अतः, \[f(x) = \frac{x^4 + x^2 + 2}{x^2 + 1} = \frac{x^2(x^2 + 1) + 2}{x^2 + 1} = x^2 + \frac{2}{x^2 + 1}.\] यहाँ \(f(-x) = (-x)^2 + \frac{2}{(-x)^2 + 1} = f(x)\) है, इसलिए \(f(x)\) एक सम फलन है।&lt;br/&gt;अब समाकल पर विचार करें: \[I = \int_{-1}^{1} \frac{f(x)}{1 + e^x} \, dx.\] गुणधर्म \(\int_{-a}^{a} g(x)\,dx = \int_{-a}^{a} g(-x)\,dx\) का उपयोग करते हुए \(x\) को \(-x\) से प्रतिस्थापित करने पर: \[I = \int_{-1}^{1} \frac{f(-x)}{1 + e^{-x}} \, dx = \int_{-1}^{1} \frac{e^x f(x)}{1 + e^x} \, dx.\] \(I\) के दोनों व्यंजकों को जोड़ने पर: \[2I = \int_{-1}^{1} \frac{(1 + e^x)f(x)}{1 + e^x} \, dx = \int_{-1}^{1} f(x) \, dx.\] चूँकि \(f(x)\) सम फलन है, \(\int_{-1}^{1} f(x)\,dx = 2\int_{0}^{1} f(x)\,dx\), अतः: \[I = \int_{0}^{1} \left(x^2 + \frac{2}{x^2 + 1}\right) dx = \left[\frac{x^3}{3} + 2\tan^{-1} x\right]_{0}^{1} = \left(\frac{1}{3} + 2\cdot\frac{\pi}{4}\right) - 0 = \frac{1}{3} + \frac{\pi}{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;\((x^2 + 1)\left(x^2 + \frac{2}{x^2+1}\right) = x^4 + x^2 + 2\) का अवकलन करने पर \(4x^3 + 2x\) प्राप्त होता है और \(x = 0\) पर \(f(0) = 2\) है। चूँकि \([-1, 1]\) पर \(f(x) &gt; 0\) और \(1 + e^x &gt; 0\) है, इसलिए \(I &gt; 0\) होना चाहिए, जो \(\frac{1}{3} + \frac{\pi}{2} \approx 1.904\) से मेल खाता है। समाकल का मान \(\frac{1}{3} + \frac{\pi}{2}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{1}{3} + \frac{\pi}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{1}{3} + \frac{\pi}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{2}{3} + \frac{\pi}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{1}{3} + \pi\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_Q02 - Vector triple product and geometric relations</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors in \(\mathbb{R}^3\) such that \(\vec{a} \cdot \vec{b} = \frac{1}{2}\). Let \(\vec{c}\) be a vector in \(\mathbb{R}^3\) satisfying \(\vec{c} \cdot \vec{a} = \frac{3}{2}\), \(\vec{c} \cdot \vec{b} = \frac{3}{2}\), and \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{2}\). Which of the following statements is/are correct?&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(\vec{a}\) और \(\vec{b}\), \(\mathbb{R}^3\) में दो मात्रक सदिश हैं इस प्रकार कि \(\vec{a} \cdot \vec{b} = \frac{1}{2}\) है। मान लीजिए \(\vec{c}\), \(\mathbb{R}^3\) में एक सदिश है जो \(\vec{c} \cdot \vec{a} = \frac{3}{2}\), \(\vec{c} \cdot \vec{b} = \frac{3}{2}\), और \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{2}\) को संतुष्ट करता है। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{a}, \vec{b} \in \mathbb{R}^3\) with \(|\vec{a}| = |\vec{b}| = 1\) and \(\vec{a} \cdot \vec{b} = \frac{1}{2}\). A vector \(\vec{c} \in \mathbb{R}^3\) satisfies \(\vec{c} \cdot \vec{a} = \frac{3}{2}\), \(\vec{c} \cdot \vec{b} = \frac{3}{2}\), and the scalar triple product \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{a}\) and \(\vec{b}\) are non-collinear unit vectors (\(\vec{a} \cdot \vec{b} = \frac{1}{2} \neq \pm 1\)), the set \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\) forms a basis of \(\mathbb{R}^3\), where \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Basis representation: \(\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b})\).&lt;br/&gt;2. Magnitude of cross product: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\).&lt;br/&gt;3. Vector triple product: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\).&lt;br/&gt;4. Scalar projection of \(\vec{c}\) onto \(\vec{u}\): \(\frac{\vec{c}\cdot\vec{u}}{|\vec{u}|}\).&lt;br/&gt;5. Area of triangle with adjacent sides \(\vec{p}\) and \(\vec{q}\): \(\frac{1}{2}|\vec{p} \times \vec{q}|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, compute \(|\vec{a} \times \vec{b}|^2 = 1 \cdot 1 - \left(\frac{1}{2}\right)^2 = \frac{3}{4}\).&lt;br/&gt;Express \(\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b})\). Taking the dot product with \(\vec{a}\) and \(\vec{b}\): \[\vec{c} \cdot \vec{a} = \alpha + \frac{1}{2}\beta = \frac{3}{2}, \qquad \vec{c} \cdot \vec{b} = \frac{1}{2}\alpha + \beta = \frac{3}{2}.\] Solving these two linear equations gives \(\alpha = 1\) and \(\beta = 1\).&lt;br/&gt;Next, using \([\vec{a}\;\vec{b}\;\vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c} = \gamma|\vec{a} \times \vec{b}|^2 = \frac{3}{4}\gamma = \frac{3}{2}\), we get \(\gamma = 2\).&lt;br/&gt;Hence, \(\vec{c} = \vec{a} + \vec{b} + 2(\vec{a} \times \vec{b})\).&lt;br/&gt;Now we evaluate each relation:&lt;br/&gt;1. Since \(\vec{a} + \vec{b}\) is orthogonal to \(\vec{a} \times \vec{b}\): \[|\vec{c}|^2 = |\vec{a} + \vec{b}|^2 + 4|\vec{a} \times \vec{b}|^2 = \left(1 + 1 + 2\cdot\frac{1}{2}\right) + 4\left(\frac{3}{4}\right) = 3 + 3 = 6,\] so \(|\vec{c}| = \sqrt{6}\). This confirms the relation \(|\vec{c}| = \sqrt{6}\).&lt;br/&gt;2. For the vector triple product: \[(\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{3}{2}\vec{b} - \frac{3}{2}\vec{a} = \frac{3}{2}(\vec{b} - \vec{a}),\] which is the negative of \(\frac{3}{2}(\vec{a} - \vec{b})\).&lt;br/&gt;3. For the scalar projection of \(\vec{c}\) onto \(\vec{a} + \vec{b}\): \[\frac{\vec{c} \cdot (\vec{a} + \vec{b})}{|\vec{a} + \vec{b}|} = \frac{\frac{3}{2} + \frac{3}{2}}{\sqrt{3}} = \frac{3}{\sqrt{3}} = \sqrt{3} \neq 3.\]&lt;br/&gt;4. For the triangle with adjacent sides \(\vec{c}\) and \(\vec{a} - \vec{b}\): \[\vec{c} \cdot (\vec{a} - \vec{b}) = \frac{3}{2} - \frac{3}{2} = 0,\] so \(\vec{c} \perp (\vec{a} - \vec{b})\). Also, \(|\vec{a} - \vec{b}| = \sqrt{1 + 1 - 2\cdot\frac{1}{2}} = 1\). Therefore, \[|\vec{c} \times (\vec{a} - \vec{b})| = |\vec{c}|\,|\vec{a} - \vec{b}|\sin\frac{\pi}{2} = \sqrt{6} \cdot 1 = \sqrt{6},\] and the area of the triangle is \(\frac{1}{2}|\vec{c} \times (\vec{a} - \vec{b})| = \frac{\sqrt{6}}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Direct substitution verifies \(\vec{c} \cdot \vec{a} = \frac{3}{2}\), \(\vec{c} \cdot \vec{b} = \frac{3}{2}\), and \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{2}\). The correct statements are that \(|\vec{c}| = \sqrt{6}\) and that the area of the triangle with adjacent sides \(\vec{c}\) and \(\vec{a} - \vec{b}\) is \(\frac{\sqrt{6}}{2}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें मात्रक सदिश \(\vec{a}, \vec{b} \in \mathbb{R}^3\) दिए गए हैं जहाँ \(|\vec{a}| = |\vec{b}| = 1\) और \(\vec{a} \cdot \vec{b} = \frac{1}{2}\) है। एक सदिश \(\vec{c} \in \mathbb{R}^3\) शर्तों \(\vec{c} \cdot \vec{a} = \frac{3}{2}\), \(\vec{c} \cdot \vec{b} = \frac{3}{2}\), तथा अदिश त्रिक गुणनफल \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{2}\) को संतुष्ट करता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(\vec{a}\) और \(\vec{b}\) असंरेख मात्रक सदिश हैं (\(\vec{a} \cdot \vec{b} = \frac{1}{2} \neq \pm 1\)), इसलिए समुच्चय \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\), \(\mathbb{R}^3\) का एक आधार बनाता है, जहाँ \(\vec{a} \times \vec{b}\), \(\vec{a}\) और \(\vec{b}\) दोनों के लंबवत है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. आधार निरूपण: \(\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b})\)।&lt;br/&gt;2. सदिश गुणनफल का परिमाण: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\)।&lt;br/&gt;3. सदिश त्रिक गुणनफल: \((\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{b}\cdot\vec{c})\vec{a}\)।&lt;br/&gt;4. \(\vec{c}\) का \(\vec{u}\) पर अदिश प्रक्षेप: \(\frac{\vec{c}\cdot\vec{u}}{|\vec{u}|}\)।&lt;br/&gt;5. आसन्न भुजाओं \(\vec{p}\) और \(\vec{q}\) वाले त्रिभुज का क्षेत्रफल: \(\frac{1}{2}|\vec{p} \times \vec{q}|\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सर्वप्रथम, \(|\vec{a} \times \vec{b}|^2 = 1 \cdot 1 - \left(\frac{1}{2}\right)^2 = \frac{3}{4}\)।&lt;br/&gt;मान लें \(\vec{c} = \alpha\vec{a} + \beta\vec{b} + \gamma(\vec{a} \times \vec{b})\)। \(\vec{a}\) और \(\vec{b}\) के साथ अदिश गुणनफल लेने पर: \[\vec{c} \cdot \vec{a} = \alpha + \frac{1}{2}\beta = \frac{3}{2}, \qquad \vec{c} \cdot \vec{b} = \frac{1}{2}\alpha + \beta = \frac{3}{2}.\] इन दोनों रैखिक समीकरणों को हल करने पर \(\alpha = 1\) और \(\beta = 1\) प्राप्त होता है।&lt;br/&gt;अब \([\vec{a}\;\vec{b}\;\vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c} = \gamma|\vec{a} \times \vec{b}|^2 = \frac{3}{4}\gamma = \frac{3}{2}\) से \(\gamma = 2\) प्राप्त होता है।&lt;br/&gt;अतः \(\vec{c} = \vec{a} + \vec{b} + 2(\vec{a} \times \vec{b})\)।&lt;br/&gt;अब प्रत्येक संबंध की जाँच करते हैं:&lt;br/&gt;1. चूँकि \(\vec{a} + \vec{b}\), \(\vec{a} \times \vec{b}\) के लंबवत है: \[|\vec{c}|^2 = |\vec{a} + \vec{b}|^2 + 4|\vec{a} \times \vec{b}|^2 = \left(1 + 1 + 2\cdot\frac{1}{2}\right) + 4\left(\frac{3}{4}\right) = 3 + 3 = 6,\] इसलिए \(|\vec{c}| = \sqrt{6}\)। यह संबंध \(|\vec{c}| = \sqrt{6}\) की पुष्टि करता है।&lt;br/&gt;2. सदिश त्रिक गुणनफल के लिए: \[(\vec{a} \times \vec{b}) \times \vec{c} = (\vec{a} \cdot \vec{c})\vec{b} - (\vec{b} \cdot \vec{c})\vec{a} = \frac{3}{2}\vec{b} - \frac{3}{2}\vec{a} = \frac{3}{2}(\vec{b} - \vec{a}),\] जो \(\frac{3}{2}(\vec{a} - \vec{b})\) का ऋणात्मक है।&lt;br/&gt;3. \(\vec{c}\) का \(\vec{a} + \vec{b}\) पर अदिश प्रक्षेप: \[\frac{\vec{c} \cdot (\vec{a} + \vec{b})}{|\vec{a} + \vec{b}|} = \frac{\frac{3}{2} + \frac{3}{2}}{\sqrt{3}} = \frac{3}{\sqrt{3}} = \sqrt{3} \neq 3.\]&lt;br/&gt;4. आसन्न भुजाओं \(\vec{c}\) और \(\vec{a} - \vec{b}\) वाले त्रिभुज के लिए: \[\vec{c} \cdot (\vec{a} - \vec{b}) = \frac{3}{2} - \frac{3}{2} = 0,\] अतः \(\vec{c} \perp (\vec{a} - \vec{b})\)। साथ ही \(|\vec{a} - \vec{b}| = \sqrt{1 + 1 - 2\cdot\frac{1}{2}} = 1\)। इसलिए, \[|\vec{c} \times (\vec{a} - \vec{b})| = |\vec{c}|\,|\vec{a} - \vec{b}|\sin\frac{\pi}{2} = \sqrt{6} \cdot 1 = \sqrt{6},\] और त्रिभुज का क्षेत्रफल \(\frac{1}{2}|\vec{c} \times (\vec{a} - \vec{b})| = \frac{\sqrt{6}}{2}\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सीधे प्रतिस्थापन से \(\vec{c} \cdot \vec{a} = \frac{3}{2}\), \(\vec{c} \cdot \vec{b} = \frac{3}{2}\), और \([\vec{a}\;\vec{b}\;\vec{c}] = \frac{3}{2}\) सत्यापित होते हैं। सही कथन यह हैं कि \(|\vec{c}| = \sqrt{6}\) है और आसन्न भुजाओं \(\vec{c}\) तथा \(\vec{a} - \vec{b}\) वाले त्रिभुज का क्षेत्रफल \(\frac{\sqrt{6}}{2}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{c}| = \sqrt{6}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\((\vec{a} \times \vec{b}) \times \vec{c} = \frac{3}{2}(\vec{a} - \vec{b})\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;The scalar projection of \(\vec{c}\) onto \(\vec{a} + \vec{b}\) is \(3\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The area of the triangle having \(\vec{c}\) and \(\vec{a} - \vec{b}\) as two adjacent sides is \(\frac{\sqrt{6}}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_Q03 - Functional integral equation and definite integral</text></name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(f : (0, \infty) \to \mathbb{R}\) be a continuous function satisfying \[\int_{1}^{x} \frac{f(t)}{t} \, dt - \int_{1}^{1/x} t f(t) \, dt = 8x - \frac{8}{3x^3} - \frac{16}{3}\] for all \(x &gt; 0\). Find the value of the definite integral \[\int_{1/2}^{2} f(x) \, dx.\]&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;मान लीजिए \(f : (0, \infty) \to \mathbb{R}\) एक सतत फलन है जो सभी \(x &gt; 0\) के लिए \[\int_{1}^{x} \frac{f(t)}{t} \, dt - \int_{1}^{1/x} t f(t) \, dt = 8x - \frac{8}{3x^3} - \frac{16}{3}\] को संतुष्ट करता है। निश्चित समाकल \[\int_{1/2}^{2} f(x) \, dx\] का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a continuous function \(f: (0, \infty) \to \mathbb{R}\) satisfying the integral equation \[\int_{1}^{x} \frac{f(t)}{t} \, dt - \int_{1}^{1/x} t f(t) \, dt = 8x - \frac{8}{3x^3} - \frac{16}{3}\] for all \(x &gt; 0\). We need to find the value of \(J = \int_{1/2}^{2} f(x) \, dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is continuous on \((0, \infty)\), both \(\frac{f(t)}{t}\) and \(t f(t)\) are continuous on \((0, \infty)\), so the integrals are differentiable functions of \(x\) for all \(x &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Leibniz rule (Fundamental Theorem of Calculus): \[\frac{d}{dx} \int_{a}^{g(x)} h(t) \, dt = h(g(x)) g'(x).\]&lt;br/&gt;2. Substitution in definite integrals: \(u = \frac{1}{x}\) transforms \(\int_{1/2}^{2} \frac{1}{x^2} f\left(\frac{1}{x}\right) dx\) into \(\int_{1/2}^{2} f(u)\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Differentiating both sides of the given equation with respect to \(x\) using the Leibniz rule: \[\frac{f(x)}{x} - \left[\frac{1}{x} f\left(\frac{1}{x}\right)\right] \frac{d}{dx}\left(\frac{1}{x}\right) = 8 + \frac{8}{x^4}.\] Since \(\frac{d}{dx}\left(\frac{1}{x}\right) = -\frac{1}{x^2}\), this becomes: \[\frac{f(x)}{x} + \frac{1}{x^3} f\left(\frac{1}{x}\right) = 8 + \frac{8}{x^4}.\] Multiplying both sides by \(x &gt; 0\): \[f(x) + \frac{1}{x^2} f\left(\frac{1}{x}\right) = 8x + \frac{8}{x^3}.\] Now let \(J = \int_{1/2}^{2} f(x) \, dx\). Consider the integral \(\int_{1/2}^{2} \frac{1}{x^2} f\left(\frac{1}{x}\right) dx\). Substituting \(u = \frac{1}{x}\), we have \(du = -\frac{1}{x^2} dx\); when \(x = \frac{1}{2}\), \(u = 2\), and when \(x = 2\), \(u = \frac{1}{2}\). Thus: \[\int_{1/2}^{2} \frac{1}{x^2} f\left(\frac{1}{x}\right) dx = \int_{2}^{1/2} f(u) (-du) = \int_{1/2}^{2} f(u) \, du = J.\] Integrating the relation \(f(x) + \frac{1}{x^2} f\left(\frac{1}{x}\right) = 8x + \frac{8}{x^3}\) from \(x = \frac{1}{2}\) to \(x = 2\): \[J + J = \int_{1/2}^{2} \left(8x + \frac{8}{x^3}\right) dx = \left[4x^2 - \frac{4}{x^2}\right]_{1/2}^{2}.\] Evaluating at the limits: \[2J = \left(4(4) - \frac{4}{4}\right) - \left(4\left(\frac{1}{4}\right) - \frac{4}{1/4}\right) = (16 - 1) - (1 - 16) = 15 - (-15) = 30.\] Therefore, \(J = \frac{30}{2} = 15\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a consistency check, \(f(x) = 8x\) satisfies the original equation since \(\int_1^x 8\,dt - \int_1^{1/x} 8t^2\,dt = 8(x - 1) - \frac{8}{3}\left(\frac{1}{x^3} - 1\right) = 8x - \frac{8}{3x^3} - \frac{16}{3}\), and \(\int_{1/2}^2 8x\,dx = [4x^2]_{1/2}^2 = 16 - 1 = 15\). The final answer is \(15\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें एक सतत फलन \(f: (0, \infty) \to \mathbb{R}\) दिया गया है जो सभी \(x &gt; 0\) के लिए समाकल समीकरण \[\int_{1}^{x} \frac{f(t)}{t} \, dt - \int_{1}^{1/x} t f(t) \, dt = 8x - \frac{8}{3x^3} - \frac{16}{3}\] को संतुष्ट करता है। हमें \(J = \int_{1/2}^{2} f(x) \, dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि \(f\), \((0, \infty)\) पर सतत है, इसलिए \(\frac{f(t)}{t}\) और \(t f(t)\) दोनों \((0, \infty)\) पर सतत हैं, जिससे दोनों समाकल सभी \(x &gt; 0\) के लिए \(x\) के अवकलनीय फलन हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;1. लाइबनिट्ज़ नियम (कलन का मूलभूत प्रमेय): \[\frac{d}{dx} \int_{a}^{g(x)} h(t) \, dt = h(g(x)) g'(x).\]&lt;br/&gt;2. निश्चित समाकल में प्रतिस्थापन: \(u = \frac{1}{x}\) रखने पर \(\int_{1/2}^{2} \frac{1}{x^2} f\left(\frac{1}{x}\right) dx\) का मान \(\int_{1/2}^{2} f(u)\,du\) में परिवर्तित हो जाता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;लाइबनिट्ज़ नियम का उपयोग करके दिए गए समीकरण के दोनों पक्षों का \(x\) के सापेक्ष अवकलन करने पर: \[\frac{f(x)}{x} - \left[\frac{1}{x} f\left(\frac{1}{x}\right)\right] \frac{d}{dx}\left(\frac{1}{x}\right) = 8 + \frac{8}{x^4}.\] चूँकि \(\frac{d}{dx}\left(\frac{1}{x}\right) = -\frac{1}{x^2}\) है, अतः: \[\frac{f(x)}{x} + \frac{1}{x^3} f\left(\frac{1}{x}\right) = 8 + \frac{8}{x^4}.\] दोनों पक्षों को \(x &gt; 0\) से गुणा करने पर: \[f(x) + \frac{1}{x^2} f\left(\frac{1}{x}\right) = 8x + \frac{8}{x^3}.\] अब मान लें \(J = \int_{1/2}^{2} f(x) \, dx\)। समाकल \(\int_{1/2}^{2} \frac{1}{x^2} f\left(\frac{1}{x}\right) dx\) में \(u = \frac{1}{x}\) प्रतिस्थापित करने पर \(du = -\frac{1}{x^2} dx\) प्राप्त होता है; जब \(x = \frac{1}{2}\) तब \(u = 2\), और जब \(x = 2\) तब \(u = \frac{1}{2}\)। अतः: \[\int_{1/2}^{2} \frac{1}{x^2} f\left(\frac{1}{x}\right) dx = \int_{2}^{1/2} f(u) (-du) = \int_{1/2}^{2} f(u) \, du = J.\] संबंध \(f(x) + \frac{1}{x^2} f\left(\frac{1}{x}\right) = 8x + \frac{8}{x^3}\) का \(x = \frac{1}{2}\) से \(x = 2\) तक समाकलन करने पर: \[J + J = \int_{1/2}^{2} \left(8x + \frac{8}{x^3}\right) dx = \left[4x^2 - \frac{4}{x^2}\right]_{1/2}^{2}.\] सीमाओं पर मान रखने पर: \[2J = \left(4(4) - \frac{4}{4}\right) - \left(4\left(\frac{1}{4}\right) - \frac{4}{1/4}\right) = (16 - 1) - (1 - 16) = 15 - (-15) = 30.\] इसलिए, \(J = \frac{30}{2} = 15\)।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;सत्यापन के लिए, \(f(x) = 8x\) मूल समीकरण को संतुष्ट करता है क्योंकि \(\int_1^x 8\,dt - \int_1^{1/x} 8t^2\,dt = 8(x - 1) - \frac{8}{3}\left(\frac{1}{x^3} - 1\right) = 8x - \frac{8}{3x^3} - \frac{16}{3}\), और \(\int_{1/2}^2 8x\,dx = [4x^2]_{1/2}^2 = 16 - 1 = 15\) है। अंतिम उत्तर \(15\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>15</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

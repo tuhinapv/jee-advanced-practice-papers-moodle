@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Definite integral of rational trigonometric function</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Evaluate the definite integral \[I = \int_{0}^{\pi} \frac{x \sin x}{3 + \sin^2 x} \, dx.\]&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate the definite integral \(I = \int_{0}^{\pi} \frac{x \sin x}{3 + \sin^2 x} \, dx\) over the interval \([0, \pi]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The integrand \(f(x) = \frac{x \sin x}{3 + \sin^2 x}\) is continuous on \([0, \pi]\), and the denominator \(3 + \sin^2 x \ge 3 &amp;gt; 0\) everywhere on the interval.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Reflection property of definite integrals: \(\int_{0}^{a} g(x) \, dx = \int_{0}^{a} g(a - x) \, dx\).&lt;br/&gt;2. Symmetry property on \([0, \pi]\): if \(h(\pi - x) = h(x)\), then \(\int_{0}^{\pi} h(x) \, dx = 2\int_{0}^{\pi/2} h(x) \, dx\).&lt;br/&gt;3. Pythagorean identity: \(\sin^2 x = 1 - \cos^2 x\).&lt;br/&gt;4. Standard integral: \(\int \frac{du}{a^2 - u^2} = \frac{1}{2a} \ln\left|\frac{a + u}{a - u}\right| + C\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Applying the reflection property \(x \mapsto \pi - x\) to \(I\): \[I = \int_{0}^{\pi} \frac{(\pi - x)\sin(\pi - x)}{3 + \sin^2(\pi - x)} \, dx = \int_{0}^{\pi} \frac{(\pi - x)\sin x}{3 + \sin^2 x} \, dx.\] Adding this to the original expression for \(I\) gives: \[2I = \pi \int_{0}^{\pi} \frac{\sin x}{3 + \sin^2 x} \, dx.\] Since \(\frac{\sin(\pi - x)}{3 + \sin^2(\pi - x)} = \frac{\sin x}{3 + \sin^2 x}\), the integrand is symmetric about \(x = \frac{\pi}{2}\), so: \[2I = 2\pi \int_{0}^{\pi/2} \frac{\sin x}{3 + \sin^2 x} \, dx \implies I = \pi \int_{0}^{\pi/2} \frac{\sin x}{4 - \cos^2 x} \, dx.\] Let \(u = \cos x\), so \(du = -\sin x \, dx\). When \(x = 0\), \(u = 1\), and when \(x = \frac{\pi}{2}\), \(u = 0\). Thus: \[I = \pi \int_{1}^{0} \frac{-du}{4 - u^2} = \pi \int_{0}^{1} \frac{du}{4 - u^2}.\] Evaluating the standard integral with \(a = 2\): \[I = \pi \left[ \frac{1}{4} \ln\left(\frac{2 + u}{2 - u}\right) \right]_{0}^{1} = \frac{\pi}{4} \left( \ln\left(\frac{3}{1}\right) - \ln\left(\frac{2}{2}\right) \right) = \frac{\pi}{4}\ln 3.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(0 \le x \sin x \le \pi \sin x\) and \(3 \le 3 + \sin^2 x \le 4\), the integral must satisfy \(\frac{\pi}{4}\int_0^\pi \sin x\,dx \le I \le \frac{\pi}{3}\int_0^\pi \sin x\,dx\), i.e., \(\frac{\pi}{2} \approx 1.57\)? Wait—more tightly, using the average value \(\frac{\pi}{2}\) of \(x\), \(I \approx \frac{\pi}{2}\cdot\frac{2}{3.5} \approx 0.90\), and \(\frac{\pi}{4}\ln 3 \approx 0.863\), which is consistent. Therefore, the value of the integral is \(\frac{\pi}{4}\ln 3\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{2}\ln 3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{4}\ln 3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{8}\ln 3\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi}{4}\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:single-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLE_CORRECT_Q02 - Vector decomposition and triple product properties</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{p}\) and \(\vec{q}\) be two non-collinear unit vectors in \(\mathbb{R}^3\) such that \(\vec{p} \cdot \vec{q} = \frac{1}{2}\). Suppose \(\vec{r}\) is a vector satisfying \(\vec{r} \cdot \vec{p} = 1\), \(\vec{r} \cdot \vec{q} = 2\), and \(|\vec{r}| = \sqrt{7}\). Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given unit vectors \(\vec{p}, \vec{q}\) with \(|\vec{p}| = |\vec{q}| = 1\) and \(\vec{p} \cdot \vec{q} = \frac{1}{2}\). The vector \(\vec{r}\) satisfies \(\vec{r} \cdot \vec{p} = 1\), \(\vec{r} \cdot \vec{q} = 2\), and \(|\vec{r}| = \sqrt{7}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\vec{p}\) and \(\vec{q}\) are non-collinear, the vectors \(\vec{p}\), \(\vec{q}\), and \(\vec{p} \times \vec{q}\) are linearly independent and form a basis for \(\mathbb{R}^3\). Thus, we can uniquely express \(\vec{r} = \alpha \vec{p} + \beta \vec{q} + \gamma (\vec{p} \times \vec{q})\) for some real scalars \(\alpha, \beta, \gamma\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Orthogonality of cross product: \(\vec{p} \cdot (\vec{p} \times \vec{q}) = 0\) and \(\vec{q} \cdot (\vec{p} \times \vec{q}) = 0\).&lt;br/&gt;2. Magnitude of cross product: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).&lt;br/&gt;3. Volume of a tetrahedron with coterminous edges \(\vec{p}, \vec{q}, \vec{r}\): \(V = \frac{1}{6}|[\vec{p}\ \vec{q}\ \vec{r}]|\).&lt;br/&gt;4. Vector triple product identity: \((\vec{r} \times \vec{p}) \times \vec{q} = (\vec{r} \cdot \vec{q})\vec{p} - (\vec{p} \cdot \vec{q})\vec{r}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Taking the dot product of \(\vec{r} = \alpha \vec{p} + \beta \vec{q} + \gamma (\vec{p} \times \vec{q})\) with \(\vec{p}\) and \(\vec{q}\) respectively: \[\vec{r} \cdot \vec{p} = \alpha|\vec{p}|^2 + \beta(\vec{p} \cdot \vec{q}) = \alpha + \frac{1}{2}\beta = 1,\] \[\vec{r} \cdot \vec{q} = \alpha(\vec{p} \cdot \vec{q}) + \beta|\vec{q}|^2 = \frac{1}{2}\alpha + \beta = 2.\] Multiplying the second equation by \(2\) gives \(\alpha + 2\beta = 4\). Subtracting the first equation yields \(\frac{3}{2}\beta = 3 \implies \beta = 2\), and consequently \(\alpha = 0\). Thus, \(\vec{r} = 2\vec{q} + \gamma (\vec{p} \times \vec{q})\).&lt;br/&gt;The projection of \(\vec{r}\) onto the plane containing \(\vec{p}\) and \(\vec{q}\) is \(\alpha \vec{p} + \beta \vec{q} = 2\vec{q}\), whose magnitude is \(|2\vec{q}| = 2\).&lt;br/&gt;Next, compute \(|\vec{p} \times \vec{q}|^2 = 1^2 \cdot 1^2 - \left(\frac{1}{2}\right)^2 = \frac{3}{4}\). Since \(\vec{q} \perp (\vec{p} \times \vec{q})\): \[|\vec{r}|^2 = |2\vec{q}|^2 + \gamma^2 |\vec{p} \times \vec{q}|^2 \implies 7 = 4 + \frac{3}{4}\gamma^2 \implies \gamma^2 = 4 \implies \gamma = \pm 2.\] Hence, the scalar triple product is \([\vec{p}\ \vec{q}\ \vec{r}] = (\vec{p} \times \vec{q}) \cdot \vec{r} = \gamma |\vec{p} \times \vec{q}|^2 = \pm 2 \cdot \frac{3}{4} = \pm \frac{3}{2}\). The volume of the tetrahedron with coterminous edges \(\vec{p}, \vec{q}, \vec{r}\) is \(V = \frac{1}{6}\left|\pm \frac{3}{2}\right| = \frac{1}{4}\).&lt;br/&gt;For the cross product \(\vec{r} \times \vec{p}\): \[|\vec{r} \times \vec{p}| = \sqrt{|\vec{r}|^2|\vec{p}|^2 - (\vec{r} \cdot \vec{p})^2} = \sqrt{7 \cdot 1 - 1^2} = \sqrt{6}.\] For the vector triple product: \[(\vec{r} \times \vec{p}) \times \vec{q} = (\vec{r} \cdot \vec{q})\vec{p} - (\vec{p} \cdot \vec{q})\vec{r} = 2\vec{p} - \frac{1}{2}\vec{r},\] whose squared magnitude is \(\left|2\vec{p} - \frac{1}{2}\vec{r}\right|^2 = 4|\vec{p}|^2 + \frac{1}{4}|\vec{r}|^2 - 2(\vec{p} \cdot \vec{r}) = 4 + \frac{7}{4} - 2 = \frac{15}{4}\), so \(|(\vec{r} \times \vec{p}) \times \vec{q}| = \frac{\sqrt{15}}{2}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;All dot products and magnitudes are consistent with \(\vec{r} = 2\vec{q} \pm 2(\vec{p} \times \vec{q})\). The correct statements are that the volume of the tetrahedron having \(\vec{p}, \vec{q}, \vec{r}\) as coterminous edges is \(\frac{1}{4}\) and that the projection of \(\vec{r}\) onto the plane containing \(\vec{p}\) and \(\vec{q}\) has magnitude \(2\). The values \(\frac{\sqrt{13}}{2}\) for \(|(\vec{r} \times \vec{p}) \times \vec{q}|\) and \(\sqrt{5}\) for \(|\vec{r} \times \vec{p}|\) are incorrect because the true values are \(\frac{\sqrt{15}}{2}\) and \(\sqrt{6}\), respectively.&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The volume of the tetrahedron having \(\vec{p}\), \(\vec{q}\), and \(\vec{r}\) as coterminous edges is \(\frac{1}{4}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|(\vec{r} \times \vec{p}) \times \vec{q}| = \frac{\sqrt{13}}{2}\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The projection of \(\vec{r}\) onto the plane containing \(\vec{p}\) and \(\vec{q}\) has magnitude \(2\).&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{r} \times \vec{p}| = \sqrt{5}\).&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:one-or-more-than-one-correct-option</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_NUMERICAL_ANSWER_Q03 - Infinite series of definite integrals</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;For each positive integer \(n \ge 1\), let \[I_n = \int_{0}^{1} x^n (1 - x)^3 \, dx.\] Find the value of \(27 \sum_{n=1}^{\infty} I_n\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the sequence of definite integrals \(I_n = \int_{0}^{1} x^n (1 - x)^3 \, dx\) for \(n \ge 1\), and we need to evaluate \(27 \sum_{n=1}^{\infty} I_n\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For every \(x \in [0, 1)\) and \(n \ge 1\), the integrand \(x^n(1 - x)^3\) is non-negative, so we may interchange the infinite summation and the definite integral (or equivalently, evaluate \(I_n\) explicitly and sum the resulting telescoping series).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Sum of an infinite geometric series: \(\sum_{n=1}^{\infty} x^n = \frac{x}{1 - x}\) for \(|x| &amp;lt; 1\).&lt;br/&gt;2. Power rule for definite integration: \(\int_{0}^{1} x^k \, dx = \frac{1}{k + 1}\) for \(k \ge 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Interchanging the summation and integration on \([0, 1)\): \[\sum_{n=1}^{\infty} I_n = \int_{0}^{1} \left(\sum_{n=1}^{\infty} x^n\right) (1 - x)^3 \, dx = \int_{0}^{1} \frac{x}{1 - x} (1 - x)^3 \, dx = \int_{0}^{1} x(1 - x)^2 \, dx.\] Expanding the integrand: \[\int_{0}^{1} x(1 - 2x + x^2) \, dx = \int_{0}^{1} (x - 2x^2 + x^3) \, dx = \left[ \frac{x^2}{2} - \frac{2x^3}{3} + \frac{x^4}{4} \right]_{0}^{1} = \frac{1}{2} - \frac{2}{3} + \frac{1}{4} = \frac{6 - 8 + 3}{12} = \frac{1}{12}.\] Multiplying by \(27\): \[27 \sum_{n=1}^{\infty} I_n = \frac{27}{12} = \frac{9}{4} = 2.25.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;As a check using explicit integration, expanding \((1 - x)^3 = 1 - 3x + 3x^2 - x^3\) gives \(I_n = \frac{1}{n+1} - \frac{3}{n+2} + \frac{3}{n+3} - \frac{1}{n+4} = \left(\frac{1}{n+1} - \frac{1}{n+2}\right) - 2\left(\frac{1}{n+2} - \frac{1}{n+3}\right) + \left(\frac{1}{n+3} - \frac{1}{n+4}\right)\). Summing from \(n = 1\) to \(\infty\) telescopes to \(\frac{1}{2} - \frac{2}{3} + \frac{1}{4} = \frac{1}{12}\), confirming \(27 \sum_{n=1}^{\infty} I_n = 2.25\). The final answer is \(2.25\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>section:numerical-value</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

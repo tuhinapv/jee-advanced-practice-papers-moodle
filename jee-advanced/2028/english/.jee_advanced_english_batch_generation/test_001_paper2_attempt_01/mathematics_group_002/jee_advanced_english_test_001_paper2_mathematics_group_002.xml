@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/full-length-mock-papers/jee-advanced/2028/english</text>
+    </category>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_CALCULATION_MCQ_Q01 - Definite integral of differential equation solution</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation&lt;/p&gt;
+&lt;p&gt;\[x \frac{dy}{dx} + 2y = x^2 \ln x, \quad x &amp;gt; 0,\]&lt;/p&gt;
+&lt;p&gt;subject to the initial condition \(y(1) = -\frac{1}{16}\). Then the value of the definite integral \(\int_{1}^{e} y(x)\,dx\) is&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order ordinary differential equation \(x \frac{dy}{dx} + 2y = x^2 \ln x\) for \(x \in (0, \infty)\), with the initial condition \(y(1) = -\frac{1}{16}\). We need to evaluate the definite integral \(\int_{1}^{e} y(x)\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since the domain is \((0, \infty)\), \(x &amp;gt; 0\), so division by \(x\) is valid and \(\ln x\) is real-valued and smooth on \([1, e]\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A first-order linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\) has the integrating factor \(\mu(x) = e^{\int P(x)\,dx}\), and its general solution is given by \(\mu(x)y = \int \mu(x)Q(x)\,dx + C\). Integration by parts states that \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing the given differential equation by \(x\) yields the standard linear form:
+\[\frac{dy}{dx} + \frac{2}{x}y = x \ln x.\]
+The integrating factor is
+\[\mu(x) = e^{\int \frac{2}{x}\,dx} = e^{2\ln x} = x^2.\]
+Multiplying both sides by \(x^2\), we obtain
+\[\frac{d}{dx}\left(x^2 y\right) = x^3 \ln x.\]
+Integrating both sides with respect to \(x\) using integration by parts with \(u = \ln x\) and \(dv = x^3\,dx\) (so \(du = \frac{1}{x}\,dx\) and \(v = \frac{x^4}{4}\)):
+\[x^2 y = \frac{x^4}{4}\ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\,dx = \frac{x^4}{4}\ln x - \frac{x^4}{16} + C.\]
+Applying the initial condition \(y(1) = -\frac{1}{16}\):
+\[1^2 \left(-\frac{1}{16}\right) = 0 - \frac{1}{16} + C \implies C = 0.\]
+Thus, the particular solution is
+\[y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}.\]
+Now we compute the required definite integral:
+\[\int_{1}^{e} y(x)\,dx = \frac{1}{4}\int_{1}^{e} x^2 \ln x\,dx - \frac{1}{16}\int_{1}^{e} x^2\,dx.\]
+Evaluating the first integral by parts with \(u = \ln x\) and \(dv = x^2\,dx\):
+\[\int_{1}^{e} x^2 \ln x\,dx = \left[\frac{x^3}{3}\ln x - \frac{x^3}{9}\right]_{1}^{e} = \left(\frac{e^3}{3} - \frac{e^3}{9}\right) - \left(0 - \frac{1}{9}\right) = \frac{2e^3 + 1}{9}.\]
+Evaluating the second integral:
+\[\int_{1}^{e} x^2\,dx = \left[\frac{x^3}{3}\right]_{1}^{e} = \frac{e^3 - 1}{3}.\]
+Combining both results:
+\[\int_{1}^{e} y(x)\,dx = \frac{1}{4}\left(\frac{2e^3 + 1}{9}\right) - \frac{1}{16}\left(\frac{e^3 - 1}{3}\right) = \frac{8e^3 + 4 - 3e^3 + 3}{144} = \frac{5e^3 + 7}{144}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Differentiating \(y(x) = \frac{x^2}{4}\ln x - \frac{x^2}{16}\) gives \(y'(x) = \frac{x}{2}\ln x + \frac{x}{4} - \frac{x}{8} = \frac{x}{2}\ln x + \frac{x}{8}\), so \(xy'(x) + 2y(x) = \left(\frac{x^2}{2}\ln x + \frac{x^2}{8}\right) + \left(\frac{x^2}{2}\ln x - \frac{x^2}{8}\right) = x^2 \ln x\), confirming the solution. On \([1, e]\), \(y(1) = -\frac{1}{16}\) and \(y(e) = \frac{3e^2}{16} &amp;gt; 0\), and \(\frac{5e^3 + 7}{144} \approx 0.746\), which is consistent with the positive area dominating on \([1, e]\). Therefore, the value of the definite integral is \(\frac{5e^3 + 7}{144}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5e^3 - 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{7e^3 + 5}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{5e^3 + 7}{144}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{5e^3 + 1}{72}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:calculation-mcq</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-1</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="bsconditional">
+    <name>
+      <text>[ch008-integral-calculus] JEE_ADVANCED_MATHEMATICS_INTEGRAL_CALCULUS_MULTIPLE_CORRECT_Q02 - Properties of rational function definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Consider the function \(f : \mathbb{R} \to \mathbb{R}\) defined by&lt;/p&gt;
+&lt;p&gt;\[f(x) = \int_{0}^{x} \frac{t^2 - 1}{t^4 + t^2 + 1}\,dt.\]&lt;/p&gt;
+&lt;p&gt;Which of the following statements is/are correct?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The function \(f(x)\) is defined for all \(x \in \mathbb{R}\) as \(f(x) = \int_{0}^{x} \frac{t^2 - 1}{t^4 + t^2 + 1}\,dt\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Notice that \(t^4 + t^2 + 1 = (t^2 + t + 1)(t^2 - t + 1)\). Since \(t^2 + t + 1 = \left(t + \frac{1}{2}\right)^2 + \frac{3}{4} &amp;gt; 0\) and \(t^2 - t + 1 = \left(t - \frac{1}{2}\right)^2 + \frac{3}{4} &amp;gt; 0\) for all \(t \in \mathbb{R}\), the integrand is continuous and infinitely differentiable everywhere on \(\mathbb{R}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Fundamental Theorem of Calculus, \(f'(x) = \frac{x^2 - 1}{x^4 + x^2 + 1}\) and \(f(0) = 0\). Algebraic factorization \(t^4 + t^2 + 1 = (t^2 + t + 1)(t^2 - t + 1)\) allows direct integration via logarithmic antiderivatives.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Observe the derivative of \(\frac{1}{2}\ln\left(\frac{t^2 - t + 1}{t^2 + t + 1}\right)\):
+\[\frac{d}{dt}\left[\frac{1}{2}\ln\left(\frac{t^2 - t + 1}{t^2 + t + 1}\right)\right] = \frac{1}{2}\left(\frac{2t - 1}{t^2 - t + 1} - \frac{2t + 1}{t^2 + t + 1}\right) = \frac{(2t - 1)(t^2 + t + 1) - (2t + 1)(t^2 - t + 1)}{2(t^4 + t^2 + 1)}.\]
+Expanding the numerator gives \((2t^3 + t^2 + t - 1) - (2t^3 - t^2 + t + 1) = 2(t^2 - 1)\), so the derivative equals \(\frac{t^2 - 1}{t^4 + t^2 + 1}\). Evaluating from \(0\) to \(x\) gives:
+\[f(x) = \frac{1}{2}\ln\left(\frac{x^2 - x + 1}{x^2 + x + 1}\right).\]
+Now we test each property:
+&lt;br/&gt;1. Functional relation for \(x \neq 0\):
+\[f\!\left(\frac{1}{x}\right) = \frac{1}{2}\ln\left(\frac{x^{-2} - x^{-1} + 1}{x^{-2} + x^{-1} + 1}\right) = \frac{1}{2}\ln\left(\frac{1 - x + x^2}{1 + x + x^2}\right) = f(x).\]
+Thus, \(f(x) = f\!\left(\frac{1}{x}\right)\) holds for all \(x \neq 0\).
+&lt;br/&gt;2. Global extrema on \(\mathbb{R}\):
+From \(f'(x) = \frac{x^2 - 1}{x^4 + x^2 + 1}\), the critical points are \(x = -1\) and \(x = 1\). For \(x \in (-\infty, -1)\), \(f'(x) &amp;gt; 0\); for \(x \in (-1, 1)\), \(f'(x) &amp;lt; 0\); and for \(x \in (1, \infty)\), \(f'(x) &amp;gt; 0\). Also, \(\lim_{x \to \pm\infty} f(x) = \frac{1}{2}\ln(1) = 0\). At \(x = 1\), \(f(1) = \frac{1}{2}\ln\left(\frac{1}{3}\right) = -\frac{1}{2}\ln 3\), and at \(x = -1\), \(f(-1) = \frac{1}{2}\ln 3\). Therefore, the global minimum value of \(f(x)\) on \(\mathbb{R}\) is \(-\frac{1}{2}\ln 3\).
+&lt;br/&gt;3. Points of inflection:
+Differentiating \(f'(x)\) gives
+\[f''(x) = \frac{2x(x^4 + x^2 + 1) - (x^2 - 1)(4x^3 + 2x)}{(x^4 + x^2 + 1)^2} = \frac{-2x(x^4 - 2x^2 - 2)}{(x^4 + x^2 + 1)^2}.\]
+The equation \(x^4 - 2x^2 - 2 = 0\) yields \(x^2 = 1 + \sqrt{3}\) (since \(1 - \sqrt{3} &amp;lt; 0\)), giving real roots \(x = \pm\sqrt{1 + \sqrt{3}}\) in addition to \(x = 0\). Because \(f''(x)\) changes sign at each of \(x = -\sqrt{1 + \sqrt{3}}\), \(x = 0\), and \(x = \sqrt{1 + \sqrt{3}}\), \(f(x)\) has three points of inflection, not one.
+&lt;br/&gt;4. Parity and definite integral \(\int_{-2}^{2} x\,f(x)\,dx\):
+Since \(f(-x) = \frac{1}{2}\ln\left(\frac{x^2 + x + 1}{x^2 - x + 1}\right) = -f(x)\), \(f(x)\) is an odd function. Consequently, \(g(x) = x\,f(x)\) is an even function. Moreover, for \(x &amp;gt; 0\), \(x^2 - x + 1 &amp;lt; x^2 + x + 1\), so \(f(x) &amp;lt; 0\) and hence \(x\,f(x) &amp;lt; 0\) for all \(x \neq 0\). Thus \(\int_{-2}^{2} x\,f(x)\,dx = 2\int_{0}^{2} x\,f(x)\,dx &amp;lt; 0 \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Every property follows directly from the closed form \(f(x) = \frac{1}{2}\ln\left(\frac{x^2 - x + 1}{x^2 + x + 1}\right)\) and its derivatives. The correct statements are that \(f(x) = f\!\left(\frac{1}{x}\right)\) for all \(x \neq 0\), and that the global minimum value of \(f(x)\) on \(\mathbb{R}\) is \(-\frac{1}{2}\ln 3\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(f(x) = f\!\left(\frac{1}{x}\right)\) for all \(x \neq 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(f(x)\) has exactly one point of inflection on \(\mathbb{R}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\int_{-2}^{2} x\,f(x)\,dx = 0\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The global minimum value of \(f(x)\) on \(\mathbb{R}\) is \(-\frac{1}{2}\ln 3\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:integral-calculus</text>
+      </tag>
+      <tag>
+        <text>typology:multiple-correct</text>
+      </tag>
+      <tag>
+        <text>difficulty:hard</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-2</text>
+      </tag>
+    </tags>
+    <partialfraction>0.2500000</partialfraction>
+    <wrongfraction>-0.2500000</wrongfraction>
+    <exactonly>0</exactonly>
+  </question>
+  <question type="numerical">
+    <name>
+      <text>[ch009-vectors] JEE_ADVANCED_MATHEMATICS_VECTORS_NUMERICAL_ANSWER_Q03 - Magnitude squared using projections and volume</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{p}\) and \(\vec{q}\) be two vectors in \(\mathbb{R}^3\) such that \(|\vec{p}| = 3\), \(|\vec{q}| = 4\), and \(\vec{p} \cdot \vec{q} = 6\). A vector \(\vec{r}\) in \(\mathbb{R}^3\) has scalar projections \(6\) and \(9\) along \(\vec{p}\) and \(\vec{q}\), respectively. If the volume of the parallelepiped with coterminous edges \(\vec{p}\), \(\vec{q}\), and \(\vec{r}\) is \(108\), find the value of \(|\vec{r}|^2\).&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|\vec{p}| = 3\), \(|\vec{q}| = 4\), and \(\vec{p} \cdot \vec{q} = 6\). The scalar projection of \(\vec{r}\) onto \(\vec{p}\) is \(6\), the scalar projection of \(\vec{r}\) onto \(\vec{q}\) is \(9\), and the volume of the parallelepiped formed by \(\vec{p}\), \(\vec{q}\), and \(\vec{r}\) is \(108\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(|\vec{p} \times \vec{q}|^2 = |\vec{p}|^2|\vec{q}|^2 - (\vec{p}\cdot\vec{q})^2 = 9 \cdot 16 - 36 = 108 \neq 0\), the vectors \(\vec{p}\) and \(\vec{q}\) are linearly independent. Therefore, \(\{\vec{p}, \vec{q}, \vec{p} \times \vec{q}\}\) forms a basis of \(\mathbb{R}^3\), with \(\vec{p} \times \vec{q}\) orthogonal to both \(\vec{p}\) and \(\vec{q}\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Scalar projection of \(\vec{r}\) along a non-zero vector \(\vec{a}\) is \(\frac{\vec{r} \cdot \vec{a}}{|\vec{a}|}\).
+&lt;br/&gt;2. Volume of the parallelepiped with coterminous edges \(\vec{p}, \vec{q}, \vec{r}\) is \(V = |[\vec{p}\;\vec{q}\;\vec{r}]| = |(\vec{p} \times \vec{q}) \cdot \vec{r}|\).
+&lt;br/&gt;3. Lagrange's identity: \(|\vec{p} \times \vec{q}|^2 = |\vec{p}|^2|\vec{q}|^2 - (\vec{p}\cdot\vec{q})^2\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From the given scalar projections:
+\[\vec{r} \cdot \vec{p} = 6|\vec{p}| = 6 \times 3 = 18,\]
+\[\vec{r} \cdot \vec{q} = 9|\vec{q}| = 9 \times 4 = 36.\]
+Express \(\vec{r}\) in the basis \(\{\vec{p}, \vec{q}, \vec{p} \times \vec{q}\}\) as
+\[\vec{r} = \alpha \vec{p} + \beta \vec{q} + \gamma (\vec{p} \times \vec{q}), \quad \alpha, \beta, \gamma \in \mathbb{R}.\]
+Taking the dot product with \(\vec{p} \times \vec{q}\):
+\[(\vec{p} \times \vec{q}) \cdot \vec{r} = \gamma |\vec{p} \times \vec{q}|^2 = 108\gamma.\]
+Since the volume of the parallelepiped is \(108\), we have \(|108\gamma| = 108\), which gives \(|\gamma| = 1\), so \(\gamma^2 = 1\).
+Next, taking the dot product of \(\vec{r}\) with \(\vec{p}\) and \(\vec{q}\) gives the linear system:
+\[\vec{r} \cdot \vec{p} = \alpha|\vec{p}|^2 + \beta(\vec{p}\cdot\vec{q}) \implies 9\alpha + 6\beta = 18 \implies 3\alpha + 2\beta = 6,\]
+\[\vec{r} \cdot \vec{q} = \alpha(\vec{p}\cdot\vec{q}) + \beta|\vec{q}|^2 \implies 6\alpha + 16\beta = 36 \implies 3\alpha + 8\beta = 18.\]
+Subtracting the first simplified equation from the second yields \(6\beta = 12\), so \(\beta = 2\). Substituting \(\beta = 2\) into \(3\alpha + 2\beta = 6\) gives \(3\alpha + 4 = 6\), so \(\alpha = \frac{2}{3}\).
+Because \(\vec{p} \times \vec{q}\) is orthogonal to \(\alpha\vec{p} + \beta\vec{q}\), we have
+\[|\vec{r}|^2 = |\alpha \vec{p} + \beta \vec{q}|^2 + \gamma^2 |\vec{p} \times \vec{q}|^2.\]
+Note that \(|\alpha \vec{p} + \beta \vec{q}|^2 = \alpha(\vec{r}\cdot\vec{p}) + \beta(\vec{r}\cdot\vec{q}) = \frac{2}{3}(18) + 2(36) = 12 + 72 = 84\).
+Also, \(\gamma^2 |\vec{p} \times \vec{q}|^2 = 1 \times 108 = 108\).
+Therefore,
+\[|\vec{r}|^2 = 84 + 108 = 192.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking directly: \(\alpha^2|\vec{p}|^2 + 2\alpha\beta(\vec{p}\cdot\vec{q}) + \beta^2|\vec{q}|^2 + \gamma^2|\vec{p}\times\vec{q}|^2 = \frac{4}{9}(9) + 2\left(\frac{2}{3}\right)(2)(6) + 4(16) + 108 = 4 + 16 + 64 + 108 = 192\). The value of \(|\vec{r}|^2\) is \(192\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>192</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag>
+        <text>standard:jee-advanced</text>
+      </tag>
+      <tag>
+        <text>lang:en</text>
+      </tag>
+      <tag>
+        <text>subject:mathematics</text>
+      </tag>
+      <tag>
+        <text>chapter:vectors</text>
+      </tag>
+      <tag>
+        <text>typology:numerical-answer</text>
+      </tag>
+      <tag>
+        <text>difficulty:medium</text>
+      </tag>
+      <tag>
+        <text>media:text</text>
+      </tag>
+      <tag>
+        <text>grading-policy:policy-3</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

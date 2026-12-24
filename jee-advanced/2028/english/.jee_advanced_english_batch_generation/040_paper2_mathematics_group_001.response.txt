@@ -1,0 +1,369 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q01 - Properties of continuous involutive real functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be a continuous function such that \(f(f(x)) = x\) for all \(x \in \mathbb{R}\), and \(f\) is not the identity function on \(\mathbb{R}\). Which of the following statements must be true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A function \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f(f(x)) = x\) for all \(x \in \mathbb{R}\) is its own inverse, which implies that \(f\) is bijective (both one-to-one and onto). A continuous bijection on \(\mathbb{R}\) must be strictly monotonic on \(\mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Suppose \(f\) were strictly increasing on \(\mathbb{R}\). If there existed \(x_0 \in \mathbb{R}\) with \(f(x_0) &amp;gt; x_0\), then applying the strictly increasing function \(f\) to both sides yields \(f(f(x_0)) &amp;gt; f(x_0)\), so \(x_0 &amp;gt; f(x_0)\), a contradiction. Similarly, \(f(x_0) &amp;lt; x_0\) would yield \(x_0 &amp;lt; f(x_0)\), also a contradiction. Thus a strictly increasing involution must satisfy \(f(x) = x\) for all \(x \in \mathbb{R}\), which is excluded because \(f\) is not the identity function.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Therefore, \(f\) must be strictly decreasing on \(\mathbb{R}\). Since \(f\) is continuous and onto \(\mathbb{R}\) with \(f\) strictly decreasing, \(\lim_{x \to -\infty} f(x) = +\infty\) and \(\lim_{x \to +\infty} f(x) = -\infty\). Consider \(g(x) = f(x) - x\). As \(x \to -\infty\), \(g(x) \to +\infty\), and as \(x \to +\infty\), \(g(x) \to -\infty\). By the Intermediate Value Theorem, there exists \(c \in \mathbb{R}\) such that \(g(c) = 0\), i.e., \(f(c) = c\). Moreover, \(g\) is strictly decreasing (being the sum of two strictly decreasing functions), so \(c\) is unique.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;The function \(f\) must be strictly decreasing on \(\mathbb{R}\) and possess a unique fixed point.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is strictly increasing on \(\mathbb{R}\) and has infinitely many fixed points.&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(f\) is strictly decreasing on \(\mathbb{R}\) and has a unique fixed point.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is not necessarily monotonic on \(\mathbb{R}\), although it must be bijective.&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(f\) is strictly decreasing on \(\mathbb{R}\) and has no fixed point.&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEEADVANCED_MATHEMATICS_Q02 - Telescoping sum of inverse cotangent series</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the exact value of \[\tan\left(\sum_{k=1}^{19} \cot^{-1}\left(1 + k + k^2\right)\right).\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are asked to evaluate \(\tan\left(\sum_{k=1}^{19} \cot^{-1}(1 + k + k^2)\right)\), where \(k\) ranges over integers from \(1\) to \(19\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Using principal values of inverse trigonometric functions, for \(x &amp;gt; 0\), \(\cot^{-1}(x) = \tan^{-1}\left(\frac{1}{x}\right) \in \left(0, \frac{\pi}{2}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(a, b &amp;gt; 0\), \(\tan^{-1}(a) - \tan^{-1}(b) = \tan^{-1}\left(\frac{a - b}{1 + ab}\right)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;For each integer \(k \ge 1\), we have \(1 + k + k^2 &amp;gt; 0\), so \[\cot^{-1}(1 + k + k^2) = \tan^{-1}\left(\frac{1}{1 + k(k+1)}\right) = \tan^{-1}\left(\frac{(k+1) - k}{1 + (k+1)k}\right) = \tan^{-1}(k+1) - \tan^{-1}(k).\] Summing from \(k = 1\) to \(k = 19\), the series telescopes: \[\sum_{k=1}^{19} \cot^{-1}(1 + k + k^2) = \sum_{k=1}^{19} \left[\tan^{-1}(k+1) - \tan^{-1}(k)\right] = \tan^{-1}(20) - \tan^{-1}(1).\] Applying the difference formula with \(a = 20\) and \(b = 1\): \[\tan^{-1}(20) - \tan^{-1}(1) = \tan^{-1}\left(\frac{20 - 1}{1 + 20 \cdot 1}\right) = \tan^{-1}\left(\frac{19}{21}\right).\] Taking the tangent of both sides gives \(\frac{19}{21}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\tan^{-1}(20) - \tan^{-1}(1) \in \left(0, \frac{\pi}{2}\right)\), \(\tan\left(\tan^{-1}\left(\frac{19}{21}\right)\right) = \frac{19}{21}\). The final answer is \(\frac{19}{21}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{20}{21}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{19}{20}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{19}{21}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{21}{20}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q03 - Sum of every third binomial-like coefficient</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \((1 + x + 2x^2)^{10} = \sum_{r=0}^{20} a_r x^r\), then the value of \(a_0 + a_3 + a_6 + \dots + a_{18}\) is equal to:&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the polynomial identity \(f(x) = (1 + x + 2x^2)^{10} = \sum_{r=0}^{20} a_r x^r\). We need to find the sum \(S = \sum_{k=0}^{6} a_{3k} = a_0 + a_3 + a_6 + \dots + a_{18}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\omega = e^{2\pi i / 3}\) be a non-real cube root of unity, satisfying \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any integer \(r\), \(\frac{1 + \omega^r + \omega^{2r}}{3}\) equals \(1\) if \(3 \mid r\), and \(0\) otherwise. Therefore, \[S = \frac{f(1) + f(\omega) + f(\omega^2)}{3}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Evaluate \(f(x)\) at \(x = 1, \omega, \omega^2\):&lt;br/&gt;1. \(f(1) = (1 + 1 + 2)^{10} = 4^{10} = 2^{20}\).&lt;br/&gt;2. Since \(1 + \omega + \omega^2 = 0\), we have \(1 + \omega + 2\omega^2 = (1 + \omega + \omega^2) + \omega^2 = \omega^2\). Hence \[f(\omega) = (\omega^2)^{10} = \omega^{20} = (\omega^3)^6 \omega^2 = \omega^2.\]&lt;br/&gt;3. Similarly, \(1 + \omega^2 + 2\omega = (1 + \omega + \omega^2) + \omega = \omega\). Hence \[f(\omega^2) = \omega^{10} = (\omega^3)^3 \omega = \omega.\]&lt;br/&gt;Adding these three values and dividing by \(3\): \[S = \frac{2^{20} + \omega^2 + \omega}{3} = \frac{2^{20} - 1}{3}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(2^2 \equiv 1 \pmod{3}\), \(2^{20} - 1 = (2^2)^{10} - 1 \equiv 0 \pmod{3}\), so \(\frac{2^{20} - 1}{3}\) is an integer, as expected for a sum of integer coefficients. The final answer is \(\frac{2^{20} - 1}{3}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{2^{20} - 1}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{2^{20} + 2}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{2^{20} - 2}{3}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{2^{20} + 1}{3}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q04 - Invertibility and derivative properties of odd function</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = \ln\left(x + \sqrt{x^2 + 1}\right) + x^3\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f : \mathbb{R} \to \mathbb{R}\) with \(f(x) = \ln(x + \sqrt{x^2 + 1}) + x^3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(\sqrt{x^2 + 1} &amp;gt; |x| \ge -x\), we have \(x + \sqrt{x^2 + 1} &amp;gt; 0\) for all \(x \in \mathbb{R}\), so \(f\) is smooth on \(\mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(f\) is odd if \(f(-x) = -f(x)\). If \(f\) is differentiable and \(f'(x) &amp;gt; 0\) everywhere, then \(f\) is strictly increasing and one-to-one. By the inverse function theorem, \((f^{-1})'(y) = \frac{1}{f'(x)}\) where \(y = f(x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Parity: \(f(-x) = \ln\left(-x + \sqrt{x^2 + 1}\right) + (-x)^3 = \ln\left(\frac{1}{x + \sqrt{x^2 + 1}}\right) - x^3 = -\ln(x + \sqrt{x^2 + 1}) - x^3 = -f(x)\). Thus \(f\) is an odd function.&lt;br/&gt;2. Monotonicity and Bijectivity: Differentiating gives \[f'(x) = \frac{1 + \frac{x}{\sqrt{x^2 + 1}}}{x + \sqrt{x^2 + 1}} + 3x^2 = \frac{1}{\sqrt{x^2 + 1}} + 3x^2 &amp;gt; 0 \quad \forall x \in \mathbb{R}.\] Hence \(f\) is strictly increasing and one-to-one. Moreover, \(\lim_{x \to \infty} f(x) = \infty\) and \(\lim_{x \to -\infty} f(x) = -\infty\), so by continuity the range of \(f\) is \(\mathbb{R}\). Thus \(f\) is onto and invertible.&lt;br/&gt;3. Inverse derivatives at \(0\): Since \(f(0) = 0\) and \(f'(0) = 1\), we get \((f^{-1})'(0) = \frac{1}{f'(0)} = 1\). Because \(f\) is odd, \(f^{-1}\) is also an odd function; since \(f^{-1}\) is twice differentiable at \(0\) (as \(f'(0) \ne 0\)), its second derivative at \(0\) must be \(0\), i.e., \((f^{-1})''(0) = 0\).&lt;br/&gt;4. Solutions to \(f(x) = 2x\): Let \(g(x) = f(x) - 2x\). Then \(g(0) = 0\) and \(g'(0) = f'(0) - 2 = 1 - 2 = -1 &amp;lt; 0\). Thus \(g(x) &amp;lt; 0\) for small positive \(x\), while \(\lim_{x \to \infty} g(x) = +\infty\). By the Intermediate Value Theorem, there exists at least one \(x_0 &amp;gt; 0\) with \(g(x_0) = 0\) (and by oddness, \(-x_0 &amp;lt; 0\) is also a solution). Hence \(f(x) = 2x\) has non-zero real solutions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus \(f\) is odd and strictly increasing, \(f\) is onto with \((f^{-1})'(0) = 1\), and \((f^{-1})''(0) = 0\), whereas the claim that \(f(x) = 2x\) has no non-zero real solutions is false.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is an odd function and is strictly increasing on \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(f\) is onto \(\mathbb{R}\) and \((f^{-1})'(0) = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The equation \(f(x) = 2x\) has no real solution other than \(x = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\((f^{-1})''(0) = 0\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q05 - Orthogonal-type matrix determinant and adjoint properties</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 2 \\ 2 &amp;amp; 1 &amp;amp; -2 \\ a &amp;amp; 2 &amp;amp; b \end{pmatrix}\) be a \(3 \times 3\) real matrix satisfying \(A A^T = 9I_3\), where \(a, b \in \mathbb{R}\) and \(I_3\) is the \(3 \times 3\) identity matrix. Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(A = \begin{pmatrix} 1 &amp;amp; 2 &amp;amp; 2 \\ 2 &amp;amp; 1 &amp;amp; -2 \\ a &amp;amp; 2 &amp;amp; b \end{pmatrix}\) and \(A A^T = 9 I_3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;The condition \(A A^T = 9 I_3\) means the rows of \(A\) are mutually orthogonal and each row has squared Euclidean norm equal to \(9\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a \(3 \times 3\) invertible matrix \(A\), \(A^{-1} = \frac{1}{\det(A)} \operatorname{adj}(A)\) and \(\det(\operatorname{adj}(A)) = (\det A)^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Equating the \((1,3)\) and \((2,3)\) entries of \(A A^T\) to \(0\): \[a + 4 + 2b = 0, \qquad 2a + 2 - 2b = 0.\] From the second equation, \(b = a + 1\). Substituting into the first equation gives \(a + 4 + 2(a + 1) = 0 \implies 3a + 6 = 0 \implies a = -2\), and hence \(b = -1\). Checking the \((3,3)\) entry: \((-2)^2 + 2^2 + (-1)^2 = 4 + 4 + 1 = 9\), which is consistent. Thus \(a + b = -3\).&lt;br/&gt;2. Computing the determinant of \(A\): \[\det(A) = \begin{vmatrix} 1 &amp;amp; 2 &amp;amp; 2 \\ 2 &amp;amp; 1 &amp;amp; -2 \\ -2 &amp;amp; 2 &amp;amp; -1 \end{vmatrix} = 1(-1 + 4) - 2(-2 - 4) + 2(4 + 2) = 3 + 12 + 12 = 27.\] Therefore, \(\det(\operatorname{adj}(A)) = (\det A)^2 = 27^2 = 729\).&lt;br/&gt;3. Since \(A A^T = 9 I_3\), multiplying by \(A^{-1}\) on the left gives \(A^T = 9 A^{-1}\), so \(A^{-1} = \frac{1}{9} A^T\).&lt;br/&gt;4. Because \(\det(A) = 27 \ne 0\), the linear system \(AX = \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\) has a unique solution, not infinitely many solutions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus \(a + b = -3\), \(\det(\operatorname{adj}(A)) = 729\), and \(A^{-1} = \frac{1}{9} A^T\) are all correct, whereas the statement that the system \(AX = (1, 1, 1)^T\) has infinitely many solutions is incorrect.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(a + b = -3\)&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The system of equations \(AX = \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\) has infinitely many solutions.&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(\det(\operatorname{adj}(A)) = 729\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;\(A^{-1} = \dfrac{1}{9} A^T\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q06 - Common tangents to parabola and circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the parabola \(P : y^2 = 4x\) and the circle \(C : x^2 + y^2 - 6x + 1 = 0\). Which of the following statements is/are correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the parabola \(P : y^2 = 4x\) and the circle \(C : x^2 + y^2 - 6x + 1 = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Rewriting \(C\) in center-radius form: \((x - 3)^2 + y^2 = 8\), so \(C\) has center \(O(3, 0)\) and radius \(r = 2\sqrt{2}\). The parabola \(y^2 = 4x\) has focus \(S(1, 0)\) and directrix \(x = -1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Any non-vertical tangent to \(y^2 = 4x\) has the form \(y = mx + \frac{1}{m}\) (\(m \ne 0\)), with point of contact \(\left(\frac{1}{m^2}, \frac{2}{m}\right)\). A line \(mx - y + \frac{1}{m} = 0\) is tangent to \(C\) if its perpendicular distance from \((3, 0)\) equals \(r = 2\sqrt{2}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Check vertical tangent \(x = 0\): its distance from \((3, 0)\) is \(3 \ne 2\sqrt{2}\), so \(x = 0\) is not a common tangent.&lt;br/&gt;2. For \(y = mx + \frac{1}{m}\), the tangency condition to \(C\) is \[\frac{\left|3m + \frac{1}{m}\right|}{\sqrt{m^2 + 1}} = 2\sqrt{2} \implies (3m^2 + 1)^2 = 8m^2(m^2 + 1).\] Expanding gives \(9m^4 + 6m^2 + 1 = 8m^4 + 8m^2 \implies m^4 - 2m^2 + 1 = 0 \implies (m^2 - 1)^2 = 0\), so \(m = 1\) or \(m = -1\).&lt;br/&gt;3. Thus there are exactly two common tangents: \(y = x + 1\) and \(y = -x - 1\). They intersect at \((-1, 0)\).&lt;br/&gt;4. The points of contact on \(P\) (and also on \(C\), since \((1 - 3)^2 + (\pm 2)^2 = 8\)) are \(A(1, 2)\) and \(B(1, -2)\). The line joining \(A\) and \(B\) is \(x = 1\), which passes through the focus \(S(1, 0)\) of the parabola.&lt;br/&gt;5. The normals to the circle at \(A(1, 2)\) and \(B(1, -2)\) pass through the center \(O(3, 0)\). The quadrilateral formed by the intersection of the tangents \(T(-1, 0)\), the contact points \(A(1, 2)\) and \(B(1, -2)\), and the center \(O(3, 0)\) has perpendicular diagonals \(TO\) of length \(3 - (-1) = 4\) and \(AB\) of length \(2 - (-2) = 4\). Its area is \(\frac{1}{2} \times 4 \times 4 = 8\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;There are two common tangents intersecting at \((-1, 0)\), the chord of contact passes through the focus \((1, 0)\), and the quadrilateral area is \(8\). The radius of the circle is \(2\sqrt{2}\), not \(4\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There are exactly two common tangents to \(P\) and \(C\), and they intersect at \((-1, 0)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The chord joining the points of contact of the common tangents passes through the focus of \(P\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The area of the quadrilateral formed by the two common tangents and the normals to \(C\) at their points of contact is \(8\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The radius of the circle \(C\) is \(4\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q07 - Mean value theorems for twice differentiable functions</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : [0, 2] \to \mathbb{R}\) be a twice differentiable function such that \(f(0) = 1\), \(f(1) = 2\), and \(f(2) = 5\). Which of the following statements must be true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given a twice differentiable function \(f : [0, 2] \to \mathbb{R}\) with \(f(0) = 1\), \(f(1) = 2\), and \(f(2) = 5\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(f\) is twice differentiable on \([0, 2]\), both \(f\) and \(f'\) are continuous on \([0, 2]\) and differentiable on \((0, 2)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Lagrange's Mean Value Theorem (LMVT), if \(h\) is continuous on \([a, b]\) and differentiable on \((a, b)\), there exists \(c \in (a, b)\) with \(h'(c) = \frac{h(b) - h(a)}{b - a}\). By Rolle's Theorem, if \(h(a) = h(b)\), there exists \(c \in (a, b)\) with \(h'(c) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Applying LMVT to \(f\) on \([0, 1]\): there exists \(c_1 \in (0, 1)\) such that \(f'(c_1) = \frac{f(1) - f(0)}{1 - 0} = \frac{2 - 1}{1} = 1\).&lt;br/&gt;2. Applying LMVT to \(f\) on \([0, 2]\): there exists \(c_2 \in (0, 2)\) such that \(f'(c_2) = \frac{f(2) - f(0)}{2 - 0} = \frac{5 - 1}{2} = 2\).&lt;br/&gt;3. Define the auxiliary function \(g(x) = f(x) - (x^2 + 1)\) on \([0, 2]\). Observe that \(g(0) = 1 - 1 = 0\), \(g(1) = 2 - 2 = 0\), and \(g(2) = 5 - 5 = 0\). By Rolle's Theorem on \([0, 1]\) and \([1, 2]\), there exist \(\alpha \in (0, 1)\) and \(\beta \in (1, 2)\) such that \(g'(\alpha) = 0\) and \(g'(\beta) = 0\). Applying Rolle's Theorem to \(g'\) on \([\alpha, \beta]\), there exists \(\gamma \in (\alpha, \beta) \subset (0, 2)\) such that \(g''(\gamma) = 0\). Since \(g''(x) = f''(x) - 2\), we obtain \(f''(\gamma) = 2\).&lt;br/&gt;4. To check whether \(f'(x) &amp;gt; 0\) must hold everywhere on \([0, 2]\), consider \(f(x) = x^2 + 1 + 10x(x - 1)(x - 2)\). It satisfies \(f(0) = 1\), \(f(1) = 2\), \(f(2) = 5\), and is twice differentiable, yet \(f'(1) = 2 + 10(1)(-1) = -8 &amp;lt; 0\). Thus \(f'(x) &amp;gt; 0\) need not hold for all \(x \in [0, 2]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;It must be true that there exist points in \((0, 2)\) where \(f''(c) = 2\) and \(f'(c) = 2\), and a point in \((0, 1)\) where \(f'(c) = 1\), while \(f'(x) &amp;gt; 0\) on \([0, 2]\) is not guaranteed.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f'(x) &amp;gt; 0\) for all \(x \in [0, 2]\)&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There exists \(c \in (0, 2)\) such that \(f''(c) = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There exists \(c \in (0, 2)\) such that \(f'(c) = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;There exists \(c \in (0, 1)\) such that \(f'(c) = 1\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q08 - Five-digit numbers divisible by three</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the total number of \(5\)-digit numbers divisible by \(3\) that can be formed using the digits \(\{0, 1, 2, 3, 4, 5\}\) without repetition of digits.&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to form \(5\)-digit numbers divisible by \(3\) using digits from \(\{0, 1, 2, 3, 4, 5\}\) without repetition.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A \(5\)-digit number cannot have \(0\) as its leading (ten-thousands) digit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;An integer is divisible by \(3\) if and only if the sum of its digits is divisible by \(3\). The number of permutations of \(n\) distinct objects is \(n!\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The sum of all six available digits is \(0 + 1 + 2 + 3 + 4 + 5 = 15\), which is divisible by \(3\). When we select \(5\) digits out of \(6\), the sum of the \(5\) chosen digits is divisible by \(3\) if and only if the omitted digit is divisible by \(3\). Hence the omitted digit must be either \(0\) or \(3\).&lt;br/&gt;Case 1 (Omit \(0\)): The chosen digits are \(\{1, 2, 3, 4, 5\}\). All \(5\) digits are non-zero, so every permutation forms a valid \(5\)-digit number. The count is \(5! = 120\).&lt;br/&gt;Case 2 (Omit \(3\)): The chosen digits are \(\{0, 1, 2, 4, 5\}\). The leading digit can be chosen in \(4\) ways (any of \(1, 2, 4, 5\)), and the remaining \(4\) positions can be filled in \(4! = 24\) ways. The count is \(4 \times 24 = 96\).&lt;br/&gt;Adding both cases gives \(120 + 96 = 216\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Both cases are mutually exclusive and exhaustive. The total number of valid \(5\)-digit numbers is \(216\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>216</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q09 - Total probability in two-stage urn experiment</text></name>
+    <questiontext format="html"><text>&lt;p&gt;An urn contains \(4\) red and \(6\) black balls. Two balls are drawn at random without replacement. If the drawn balls are of different colours, they are discarded and \(2\) new green balls are placed in the urn; otherwise, they are returned to the urn. Subsequently, one ball is drawn at random from the urn. Find the probability that this ball is red. (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Initially, the urn has \(4\) red and \(6\) black balls (total \(10\) balls). Two balls are drawn without replacement: if they have different colours, they are discarded and \(2\) green balls are added; if they have the same colour, they are returned. Then one ball is drawn at random.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All draws are uniformly at random without replacement within each stage.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Law of Total Probability, \(P(R) = P(E_1) P(R \mid E_1) + P(E_2) P(R \mid E_2)\), where \(E_1\) is the event that the first two balls have the same colour and \(E_2\) is the event that they have different colours.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The total number of ways to draw \(2\) balls from \(10\) is \(\binom{10}{2} = 45\).&lt;br/&gt;1. Event \(E_1\) (same colour: both red or both black): \[\binom{4}{2} + \binom{6}{2} = 6 + 15 = 21 \implies P(E_1) = \frac{21}{45} = \frac{7}{15}.\] Since the balls are returned, the urn still contains \(4\) red and \(6\) black balls, so \(P(R \mid E_1) = \frac{4}{10} = \frac{2}{5}\).&lt;br/&gt;2. Event \(E_2\) (different colours: one red and one black): \[4 \times 6 = 24 \implies P(E_2) = \frac{24}{45} = \frac{8}{15}.\] After discarding these two balls and adding \(2\) green balls, the urn has \(3\) red, \(5\) black, and \(2\) green balls (still \(10\) balls total). Thus \(P(R \mid E_2) = \frac{3}{10}\).&lt;br/&gt;3. Combining both cases: \[P(R) = \frac{7}{15} \cdot \frac{2}{5} + \frac{8}{15} \cdot \frac{3}{10} = \frac{14}{75} + \frac{12}{75} = \frac{26}{75} = 0.34666\dots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The probability \(\frac{26}{75}\) lies strictly between \(0\) and \(1\). Truncated to two decimal places, the final answer is \(0.34\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.34</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q10 - Shortest distance between two skew lines</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the shortest distance between the two skew lines \[\frac{x - 1}{1} = \frac{y + 1}{2} = \frac{z - 2}{2} \quad \text{and} \quad \frac{x - 5}{2} = \frac{y - 2}{1} = \frac{z + 1}{-2}.\] (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Line 1 passes through \(\vec{a}_1 = (1, -1, 2)\) with direction vector \(\vec{b}_1 = (1, 2, 2)\). Line 2 passes through \(\vec{a}_2 = (5, 2, -1)\) with direction vector \(\vec{b}_2 = (2, 1, -2)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed Cartesian coordinate system in \(\mathbb{R}^3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The shortest distance \(d\) between two skew lines \(\vec{r} = \vec{a}_1 + \lambda \vec{b}_1\) and \(\vec{r} = \vec{a}_2 + \mu \vec{b}_2\) is \[d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. Compute \(\vec{a}_2 - \vec{a}_1 = (5 - 1, 2 - (-1), -1 - 2) = (4, 3, -3)\).&lt;br/&gt;2. Compute \(\vec{b}_1 \times \vec{b}_2\): \[\vec{b}_1 \times \vec{b}_2 = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; 2 &amp;amp; 2 \\ 2 &amp;amp; 1 &amp;amp; -2 \end{vmatrix} = (-4 - 2)\hat{i} - (-2 - 4)\hat{j} + (1 - 4)\hat{k} = (-6, 6, -3).\]&lt;br/&gt;3. Magnitude: \(|\vec{b}_1 \times \vec{b}_2| = \sqrt{(-6)^2 + 6^2 + (-3)^2} = \sqrt{36 + 36 + 9} = \sqrt{81} = 9\).&lt;br/&gt;4. Scalar triple product: \((\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2) = 4(-6) + 3(6) + (-3)(-3) = -24 + 18 + 9 = 3\).&lt;br/&gt;5. Shortest distance: \(d = \frac{|3|}{9} = \frac{1}{3} = 0.3333\dots\)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(d &amp;gt; 0\), the lines are indeed skew. Truncated to two decimal places, the shortest distance is \(0.33\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.33</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q11 - Finite limit of trigonometric polynomial quotient</text></name>
+    <questiontext format="html"><text>&lt;p&gt;If \(a, b \in \mathbb{R}\) are such that \[\lim_{x \to 0} \frac{\sin 2x + a \sin x + b x^3}{x^5} = L\] is finite, find the value of \(L\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given that \(\lim_{x \to 0} \frac{\sin 2x + a \sin x + b x^3}{x^5} = L\) is finite for some \(a, b \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;As \(x \to 0\), the denominator \(x^5 \to 0\), so the numerator must have coefficients of \(x^k\) equal to \(0\) for all \(k &amp;lt; 5\) for the limit to be finite.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The Maclaurin series for \(\sin u\) is \[\sin u = u - \frac{u^3}{3!} + \frac{u^5}{5!} - \dots = u - \frac{u^3}{6} + \frac{u^5}{120} + O(u^7).\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Expanding \(\sin 2x\) and \(a \sin x\) up to \(x^5\): \[\sin 2x = 2x - \frac{8x^3}{6} + \frac{32x^5}{120} + O(x^7) = 2x - \frac{4}{3}x^3 + \frac{4}{15}x^5 + O(x^7),\] \[a \sin x = a x - \frac{a}{6}x^3 + \frac{a}{120}x^5 + O(x^7).\] Adding \(b x^3\) gives the numerator: \[(2 + a)x + \left(-\frac{4}{3} - \frac{a}{6} + b\right)x^3 + \left(\frac{4}{15} + \frac{a}{120}\right)x^5 + O(x^7).\] For the limit as \(x \to 0\) to be finite:&lt;br/&gt;1. Coefficient of \(x\) must be \(0\): \(2 + a = 0 \implies a = -2\).&lt;br/&gt;2. Coefficient of \(x^3\) must be \(0\): \(-\frac{4}{3} - \frac{-2}{6} + b = 0 \implies -1 + b = 0 \implies b = 1\).&lt;br/&gt;Substituting \(a = -2\) into the coefficient of \(x^5\) gives \[L = \frac{4}{15} + \frac{-2}{120} = \frac{16}{60} - \frac{1}{60} = \frac{15}{60} = \frac{1}{4} = 0.25.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Using L'Hospital's rule repeatedly five times with \(a = -2\) and \(b = 1\) also confirms \(\frac{32\cos 0 - 2\cos 0}{120} = \frac{30}{120} = 0.25\). The final answer is \(0.25\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q12 - Sum of entries of fourth power of upper triangular matrix</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem:&lt;/strong&gt; Let \(A = \begin{pmatrix} 2 &amp;amp; 1 &amp;amp; 0 \\ 0 &amp;amp; 2 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 2 \end{pmatrix}\). For any positive integer \(n\), let \(S_n\) denote the sum of all entries of the matrix \(A^n\).&lt;/p&gt;&lt;p&gt;Find the value of \(S_4\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(A = \begin{pmatrix} 2 &amp;amp; 1 &amp;amp; 0 \\ 0 &amp;amp; 2 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 2 \end{pmatrix}\), and \(S_n\) is the sum of all entries of \(A^n\). We need \(S_4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Decompose \(A = 2I + N\), where \(I = I_3\) and \(N = \begin{pmatrix} 0 &amp;amp; 1 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}\). Note that \(2I\) and \(N\) commute.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By the Binomial Theorem for commuting matrices, \[(2I + N)^n = \sum_{k=0}^{n} \binom{n}{k} (2I)^{n-k} N^k.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute powers of \(N\): \[N^2 = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 0 \end{pmatrix}, \qquad N^3 = O.\] Thus for \(n = 4\): \[A^4 = 2^4 I + 4 \cdot 2^3 N + \binom{4}{2} 2^2 N^2 = 16 I + 32 N + 24 N^2 = \begin{pmatrix} 16 &amp;amp; 32 &amp;amp; 24 \\ 0 &amp;amp; 16 &amp;amp; 32 \\ 0 &amp;amp; 0 &amp;amp; 16 \end{pmatrix}.\] Summing all entries of \(A^4\): \[S_4 = 16 + 32 + 24 + 16 + 32 + 16 = 3(16) + 2(32) + 24 = 48 + 64 + 24 = 136.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Direct squaring: \(A^2 = \begin{pmatrix} 4 &amp;amp; 4 &amp;amp; 1 \\ 0 &amp;amp; 4 &amp;amp; 4 \\ 0 &amp;amp; 0 &amp;amp; 4 \end{pmatrix}\), and \((A^2)^2\) has diagonal \(16\), superdiagonal \(32\), and \((1,3)\) entry \(4+16+4=24\), summing to \(136\). The final answer is \(136\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>136</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q13 - Finite series of normalized matrix entry sums</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem:&lt;/strong&gt; Let \(A = \begin{pmatrix} 2 &amp;amp; 1 &amp;amp; 0 \\ 0 &amp;amp; 2 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 2 \end{pmatrix}\). For any positive integer \(n\), let \(S_n\) denote the sum of all entries of the matrix \(A^n\).&lt;/p&gt;&lt;p&gt;Find the value of \(\sum_{n=1}^{4} \frac{S_n}{2^n}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;From the stem, \(A = \begin{pmatrix} 2 &amp;amp; 1 &amp;amp; 0 \\ 0 &amp;amp; 2 &amp;amp; 1 \\ 0 &amp;amp; 0 &amp;amp; 2 \end{pmatrix}\) and \(S_n\) is the sum of all entries of \(A^n\). We need to evaluate \(\sum_{n=1}^{4} \frac{S_n}{2^n}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Write \(A = 2I + N\), where \(N^2\) has a single \(1\) in the \((1,3)\) position and \(N^k = O\) for \(k \ge 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(n \ge 1\), \(A^n = 2^n I + n 2^{n-1} N + \binom{n}{2} 2^{n-2} N^2\) (with \(\binom{1}{2} = 0\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The sum of entries of \(I\) is \(3\), of \(N\) is \(2\), and of \(N^2\) is \(1\). Hence \[S_n = 3 \cdot 2^n + 2 \cdot n 2^{n-1} + \frac{n(n-1)}{2} 2^{n-2}.\] Dividing by \(2^n\): \[\frac{S_n}{2^n} = 3 + n + \frac{n(n-1)}{8}.\] Evaluating for \(n = 1, 2, 3, 4\):&lt;br/&gt;- For \(n = 1\): \(3 + 1 + 0 = 4\).&lt;br/&gt;- For \(n = 2\): \(3 + 2 + \frac{2}{8} = 5.25\).&lt;br/&gt;- For \(n = 3\): \(3 + 3 + \frac{6}{8} = 6.75\).&lt;br/&gt;- For \(n = 4\): \(3 + 4 + \frac{12}{8} = 8.5\).&lt;br/&gt;Summing these four terms: \(4 + 5.25 + 6.75 + 8.5 = 24.5\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that for \(n = 4\), \(S_4 / 2^4 = 136 / 16 = 8.5\), which matches. The final answer is \(24.5\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>24.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q14 - Maximum tangent length from lattice point to circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem:&lt;/strong&gt; Let \(C\) be the circle \(x^2 + y^2 - 6x - 8y + 21 = 0\) in the \(xy\)-plane. A fair six-sided die with faces numbered \(1, 2, 3, 4, 5, 6\) is rolled twice independently to obtain an ordered pair \((a, b)\), which represents the point \(P(a, b)\) in the \(xy\)-plane.&lt;/p&gt;&lt;p&gt;Find the maximum possible length of a tangent drawn from \(P(a, b)\) to the circle \(C\) over all possible outcomes \((a, b)\) for which a tangent exists. (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circle is \(C : x^2 + y^2 - 6x - 8y + 21 = 0\), and \(P(a, b)\) has coordinates \(a, b \in \{1, 2, 3, 4, 5, 6\}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;A tangent from \(P(a, b)\) to \(C\) exists if \(P\) lies outside or on \(C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a circle \(S(x, y) = x^2 + y^2 + 2gx + 2fy + c = 0\), the length of the tangent from an external point \((a, b)\) is \(L = \sqrt{S(a, b)}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Complete the squares for \(C\): \[(x - 3)^2 + (y - 4)^2 = 9 + 16 - 21 = 4.\] Thus \(L^2 = (a - 3)^2 + (b - 4)^2 - 4\). To maximize \(L\), we independently maximize \((a - 3)^2\) and \((b - 4)^2\) over \(\{1, 2, 3, 4, 5, 6\}\):&lt;br/&gt;- For \(a \in \{1, 2, 3, 4, 5, 6\}\), \(|a - 3|\) is maximized at \(a = 6\), giving \((6 - 3)^2 = 9\).&lt;br/&gt;- For \(b \in \{1, 2, 3, 4, 5, 6\}\), \(|b - 4|\) is maximized at \(b = 1\), giving \((1 - 4)^2 = 9\).&lt;br/&gt;Therefore, the maximum value of \(L^2\) is \(9 + 9 - 4 = 14\), so \[L_{\max} = \sqrt{14} = 3.74165\dots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Truncated to two decimal places, the maximum tangent length is \(3.74\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.74</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q15 - Probability random die point lies outside circle</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem:&lt;/strong&gt; Let \(C\) be the circle \(x^2 + y^2 - 6x - 8y + 21 = 0\) in the \(xy\)-plane. A fair six-sided die with faces numbered \(1, 2, 3, 4, 5, 6\) is rolled twice independently to obtain an ordered pair \((a, b)\), which represents the point \(P(a, b)\) in the \(xy\)-plane.&lt;/p&gt;&lt;p&gt;Find the probability that two distinct real tangents can be drawn from \(P(a, b)\) to the circle \(C\). (Enter your answer truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The circle is \(C : (x - 3)^2 + (y - 4)^2 = 4\). The pair \((a, b)\) is chosen uniformly at random from \(\{1, 2, 3, 4, 5, 6\}^2\), giving \(36\) equally likely outcomes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Two distinct real tangents can be drawn from \(P(a, b)\) to \(C\) if and only if \(P(a, b)\) lies strictly outside \(C\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The point \(P(a, b)\) lies strictly outside \(C\) iff \((a - 3)^2 + (b - 4)^2 &amp;gt; 4\). By complementarity, \(P(\text{outside}) = 1 - \frac{N_{\text{in}}}{36}\), where \(N_{\text{in}}\) is the number of pairs satisfying \((a - 3)^2 + (b - 4)^2 \le 4\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Let \(u = a - 3 \in \{-2, -1, 0, 1, 2, 3\}\) and \(v = b - 4 \in \{-3, -2, -1, 0, 1, 2\}\). We count \((u, v)\) such that \(u^2 + v^2 \le 4\):&lt;br/&gt;- For \(u = 0\): \(v^2 \le 4 \implies v \in \{-2, -1, 0, 1, 2\}\), giving \(5\) pairs.&lt;br/&gt;- For \(u = \pm 1\) (\(2\) values): \(v^2 \le 3 \implies v \in \{-1, 0, 1\}\), giving \(2 \times 3 = 6\) pairs.&lt;br/&gt;- For \(u = \pm 2\) (\(2\) values): \(v^2 \le 0 \implies v = 0\), giving \(2 \times 1 = 2\) pairs.&lt;br/&gt;- For \(u = 3\): \(u^2 = 9 &amp;gt; 4\), giving \(0\) pairs.&lt;br/&gt;Thus \(N_{\text{in}} = 5 + 6 + 2 = 13\). The number of points strictly outside \(C\) is \(36 - 13 = 23\). Hence the required probability is \[\frac{23}{36} = 0.63888\dots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Truncated to two decimal places, the probability is \(0.63\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.63</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>

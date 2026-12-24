@@ -1,0 +1,277 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_CALCULATIONMCQ_Q01 - Linear differential equation and definite integral</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(y(x)\) be a differentiable function on \((0, \infty)\) satisfying the differential equation
+\[x \frac{dy}{dx} + (2x - 1)y = \frac{x^2 e^{-2x}}{1 + x^2}\]
+with the initial condition \(y(1) = \frac{\pi}{4} e^{-2}\). Find the value of the definite integral
+\[I = \int_{1}^{\sqrt{3}} \frac{e^{2x} y(x)}{x}\,dx.\]&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(y(x)\), अंतराल \((0, \infty)\) पर एक अवकलनीय फलन है जो अवकल समीकरण
+\[x \frac{dy}{dx} + (2x - 1)y = \frac{x^2 e^{-2x}}{1 + x^2}\]
+तथा प्रारंभिक प्रतिबंध \(y(1) = \frac{\pi}{4} e^{-2}\) को संतुष्ट करता है। निश्चित समाकल
+\[I = \int_{1}^{\sqrt{3}} \frac{e^{2x} y(x)}{x}\,dx\]
+का मान ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the first-order differential equation \(x \frac{dy}{dx} + (2x - 1)y = \frac{x^2 e^{-2x}}{1 + x^2}\) for \(x \in (0, \infty)\), with the initial condition \(y(1) = \frac{\pi}{4} e^{-2}\). We need to evaluate \(I = \int_{1}^{\sqrt{3}} \frac{e^{2x} y(x)}{x}\,dx\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Since \(x &gt; 0\) on the domain \((0, \infty)\), dividing the differential equation by \(x\) is valid and \(\ln x\) is well-defined. The principal branch of \(\arctan x\) takes values in \((0, \frac{\pi}{2})\) for \(x &gt; 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For a linear first-order differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\), the integrating factor is \(\text{IF} = e^{\int P(x)\,dx}\), and the general solution satisfies \(\frac{d}{dx}(y \cdot \text{IF}) = Q(x) \cdot \text{IF}\). For integration by parts, \(\int u\,dv = uv - \int v\,du\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Dividing both sides of the differential equation by \(x &gt; 0\), we get:
+\[\frac{dy}{dx} + \left(2 - \frac{1}{x}\right)y = \frac{x e^{-2x}}{1 + x^2}.\]
+Here \(P(x) = 2 - \frac{1}{x}\). The integrating factor is:
+\[\text{IF} = \exp\left(\int \left(2 - \frac{1}{x}\right)dx\right) = e^{2x - \ln x} = \frac{e^{2x}}{x}.\]
+Multiplying the linear equation by \(\frac{e^{2x}}{x}\) gives:
+\[\frac{d}{dx}\left(\frac{y(x) e^{2x}}{x}\right) = \frac{e^{2x}}{x} \cdot \frac{x e^{-2x}}{1 + x^2} = \frac{1}{1 + x^2}.\]
+Integrating both sides with respect to \(x\):
+\[\frac{y(x) e^{2x}}{x} = \arctan x + C.\]
+Using \(y(1) = \frac{\pi}{4} e^{-2}\) at \(x = 1\):
+\[\frac{\left(\frac{\pi}{4} e^{-2}\right) e^{2}}{1} = \arctan(1) + C \implies \frac{\pi}{4} = \frac{\pi}{4} + C \implies C = 0.\]
+Thus, \(\frac{e^{2x} y(x)}{x} = \arctan x\). Substituting this into the integral \(I\):
+\[I = \int_{1}^{\sqrt{3}} \arctan x \, dx.\]
+Applying integration by parts with \(u = \arctan x\) and \(dv = dx\) (so \(du = \frac{1}{1 + x^2}\,dx\) and \(v = x\)):
+\[I = \left[ x \arctan x \right]_{1}^{\sqrt{3}} - \int_{1}^{\sqrt{3}} \frac{x}{1 + x^2}\,dx = \left[ x \arctan x - \frac{1}{2}\ln(1 + x^2) \right]_{1}^{\sqrt{3}}.\]
+Evaluating at the limits:
+\[I = \left( \sqrt{3} \cdot \frac{\pi}{3} - \frac{1}{2}\ln(1 + 3) \right) - \left( 1 \cdot \frac{\pi}{4} - \frac{1}{2}\ln(1 + 1) \right)\]
+\[I = \frac{\sqrt{3}\pi}{3} - \frac{\pi}{4} - \frac{1}{2}\ln 4 + \frac{1}{2}\ln 2 = \frac{\pi(4\sqrt{3} - 3)}{12} - \frac{1}{2}\ln 2.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(\arctan x &gt; 0\) on \([1, \sqrt{3}]\), \(I\) must be positive; numerically, \(\frac{\pi(4\sqrt{3} - 3)}{12} - \frac{1}{2}\ln 2 \approx 1.0284 - 0.3466 = 0.6818 &gt; 0\), which lies between \(\arctan(1) \cdot (\sqrt{3} - 1) \approx 0.575\) and \(\arctan(\sqrt{3}) \cdot (\sqrt{3} - 1) \approx 0.767\). Hence, the value of the integral is \(\frac{\pi(4\sqrt{3} - 3)}{12} - \frac{1}{2}\ln 2\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें \(x \in (0, \infty)\) के लिए प्रथम कोटि का अवकल समीकरण \(x \frac{dy}{dx} + (2x - 1)y = \frac{x^2 e^{-2x}}{1 + x^2}\) तथा प्रारंभिक प्रतिबंध \(y(1) = \frac{\pi}{4} e^{-2}\) दिया गया है। हमें \(I = \int_{1}^{\sqrt{3}} \frac{e^{2x} y(x)}{x}\,dx\) का मान ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;चूँकि प्रांत \((0, \infty)\) पर \(x &gt; 0\) है, इसलिए अवकल समीकरण को \(x\) से विभाजित करना वैध है तथा \(\ln x\) सुपरिभाषित है। \(x &gt; 0\) के लिए \(\arctan x\) की मुख्य शाखा \((0, \frac{\pi}{2})\) में मान लेती है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;रैखिक प्रथम कोटि अवकल समीकरण \(\frac{dy}{dx} + P(x)y = Q(x)\) के लिए समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है, तथा व्यापक हल \(\frac{d}{dx}(y \cdot \text{IF}) = Q(x) \cdot \text{IF}\) को संतुष्ट करता है। खंडशः समाकलन के लिए, \(\int u\,dv = uv - \int v\,du\) होता है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;अवकल समीकरण के दोनों पक्षों को \(x &gt; 0\) से विभाजित करने पर:
+\[\frac{dy}{dx} + \left(2 - \frac{1}{x}\right)y = \frac{x e^{-2x}}{1 + x^2}.\]
+यहाँ \(P(x) = 2 - \frac{1}{x}\) है। समाकलन गुणक है:
+\[\text{IF} = \exp\left(\int \left(2 - \frac{1}{x}\right)dx\right) = e^{2x - \ln x} = \frac{e^{2x}}{x}.\]
+रैखिक समीकरण को \(\frac{e^{2x}}{x}\) से गुणा करने पर:
+\[\frac{d}{dx}\left(\frac{y(x) e^{2x}}{x}\right) = \frac{e^{2x}}{x} \cdot \frac{x e^{-2x}}{1 + x^2} = \frac{1}{1 + x^2}.\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[\frac{y(x) e^{2x}}{x} = \arctan x + C.\]
+\(x = 1\) पर \(y(1) = \frac{\pi}{4} e^{-2}\) का उपयोग करने पर:
+\[\frac{\left(\frac{\pi}{4} e^{-2}\right) e^{2}}{1} = \arctan(1) + C \implies \frac{\pi}{4} = \frac{\pi}{4} + C \implies C = 0.\]
+अतः \(\frac{e^{2x} y(x)}{x} = \arctan x\) प्राप्त होता है। इसे समाकल \(I\) में रखने पर:
+\[I = \int_{1}^{\sqrt{3}} \arctan x \, dx.\]
+\(u = \arctan x\) तथा \(dv = dx\) (जिससे \(du = \frac{1}{1 + x^2}\,dx\) और \(v = x\)) मानकर खंडशः समाकलन लागू करने पर:
+\[I = \left[ x \arctan x \right]_{1}^{\sqrt{3}} - \int_{1}^{\sqrt{3}} \frac{x}{1 + x^2}\,dx = \left[ x \arctan x - \frac{1}{2}\ln(1 + x^2) \right]_{1}^{\sqrt{3}}.\]
+सीमाओं का मान रखने पर:
+\[I = \left( \sqrt{3} \cdot \frac{\pi}{3} - \frac{1}{2}\ln(1 + 3) \right) - \left( 1 \cdot \frac{\pi}{4} - \frac{1}{2}\ln(1 + 1) \right)\]
+\[I = \frac{\sqrt{3}\pi}{3} - \frac{\pi}{4} - \frac{1}{2}\ln 4 + \frac{1}{2}\ln 2 = \frac{\pi(4\sqrt{3} - 3)}{12} - \frac{1}{2}\ln 2.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;चूँकि \([1, \sqrt{3}]\) पर \(\arctan x &gt; 0\) है, इसलिए \(I\) धनात्मक होना चाहिए; संख्यात्मक रूप से \(\frac{\pi(4\sqrt{3} - 3)}{12} - \frac{1}{2}\ln 2 \approx 1.0284 - 0.3466 = 0.6818 &gt; 0\), जो \(\arctan(1) \cdot (\sqrt{3} - 1) \approx 0.575\) और \(\arctan(\sqrt{3}) \cdot (\sqrt{3} - 1) \approx 0.767\) के मध्य स्थित है। अतः समाकल का मान \(\frac{\pi(4\sqrt{3} - 3)}{12} - \frac{1}{2}\ln 2\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi(4\sqrt{3} - 3)}{12} + \frac{1}{2}\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi(4\sqrt{3} + 3)}{12} - \frac{1}{2}\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(\frac{\pi(4\sqrt{3} - 3)}{12} - \frac{1}{2}\ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(\frac{\pi(2\sqrt{3} - 3)}{6} - \ln 2\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MULTIPLECORRECT_Q02 - Triple products and triangle area of vectors</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}, \vec{b}, \vec{c}\) be three non-coplanar unit vectors such that \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\). Suppose \(\vec{x}\) and \(\vec{y}\) are two vectors satisfying
+\[\vec{x} \times \vec{b} = \vec{c} \times \vec{b}, \quad \vec{x}\cdot\vec{a} = 0\]
+and
+\[\vec{y} \times \vec{c} = \vec{a} \times \vec{c}, \quad \vec{y}\cdot\vec{b} = 0.\]
+Which of the following statements is/are correct?&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;मान लीजिए \(\vec{a}, \vec{b}, \vec{c}\) तीन असमतलीय मात्रक सदिश हैं इस प्रकार कि \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\) है। मान लीजिए \(\vec{x}\) और \(\vec{y}\) दो सदिश हैं जो
+\[\vec{x} \times \vec{b} = \vec{c} \times \vec{b}, \quad \vec{x}\cdot\vec{a} = 0\]
+तथा
+\[\vec{y} \times \vec{c} = \vec{a} \times \vec{c}, \quad \vec{y}\cdot\vec{b} = 0\]
+को संतुष्ट करते हैं। निम्नलिखित में से कौन-सा/से कथन सही है/हैं?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given non-coplanar unit vectors \(\vec{a}, \vec{b}, \vec{c}\) with \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\) and \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\). Vectors \(\vec{x}\) and \(\vec{y}\) satisfy \(\vec{x} \times \vec{b} = \vec{c} \times \vec{b}\) with \(\vec{x}\cdot\vec{a} = 0\), and \(\vec{y} \times \vec{c} = \vec{a} \times \vec{c}\) with \(\vec{y}\cdot\vec{b} = 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All vectors lie in \(\mathbb{R}^3\) with the standard right-handed cross product and Euclidean dot product. Since \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar, their scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;If \(\vec{u} \times \vec{v} = \vec{0}\) for non-zero \(\vec{v}\), then \(\vec{u} = \lambda \vec{v}\) for some scalar \(\lambda \in \mathbb{R}\). The area of a triangle with adjacent sides \(\vec{x}\) and \(\vec{y}\) is \(\frac{1}{2}|\vec{x} \times \vec{y}|\). Also, the square of the scalar triple product is given by the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;From \(\vec{x} \times \vec{b} = \vec{c} \times \vec{b}\), we have \((\vec{x} - \vec{c}) \times \vec{b} = \vec{0}\). Since \(\vec{b} \neq \vec{0}\), \(\vec{x} - \vec{c} = \lambda \vec{b}\) for some \(\lambda \in \mathbb{R}\), so \(\vec{x} = \vec{c} + \lambda \vec{b}\). Taking the dot product with \(\vec{a}\):
+\[0 = \vec{x}\cdot\vec{a} = \vec{c}\cdot\vec{a} + \lambda(\vec{b}\cdot\vec{a}) = \frac{1}{2} + \frac{\lambda}{2} \implies \lambda = -1.\]
+Hence \(\vec{x} = \vec{c} - \vec{b}\). Similarly, from \((\vec{y} - \vec{a}) \times \vec{c} = \vec{0}\), we get \(\vec{y} = \vec{a} + \mu\vec{c}\). Taking the dot product with \(\vec{b}\):
+\[0 = \vec{y}\cdot\vec{b} = \vec{a}\cdot\vec{b} + \mu(\vec{c}\cdot\vec{b}) = \frac{1}{2} + \frac{\mu}{2} \implies \mu = -1.\]
+Hence \(\vec{y} = \vec{a} - \vec{c}\).
+
+Now compute the magnitudes and dot product:
+\[|\vec{x}|^2 = |\vec{c} - \vec{b}|^2 = 1 + 1 - 2\left(\frac{1}{2}\right) = 1 \implies |\vec{x}| = 1,\]
+\[|\vec{y}|^2 = |\vec{a} - \vec{c}|^2 = 1 + 1 - 2\left(\frac{1}{2}\right) = 1 \implies |\vec{y}| = 1.\]
+\[\vec{x}\cdot\vec{y} = (\vec{c} - \vec{b})\cdot(\vec{a} - \vec{c}) = \vec{c}\cdot\vec{a} - |\vec{c}|^2 - \vec{b}\cdot\vec{a} + \vec{b}\cdot\vec{c} = \frac{1}{2} - 1 - \frac{1}{2} + \frac{1}{2} = -\frac{1}{2}.\]
+Since \(\vec{x}\cdot\vec{y} = -\frac{1}{2}\), the claim \(\vec{x}\cdot\vec{y} = \frac{1}{2}\) is false.
+Next, for \(|\vec{x} + \vec{y}|\):
+\[|\vec{x} + \vec{y}|^2 = |\vec{x}|^2 + |\vec{y}|^2 + 2\vec{x}\cdot\vec{y} = 1 + 1 + 2\left(-\frac{1}{2}\right) = 1 \implies |\vec{x} + \vec{y}| = 1.\]
+Thus, the claim \(|\vec{x} + \vec{y}| = \sqrt{3}\) is false.
+For the area of the triangle with adjacent sides \(\vec{x}\) and \(\vec{y}\):
+\[|\vec{x} \times \vec{y}|^2 = |\vec{x}|^2 |\vec{y}|^2 - (\vec{x}\cdot\vec{y})^2 = 1 - \frac{1}{4} = \frac{3}{4} \implies |\vec{x} \times \vec{y}| = \frac{\sqrt{3}}{2}.\]
+Therefore, the area of the triangle is \(\frac{1}{2}|\vec{x} \times \vec{y}| = \frac{\sqrt{3}}{4}\), which is true.
+
+Finally, for the scalar triple product \([\vec{x}\ \vec{y}\ \vec{a}]\):
+\[[\vec{x}\ \vec{y}\ \vec{a}] = [\vec{c} - \vec{b}\ \ \vec{a} - \vec{c}\ \ \vec{a}] = [\vec{c} - \vec{b}\ \ -\vec{c}\ \ \vec{a}] = [-\vec{b}\ \ -\vec{c}\ \ \vec{a}] = [\vec{b}\ \vec{c}\ \vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}].\]
+Using the Gram determinant:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]
+Thus, \(\left|[\vec{x}\ \vec{y}\ \vec{a}]\right| = \left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \frac{1}{\sqrt{2}}\), which is true.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that \(\vec{x} + \vec{y} = \vec{a} - \vec{b}\), which directly confirms \(|\vec{x} + \vec{y}| = |\vec{a} - \vec{b}| = 1\). Also, \(\vec{x}, \vec{y}, \vec{a}-\vec{b}\) form an equilateral triangle of side length \(1\), consistent with \(\vec{x}\cdot\vec{y} = -\frac{1}{2}\) and area \(\frac{\sqrt{3}}{4}\). Therefore, the correct statements are that the area of the triangle formed by \(\vec{x}\) and \(\vec{y}\) as adjacent sides is \(\frac{\sqrt{3}}{4}\), and \(\left|[\vec{x}\ \vec{y}\ \vec{a}]\right| = \frac{1}{\sqrt{2}}\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें तीन असमतलीय मात्रक सदिश \(\vec{a}, \vec{b}, \vec{c}\) दिए गए हैं जिनके लिए \(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\) तथा \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \frac{1}{2}\) है। सदिश \(\vec{x}\) और \(\vec{y}\) क्रमशः \(\vec{x} \times \vec{b} = \vec{c} \times \vec{b}\), \(\vec{x}\cdot\vec{a} = 0\) तथा \(\vec{y} \times \vec{c} = \vec{a} \times \vec{c}\), \(\vec{y}\cdot\vec{b} = 0\) को संतुष्ट करते हैं।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;सभी सदिश \(\mathbb{R}^3\) में मानक दक्षिणावर्ती सदिश गुणन और यूक्लिडियन अदिश गुणन के साथ स्थित हैं। चूँकि \(\vec{a}, \vec{b}, \vec{c}\) असमतलीय हैं, उनका अदिश त्रिक गुणनफल \([\vec{a}\ \vec{b}\ \vec{c}] \neq 0\) है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;यदि अशून्य \(\vec{v}\) के लिए \(\vec{u} \times \vec{v} = \vec{0}\) हो, तो किसी अदिश \(\lambda \in \mathbb{R}\) के लिए \(\vec{u} = \lambda \vec{v}\) होता है। आसन्न भुजाओं \(\vec{x}\) और \(\vec{y}\) वाले त्रिभुज का क्षेत्रफल \(\frac{1}{2}|\vec{x} \times \vec{y}|\) होता है। साथ ही, अदिश त्रिक गुणनफल का वर्ग ग्राम सारणिक द्वारा दिया जाता है:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;\(\vec{x} \times \vec{b} = \vec{c} \times \vec{b}\) से हमें \((\vec{x} - \vec{c}) \times \vec{b} = \vec{0}\) प्राप्त होता है। चूँकि \(\vec{b} \neq \vec{0}\), इसलिए किसी \(\lambda \in \mathbb{R}\) के लिए \(\vec{x} - \vec{c} = \lambda \vec{b}\), अर्थात् \(\vec{x} = \vec{c} + \lambda \vec{b}\) है। \(\vec{a}\) के साथ अदिश गुणन लेने पर:
+\[0 = \vec{x}\cdot\vec{a} = \vec{c}\cdot\vec{a} + \lambda(\vec{b}\cdot\vec{a}) = \frac{1}{2} + \frac{\lambda}{2} \implies \lambda = -1.\]
+अतः \(\vec{x} = \vec{c} - \vec{b}\) है। इसी प्रकार, \((\vec{y} - \vec{a}) \times \vec{c} = \vec{0}\) से \(\vec{y} = \vec{a} + \mu\vec{c}\) प्राप्त होता है। \(\vec{b}\) के साथ अदिश गुणन लेने पर:
+\[0 = \vec{y}\cdot\vec{b} = \vec{a}\cdot\vec{b} + \mu(\vec{c}\cdot\vec{b}) = \frac{1}{2} + \frac{\mu}{2} \implies \mu = -1.\]
+अतः \(\vec{y} = \vec{a} - \vec{c}\) है।
+
+अब परिमाण तथा अदिश गुणनफल की गणना करते हैं:
+\[|\vec{x}|^2 = |\vec{c} - \vec{b}|^2 = 1 + 1 - 2\left(\frac{1}{2}\right) = 1 \implies |\vec{x}| = 1,\]
+\[|\vec{y}|^2 = |\vec{a} - \vec{c}|^2 = 1 + 1 - 2\left(\frac{1}{2}\right) = 1 \implies |\vec{y}| = 1.\]
+\[\vec{x}\cdot\vec{y} = (\vec{c} - \vec{b})\cdot(\vec{a} - \vec{c}) = \vec{c}\cdot\vec{a} - |\vec{c}|^2 - \vec{b}\cdot\vec{a} + \vec{b}\cdot\vec{c} = \frac{1}{2} - 1 - \frac{1}{2} + \frac{1}{2} = -\frac{1}{2}.\]
+चूँकि \(\vec{x}\cdot\vec{y} = -\frac{1}{2}\) है, इसलिए \(\vec{x}\cdot\vec{y} = \frac{1}{2}\) का कथन असत्य है।
+अगले, \(|\vec{x} + \vec{y}|\) के लिए:
+\[|\vec{x} + \vec{y}|^2 = |\vec{x}|^2 + |\vec{y}|^2 + 2\vec{x}\cdot\vec{y} = 1 + 1 + 2\left(-\frac{1}{2}\right) = 1 \implies |\vec{x} + \vec{y}| = 1.\]
+अतः \(|\vec{x} + \vec{y}| = \sqrt{3}\) का कथन असत्य है।
+आसन्न भुजाओं \(\vec{x}\) और \(\vec{y}\) वाले त्रिभुज के क्षेत्रफल के लिए:
+\[|\vec{x} \times \vec{y}|^2 = |\vec{x}|^2 |\vec{y}|^2 - (\vec{x}\cdot\vec{y})^2 = 1 - \frac{1}{4} = \frac{3}{4} \implies |\vec{x} \times \vec{y}| = \frac{\sqrt{3}}{2}.\]
+इसलिए, त्रिभुज का क्षेत्रफल \(\frac{1}{2}|\vec{x} \times \vec{y}| = \frac{\sqrt{3}}{4}\) है, जो सत्य है।
+
+अंत में, अदिश त्रिक गुणनफल \([\vec{x}\ \vec{y}\ \vec{a}]\) के लिए:
+\[[\vec{x}\ \vec{y}\ \vec{a}] = [\vec{c} - \vec{b}\ \ \vec{a} - \vec{c}\ \ \vec{a}] = [\vec{c} - \vec{b}\ \ -\vec{c}\ \ \vec{a}] = [-\vec{b}\ \ -\vec{c}\ \ \vec{a}] = [\vec{b}\ \vec{c}\ \vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}].\]
+ग्राम सारणिक का उपयोग करने पर:
+\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]
+इस प्रकार, \(\left|[\vec{x}\ \vec{y}\ \vec{a}]\right| = \left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \frac{1}{\sqrt{2}}\) है, जो सत्य है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;ध्यान दें कि \(\vec{x} + \vec{y} = \vec{a} - \vec{b}\), जो सीधे पुष्टि करता है कि \(|\vec{x} + \vec{y}| = |\vec{a} - \vec{b}| = 1\) है। साथ ही, \(\vec{x}, \vec{y}, \vec{a}-\vec{b}\) भुजा लंबाई \(1\) का एक समबाहु त्रिभुज बनाते हैं, जो \(\vec{x}\cdot\vec{y} = -\frac{1}{2}\) और क्षेत्रफल \(\frac{\sqrt{3}}{4}\) के अनुरूप है। अतः सही कथन यह हैं कि आसन्न भुजाओं \(\vec{x}\) और \(\vec{y}\) द्वारा निर्मित त्रिभुज का क्षेत्रफल \(\frac{\sqrt{3}}{4}\) है, तथा \(\left|[\vec{x}\ \vec{y}\ \vec{a}]\right| = \frac{1}{\sqrt{2}}\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(\vec{x}\cdot\vec{y} = \frac{1}{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;The area of the triangle formed by \(\vec{x}\) and \(\vec{y}\) as adjacent sides is \(\frac{\sqrt{3}}{4}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="0.0000000" format="html">
+      <text>&lt;p&gt;\(|\vec{x} + \vec{y}| = \sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="50.0000000" format="html">
+      <text>&lt;p&gt;\(\left|[\vec{x}\ \vec{y}\ \vec{a}]\right| = \frac{1}{\sqrt{2}}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name>
+      <text>[ch008-integral-calculus] JEEADVANCED_MATHEMATICS_INTEGRALCALCULUS_NUMERICALANSWER_Q03 - Area bounded by piecewise quadratic and linear curves</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Find the area (in square units) of the region bounded by the curves \(y = \max\{x^2, 2x\}\) and \(y = 6 - x\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;वक्रों \(y = \max\{x^2, 2x\}\) तथा \(y = 6 - x\) द्वारा परिबद्ध क्षेत्र का क्षेत्रफल (वर्ग इकाई में) ज्ञात कीजिए।&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We need to find the area \(A\) of the bounded region enclosed between the curves \(y_1(x) = \max\{x^2, 2x\}\) and \(y_2(x) = 6 - x\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;We work in the standard Cartesian plane \(\mathbb{R}^2\). Area is non-negative and computed by integrating \(y_{\text{upper}}(x) - y_{\text{lower}}(x)\) over the interval(s) where \(y_2(x) \ge y_1(x)\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The area bounded between two continuous curves \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([a, b]\) is:
+\[A = \int_{a}^{b} \left(f(x) - g(x)\right)\,dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, determine the piecewise definition of \(y_1(x) = \max\{x^2, 2x\}\). Solving \(x^2 = 2x\) gives \(x = 0\) and \(x = 2\):
+&lt;ul&gt;
+&lt;li&gt;For \(x \le 0\) or \(x \ge 2\), \(x^2 \ge 2x\), so \(y_1(x) = x^2\).&lt;/li&gt;
+&lt;li&gt;For \(0 \le x \le 2\), \(2x \ge x^2\), so \(y_1(x) = 2x\).&lt;/li&gt;
+&lt;/ul&gt;
+Next, find the points of intersection of \(y_1(x)\) and \(y_2(x) = 6 - x\):
+&lt;ul&gt;
+&lt;li&gt;On \((-\infty, 0]\): \(x^2 = 6 - x \implies x^2 + x - 6 = 0 \implies (x + 3)(x - 2) = 0\). Only \(x = -3\) lies in \((-\infty, 0]\).&lt;/li&gt;
+&lt;li&gt;On \([0, 2]\): \(2x = 6 - x \implies 3x = 6 \implies x = 2\).&lt;/li&gt;
+&lt;li&gt;On \([2, \infty)\): \(x^2 = 6 - x \implies x = 2\) (no intersection for \(x &gt; 2\)).&lt;/li&gt;
+&lt;/ul&gt;
+Thus, the bounded region lies over the interval \([-3, 2]\), where \(6 - x \ge \max\{x^2, 2x\}\). Splitting the integral at \(x = 0\):
+\[A = \int_{-3}^{0} (6 - x - x^2)\,dx + \int_{0}^{2} (6 - x - 2x)\,dx = \int_{-3}^{0} (6 - x - x^2)\,dx + \int_{0}^{2} (6 - 3x)\,dx.\]
+Evaluating the first integral:
+\[\int_{-3}^{0} (6 - x - x^2)\,dx = \left[ 6x - \frac{x^2}{2} - \frac{x^3}{3} \right]_{-3}^{0} = 0 - \left(-18 - \frac{9}{2} + 9\right) = \frac{27}{2} = 13.5.\]
+Evaluating the second integral:
+\[\int_{0}^{2} (6 - 3x)\,dx = \left[ 6x - \frac{3x^2}{2} \right]_{0}^{2} = (12 - 6) - 0 = 6.\]
+Adding both parts:
+\[A = 13.5 + 6 = 19.5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Checking the endpoints: at \(x = -3\), both curves give \(y = 9\); at \(x = 0\), \(y_1(0) = 0 &lt; 6 = y_2(0)\); at \(x = 2\), both curves give \(y = 4\). Both integrands are non-negative on their respective intervals, and the second integral represents a right triangle of base \(2\) and height \(6\) with area \(\frac{1}{2}(2)(6) = 6\). Thus, the total area is \(19.5\).&lt;/p&gt;
+&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;चरण 1: दिए गए आँकड़े और शर्तें&lt;/strong&gt;&lt;br/&gt;हमें वक्रों \(y_1(x) = \max\{x^2, 2x\}\) तथा \(y_2(x) = 6 - x\) के बीच परिबद्ध क्षेत्र का क्षेत्रफल \(A\) ज्ञात करना है।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 2: मान्यताएँ और चिह्न परिपाटी&lt;/strong&gt;&lt;br/&gt;हम मानक कार्तीय तल \(\mathbb{R}^2\) में कार्य कर रहे हैं। क्षेत्रफल ऋणेतर होता है और इसे उन अंतरालों पर \(y_{\text{ऊपरी}}(x) - y_{\text{निचला}}(x)\) का समाकलन करके ज्ञात किया जाता है जहाँ \(y_2(x) \ge y_1(x)\) हो।&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 3: संबंधित सूत्र और सिद्धांत&lt;/strong&gt;&lt;br/&gt;\([a, b]\) पर \(f(x) \ge g(x)\) के साथ दो संतत वक्रों \(y = f(x)\) और \(y = g(x)\) के बीच परिबद्ध क्षेत्रफल है:
+\[A = \int_{a}^{b} \left(f(x) - g(x)\right)\,dx.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 4: चरण-दर-चरण हल&lt;/strong&gt;&lt;br/&gt;सबसे पहले, \(y_1(x) = \max\{x^2, 2x\}\) की खंडशः परिभाषा ज्ञात करते हैं। \(x^2 = 2x\) को हल करने पर \(x = 0\) और \(x = 2\) प्राप्त होते हैं:
+&lt;ul&gt;
+&lt;li&gt;\(x \le 0\) या \(x \ge 2\) के लिए, \(x^2 \ge 2x\), अतः \(y_1(x) = x^2\) है।&lt;/li&gt;
+&lt;li&gt;\(0 \le x \le 2\) के लिए, \(2x \ge x^2\), अतः \(y_1(x) = 2x\) है।&lt;/li&gt;
+&lt;/ul&gt;
+इसके बाद, \(y_1(x)\) और \(y_2(x) = 6 - x\) के प्रतिच्छेदन बिंदु ज्ञात करते हैं:
+&lt;ul&gt;
+&lt;li&gt;\((-\infty, 0]\) पर: \(x^2 = 6 - x \implies x^2 + x - 6 = 0 \implies (x + 3)(x - 2) = 0\)। इनमें से केवल \(x = -3\) अंतराल \((-\infty, 0]\) में स्थित है।&lt;/li&gt;
+&lt;li&gt;\([0, 2]\) पर: \(2x = 6 - x \implies 3x = 6 \implies x = 2\)।&lt;/li&gt;
+&lt;li&gt;\([2, \infty)\) पर: \(x^2 = 6 - x \implies x = 2\) (\(x &gt; 2\) के लिए कोई प्रतिच्छेदन नहीं है)।&lt;/li&gt;
+&lt;/ul&gt;
+अतः परिबद्ध क्षेत्र अंतराल \([-3, 2]\) पर स्थित है, जहाँ \(6 - x \ge \max\{x^2, 2x\}\) है। समाकल को \(x = 0\) पर विभाजित करने पर:
+\[A = \int_{-3}^{0} (6 - x - x^2)\,dx + \int_{0}^{2} (6 - x - 2x)\,dx = \int_{-3}^{0} (6 - x - x^2)\,dx + \int_{0}^{2} (6 - 3x)\,dx.\]
+प्रथम समाकल का मान ज्ञात करने पर:
+\[\int_{-3}^{0} (6 - x - x^2)\,dx = \left[ 6x - \frac{x^2}{2} - \frac{x^3}{3} \right]_{-3}^{0} = 0 - \left(-18 - \frac{9}{2} + 9\right) = \frac{27}{2} = 13.5.\]
+द्वितीय समाकल का मान ज्ञात करने पर:
+\[\int_{0}^{2} (6 - 3x)\,dx = \left[ 6x - \frac{3x^2}{2} \right]_{0}^{2} = (12 - 6) - 0 = 6.\]
+दोनों भागों को जोड़ने पर:
+\[A = 13.5 + 6 = 19.5.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;चरण 5: जाँच और अंतिम उत्तर&lt;/strong&gt;&lt;br/&gt;अंत बिंदुओं की जाँच करने पर: \(x = -3\) पर दोनों वक्र \(y = 9\) देते हैं; \(x = 0\) पर \(y_1(0) = 0 &lt; 6 = y_2(0)\) है; \(x = 2\) पर दोनों वक्र \(y = 4\) देते हैं। दोनों समाकल्य अपने-अपने अंतरालों पर ऋणेतर हैं, और द्वितीय समाकल आधार \(2\) तथा ऊँचाई \(6\) वाले एक समकोण त्रिभुज को दर्शाता है जिसका क्षेत्रफल \(\frac{1}{2}(2)(6) = 6\) है। अतः कुल क्षेत्रफल \(19.5\) है।&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>19.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>chapter:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question></quiz>

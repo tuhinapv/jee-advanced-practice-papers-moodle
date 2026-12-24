@@ -1,0 +1,45 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>[ch009-vectors] JEEADVANCED_MATHEMATICS_VECTORS_MCQ_Q01 - Magnitude of sum of vector quadruple products</text>
+    </name>
+    <questiontext format="html">
+      <text>&lt;p&gt;Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three vectors in \(\mathbb{R}^3\) such that \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), \(|\vec{c}| = 5\), and the angle between any two of them is \(\dfrac{\pi}{3}\). What is the value of \(\left|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) + (\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a})\right|\)?&lt;/p&gt;</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given three vectors \(\vec{a}, \vec{b}, \vec{c} \in \mathbb{R}^3\) with magnitudes \(|\vec{a}| = 2\), \(|\vec{b}| = 3\), and \(|\vec{c}| = 5\). The angle between every pair of distinct vectors among \(\vec{a}, \vec{b}, \vec{c}\) is \(\theta = \dfrac{\pi}{3}\). We need to evaluate \(\left|(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) + (\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a})\right|\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Standard right-handed Cartesian orientation in \(\mathbb{R}^3\) is assumed for the cross product and scalar triple product \([\vec{a}\ \vec{b}\ \vec{c}] = \vec{a} \cdot (\vec{b} \times \vec{c})\). Note that \([\vec{a}\ \vec{b}\ \vec{c}]\) may be positive or negative depending on the handedness of the ordered triple \((\vec{a}, \vec{b}, \vec{c})\), so we take its absolute value when computing the final magnitude.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Vector triple product identity: \((\vec{p} \times \vec{q}) \times \vec{r} = (\vec{p} \cdot \vec{r})\vec{q} - (\vec{q} \cdot \vec{r})\vec{p}\).&lt;br/&gt;2. Cyclic invariance of the scalar triple product: \([\vec{b}\ \vec{c}\ \vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}]\).&lt;br/&gt;3. Gram determinant for the square of the scalar triple product:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = \begin{vmatrix} \vec{a}\cdot\vec{a} &amp; \vec{a}\cdot\vec{b} &amp; \vec{a}\cdot\vec{c} \\ \vec{b}\cdot\vec{a} &amp; \vec{b}\cdot\vec{b} &amp; \vec{b}\cdot\vec{c} \\ \vec{c}\cdot\vec{a} &amp; \vec{c}\cdot\vec{b} &amp; \vec{c}\cdot\vec{c} \end{vmatrix}.\]&lt;br/&gt;4. Magnitude of a sum of two vectors: \(|\vec{b} + \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{b} \cdot \vec{c})\).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First, simplify each vector quadruple product using the vector triple product identity:&lt;br/&gt;\[(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) = \bigl(\vec{a} \cdot (\vec{b} \times \vec{c})\bigr)\vec{b} - \bigl(\vec{b} \cdot (\vec{b} \times \vec{c})\bigr)\vec{a} = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b} - 0 = [\vec{a}\ \vec{b}\ \vec{c}]\vec{b}.\]&lt;br/&gt;Similarly, using cyclic invariance \([\vec{b}\ \vec{c}\ \vec{a}] = [\vec{a}\ \vec{b}\ \vec{c}]\), we obtain:&lt;br/&gt;\[(\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a}) = \bigl(\vec{b} \cdot (\vec{c} \times \vec{a})\bigr)\vec{c} - \bigl(\vec{c} \cdot (\vec{c} \times \vec{a})\bigr)\vec{b} = [\vec{b}\ \vec{c}\ \vec{a}]\vec{c} = [\vec{a}\ \vec{b}\ \vec{c}]\vec{c}.\]&lt;br/&gt;Adding the two simplified expressions gives:&lt;br/&gt;\[(\vec{a} \times \vec{b}) \times (\vec{b} \times \vec{c}) + (\vec{b} \times \vec{c}) \times (\vec{c} \times \vec{a}) = [\vec{a}\ \vec{b}\ \vec{c}](\vec{b} + \vec{c}).\]&lt;br/&gt;Taking the magnitude:&lt;br/&gt;\[\left|[\vec{a}\ \vec{b}\ \vec{c}](\vec{b} + \vec{c})\right| = \left|[\vec{a}\ \vec{b}\ \vec{c}]\right| \cdot |\vec{b} + \vec{c}|.\]&lt;br/&gt;&lt;br/&gt;Next, compute \(|\vec{b} + \vec{c}|\):&lt;br/&gt;\[\vec{b} \cdot \vec{c} = |\vec{b}||\vec{c}|\cos\frac{\pi}{3} = 3 \times 5 \times \frac{1}{2} = \frac{15}{2}.\]&lt;br/&gt;\[|\vec{b} + \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{b} \cdot \vec{c}) = 3^2 + 5^2 + 2\left(\frac{15}{2}\right) = 9 + 25 + 15 = 49 \implies |\vec{b} + \vec{c}| = 7.\]&lt;br/&gt;&lt;br/&gt;Now, compute \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right|\) using the Gram determinant. Since \(\cos\frac{\pi}{3} = \frac{1}{2}\), factoring \(|\vec{a}|^2\) from row 1, \(|\vec{b}|^2\) from row 2, etc. (or factoring \(|\vec{a}|, |\vec{b}|, |\vec{c}|\) from each row and column) yields:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = |\vec{a}|^2 |\vec{b}|^2 |\vec{c}|^2 \begin{vmatrix} 1 &amp; \frac{1}{2} &amp; \frac{1}{2} \\ \frac{1}{2} &amp; 1 &amp; \frac{1}{2} \\ \frac{1}{2} &amp; \frac{1}{2} &amp; 1 \end{vmatrix}.\]&lt;br/&gt;Evaluating the \(3 \times 3\) determinant:&lt;br/&gt;\[\begin{vmatrix} 1 &amp; \frac{1}{2} &amp; \frac{1}{2} \\ \frac{1}{2} &amp; 1 &amp; \frac{1}{2} \\ \frac{1}{2} &amp; \frac{1}{2} &amp; 1 \end{vmatrix} = 1\left(1 - \frac{1}{4}\right) - \frac{1}{2}\left(\frac{1}{2} - \frac{1}{4}\right) + \frac{1}{2}\left(\frac{1}{4} - \frac{1}{2}\right) = \frac{3}{4} - \frac{1}{8} - \frac{1}{8} = \frac{1}{2}.\]&lt;br/&gt;Therefore:&lt;br/&gt;\[[\vec{a}\ \vec{b}\ \vec{c}]^2 = (2 \times 3 \times 5)^2 \times \frac{1}{2} = 900 \times \frac{1}{2} = 450 \implies \left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = \sqrt{450} = 15\sqrt{2}.\]&lt;br/&gt;&lt;br/&gt;Multiplying the two magnitudes:&lt;br/&gt;\[\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| \cdot |\vec{b} + \vec{c}| = 15\sqrt{2} \times 7 = 105\sqrt{2}.\]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;The Gram determinant is positive (\(\frac{1}{2} &gt; 0\)), confirming that three non-coplanar vectors with pairwise angles \(\frac{\pi}{3}\) can exist in \(\mathbb{R}^3\). Moreover, \(|\vec{b} + \vec{c}| = 7\) lies strictly between \(|\vec{c}| - |\vec{b}| = 2\) and \(|\vec{c}| + |\vec{b}| = 8\), as required by the triangle inequality, and \(\left|[\vec{a}\ \vec{b}\ \vec{c}]\right| = 15\sqrt{2} \approx 21.21 &lt; |\vec{a}||\vec{b}||\vec{c}| = 30\), as expected since the vectors are not mutually orthogonal. Hence, the required value is \(105\sqrt{2}\).&lt;/p&gt;</text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(105\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="100.0000000" format="html">
+      <text>&lt;p&gt;\(105\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(105\sqrt{3}\)&lt;/p&gt;</text>
+    </answer>
+    <answer fraction="-33.3333300" format="html">
+      <text>&lt;p&gt;\(120\sqrt{2}\)&lt;/p&gt;</text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question></quiz>

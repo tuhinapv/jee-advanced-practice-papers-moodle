@@ -1,0 +1,369 @@
+<quiz>
+  <question type="multichoice">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q01 - Equivalence relation and induced injective mapping</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A = \{1, 2, 3, 4, 5\}\) and let \(R\) be a relation on \(A \times A\) defined by \((a, b)\,R\,(c, d)\) if and only if \(a + d = b + c\). Let \(S = (A \times A)/R\) denote the set of equivalence classes (if \(R\) is an equivalence relation), and define a rule \(f : S \to \mathbb{Z}\) by \(f([(a, b)]) = a - b\), where \([(a, b)]\) denotes the class of \((a, b)\). Which of the following statements is correct?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Conceptual Principle&lt;/strong&gt;&lt;br/&gt;A relation \(R\) on a set \(X\) is an equivalence relation if and only if it is reflexive, symmetric, and transitive. A map \(f\) defined on equivalence classes \([(a, b)]\) is well-defined if and only if its output depends only on the equivalence class and not on the choice of representative \((a, b)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Evaluation&lt;/strong&gt;&lt;br/&gt;Rewrite the defining condition \(a + d = b + c\) as \(a - b = c - d\).&lt;br/&gt;1. &lt;em&gt;Reflexivity:&lt;/em&gt; For every \((a, b) \in A \times A\), \(a - b = a - b\) holds, so \((a, b)\,R\,(a, b)\).&lt;br/&gt;2. &lt;em&gt;Symmetry:&lt;/em&gt; If \((a, b)\,R\,(c, d)\), then \(a - b = c - d\), which implies \(c - d = a - b\), so \((c, d)\,R\,(a, b)\).&lt;br/&gt;3. &lt;em&gt;Transitivity:&lt;/em&gt; If \((a, b)\,R\,(c, d)\) and \((c, d)\,R\,(e, f)\), then \(a - b = c - d\) and \(c - d = e - f\), so \(a - b = e - f\), giving \((a, b)\,R\,(e, f)\).&lt;br/&gt;Hence, \(R\) is an equivalence relation on \(A \times A\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Application&lt;/strong&gt;&lt;br/&gt;Now examine the rule \(f([(a, b)]) = a - b\). If \([(a, b)] = [(c, d)]\), then \((a, b)\,R\,(c, d)\), so \(a - b = c - d\). Thus \(f([(a, b)]) = f([(c, d)])\), proving that \(f\) is well-defined. Conversely, if \(f([(a, b)]) = f([(c, d)])\), then \(a - b = c - d\), so \((a, b)\,R\,(c, d)\) and \([(a, b)] = [(c, d)]\), proving that \(f\) is injective. Since \(a, b \in \{1, 2, 3, 4, 5\}\), the difference \(a - b\) takes every integer value from \(1 - 5 = -4\) to \(5 - 1 = 4\), giving \(4 - (-4) + 1 = 9\) distinct values.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Final Conclusion&lt;/strong&gt;&lt;br/&gt;Therefore, \(R\) is an equivalence relation on \(A \times A\), and \(f\) is a well-defined injective function from \(S\) into \(\mathbb{Z}\) whose range has cardinality \(9\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation, and \(f\) is not well-defined on \(S\) unless restricted to pairs with \(a \ge b\).&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(A \times A\), and \(f\) is a well-defined injective function from \(S\) into \(\mathbb{Z}\) whose range has cardinality \(9\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is symmetric and transitive on \(A \times A\) but not reflexive, so \(S\) does not partition \(A \times A\).&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(R\) is an equivalence relation on \(A \times A\), and the quotient set \(S\) has cardinality \(10\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch005-trigonometry] JEEADVANCED_MATHEMATICS_Q02 - Sum of solutions of a trigonometric equation</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the sum of all real solutions \(x \in [0, 2\pi]\) of the trigonometric equation \[\sin(2x) + \cos(2x) + \sin x + \cos x + 1 = 0.\]&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the trigonometric equation \(\sin(2x) + \cos(2x) + \sin x + \cos x + 1 = 0\) with \(x \in [0, 2\pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;All angles are measured in radians within the closed interval \([0, 2\pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We use the double-angle identities \(1 + \sin(2x) = (\sin x + \cos x)^2\) and \(\cos(2x) = \cos^2 x - \sin^2 x = (\cos x - \sin x)(\cos x + \sin x)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Substitute the identities into the given equation:&lt;br/&gt;\[(\sin x + \cos x)^2 + (\sin x + \cos x) + (\cos x - \sin x)(\cos x + \sin x) = 0.\]&lt;br/&gt;Factor out \((\sin x + \cos x)\):&lt;br/&gt;\[(\sin x + \cos x)\bigl[(\sin x + \cos x) + 1 + (\cos x - \sin x)\bigr] = 0,\]&lt;br/&gt;which simplifies to&lt;br/&gt;\[(\sin x + \cos x)(2\cos x + 1) = 0.\]&lt;br/&gt;Thus, either \(\sin x + \cos x = 0\) or \(2\cos x + 1 = 0\).&lt;br/&gt;Case 1: \(\sin x + \cos x = 0 \implies \tan x = -1\). For \(x \in [0, 2\pi]\), the solutions are \(x = \dfrac{3\pi}{4}\) and \(x = \dfrac{7\pi}{4}\).&lt;br/&gt;Case 2: \(\cos x = -\dfrac{1}{2}\). For \(x \in [0, 2\pi]\), the solutions are \(x = \dfrac{2\pi}{3}\) and \(x = \dfrac{4\pi}{3}\).&lt;br/&gt;Summing all four distinct solutions:&lt;br/&gt;\[\frac{3\pi}{4} + \frac{7\pi}{4} + \frac{2\pi}{3} + \frac{4\pi}{3} = \frac{10\pi}{4} + \frac{6\pi}{3} = \frac{5\pi}{2} + 2\pi = \frac{9\pi}{2}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Each of \(\dfrac{3\pi}{4}, \dfrac{7\pi}{4}, \dfrac{2\pi}{3}, \dfrac{4\pi}{3}\) lies in \([0, 2\pi]\) and satisfies the factored equation. Hence, the sum of all solutions is \(\dfrac{9\pi}{2}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{7\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(4\pi\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{9\pi}{2}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(5\pi\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="multichoice">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q03 - Modulus and polar form of complex numbers</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(z_1\) and \(z_2\) be two complex numbers satisfying \(|z_1| = 1\), \(|z_2| = 2\), and \(|z_1 + z_2| = \sqrt{7}\). If \(\alpha = \left(\dfrac{z_1}{z_2}\right)^3 + \left(\dfrac{z_2}{z_1}\right)^3\) and \(\beta = |z_1 - z_2|^2\), then what is the value of \(|\alpha| + \beta\)?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(|z_1| = 1\), \(|z_2| = 2\), and \(|z_1 + z_2| = \sqrt{7}\). Also \(\alpha = \left(\dfrac{z_1}{z_2}\right)^3 + \left(\dfrac{z_2}{z_1}\right)^3\) and \(\beta = |z_1 - z_2|^2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(\theta\) be the angle between the complex numbers \(z_1\) and \(z_2\) in the Argand plane, so that \(\dfrac{z_1}{z_2} = \dfrac{|z_1|}{|z_2|} e^{i\theta} = \dfrac{1}{2} e^{i\theta}\) with \(\theta \in (-\pi, \pi]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any two complex numbers \(z_1, z_2\), we have:&lt;br/&gt;\[|z_1 \pm z_2|^2 = |z_1|^2 + |z_2|^2 \pm 2|z_1||z_2|\cos\theta,\]&lt;br/&gt;and by De Moivre's theorem, \((r e^{i\theta})^3 = r^3 e^{i 3\theta}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Using \(|z_1 + z_2|^2 = 7\):&lt;br/&gt;\[7 = 1^2 + 2^2 + 2(1)(2)\cos\theta = 5 + 4\cos\theta \implies \cos\theta = \frac{1}{2}.\]&lt;br/&gt;Thus \(\theta = \pm \dfrac{\pi}{3}\).&lt;br/&gt;Now compute \(\beta\):&lt;br/&gt;\[\beta = |z_1 - z_2|^2 = 1^2 + 2^2 - 2(1)(2)\cos\theta = 5 - 4\left(\frac{1}{2}\right) = 3.\]&lt;br/&gt;Next compute \(\alpha\):&lt;br/&gt;\[\left(\frac{z_1}{z_2}\right)^3 = \left(\frac{1}{2} e^{\pm i\pi/3}\right)^3 = \frac{1}{8} e^{\pm i\pi} = -\frac{1}{8},\]&lt;br/&gt;and&lt;br/&gt;\[\left(\frac{z_2}{z_1}\right)^3 = \left(2 e^{\mp i\pi/3}\right)^3 = 8 e^{\mp i\pi} = -8.\]&lt;br/&gt;Therefore,&lt;br/&gt;\[\alpha = -\frac{1}{8} - 8 = -\frac{65}{8} \implies |\alpha| = \frac{65}{8}.\]&lt;br/&gt;Adding \(|\alpha|\) and \(\beta\):&lt;br/&gt;\[|\alpha| + \beta = \frac{65}{8} + 3 = \frac{89}{8}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice the parallelogram law check: \(|z_1 + z_2|^2 + |z_1 - z_2|^2 = 2(|z_1|^2 + |z_2|^2) \implies 7 + \beta = 2(1 + 4) = 10 \implies \beta = 3\), which agrees. Hence, \(|\alpha| + \beta = \dfrac{89}{8}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{65}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{73}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="-33.3333300" format="html"><text>&lt;p&gt;\(\dfrac{81}{8}\)&lt;/p&gt;</text></answer>
+    <answer fraction="100.0000000" format="html"><text>&lt;p&gt;\(\dfrac{89}{8}\)&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:single-correct-option</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-1</text></tag>
+    </tags>
+  </question><question type="bsconditional">
+    <name><text>[ch001-sets-relations-and-functions] JEEADVANCED_MATHEMATICS_Q04 - Functional equation, surjectivity, and algebraic properties</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(f : \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) be a function satisfying the functional equation \[f(x) + f\left(\frac{x - 1}{x}\right) = 1 + x \quad \text{for all } x \in \mathbb{R} \setminus \{0, 1\}.\] Which of the following statements is/are true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f : \mathbb{R} \setminus \{0, 1\} \to \mathbb{R}\) satisfying \(f(x) + f\left(\dfrac{x - 1}{x}\right) = 1 + x\) for all \(x \in \mathbb{R} \setminus \{0, 1\}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Let \(g(x) = \dfrac{x - 1}{x}\). Note that for \(x \in \mathbb{R} \setminus \{0, 1\}\), \(g(x) \in \mathbb{R} \setminus \{0, 1\}\), and \(g\) is a bijection on this domain.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;We iteratively substitute \(g(x)\) and \(g(g(x))\) into the functional equation to form a linear system for \(f(x)\), and apply the Intermediate Value Theorem to analyze the range of \(f\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the iterates of \(g(x) = 1 - \dfrac{1}{x}\):&lt;br/&gt;\[g(g(x)) = 1 - \frac{1}{1 - 1/x} = 1 - \frac{x}{x - 1} = \frac{1}{1 - x}, \qquad g(g(g(x))) = x.\]&lt;br/&gt;This yields three equations for all \(x \in \mathbb{R} \setminus \{0, 1\}\):&lt;br/&gt;1) \(f(x) + f\left(\dfrac{x - 1}{x}\right) = 1 + x\),&lt;br/&gt;2) \(f\left(\dfrac{x - 1}{x}\right) + f\left(\dfrac{1}{1 - x}\right) = 1 + \dfrac{x - 1}{x} = 2 - \dfrac{1}{x}\),&lt;br/&gt;3) \(f\left(\dfrac{1}{1 - x}\right) + f(x) = 1 + \dfrac{1}{1 - x}\).&lt;br/&gt;Adding equations (1) and (3) and subtracting equation (2):&lt;br/&gt;\[2f(x) = (1 + x) + \left(1 + \frac{1}{1 - x}\right) - \left(2 - \frac{1}{x}\right) = x + \frac{1}{x} + \frac{1}{1 - x}.\]&lt;br/&gt;Thus,&lt;br/&gt;\[f(x) = \frac{1}{2}\left(x + \frac{1}{x} + \frac{1}{1 - x}\right).\]&lt;br/&gt;Now check each property:&lt;br/&gt;- &lt;em&gt;Surjectivity:&lt;/em&gt; On \((1, \infty)\), \(f\) is continuous, \(\lim_{x \to 1^+} f(x) = -\infty\), and \(\lim_{x \to \infty} f(x) = +\infty\). By the Intermediate Value Theorem, \(f\) takes every real value, so \(f\) is surjective (onto).&lt;br/&gt;- &lt;em&gt;Injectivity:&lt;/em&gt; On \((0, 1)\), \(f\) is continuous and \(\lim_{x \to 0^+} f(x) = +\infty\) as well as \(\lim_{x \to 1^-} f(x) = +\infty\). Thus \(f\) cannot be injective (one-to-one).&lt;br/&gt;- &lt;em&gt;Identity for \(f(x) + f(1/x)\):&lt;/em&gt;&lt;br/&gt;\[f\left(\frac{1}{x}\right) = \frac{1}{2}\left(\frac{1}{x} + x + \frac{1}{1 - 1/x}\right) = \frac{1}{2}\left(x + \frac{1}{x} + \frac{x}{x - 1}\right).\]&lt;br/&gt;Adding \(f(x)\) and \(f(1/x)\):&lt;br/&gt;\[f(x) + f\left(\frac{1}{x}\right) = x + \frac{1}{x} + \frac{1}{2}\left(\frac{1}{1 - x} + \frac{x}{x - 1}\right) = x + \frac{1}{x} + \frac{1}{2}\left(\frac{x - 1}{x - 1}\right) = x + \frac{1}{x} + \frac{1}{2}.\]&lt;br/&gt;- &lt;em&gt;Value of \(f(2) + f(-1)\):&lt;/em&gt; \(f(2) = \dfrac{1}{2}\left(2 + \dfrac{1}{2} - 1\right) = \dfrac{3}{4}\) and \(f(-1) = \dfrac{1}{2}\left(-1 - 1 + \dfrac{1}{2}\right) = -\dfrac{3}{4}\), so \(f(2) + f(-1) = 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Substituting \(f(x) = \dfrac{1}{2}\left(x + \dfrac{1}{x} + \dfrac{1}{1 - x}\right)\) back into the original functional equation confirms \(f(x) + f\left(\dfrac{x - 1}{x}\right) = 1 + x\). Thus, \(f\) is surjective onto \(\mathbb{R}\), and \(f(x) + f\left(\dfrac{1}{x}\right) = x + \dfrac{1}{x} + \dfrac{1}{2}\) holds for all \(x \in \mathbb{R} \setminus \{0, 1\}\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(f\) is a surjective (onto) function from \(\mathbb{R} \setminus \{0, 1\}\) onto \(\mathbb{R}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is an injective (one-to-one) function on \(\mathbb{R} \setminus \{0, 1\}\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(f(x) + f\left(\dfrac{1}{x}\right) = x + \dfrac{1}{x} + \dfrac{1}{2}\) for all \(x \in \mathbb{R} \setminus \{0, 1\}\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f(2) + f(-1) = \dfrac{3}{2}\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q05 - Properties of Cayley transform of symmetric and skew-symmetric matrices</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) and \(B\) be two \(3 \times 3\) real matrices such that \(A^T = A\), \(B^T = -B\), and \(A + B\) is invertible. Let \(P = (A + B)^{-1}(A - B)\). Which of the following statements is/are necessarily true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) and \(B\) are \(3 \times 3\) real matrices with \(A^T = A\) (symmetric), \(B^T = -B\) (skew-symmetric), \(\det(A + B) \neq 0\), and \(P = (A + B)^{-1}(A - B)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(I\) denotes the \(3 \times 3\) identity matrix, and \(M^T\) denotes the transpose of matrix \(M\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For any invertible matrices \(X, Y\) of the same order: \(\det(X^T) = \det(X)\), \((XY)^T = Y^T X^T\), \((X^{-1})^T = (X^T)^{-1}\), and \(\det(XY) = \det(X)\det(Y)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Determinant of \(P\):&lt;/em&gt;&lt;br/&gt;Notice that \((A + B)^T = A^T + B^T = A - B\). Therefore,&lt;br/&gt;\[\det(A - B) = \det\bigl((A + B)^T\bigr) = \det(A + B) \neq 0.\]&lt;br/&gt;Taking the determinant of \(P\):&lt;br/&gt;\[\det(P) = \det\bigl((A + B)^{-1}\bigr)\det(A - B) = \frac{\det(A - B)}{\det(A + B)} = 1.\]&lt;br/&gt;2. &lt;em&gt;Orthogonality of \(P\):&lt;/em&gt;&lt;br/&gt;Compute \(P^T\):&lt;br/&gt;\[P^T = (A - B)^T \bigl((A + B)^{-1}\bigr)^T = (A + B)\bigl((A + B)^T\bigr)^{-1} = (A + B)(A - B)^{-1}.\]&lt;br/&gt;Thus,&lt;br/&gt;\[P^T P = (A + B)(A - B)^{-1}(A + B)^{-1}(A - B).\]&lt;br/&gt;In general, \(A\) and \(B\) do not commute, so \((A + B)\) and \((A - B)\) do not commute, and \(P^T P \neq I\). However, if \(AB = BA\), then \((A + B)(A - B) = (A - B)(A + B)\), which implies \((A - B)^{-1}(A + B)^{-1} = (A + B)^{-1}(A - B)^{-1}\), and hence:&lt;br/&gt;\[P^T P = (A + B)(A + B)^{-1}(A - B)^{-1}(A - B) = I \cdot I = I.\]&lt;br/&gt;3. &lt;em&gt;Invertibility of \(I + P\):&lt;/em&gt;&lt;br/&gt;\[I + P = (A + B)^{-1}(A + B) + (A + B)^{-1}(A - B) = 2(A + B)^{-1}A.\]&lt;br/&gt;If \(A\) is singular (for example, \(A = \operatorname{diag}(1, 0, 0)\) with \(B = \begin{pmatrix} 0 &amp;amp; 0 &amp;amp; 0 \\ 0 &amp;amp; 0 &amp;amp; 1 \\ 0 &amp;amp; -1 &amp;amp; 0 \end{pmatrix}\), where \(\det(A + B) = 1 \neq 0\)), then \(\det(I + P) = 0\), so \(I + P\) is not always invertible.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(\det(P) = 1\) is always true, and if \(AB = BA\), then \(P^T P = I\) is true, whereas \(P\) is not always orthogonal and \(I + P\) is not always invertible.&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(P\) is always an orthogonal matrix, i.e., \(P^T P = I\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(\det(P) = 1\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(I + P\) is always an invertible matrix.&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;If \(AB = BA\), then \(P^T P = I\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q06 - Tangent, normal, and circumcircle properties of a parabola</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(P\) be a point in the first quadrant on the parabola \(y^2 = 8x\). The tangent and normal to the parabola at \(P\) intersect the \(x\)-axis at \(T\) and \(G\), respectively. If the area of \(\triangle PTG\) is \(16\) square units and \(S\) is the focus of the parabola, which of the following statements is/are true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The parabola is \(y^2 = 8x\) (so \(4a = 8 \implies a = 2\), focus \(S = (2, 0)\)). \(P\) lies in the first quadrant on the parabola. Tangent at \(P\) meets the \(x\)-axis at \(T\), normal at \(P\) meets the \(x\)-axis at \(G\), and \(\operatorname{Area}(\triangle PTG) = 16\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Use the parametric representation \(P = (at^2, 2at) = (2t^2, 4t)\). Since \(P\) is in the first quadrant, \(t &amp;gt; 0\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;For \(y^2 = 4ax\) at parameter \(t\):&lt;br/&gt;- Equation of tangent: \(ty = x + at^2\).&lt;br/&gt;- Equation of normal: \(y + tx = 2at + at^3\).&lt;br/&gt;- If the normal at \(t_1\) meets the parabola again at \(t_2\), then \(t_2 = -t_1 - \dfrac{2}{t_1}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Finding \(t\) and the coordinates of \(P\):&lt;/em&gt;&lt;br/&gt;The tangent \(ty = x + 2t^2\) meets the \(x\)-axis (\(y = 0\)) at \(T(-2t^2, 0)\).&lt;br/&gt;The normal \(y + tx = 4t + 2t^3\) meets the \(x\)-axis (\(y = 0\)) at \(G(4 + 2t^2, 0)\).&lt;br/&gt;The base length is \(TG = (4 + 2t^2) - (-2t^2) = 4(1 + t^2)\), and the height of \(\triangle PTG\) is \(4t\).&lt;br/&gt;Thus,&lt;br/&gt;\[\operatorname{Area}(\triangle PTG) = \frac{1}{2} \cdot 4(1 + t^2) \cdot 4t = 8t(1 + t^2) = 16 \implies t^3 + t - 2 = 0.\]&lt;br/&gt;Factoring gives \((t - 1)(t^2 + t + 2) = 0\). Since \(t^2 + t + 2 &amp;gt; 0\) for all real \(t\), the unique solution is \(t = 1\).&lt;br/&gt;Therefore, \(P = (2(1)^2, 4(1)) = (2, 4)\).&lt;br/&gt;2. &lt;em&gt;Circumcircle of \(\triangle PTG\):&lt;/em&gt;&lt;br/&gt;With \(t = 1\), we have \(T(-2, 0)\), \(G(6, 0)\), and \(S(2, 0)\). Since \(\angle TPG = 90^\circ\) (tangent \(\perp\) normal), the circumcircle of right-angled \(\triangle PTG\) has \(TG\) as diameter. Its centre is the midpoint of \(TG\), which is \(S(2, 0)\), and its radius is \(\dfrac{TG}{2} = 4\). Its equation is \((x - 2)^2 + y^2 = 16\), which passes through \((2, -4)\).&lt;br/&gt;3. &lt;em&gt;Second intersection of normal with parabola:&lt;/em&gt;&lt;br/&gt;For \(t_1 = 1\), \(t_2 = -1 - \dfrac{2}{1} = -3\), so the normal meets the parabola again at \((2(-3)^2, 4(-3)) = (18, -12)\), not \((8, -8)\).&lt;br/&gt;4. &lt;em&gt;Intersection of tangent with \(y\)-axis:&lt;/em&gt;&lt;br/&gt;At \(t = 1\), the tangent is \(y = x + 2\), which meets the \(y\)-axis at \(Q(0, 2)\). The slope of \(PT\) is \(1\), and the slope of \(SQ\) (joining \(S(2, 0)\) and \(Q(0, 2)\)) is \(\dfrac{2 - 0}{0 - 2} = -1\). Since \(1 \cdot (-1) = -1\), \(SQ \perp PT\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Thus, \(P = (2, 4)\), the circumcircle of \(\triangle PTG\) has radius \(4\) and passes through \((2, -4)\), and \(SQ\) is perpendicular to \(PT\) with \(Q(0, 2)\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The coordinates of \(P\) are \((2, 4)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The circumcircle of \(\triangle PTG\) has radius \(4\) and passes through the point \((2, -4)\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;The normal at \(P\) intersects the parabola again at the point \((8, -8)\).&lt;/p&gt;</text></answer>
+    <answer fraction="33.3333300" format="html"><text>&lt;p&gt;The tangent at \(P\) intersects the \(y\)-axis at \(Q(0, 2)\), and the line \(SQ\) is perpendicular to the tangent \(PT\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="bsconditional">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q07 - Continuity, differentiability, Rolle's theorem, and local extrema</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Consider the function \(f : \mathbb{R} \to \mathbb{R}\) defined by \[f(x) = (x^2 - 1)|x^2 - 3x + 2| + \cos(|x|).\] Which of the following statements is/are true?&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given \(f(x) = (x^2 - 1)|x^2 - 3x + 2| + \cos(|x|)\) for all \(x \in \mathbb{R}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Note that \(\cos(|x|) = \cos x\) for all \(x \in \mathbb{R}\) because cosine is an even function, so \(\cos(|x|)\) is infinitely differentiable on \(\mathbb{R}\). Also, \(x^2 - 3x + 2 = (x - 1)(x - 2)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;A function \(g(x)\) is differentiable at \(x_0\) if its left-hand derivative (LHD) and right-hand derivative (RHD) at \(x_0\) exist and are equal. Rolle's theorem applies on \([a, b]\) if \(f\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(f(a) = f(b)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;1. &lt;em&gt;Continuity and Differentiability:&lt;/em&gt;&lt;br/&gt;Since \(|x^2 - 3x + 2|\), \(x^2 - 1\), and \(\cos x\) are continuous everywhere, \(f\) is continuous on \(\mathbb{R}\).&lt;br/&gt;Write \(f(x) = (x + 1)(x - 1)|(x - 1)(x - 2)| + \cos x\).&lt;br/&gt;- Away from \(x = 1\) and \(x = 2\), \(f\) is a polynomial plus \(\cos x\), hence differentiable.&lt;br/&gt;- At \(x = 1\): near \(x = 1\), \(x - 2 &amp;lt; 0\), so \(|x - 2| = 2 - x\). Thus \(f(x) = (x + 1)(2 - x)(x - 1)|x - 1| + \cos x\). Since \((x - 1)|x - 1|\) has derivative \(0\) at \(x = 1\), the product \((x + 1)(2 - x)(x - 1)|x - 1|\) is differentiable at \(x = 1\) with derivative \(0\), so \(f'(1) = -\sin(1)\).&lt;br/&gt;- At \(x = 2\): near \(x = 2\), \(x^2 - 1 &amp;gt; 0\) and \(x - 1 &amp;gt; 0\), so \(f(x) = (x^2 - 1)(x - 1)|x - 2| + \cos x\).&lt;br/&gt;  For \(x &amp;lt; 2\), \(f'(x) = -\dfrac{d}{dx}[(x^2 - 1)(x - 1)(x - 2)] - \sin x\), giving \(\text{LHD}(2) = -(3)(1) - \sin 2 = -3 - \sin 2 &amp;lt; 0\).&lt;br/&gt;  For \(x &amp;gt; 2\), \(f'(x) = \dfrac{d}{dx}[(x^2 - 1)(x - 1)(x - 2)] - \sin x\), giving \(\text{RHD}(2) = 3(1) - \sin 2 = 3 - \sin 2 &amp;gt; 0\).&lt;br/&gt;Since \(\text{LHD}(2) \neq \text{RHD}(2)\), \(f\) is non-differentiable at \(x = 2\) only.&lt;br/&gt;2. &lt;em&gt;Local extremum at \(x = 2\):&lt;/em&gt;&lt;br/&gt;Because \(\text{LHD}(2) = -3 - \sin 2 &amp;lt; 0\) and \(\text{RHD}(2) = 3 - \sin 2 &amp;gt; 0\), \(f\) decreases just to the left of \(x = 2\) and increases just to the right of \(x = 2\), so \(f\) attains a local minimum at \(x = 2\).&lt;br/&gt;3. &lt;em&gt;Value of \(f'(0)\):&lt;/em&gt;&lt;br/&gt;Near \(x = 0\), \(x^2 - 3x + 2 &amp;gt; 0\), so \(f(x) = (x^2 - 1)(x^2 - 3x + 2) + \cos x = x^4 - 3x^3 + x^2 + 3x - 2 + \cos x\). Differentiating gives \(f'(0) = 3 - \sin(0) = 3\).&lt;br/&gt;4. &lt;em&gt;Rolle's theorem on \([-1, 1]\):&lt;/em&gt;&lt;br/&gt;\(f\) is continuous on \([-1, 1]\), differentiable on \((-1, 1)\) (since the only point of non-differentiability is \(x = 2 \notin (-1, 1)\)), and \(f(-1) = \cos 1 = f(1)\). Hence Rolle's theorem is applicable on \([-1, 1]\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Therefore, \(f\) is continuous on \(\mathbb{R}\) and non-differentiable at exactly \(x = 2\), and \(f\) attains a local minimum at \(x = 2\) with \(f'(0) = 3\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(f\) is continuous everywhere on \(\mathbb{R}\) and is non-differentiable at exactly one real number, namely \(x = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;\(f\) is non-differentiable at \(x = 0\), \(x = 1\), and \(x = 2\).&lt;/p&gt;</text></answer>
+    <answer fraction="0.0000000" format="html"><text>&lt;p&gt;Rolle's theorem is not applicable to \(f\) on the interval \([-1, 1]\) because \(f\) is not differentiable at \(x = 0\).&lt;/p&gt;</text></answer>
+    <answer fraction="50.0000000" format="html"><text>&lt;p&gt;\(f\) attains a local minimum at \(x = 2\), and \(f'(0) = 3\).&lt;/p&gt;</text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:one-or-more-than-one-correct-option</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-2</text></tag>
+    </tags>
+  <partialfraction>0.2500000</partialfraction><wrongfraction>-0.2500000</wrongfraction><exactonly>0</exactonly></question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q08 - Binomial coefficients in arithmetic progression and weighted sum</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Suppose \(n \ge 3\) is an integer such that the coefficients of \(x\), \(x^2\), and \(x^3\) in the binomial expansion of \((1 + x)^n\) are in arithmetic progression. Find the value of \[\sum_{k=0}^{n} \frac{1}{k + 1} \binom{n}{k}.\] (Enter the value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The coefficients of \(x\), \(x^2\), and \(x^3\) in \((1 + x)^n\) (with \(n \ge 3\)) are \(\binom{n}{1}\), \(\binom{n}{2}\), and \(\binom{n}{3}\), and they are in arithmetic progression.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(n\) is a positive integer with \(n \ge 3\). The final numerical value is truncated to at most two decimal places.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;Three numbers \(a, b, c\) are in arithmetic progression if \(2b = a + c\). Also, for any positive integer \(n\), the binomial identity \(\dfrac{1}{k + 1}\binom{n}{k} = \dfrac{1}{n + 1}\binom{n + 1}{k + 1}\) holds.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Apply the arithmetic progression condition:&lt;br/&gt;\[2\binom{n}{2} = \binom{n}{1} + \binom{n}{3}.\]&lt;br/&gt;Substitute the formulas:&lt;br/&gt;\[2 \cdot \frac{n(n - 1)}{2} = n + \frac{n(n - 1)(n - 2)}{6}.\]&lt;br/&gt;Since \(n \ge 3\), divide both sides by \(n\):&lt;br/&gt;\[n - 1 = 1 + \frac{(n - 1)(n - 2)}{6} \implies 6n - 12 = n^2 - 3n + 2 \implies n^2 - 9n + 14 = 0.\]&lt;br/&gt;Factoring gives \((n - 7)(n - 2) = 0\). Since \(n \ge 3\), we obtain \(n = 7\).&lt;br/&gt;Now evaluate the required sum for \(n = 7\):&lt;br/&gt;\[\sum_{k=0}^{7} \frac{1}{k + 1}\binom{7}{k} = \frac{1}{8} \sum_{k=0}^{7} \binom{8}{k + 1} = \frac{1}{8}\left(2^8 - \binom{8}{0}\right) = \frac{256 - 1}{8} = \frac{255}{8} = 31.875.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;For \(n = 7\), \(\binom{7}{1} = 7\), \(\binom{7}{2} = 21\), and \(\binom{7}{3} = 35\), which indeed form an AP with common difference \(14\). Truncating \(31.875\) to two decimal places gives \(31.87\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>31.87</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch003-matrices] JEEADVANCED_MATHEMATICS_Q09 - Trace of the adjoint matrix via matrix polynomial identity</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Let \(A\) be a \(3 \times 3\) real matrix such that \(A^2 - 4A + 3I = O\), where \(I\) is the \(3 \times 3\) identity matrix and \(O\) is the \(3 \times 3\) zero matrix. Given that \(\operatorname{tr}(A) = 5\) and \(\det(A) = 3\), find the value of \(\operatorname{tr}(\operatorname{adj}(A + I))\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;\(A\) is a \(3 \times 3\) real matrix satisfying \(A^2 - 4A + 3I = O\), with \(\operatorname{tr}(A) = 5\) and \(\det(A) = 3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(\operatorname{tr}(M)\) denotes the trace (sum of main diagonal entries) of \(M\), and \(\operatorname{adj}(M)\) denotes the adjugate (adjoint) of \(M\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. For any invertible \(n \times n\) matrix \(M\), \(\operatorname{adj}(M) = \det(M)\,M^{-1}\).&lt;br/&gt;2. For any \(3 \times 3\) matrix \(A\), \(\det(A + I) = 1 + \operatorname{tr}(A) + \operatorname{tr}(\operatorname{adj}(A)) + \det(A)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Since \(\det(A) = 3 \neq 0\), \(A\) is invertible. Multiply \(A^2 - 4A + 3I = O\) by \(A^{-1}\):&lt;br/&gt;\[A - 4I + 3A^{-1} = O \implies 3A^{-1} = 4I - A.\]&lt;br/&gt;Since \(\operatorname{adj}(A) = \det(A)A^{-1} = 3A^{-1}\), we have \(\operatorname{adj}(A) = 4I - A\).&lt;br/&gt;Taking the trace:&lt;br/&gt;\[\operatorname{tr}(\operatorname{adj}(A)) = \operatorname{tr}(4I - A) = 4(3) - 5 = 7.\]&lt;br/&gt;Next, find \(\det(A + I)\) using the \(3 \times 3\) determinant expansion:&lt;br/&gt;\[\det(A + I) = 1 + \operatorname{tr}(A) + \operatorname{tr}(\operatorname{adj}(A)) + \det(A) = 1 + 5 + 7 + 3 = 16.\]&lt;br/&gt;Now rewrite \(A^2 - 4A + 3I = O\) in terms of \((A + I)\):&lt;br/&gt;\[(A + I)(A - 5I) = A^2 - 4A - 5I = (A^2 - 4A + 3I) - 8I = -8I.\]&lt;br/&gt;Thus \(A + I\) is invertible with \((A + I)^{-1} = \dfrac{1}{8}(5I - A)\).&lt;br/&gt;Therefore,&lt;br/&gt;\[\operatorname{adj}(A + I) = \det(A + I)(A + I)^{-1} = 16 \cdot \frac{1}{8}(5I - A) = 10I - 2A.\]&lt;br/&gt;Taking the trace:&lt;br/&gt;\[\operatorname{tr}(\operatorname{adj}(A + I)) = \operatorname{tr}(10I - 2A) = 10(3) - 2(5) = 30 - 10 = 20.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Verification using a diagonalizable matrix \(A = \operatorname{diag}(1, 1, 3)\): \(A^2 - 4A + 3I = O\), \(\operatorname{tr}(A) = 5\), \(\det(A) = 3\), \(A + I = \operatorname{diag}(2, 2, 4)\), and \(\operatorname{adj}(A + I) = \operatorname{diag}(8, 8, 4)\), whose trace is \(8 + 8 + 4 = 20\). Hence, the answer is \(20\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>20</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q10 - Posterior probability via Bayes theorem for urn selection</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Urn \(U_1\) contains \(4\) red balls and \(6\) black balls, while Urn \(U_2\) contains \(6\) red balls and \(4\) black balls. One of the two urns is selected at random with equal probability, and two balls are drawn simultaneously without replacement from the selected urn. Given that both drawn balls are red, find the probability that they were drawn from Urn \(U_2\). (Enter the value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;- Urn \(U_1\): \(4\) red, \(6\) black balls (total \(10\)).&lt;br/&gt;- Urn \(U_2\): \(6\) red, \(4\) black balls (total \(10\)).&lt;br/&gt;- Each urn is chosen with probability \(P(U_1) = P(U_2) = \dfrac{1}{2}\).&lt;br/&gt;- Two balls are drawn simultaneously without replacement, and both are red (event \(E\)).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Draws from the chosen urn are equally likely over all \(\binom{10}{2}\) pairs of balls.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;By Bayes' theorem:&lt;br/&gt;\[P(U_2 \mid E) = \frac{P(U_2)\,P(E \mid U_2)}{P(U_1)\,P(E \mid U_1) + P(U_2)\,P(E \mid U_2)}.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute the conditional probabilities:&lt;br/&gt;\[P(E \mid U_1) = \frac{\binom{4}{2}}{\binom{10}{2}} = \frac{6}{45} = \frac{2}{15},\]&lt;br/&gt;\[P(E \mid U_2) = \frac{\binom{6}{2}}{\binom{10}{2}} = \frac{15}{45} = \frac{5}{15}.\]&lt;br/&gt;Substitute into Bayes' theorem:&lt;br/&gt;\[P(U_2 \mid E) = \frac{\frac{1}{2} \cdot \frac{5}{15}}{\frac{1}{2} \cdot \frac{2}{15} + \frac{1}{2} \cdot \frac{5}{15}} = \frac{5}{2 + 5} = \frac{5}{7} \approx 0.71428\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(U_2\) has more red balls than \(U_1\), \(P(U_2 \mid E) &amp;gt; 0.5\), which is consistent. Truncating \(0.71428\ldots\) to two decimal places gives \(0.71\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.71</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch007-differential-calculus] JEEADVANCED_MATHEMATICS_Q11 - Shortest distance between a line and a parabola</text></name>
+    <questiontext format="html"><text>&lt;p&gt;Find the shortest distance between the straight line \(y = x - 2\) and the parabola \(y = x^2 + 3x + 2\). (Enter the value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We are given the line \(L : x - y - 2 = 0\) and the parabola \(y = x^2 + 3x + 2\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Distances are Euclidean in the \(xy\)-plane. Note that \(x^2 + 3x + 2 = x - 2 \implies x^2 + 2x + 4 = 0\), which has discriminant \(\Delta = 4 - 16 &amp;lt; 0\), so the line and parabola do not intersect.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The shortest distance between a smooth convex curve and a non-intersecting line occurs at a point \(P(x_0, y_0)\) on the curve where the tangent is parallel to the given line.&lt;br/&gt;2. The perpendicular distance from \((x_0, y_0)\) to \(ax + by + c = 0\) is \(\dfrac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;The slope of the line \(y = x - 2\) is \(m = 1\).&lt;br/&gt;Differentiate the parabola equation with respect to \(x\):&lt;br/&gt;\[\frac{dy}{dx} = 2x + 3.\]&lt;br/&gt;Set the tangent slope equal to \(1\):&lt;br/&gt;\[2x_0 + 3 = 1 \implies 2x_0 = -2 \implies x_0 = -1.\]&lt;br/&gt;Find the corresponding \(y\)-coordinate on the parabola:&lt;br/&gt;\[y_0 = (-1)^2 + 3(-1) + 2 = 1 - 3 + 2 = 0.\]&lt;br/&gt;Thus, the closest point on the parabola is \(P(-1, 0)\).&lt;br/&gt;Compute the perpendicular distance from \(P(-1, 0)\) to \(x - y - 2 = 0\):&lt;br/&gt;\[d = \frac{|-1 - 0 - 2|}{\sqrt{1^2 + (-1)^2}} = \frac{3}{\sqrt{2}} \approx \frac{3}{1.4142135} \approx 2.12132\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Since \(x^2 + 3x + 2 - (x - 2) = (x + 1)^2 + 3 \ge 3\) with equality at \(x = -1\), the vertical separation is minimized at \(x = -1\), confirming the shortest perpendicular distance is \(\dfrac{3}{\sqrt{2}}\). Truncating \(2.12132\ldots\) to two decimal places gives \(2.12\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.12</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value</text></tag>
+      <tag><text>chapter:differential-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-3</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q12 - Distance of a point from a plane containing a line of intersection</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem (1 of 2):&lt;/strong&gt; Consider the two planes \(\Pi_1 : x + 2y - 2z = 5\) and \(\Pi_2 : 2x - y + 2z = 4\), and the point \(P(-2, 1, -2)\) in three-dimensional space. Let \(L\) be the line of intersection of the planes \(\Pi_1\) and \(\Pi_2\).&lt;/p&gt;&lt;p&gt;Let \(\Pi_3\) be the plane containing the line \(L\) and passing through the origin \((0, 0, 0)\). Find the perpendicular distance of the point \(P(-2, 1, -2)\) from the plane \(\Pi_3\). (Enter the value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Planes \(\Pi_1 : x + 2y - 2z - 5 = 0\) and \(\Pi_2 : 2x - y + 2z - 4 = 0\) intersect along line \(L\). Plane \(\Pi_3\) contains \(L\) and passes through \((0, 0, 0)\). We need the distance from \(P(-2, 1, -2)\) to \(\Pi_3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Coordinates are in standard three-dimensional Cartesian space \(\mathbb{R}^3\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. Any plane containing the line of intersection of \(\Pi_1 = 0\) and \(\Pi_2 = 0\) has equation \(\Pi_1 + \lambda \Pi_2 = 0\) for some scalar \(\lambda \in \mathbb{R}\).&lt;br/&gt;2. The perpendicular distance from \((x_0, y_0, z_0)\) to \(ax + by + cz + d = 0\) is \(\dfrac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Write the equation of \(\Pi_3\):&lt;br/&gt;\[(x + 2y - 2z - 5) + \lambda(2x - y + 2z - 4) = 0.\]&lt;br/&gt;Since \(\Pi_3\) passes through \((0, 0, 0)\), substitute \(x = y = z = 0\):&lt;br/&gt;\[-5 - 4\lambda = 0 \implies \lambda = -\frac{5}{4}.\]&lt;br/&gt;Multiply through by \(4\) and substitute \(\lambda = -\dfrac{5}{4}\):&lt;br/&gt;\[4(x + 2y - 2z - 5) - 5(2x - y + 2z - 4) = 0\]&lt;br/&gt;\[\implies -6x + 13y - 18z = 0 \implies 6x - 13y + 18z = 0.\]&lt;br/&gt;Now compute the perpendicular distance of \(P(-2, 1, -2)\) from \(\Pi_3\):&lt;br/&gt;\[d = \frac{|6(-2) - 13(1) + 18(-2)|}{\sqrt{6^2 + (-13)^2 + 18^2}} = \frac{|-12 - 13 - 36|}{\sqrt{36 + 169 + 324}} = \frac{61}{\sqrt{529}} = \frac{61}{23} \approx 2.65217\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(6^2 + 13^2 + 18^2 = 529 = 23^2\), an exact square. Truncating \(2.65217\ldots\) to two decimal places gives \(2.65\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.65</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch006-analytical-geometry] JEEADVANCED_MATHEMATICS_Q13 - Perpendicular distance of a point from the line of intersection of two planes</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem (2 of 2):&lt;/strong&gt; Consider the two planes \(\Pi_1 : x + 2y - 2z = 5\) and \(\Pi_2 : 2x - y + 2z = 4\), and the point \(P(-2, 1, -2)\) in three-dimensional space. Let \(L\) be the line of intersection of the planes \(\Pi_1\) and \(\Pi_2\).&lt;/p&gt;&lt;p&gt;Find the perpendicular distance of the point \(P(-2, 1, -2)\) from the line \(L\). (Enter the value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;Planes \(\Pi_1 : x + 2y - 2z = 5\) and \(\Pi_2 : 2x - y + 2z = 4\) intersect along line \(L\). Point \(P\) is \((-2, 1, -2)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;Normal vectors to \(\Pi_1\) and \(\Pi_2\) are \(\vec{n}_1 = (1, 2, -2)\) and \(\vec{n}_2 = (2, -1, 2)\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. The direction vector of the line of intersection \(L\) is \(\vec{d} = \vec{n}_1 \times \vec{n}_2\).&lt;br/&gt;2. The perpendicular distance from a point \(P\) to a line passing through \(A\) with direction vector \(\vec{d}\) is \(\dfrac{|\overrightarrow{AP} \times \vec{d}|}{|\vec{d}|}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Compute \(\vec{d}\):&lt;br/&gt;\[\vec{d} = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ 1 &amp;amp; 2 &amp;amp; -2 \\ 2 &amp;amp; -1 &amp;amp; 2 \end{vmatrix} = (4 - 2)\hat{i} - (2 + 4)\hat{j} + (-1 - 4)\hat{k} = (2, -6, -5).\]&lt;br/&gt;Thus \(|\vec{d}| = \sqrt{2^2 + (-6)^2 + (-5)^2} = \sqrt{4 + 36 + 25} = \sqrt{65}\).&lt;br/&gt;Find a point \(A\) on \(L\) by setting \(y = 0\):&lt;br/&gt;\[x - 2z = 5, \qquad 2x + 2z = 4.\]&lt;br/&gt;Adding these gives \(3x = 9 \implies x = 3\), and \(z = -1\). So \(A = (3, 0, -1)\) lies on \(L\).&lt;br/&gt;Now compute \(\overrightarrow{AP}\):&lt;br/&gt;\[\overrightarrow{AP} = P - A = (-2 - 3, 1 - 0, -2 - (-1)) = (-5, 1, -1).\]&lt;br/&gt;Compute \(\overrightarrow{AP} \times \vec{d}\):&lt;br/&gt;\[\overrightarrow{AP} \times \vec{d} = \begin{vmatrix} \hat{i} &amp;amp; \hat{j} &amp;amp; \hat{k} \\ -5 &amp;amp; 1 &amp;amp; -1 \\ 2 &amp;amp; -6 &amp;amp; -5 \end{vmatrix} = (-5 - 6)\hat{i} - (25 + 2)\hat{j} + (30 - 2)\hat{k} = (-11, -27, 28).\]&lt;br/&gt;Compute its magnitude:&lt;br/&gt;\[|\overrightarrow{AP} \times \vec{d}| = \sqrt{(-11)^2 + (-27)^2 + 28^2} = \sqrt{121 + 729 + 784} = \sqrt{1634}.\]&lt;br/&gt;Therefore, the perpendicular distance from \(P\) to \(L\) is:&lt;br/&gt;\[d = \sqrt{\frac{1634}{65}} \approx \sqrt{25.13846\ldots} \approx 5.01382\ldots\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Notice that the distance from \(P\) to \(L\) (\(5.0138\ldots\)) is greater than the distance from \(P\) to the plane \(\Pi_3\) containing \(L\) (\(2.6521\ldots\)), as geometrically required. Truncating \(5.01382\ldots\) to two decimal places gives \(5.01\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5.01</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:analytical-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch002-algebra] JEEADVANCED_MATHEMATICS_Q14 - Normalization constant of a binomial-weighted distribution</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem (1 of 2):&lt;/strong&gt; A discrete random variable \(X\) takes integer values \(k \in \{1, 2, 3, \dots, 8\}\), with probability mass function given by \[P(X = k) = c \cdot k \binom{8}{k},\] where \(c\) is a positive normalization constant.&lt;/p&gt;&lt;p&gt;Find the value of \(\dfrac{1}{c}\).&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;The random variable \(X\) has support \(\{1, 2, \dots, 8\}\) and \(P(X = k) = c \cdot k \binom{8}{k}\) for \(k = 1, 2, \dots, 8\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;For a valid probability distribution, the sum of probabilities over all possible values of \(X\) must equal \(1\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;The binomial identity \(k \binom{n}{k} = n \binom{n - 1}{k - 1}\) for \(k \ge 1\), and \(\sum_{j=0}^{m} \binom{m}{j} = 2^m\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;Set the total probability equal to \(1\):&lt;br/&gt;\[\sum_{k=1}^{8} P(X = k) = c \sum_{k=1}^{8} k \binom{8}{k} = 1.\]&lt;br/&gt;Using \(k \binom{8}{k} = 8 \binom{7}{k - 1}\):&lt;br/&gt;\[\sum_{k=1}^{8} k \binom{8}{k} = 8 \sum_{k=1}^{8} \binom{7}{k - 1} = 8 \sum_{j=0}^{7} \binom{7}{j} = 8 \cdot 2^7 = 8 \cdot 128 = 1024.\]&lt;br/&gt;Therefore, \(1024c = 1\), which gives \(\dfrac{1}{c} = 1024\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Alternatively, differentiating \((1 + x)^8 = \sum_{k=0}^{8} \binom{8}{k} x^k\) and setting \(x = 1\) gives \(8(2)^7 = 1024\). Thus, \(\dfrac{1}{c} = 1024\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1024</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question><question type="numerical">
+    <name><text>[ch004-probability-and-statistics] JEEADVANCED_MATHEMATICS_Q15 - Variance of a binomial-weighted discrete random variable</text></name>
+    <questiontext format="html"><text>&lt;p&gt;&lt;strong&gt;Question Stem (2 of 2):&lt;/strong&gt; A discrete random variable \(X\) takes integer values \(k \in \{1, 2, 3, \dots, 8\}\), with probability mass function given by \[P(X = k) = c \cdot k \binom{8}{k},\] where \(c\) is a positive normalization constant.&lt;/p&gt;&lt;p&gt;Find the variance \(\operatorname{Var}(X)\) of the random variable \(X\). (Enter the value truncated to two decimal places.)&lt;/p&gt;</text></questiontext>
+    <generalfeedback format="html"><text>&lt;p&gt;&lt;strong&gt;Step 1: Given Data and Conditions&lt;/strong&gt;&lt;br/&gt;We have \(P(X = k) = c \cdot k \binom{8}{k}\) for \(k \in \{1, 2, \dots, 8\}\), with \(\dfrac{1}{c} = 1024\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 2: Assumptions and Sign Conventions&lt;/strong&gt;&lt;br/&gt;\(E[X]\) and \(E[X^2]\) denote the first and second moments of \(X\) about the origin.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 3: Relevant Formulae and Principles&lt;/strong&gt;&lt;br/&gt;1. \(\operatorname{Var}(X) = E[X^2] - (E[X])^2\).&lt;br/&gt;2. \(k^2 = k(k - 1) + k\) and \(k^3 = k(k - 1)(k - 2) + 3k(k - 1) + k\).&lt;br/&gt;3. \(k(k - 1)\binom{n}{k} = n(n - 1)\binom{n - 2}{k - 2}\) and \(k(k - 1)(k - 2)\binom{n}{k} = n(n - 1)(n - 2)\binom{n - 3}{k - 3}\).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 4: Step-by-Step Working&lt;/strong&gt;&lt;br/&gt;First compute \(E[X]\):&lt;br/&gt;\[E[X] = c \sum_{k=1}^{8} k^2 \binom{8}{k} = c \sum_{k=1}^{8} \bigl[k(k - 1) + k\bigr]\binom{8}{k}.\]&lt;br/&gt;Using the binomial identities:&lt;br/&gt;\[\sum_{k=2}^{8} k(k - 1)\binom{8}{k} = 8 \cdot 7 \sum_{k=2}^{8} \binom{6}{k - 2} = 56 \cdot 2^6 = 56 \cdot 64 = 3584,\]&lt;br/&gt;and \(\sum_{k=1}^{8} k \binom{8}{k} = 1024\).&lt;br/&gt;Hence,&lt;br/&gt;\[E[X] = \frac{3584 + 1024}{1024} = \frac{4608}{1024} = \frac{9}{2} = 4.5.\]&lt;br/&gt;Next compute \(E[X^2]\):&lt;br/&gt;\[E[X^2] = c \sum_{k=1}^{8} k^3 \binom{8}{k} = c \sum_{k=1}^{8} \bigl[k(k - 1)(k - 2) + 3k(k - 1) + k\bigr]\binom{8}{k}.\]&lt;br/&gt;Compute the cubic factorial sum:&lt;br/&gt;\[\sum_{k=3}^{8} k(k - 1)(k - 2)\binom{8}{k} = 8 \cdot 7 \cdot 6 \sum_{k=3}^{8} \binom{5}{k - 3} = 336 \cdot 2^5 = 336 \cdot 32 = 10752.\]&lt;br/&gt;Thus,&lt;br/&gt;\[E[X^2] = \frac{10752 + 3(3584) + 1024}{1024} = \frac{10752 + 10752 + 1024}{1024} = \frac{22528}{1024} = 22.\]&lt;br/&gt;Finally, compute the variance:&lt;br/&gt;\[\operatorname{Var}(X) = E[X^2] - (E[X])^2 = 22 - (4.5)^2 = 22 - 20.25 = 1.75.\]&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Step 5: Check and Final Answer&lt;/strong&gt;&lt;br/&gt;Note that \(1.75 &amp;gt; 0\) and is smaller than the variance \(8 \cdot \frac{1}{2} \cdot \frac{1}{2} = 2\) of \(\operatorname{Bin}(8, 1/2)\) due to the upward weight \(k\), which is reasonable. Hence, \(\operatorname{Var}(X) = 1.75\).&lt;/p&gt;</text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:numerical-value-question-stems</text></tag>
+      <tag><text>chapter:probability-and-statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>grading-policy:policy-4</text></tag>
+    </tags>
+  </question></quiz>
